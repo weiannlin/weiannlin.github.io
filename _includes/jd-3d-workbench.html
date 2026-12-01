@@ -127,6 +127,7 @@
 
 <script>
 (function () {
+  /* Block comments only: _layouts/compress.html flattens HTML onto one line in JEKYLL_ENV=production. */
   const cfg = window.JD_CONFIG;
   const root = document.querySelector('[data-jd-workbench]');
   if (!cfg || !root) return;
@@ -167,7 +168,7 @@
     { slug: 'bivariate-normal', short: '8. Bivariate Normal', url: '/demos/bivariate-normal/' }
   ];
 
-  // Auto-center active pill in mobile series nav & populate bottom Prev/Next Lab pager
+  /* Auto-center active pill in mobile series nav & populate bottom Prev/Next Lab pager */
   const seriesNav = document.querySelector('.jd-series-nav[data-jd-current]');
   const pagerEl = root.querySelector('#jd-pager');
   if (seriesNav) {
@@ -231,7 +232,7 @@
       .replace(/²/g, '<sup>2</sup>');
   }
 
-  // Optional pure-slice mode (Lab 1: before conditional expectation / regression is introduced)
+  /* Optional pure-slice mode (Lab 1: before conditional expectation / regression is introduced) */
   if (cfg.hideRegression) {
     focusGroup.querySelectorAll('[data-focus="direct"], [data-focus="reverse"]').forEach(el => { el.style.display = 'none'; });
     const legRev = root.querySelector('#jd-legend [data-leg="reverse"]');
@@ -245,7 +246,7 @@
     root.querySelector('#jd-contour-sub').textContent = 'Click or drag on the (x, y) plane to move the active vertical or horizontal cutting plane.';
   }
 
-  // Optional Ridge / Mode comparison focus pill
+  /* Optional Ridge / Mode comparison focus pill */
   if (cfg.hasRidge) {
     const rBtn = document.createElement('button');
     rBtn.type = 'button';
@@ -257,7 +258,7 @@
     legRidge.style.display = '';
   }
 
-  // Optional 4-panel covariance integrand layout
+  /* Optional 4-panel covariance integrand layout */
   if (cfg.hasCovPanel) {
     stageEl.classList.remove('jd-stage--3');
     stageEl.classList.add('jd-stage--4');
@@ -290,7 +291,7 @@
   };
   chkCond3D.checked = state.showCond3D;
 
-  // Measure fixed masthead height dynamically so sticky dock never sits underneath it
+  /* Measure fixed masthead height dynamically so sticky dock never sits underneath it */
   function syncStickyOffset() {
     const mh = document.querySelector('.masthead');
     if (!mh) return;
@@ -305,7 +306,7 @@
     if (mh) new ResizeObserver(syncStickyOffset).observe(mh);
   }
 
-  // Build sliders from cfg.sliders
+  /* Build sliders from cfg.sliders */
   const sliderRefs = {};
   (cfg.sliders || []).forEach(s => {
     state.params[s.id] = s.def;
@@ -367,7 +368,7 @@
     chkCond3D.checked = state.showCond3D;
   }
 
-  // Extra sub-mode toggle buttons (e.g. Mixture on X / Mixture on Y)
+  /* Extra sub-mode toggle buttons (e.g. Mixture on X / Mixture on Y) */
   const subModeBtns = [];
   if (cfg.subModes && cfg.subModes.length) {
     cfg.subModes.forEach(sm => {
@@ -389,7 +390,7 @@
     });
   }
 
-  // Extra quick preset buttons (dedicated Presets row so always visible on desktop & mobile)
+  /* Extra quick preset buttons (dedicated Presets row so always visible on desktop & mobile) */
   if (cfg.presets && cfg.presets.length) {
     presetsRowEl.style.display = '';
     cfg.presets.forEach(pr => {
@@ -460,7 +461,7 @@
     inp.style.setProperty('--jd-fill', pct.toFixed(2) + '%');
   }
 
-  // Evaluate conditional ordinate accurately (closed-form hook first, otherwise raw / area)
+  /* Evaluate conditional ordinate accurately (closed-form hook first, otherwise raw / area) */
   function evalCondOrdinate(t, sliceVal, mode, p, rawVal, sliceArea) {
     if (typeof cfg.evalCond === 'function') {
       const cv = cfg.evalCond(t, sliceVal, mode, p, state);
@@ -608,7 +609,7 @@
 
     const hasValidCond = evalCondOrdinate(0, sliceVal, state.mode, p, 0, sliceArea).valid;
 
-    // Unified vertical density scale including fixed probes + active slice peak when 3D conditional pdf is active
+    /* Unified vertical density scale including fixed probes + active slice peak when 3D conditional pdf is active */
     let maxCondRef = Math.max(maxMargX, maxMargY);
     const probes = state.showCond3D ? [-1.8, -0.9, 0, 0.9, 1.8, sliceVal] : [-1.8, -0.9, 0, 0.9, 1.8];
     for (let pi = 0; pi < probes.length; pi++) {
@@ -764,7 +765,7 @@
     const farX = vx >= 0 ? -L : L;
     const farY = vy >= 0 ? -L : L;
 
-    // 0. Floor grid & border
+    /* 0. Floor grid & border */
     ctx.lineWidth = 0.75;
     ctx.strokeStyle = 'rgba(31, 28, 24, 0.12)';
     for (let k = -3; k <= 3; k++) {
@@ -785,7 +786,7 @@
     ctx.closePath();
     ctx.stroke();
 
-    // 1. Textbook-style 3D side-wall marginal pdfs f_X(x) and f_Y(y)
+    /* 1. Textbook-style 3D side-wall marginal pdfs f_X(x) and f_Y(y) */
     if (ce > 0.09) {
       const zWallTop = scene.zRefMax * 0.98;
       const wCorner = project(farX, farY, 0);
@@ -933,7 +934,7 @@
       drawWallMarginal(scene.margX, true, alphaMX, scene.idxPeakMX, 'X', 'x');
       drawWallMarginal(scene.margY, false, alphaMY, scene.idxPeakMY, 'Y', 'y');
 
-      // Highlighted normalizing ordinate pin on the active marginal wall (f_X(x0) or f_Y(y0))
+      /* Highlighted normalizing ordinate pin on the active marginal wall (f_X(x0) or f_Y(y0)) */
       const ordAlpha = state.mode === 'x' ? alphaMX : alphaMY;
       if (ordAlpha >= 0.02) {
         ctx.save();
@@ -949,7 +950,7 @@
       }
     }
 
-    // Build seam-split surface mesh
+    /* Build seam-split surface mesh */
     const xs = state.mode === 'x' ? buildCoordsWithSeam(sliceVal) : Array.from(BASE_COORDS);
     const ys = state.mode === 'y' ? buildCoordsWithSeam(sliceVal) : Array.from(BASE_COORDS);
     const nx = xs.length, ny = ys.length;
@@ -979,7 +980,7 @@
         const i11 = (i + 1) * ny + (j + 1), i01 = i * ny + (j + 1);
         const p00 = pts[i00], p10 = pts[i10], p11 = pts[i11], p01 = pts[i01];
         const avgZ = 0.25 * (zVals[i00] + zVals[i10] + zVals[i11] + zVals[i01]);
-        // Exact orthographic heightfield topological depth order (xm * sin(az) - ym * cos(az))
+        /* Exact orthographic heightfield topological depth order (xm * sin(az) - ym * cos(az)) */
         const xyDepth = xm * sa - ym * ca;
         const coord = state.mode === 'x' ? xm : ym;
         const isFront = viewerNormal >= 0 ? coord > sliceVal : coord < sliceVal;
@@ -1090,16 +1091,16 @@
       ctx.restore();
     }
 
-    // 1.5. Regression & mode curves on the base plane (z = 0)
+    /* 1.5. Regression & mode curves on the base plane (z = 0) */
     if (cfg.hasRidge) drawFloorCurve(scene.ridgeCurve, COLORS.ridge, [6, 3.5], 1.95, A.ridge);
     drawFloorCurve(scene.reverseCurve, COLORS.reverse, [5, 3.8], 2.05, A.reverse);
     drawFloorCurve(scene.directCurve, COLORS.direct, [], 2.35, A.direct);
 
-    // 2. Back half of surface
+    /* 2. Back half of surface */
     drawQuadList(backQuads, A.surfBack);
     if (cfg.hasRidge) drawLiftedCurve(scene.ridgeCurve, COLORS.ridge, [6, 3.5], 1.55, 'back', A.ridge * 0.65);
 
-    // 3. Active cutting plane: raw cross-section AND optional 3D normalized conditional pdf
+    /* 3. Active cutting plane: raw cross-section AND optional 3D normalized conditional pdf */
     const sliceTs = buildSliceSamples(108, scene.sliceKnots);
     const nS = sliceTs.length;
     const zPlaneTop = scene.zRefMax * 0.96;
@@ -1172,7 +1173,7 @@
       ctx.restore();
     }
 
-    // 3b. Raw cross-section arch (ochre)
+    /* 3b. Raw cross-section arch (ochre) */
     ctx.save();
     ctx.globalAlpha = A.raw;
     ctx.fillStyle = 'rgba(158, 107, 36, 0.25)';
@@ -1193,7 +1194,7 @@
     ctx.stroke();
     ctx.restore();
 
-    // Centroid vertical plumb line from floor regression curve up to slice arch
+    /* Centroid vertical plumb line from floor regression curve up to slice arch */
     let pCentBase = null, pCentTop = null;
     if (scene.centroidX !== null && Math.abs(scene.centroidX) <= L && Math.abs(scene.centroidY) <= L) {
       pCentBase = project(scene.centroidX, scene.centroidY, 0);
@@ -1215,7 +1216,7 @@
       ctx.restore();
     }
 
-    // 4. Front half of surface (softly translucent in low-elevation Face slice when slice sits behind origin)
+    /* 4. Front half of surface (softly translucent in low-elevation Face slice when slice sits behind origin) */
     let frontSurfAlpha = A.surfFront;
     if (state.el < 14 && viewerNormal * sliceVal < -0.05) {
       frontSurfAlpha *= 0.35 + 0.65 * Math.max(0, (state.el - 6) / 8);
@@ -1223,7 +1224,7 @@
     drawQuadList(frontQuads, frontSurfAlpha);
     if (cfg.hasRidge) drawLiftedCurve(scene.ridgeCurve, COLORS.ridge, [6, 3.5], 1.65, 'front', A.ridge * 0.65);
 
-    // 4.5. Subtle see-through trace of floor curves beneath the bell
+    /* 4.5. Subtle see-through trace of floor curves beneath the bell */
     if (cfg.hasRidge) drawFloorCurve(scene.ridgeCurve, COLORS.ridge, [6, 3.5], 1.5, A.ridge * (state.focus === 'ridge' ? 0.80 : 0.36));
     drawFloorCurve(scene.reverseCurve, COLORS.reverse, [5, 3.8], 1.6, A.reverse * (state.focus === 'reverse' ? 0.85 : 0.38));
     drawFloorCurve(scene.directCurve, COLORS.direct, [], 1.85, A.direct * (state.focus === 'direct' || state.focus === 'ridge' ? 0.85 : 0.42));
@@ -1554,7 +1555,7 @@
       html += `<path d="${condPath}" fill="none" stroke="${COLORS.direct}" stroke-opacity="${A.cond.toFixed(2)}" stroke-width="2.3"/>`;
     }
 
-    // Snap vertical stretch/shrink arrow to exact peak/mean marker if aligned so stems never double-braid
+    /* Snap vertical stretch/shrink arrow to exact peak/mean marker if aligned so stems never double-braid */
     let tArrow = sliceTs[bestIdx];
     let rawAtArrow = rawArr[bestIdx];
     let condAtArrow = condArr[bestIdx];
@@ -1825,7 +1826,7 @@
       const v = btn.getAttribute('data-view');
       if (v === 'oblique') animateCameraTo(36, 28);
       else if (v === 'slice') {
-        // Always keep +y (mode='x') or +x (mode='y') pointing right to match 1D/2D plots
+        /* Always keep +y (mode='x') or +x (mode='y') pointing right to match 1D/2D plots */
         if (state.mode === 'x') animateCameraTo(90, 8);
         else animateCameraTo(0, 8);
       } else if (v === 'top') animateCameraTo(0, 90);
@@ -1848,7 +1849,7 @@
     animateCameraTo(cfg.defaultAz !== undefined ? cfg.defaultAz : 36, cfg.defaultEl !== undefined ? cfg.defaultEl : 28);
   });
 
-  // 3D pointer drag & keyboard rotation
+  /* 3D pointer drag & keyboard rotation */
   let drag3D = false, lx = 0, ly = 0;
   surfaceCanvas.addEventListener('pointerdown', e => {
     if (animFrame) { cancelAnimationFrame(animFrame); animFrame = null; }
@@ -1885,7 +1886,7 @@
     }
   });
 
-  // 2D contour drag (with touch-scroll pass-through along orthogonal axis)
+  /* 2D contour drag (with touch-scroll pass-through along orthogonal axis) */
   let drag2D = false, touchPending = false, tStartX = 0, tStartY = 0;
   function updateFromContour(e) {
     const rect = contourSvg.getBoundingClientRect();
