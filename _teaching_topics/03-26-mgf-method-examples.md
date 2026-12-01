@@ -11,6 +11,25 @@ permalink: /lecture-notes/mgf-method-examples/
 date: 2026-08-13
 published: true
 excerpt: "本篇以三道綜合例題演練動差母函數法、Jacobian 法與 cdf 法的搭配運用，包含由獨立變數的 mgf 辨識線性組合分配、推導常態隨機樣本平均數的分配，以及求取獨立均勻變數之和與最大值的分配。"
+videos:
+  - id: "sW0a_JKWGsI"
+    label: "Sec 3.3(b)"
+    range: "23:25–35:03 (全片 35:03)"
+    duration: "35:03"
+    start: 1405
+    start_label: "23:25"
+    title: "隨機變數的多對一函數轉換 (後半例題)"
+    note: "接續同支影片 23:25 起的後半段 (00:00 至 23:25 對應上一篇的多對一轉換流程與 Theorem 3.23)，演練本篇 Example 3.57 與 Example 3.58，並提示 Example 3.59 各小題的解題重點。"
+    segments:
+      - time: "23:25"
+        start: 1405
+        label: "Example 3.57 (mgf 法與 Jacobian 法)"
+      - time: "25:45"
+        start: 1545
+        label: "Example 3.58 (常態樣本平均數)"
+      - time: "32:58"
+        start: 1978
+        label: "Example 3.59 (均勻樣本轉換提示)"
 ---
 
 [上一篇](/lecture-notes/mgf-method-transformations/)先以兩道例題示範多對一的作法，即先做一次維度相同的函數轉換，再把不需要的變數積分掉；接著以 [Theorem 3.23](/lecture-notes/mgf-method-transformations/#thm-mgf-two-to-one) 指出，若各變數彼此[獨立](/lecture-notes/independent-random-variables/#def-indep-r-v)且轉換是線性的，則 $W=\sum_{i=1}^{n}a_i\,X_i+b$ 的 mgf 是 $e^{bt}$ 與各項 mgf 的乘積，並以另外兩道例題由 mgf 的唯一性認出轉換後的分配。

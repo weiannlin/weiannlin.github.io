@@ -160,6 +160,147 @@
   }
 }
 
+/* ---- Companion lecture videos ----------------------------------------- */
+
+.topic-videos {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--journal-ink-soft);
+  margin: 0;
+
+  &__item + &__item {
+    margin-top: 0.9rem;
+    padding-top: 0.9rem;
+    border-top: 1px dashed var(--journal-divider);
+  }
+
+  &__label {
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-feature-settings: "smcp" 1, "c2sc" 1, "kern" 1;
+    color: var(--journal-ink);
+    margin-right: 0.9rem;
+    white-space: nowrap;
+  }
+
+  &__meta {
+    font-size: 0.84rem;
+    letter-spacing: 0.04em;
+    color: var(--journal-accent);
+    margin-right: 0.45rem;
+  }
+
+  &__title {
+    color: var(--journal-ink);
+    font-weight: 700;
+  }
+
+  &__segments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.38rem 0.45rem;
+    margin-top: 0.5rem;
+  }
+
+  &__seg {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.34rem;
+    padding: 0.14rem 0.52rem;
+    border: 1px solid var(--journal-divider);
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.22);
+    color: var(--journal-ink-soft);
+    font-size: 0.8rem;
+    line-height: 1.45;
+    text-decoration: none;
+    transition: border-color 120ms ease, color 120ms ease, background 120ms ease;
+
+    &:hover,
+    &:focus-visible,
+    &.is-active {
+      border-color: var(--journal-accent);
+      color: var(--journal-ink);
+      background: var(--journal-accent-soft);
+      text-decoration: none;
+      outline: none;
+    }
+  }
+
+  &__seg-time {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.75rem;
+    color: var(--journal-accent);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.95rem;
+    margin-top: 0.45rem;
+  }
+
+  &__btn {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--journal-rule);
+    border-radius: 2px;
+    color: var(--journal-ink);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.82rem;
+    letter-spacing: 0.03em;
+    line-height: 1.4;
+    padding: 0.22rem 0.65rem;
+    transition: border-color 120ms ease, color 120ms ease, background 120ms ease;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--journal-accent);
+      color: var(--journal-accent);
+      background: var(--journal-accent-soft);
+      outline: none;
+    }
+  }
+
+  &__ext {
+    color: var(--journal-accent);
+    font-size: 0.84rem;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 120ms ease;
+
+    &:hover,
+    &:focus-visible {
+      border-bottom-color: var(--journal-accent);
+    }
+  }
+
+  &__player {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    margin-top: 0.85rem;
+    border: 1px solid var(--journal-divider);
+    background: #000;
+
+    &[hidden] {
+      display: none;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
+}
+
 /* ---- Body content ----------------------------------------------------- */
 
 .topic-content {
@@ -1167,6 +1308,20 @@ body:has(.topic-page) {
     color: var(--journal-ink-soft);
     font-size: 0.92em;
     margin-right: 0.35em;
+    white-space: nowrap;
+  }
+
+  .topic-video-badge {
+    display: inline-block;
+    font-size: 0.74em;
+    line-height: 1.35;
+    letter-spacing: 0.04em;
+    color: var(--journal-accent);
+    border: 1px solid var(--journal-rule);
+    border-radius: 2px;
+    padding: 0.04em 0.42em;
+    margin-left: 0.35em;
+    vertical-align: 0.08em;
     white-space: nowrap;
   }
 }

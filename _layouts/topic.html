@@ -56,9 +56,116 @@ layout: default
       <hr class="topic-rule">
     {% endif %}
 
+    {% if page.videos and page.videos.size > 0 %}
+      <aside class="topic-videos" aria-label="課程錄影">
+        {% for v in page.videos %}
+          <div class="topic-videos__item">
+            <div class="topic-videos__text">
+              {% if forloop.first %}
+                <span class="topic-videos__label">{% if page.videos.size > 1 %}Lecture Videos.{% else %}Lecture Video.{% endif %}</span>
+              {% endif %}
+              {% if v.label %}<span class="topic-videos__meta">{{ v.label }}{% if v.range %} &middot; {{ v.range }}{% elsif v.duration %} &middot; {{ v.duration }}{% endif %}</span>{% endif %}
+              <strong class="topic-videos__title">{{ v.title }}</strong>{% if v.note %}: {{ v.note }}{% endif %}
+            </div>
+            {% if v.segments and v.segments.size > 0 %}
+              <div class="topic-videos__segments" aria-label="影片時間段落">
+                {% for seg in v.segments %}
+                  <a class="topic-videos__seg" href="https://www.youtube.com/watch?v={{ v.id }}{% if seg.start and seg.start > 0 %}&amp;t={{ seg.start }}s{% endif %}" data-yt-id="{{ v.id }}" data-yt-start="{{ seg.start | default: 0 }}" data-yt-title="{{ v.title | escape }}" target="_blank" rel="noopener noreferrer"><span class="topic-videos__seg-time">{{ seg.time }}</span><span class="topic-videos__seg-label">{{ seg.label }}</span></a>
+                {% endfor %}
+              </div>
+            {% endif %}
+            <div class="topic-videos__actions">
+              <button type="button" class="topic-videos__btn" data-yt-id="{{ v.id }}" data-yt-start="{{ v.start | default: 0 }}" data-yt-open-label="{% if v.start_label %}&#9656; 頁內播放 ({{ v.start_label }} 起){% else %}&#9656; 頁內播放{% endif %}" data-yt-title="{{ v.title | escape }}" aria-expanded="false">{% if v.start_label %}&#9656; 頁內播放 ({{ v.start_label }} 起){% else %}&#9656; 頁內播放{% endif %}</button>
+              <a class="topic-videos__ext" href="https://www.youtube.com/watch?v={{ v.id }}{% if v.start and v.start > 0 %}&amp;t={{ v.start }}s{% endif %}" target="_blank" rel="noopener noreferrer">YouTube 開啟{% if v.start_label %} ({{ v.start_label }} 起){% endif %} &#8599;</a>
+            </div>
+            <div class="topic-videos__player" hidden></div>
+          </div>
+        {% endfor %}
+      </aside>
+
+      <hr class="topic-rule">
+    {% endif %}
+
     <section class="topic-content" itemprop="text">
       {{ content }}
     </section>
 
   </article>
 </div>
+{% if page.videos and page.videos.size > 0 %}
+<script>
+(function () {
+  /* Block comments only: _layouts/compress.html flattens HTML onto one line in JEKYLL_ENV=production. */
+  function openVideoAt(item, vid, title, startSec, autoplay) {
+    var holder = item ? item.querySelector('.topic-videos__player') : null;
+    var btn = item ? item.querySelector('.topic-videos__btn') : null;
+    if (!holder || !vid) return;
+    var params = ['rel=0'];
+    var sec = parseInt(startSec || '0', 10);
+    if (sec > 0) params.push('start=' + sec);
+    if (autoplay) params.push('autoplay=1');
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(vid) + '?' + params.join('&');
+    iframe.title = title || '課程錄影';
+    iframe.loading = 'lazy';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allowFullscreen = true;
+    holder.innerHTML = '';
+    holder.appendChild(iframe);
+    holder.hidden = false;
+    if (btn) {
+      btn.setAttribute('aria-expanded', 'true');
+      btn.innerHTML = '&#9662; 收合影片';
+    }
+  }
+
+  var buttons = document.querySelectorAll('.topic-videos__btn');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () {
+      var btn = this;
+      var item = btn.closest('.topic-videos__item');
+      var holder = item ? item.querySelector('.topic-videos__player') : null;
+      if (!holder) return;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      if (expanded) {
+        holder.innerHTML = '';
+        holder.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+        btn.innerHTML = btn.getAttribute('data-yt-open-label') || '&#9656; 頁內播放';
+        var activeSegs = item.querySelectorAll('.topic-videos__seg.is-active');
+        for (var k = 0; k < activeSegs.length; k++) activeSegs[k].classList.remove('is-active');
+      } else {
+        openVideoAt(
+          item,
+          btn.getAttribute('data-yt-id'),
+          btn.getAttribute('data-yt-title'),
+          btn.getAttribute('data-yt-start'),
+          false
+        );
+      }
+    });
+  }
+
+  var segLinks = document.querySelectorAll('.topic-videos__seg');
+  for (var j = 0; j < segLinks.length; j++) {
+    segLinks[j].addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      var link = this;
+      var item = link.closest('.topic-videos__item');
+      if (!item) return;
+      var siblings = item.querySelectorAll('.topic-videos__seg');
+      for (var s = 0; s < siblings.length; s++) siblings[s].classList.toggle('is-active', siblings[s] === link);
+      openVideoAt(
+        item,
+        link.getAttribute('data-yt-id'),
+        link.getAttribute('data-yt-title'),
+        link.getAttribute('data-yt-start'),
+        true
+      );
+    });
+  }
+})();
+</script>
+{% endif %}

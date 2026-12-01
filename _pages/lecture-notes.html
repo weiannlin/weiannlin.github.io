@@ -9,7 +9,7 @@ author_profile: true
 
 <p>本區依章節整理機率論 <span lang="en">(probability theory)</span>、數理統計 <span lang="en">(mathematical statistics)</span>、統計推論 <span lang="en">(statistical inference)</span>、電腦實驗 <span lang="en">(computer experiments)</span> 與高斯過程 <span lang="en">(Gaussian processes)</span> 等課程講義。各篇完整收錄定義、定理、證明與例題推導，並依主題拆分為可獨立查閱的篇章。</p>
 
-<p style="color: #888; font-size: 0.95em;">部分主題搭配<a href="{{ '/demos/' | relative_url }}">互動展示</a> <span lang="en">(interactive demos)</span> 輔助幾何與機率直觀。同一篇文章可能出現在不同課程中，並依各門課的授課綱要排入不同進度。</p>
+<p style="color: #888; font-size: 0.95em;">部分主題搭配<a href="{{ '/demos/' | relative_url }}">互動展示</a> <span lang="en">(interactive demos)</span> 輔助幾何與機率直觀，或附有課程錄影 <span lang="en">(lecture videos)</span> 供對照閱讀。同一篇文章可能出現在不同課程中，並依各門課的授課綱要排入不同進度。</p>
 
 {% assign categories = "機率概論,隨機變數,分配理論,極限分配,統計推論,電腦實驗,高斯過程,試驗設計" | split: "," %}
 
@@ -56,6 +56,7 @@ author_profile: true
   <li>
     {% if article.topic %}<span class="topic-chapter">主題 {{ article.topic }}</span>{% endif %}
     <a href="{{ article.url | relative_url }}"><strong>{{ article.title }}</strong></a>
+    {% if article.videos and article.videos.size > 0 %}<span class="topic-video-badge">課程錄影</span>{% endif %}
     {% if article.excerpt and article.excerpt != "" %}: {{ article.excerpt | strip_html | strip_newlines }}{% endif %}
   </li>
   {% endunless %}

@@ -11,6 +11,29 @@ permalink: /lecture-notes/mgf-method-transformations/
 date: 2026-08-13
 published: true
 excerpt: "求多元函數轉換後單一變數的分配時，可先補齊維度作多對多轉換再積分消去輔助變數。若變數彼此獨立且為線性組合，動差母函數法可將組合後的 mgf 拆為各項代換引數後的乘積並由唯一性辨識分配，本篇分別以例題示範兩種作法。"
+videos:
+  - id: "sW0a_JKWGsI"
+    label: "Sec 3.3(b)"
+    range: "00:00–23:25 (全片 35:03)"
+    duration: "35:03"
+    title: "隨機變數的多對一函數轉換 (前半)"
+    note: "00:00 至 23:25 對應本篇引入輔助變數再積分消去的多對一作法，演練 Example 3.51 (Continued) 與 Example 3.54，並講解獨立隨機變數線性組合的 Theorem 3.23 動差母函數法與 Example 3.55；23:25 起接續下一篇的三道例題。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "多對一轉換流程"
+      - time: "02:05"
+        start: 125
+        label: "Example 3.51 (Continued)"
+      - time: "05:15"
+        start: 315
+        label: "Example 3.54"
+      - time: "14:35"
+        start: 875
+        label: "Theorem 3.23"
+      - time: "19:35"
+        start: 1175
+        label: "Example 3.55"
 ---
 
 [上一篇](/lecture-notes/many-to-many-transformations/)介紹了維度相同的多對多函數轉換，其中離散型以 pmf 法解聯立方程式，把原變數以新變數表示；連續型則以 Jacobian 法把原變數的 pdf 以新變數表示，再乘上體積轉換因子的絕對值。兩者求得的都是轉換後的聯合分配。

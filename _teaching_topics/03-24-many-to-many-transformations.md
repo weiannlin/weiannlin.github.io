@@ -11,6 +11,34 @@ permalink: /lecture-notes/many-to-many-transformations/
 date: 2026-08-13
 published: true
 excerpt: "本篇介紹多元隨機向量的多對多函數轉換，離散型透過聯立反解代回聯合 pmf，連續型則結合逆轉換與偏導數行列式絕對值套用多變數 Jacobian 法，並以和差轉換及 Box-Muller 轉換等五道例題示範。"
+videos:
+  - id: "7SgOLhrDXKs"
+    label: "Sec 3.3(a)"
+    duration: "47:57"
+    title: "隨機變數的多對多函數轉換"
+    note: "全片對應本篇多對多函數轉換，講解 Theorem 3.22、離散型 pmf 法與連續型 Jacobian 法，並演練 Example 3.49 至 Example 3.51 及 Example 3.53 (Box-Muller 轉換)。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "Theorem 3.22"
+      - time: "08:15"
+        start: 495
+        label: "離散型 pmf 法"
+      - time: "13:05"
+        start: 785
+        label: "連續型 Jacobian 法"
+      - time: "19:55"
+        start: 1195
+        label: "Example 3.49"
+      - time: "35:05"
+        start: 2105
+        label: "Example 3.50"
+      - time: "37:52"
+        start: 2272
+        label: "Example 3.51"
+      - time: "41:25"
+        start: 2485
+        label: "Example 3.53"
 ---
 
 [上一篇](/lecture-notes/population-linear-regression/)以母體線性迴歸式，把兩個[隨機變數](/lecture-notes/random-variables-and-pmf/#def-random-variable)之間的線性關係寫成一條直線，並以三道例題示範它的求法。到這裡為止，我們所處理的都是[隨機向量](/lecture-notes/random-vectors-joint-pmf/#def-random-vector)自身的分配、條件分配與由這些分配所導出的各種量數。
