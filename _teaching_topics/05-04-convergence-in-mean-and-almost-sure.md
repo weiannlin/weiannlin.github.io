@@ -68,7 +68,7 @@ $$
 由馬可夫不等式可知
 
 $$
-\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)\leqslant\frac{\,\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]\,}{\varepsilon^{r}},\ \varepsilon>0
+\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)\leqslant\frac{\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]}{\varepsilon^{r}},\ \varepsilon>0
 $$
 
 又由 $r$ 次均方收斂的定義可知
@@ -82,7 +82,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\lim_{n\to\infty}\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)\leqslant\lim_{n\to\infty}\frac{\,\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]\,}{\varepsilon^{r}}=0,\ \varepsilon>0
+\lim_{n\to\infty}\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)\leqslant\lim_{n\to\infty}\frac{\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]}{\varepsilon^{r}}=0,\ \varepsilon>0
 $$
 
 </div>
@@ -90,7 +90,7 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)&\leqslant\lim_{n\to\infty}\frac{\,\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]\,}{\varepsilon^{r}}\\[0.45em]
+\lim_{n\to\infty}\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)&\leqslant\lim_{n\to\infty}\frac{\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]}{\varepsilon^{r}}\\[0.45em]
 &=0,\ \varepsilon>0
 \end{aligned}
 $$
@@ -119,7 +119,7 @@ $$
 Let $X_1,X_2,\ldots$ be a sequence of independent discrete random variables such that $X_n$ has pmf $f_n$ given by
 
 $$
-f_n(0)=1-\frac{1}{\,n\,},\quad f_n(n)=\frac{1}{\,n\,},\quad n=1,2,3,\ldots
+f_n(0)=1-\frac{1}{n},\quad f_n(n)=\frac{1}{n},\quad n=1,2,3,\ldots
 $$
 
 <ol class="topic-list-paren">
@@ -135,7 +135,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X_n-0\rvert<\varepsilon\bigr)=\mathbb{P}(X_n=0)=1-\frac{1}{\,n\,},\ \varepsilon>0
+\mathbb{P}\bigl(\lvert X_n-0\rvert<\varepsilon\bigr)=\mathbb{P}(X_n=0)=1-\frac{1}{n},\ \varepsilon>0
 $$
 
 </div>
@@ -144,7 +144,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X_n-0\rvert<\varepsilon\bigr)&=\mathbb{P}(X_n=0)\\[0.45em]
-&=1-\frac{1}{\,n\,},\ \varepsilon>0
+&=1-\frac{1}{n},\ \varepsilon>0
 \end{aligned}
 $$
 
@@ -171,8 +171,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X_n)=0\times\Bigl(1-\frac{1}{\,n\,}\Bigr)+n\times\frac{1}{\,n\,}=1\\[0.55em]
-\mathrm{Var}(X_n)=\mathbb{E}\bigl(X_n^{2}\bigr)-1^{2}=0^{2}\times\Bigl(1-\frac{1}{\,n\,}\Bigr)+n^{2}\times\frac{1}{\,n\,}-1=n-1
+\mathbb{E}(X_n)=0\times\Bigl(1-\frac{1}{n}\Bigr)+n\times\frac{1}{n}=1\\[0.55em]
+\mathrm{Var}(X_n)=\mathbb{E}\bigl(X_n^{2}\bigr)-1^{2}=0^{2}\times\Bigl(1-\frac{1}{n}\Bigr)+n^{2}\times\frac{1}{n}-1=n-1
 \end{gathered}
 $$
 
@@ -181,7 +181,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X_n)&=0\times\Bigl(1-\frac{1}{\,n\,}\Bigr)+n\times\frac{1}{\,n\,}\\[0.45em]
+\mathbb{E}(X_n)&=0\times\Bigl(1-\frac{1}{n}\Bigr)+n\times\frac{1}{n}\\[0.45em]
 &=1
 \end{aligned}
 $$
@@ -189,8 +189,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(X_n)&=\mathbb{E}\bigl(X_n^{2}\bigr)-1^{2}\\[0.45em]
-&=0^{2}\times\Bigl(1-\frac{1}{\,n\,}\Bigr)\\[0.45em]
-&\qquad+n^{2}\times\frac{1}{\,n\,}-1\\[0.45em]
+&=0^{2}\times\Bigl(1-\frac{1}{n}\Bigr)\\[0.45em]
+&\qquad+n^{2}\times\frac{1}{n}-1\\[0.45em]
 &=n-1
 \end{aligned}
 $$
@@ -203,7 +203,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl[\lvert X_n-0\rvert\bigr]=\lvert0\rvert\times\Bigl(1-\frac{1}{\,n\,}\Bigr)+\lvert n\rvert\times\frac{1}{\,n\,}=1
+\mathbb{E}\bigl[\lvert X_n-0\rvert\bigr]=\lvert0\rvert\times\Bigl(1-\frac{1}{n}\Bigr)+\lvert n\rvert\times\frac{1}{n}=1
 $$
 
 </div>
@@ -211,8 +211,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[\lvert X_n-0\rvert\bigr]&=\lvert0\rvert\times\Bigl(1-\frac{1}{\,n\,}\Bigr)\\[0.45em]
-&\qquad+\lvert n\rvert\times\frac{1}{\,n\,}\\[0.45em]
+\mathbb{E}\bigl[\lvert X_n-0\rvert\bigr]&=\lvert0\rvert\times\Bigl(1-\frac{1}{n}\Bigr)\\[0.45em]
+&\qquad+\lvert n\rvert\times\frac{1}{n}\\[0.45em]
 &=1
 \end{aligned}
 $$
@@ -234,10 +234,10 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-本題具體呈現尾機率衰減速率與距離成長速率的抗衡；在 $x=n$ 處，機率 $\frac{1}{\,n\,}$ 趨近於 $0$ 的速率恰與距離 $\lvert X_n-0\rvert=n$ 發散的速率相互抵消，乘積恆為 <span class="text-nowrap">$1$，</span>導致 $X_n\pconv0$ 成立卻不具備一次均方收斂。一般而言，設常數 <span class="text-nowrap">$m>0$，</span>若將上題 pmf 改設為
+本題具體呈現尾機率衰減速率與距離成長速率的抗衡；在 $x=n$ 處，機率 $\frac{1}{n}$ 趨近於 $0$ 的速率恰與距離 $\lvert X_n-0\rvert=n$ 發散的速率相互抵消，乘積恆為 <span class="text-nowrap">$1$，</span>導致 $X_n\pconv0$ 成立卻不具備一次均方收斂。一般而言，設常數 <span class="text-nowrap">$m>0$，</span>若將上題 pmf 改設為
 
 $$
-f_n(0)=1-\frac{1}{\,n^{m}\,},\quad f_n(n)=\frac{1}{\,n^{m}\,}
+f_n(0)=1-\frac{1}{n^{m}},\quad f_n(n)=\frac{1}{n^{m}}
 $$
 
 讀者可自行驗證，此時對任意 $0<r<m$ 皆滿足 <span class="text-nowrap">$X_n\rconv0$，</span>而當 $r\geqslant m$ 時則因機率衰減速率不足以壓過 $n^{r}$ 而無法達成 $r$ 次均方收斂。
@@ -366,7 +366,7 @@ $$
 <div class="topic-box__label">Example 5.10 ($S^{2}$ 的一致性, <span lang="en">Continued</span>)</div>
 
 <div lang="en" markdown="1">
-Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ be the sample variance. Find the probability limit of <span class="text-nowrap">$S^{2}$.</span>
+Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ be the sample variance. Find the probability limit of <span class="text-nowrap">$S^{2}$.</span>
 </div>
 
 **[法二]**
@@ -376,7 +376,7 @@ Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{\
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-S^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\,n-1\,}{2},\ \beta=\frac{2\sigma^{2}}{\,n-1\,}\Bigr)
+S^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{n-1}{2},\ \beta=\frac{2\sigma^{2}}{n-1}\Bigr)
 $$
 
 </div>
@@ -384,8 +384,8 @@ $$
 
 $$
 \begin{aligned}
-S^{2}&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\,n-1\,}{2},\\[0.35em]
-&\qquad\beta=\frac{2\sigma^{2}}{\,n-1\,}\Bigr)
+S^{2}&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{n-1}{2},\\[0.35em]
+&\qquad\beta=\frac{2\sigma^{2}}{n-1}\Bigr)
 \end{aligned}
 $$
 
@@ -398,8 +398,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}\bigl(S^{2}\bigr)=\frac{\,n-1\,}{2}\times\frac{2\sigma^{2}}{\,n-1\,}=\sigma^{2}\\[0.55em]
-\mathrm{Var}\bigl(S^{2}\bigr)=\frac{\,n-1\,}{2}\times\Bigl(\frac{2\sigma^{2}}{\,n-1\,}\Bigr)^{2}=\frac{2\sigma^{4}}{\,n-1\,}
+\mathbb{E}\bigl(S^{2}\bigr)=\frac{n-1}{2}\times\frac{2\sigma^{2}}{n-1}=\sigma^{2}\\[0.55em]
+\mathrm{Var}\bigl(S^{2}\bigr)=\frac{n-1}{2}\times\Bigl(\frac{2\sigma^{2}}{n-1}\Bigr)^{2}=\frac{2\sigma^{4}}{n-1}
 \end{gathered}
 $$
 
@@ -407,13 +407,13 @@ $$
 <div class="topic-math-layout topic-math-layout--mobile" markdown="1">
 
 $$
-\mathbb{E}\bigl(S^{2}\bigr)=\frac{\,n-1\,}{2}\times\frac{2\sigma^{2}}{\,n-1\,}=\sigma^{2}
+\mathbb{E}\bigl(S^{2}\bigr)=\frac{n-1}{2}\times\frac{2\sigma^{2}}{n-1}=\sigma^{2}
 $$
 
 $$
 \begin{aligned}
-\mathrm{Var}\bigl(S^{2}\bigr)&=\frac{\,n-1\,}{2}\times\Bigl(\frac{2\sigma^{2}}{\,n-1\,}\Bigr)^{2}\\[0.45em]
-&=\frac{2\sigma^{4}}{\,n-1\,}
+\mathrm{Var}\bigl(S^{2}\bigr)&=\frac{n-1}{2}\times\Bigl(\frac{2\sigma^{2}}{n-1}\Bigr)^{2}\\[0.45em]
+&=\frac{2\sigma^{4}}{n-1}
 \end{aligned}
 $$
 
@@ -607,7 +607,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)=\mathbb{P}\bigl(\mathbb{I}_{[\frac{k-1}{m},\frac{k}{m}]}(X)=1\bigr)=\mathbb{P}\Bigl(X\in\Bigl[\frac{k-1}{m},\frac{k}{m}\Bigr]\Bigr)=\frac{1}{\,m\,},\ m=1,2,3,\ldots
+\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)=\mathbb{P}\bigl(\mathbb{I}_{[\frac{k-1}{m},\frac{k}{m}]}(X)=1\bigr)=\mathbb{P}\Bigl(X\in\Bigl[\frac{k-1}{m},\frac{k}{m}\Bigr]\Bigr)=\frac{1}{m},\ m=1,2,3,\ldots
 $$
 
 </div>
@@ -617,7 +617,7 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)&=\mathbb{P}\bigl(\mathbb{I}_{[\frac{k-1}{m},\frac{k}{m}]}(X)=1\bigr)\\[0.45em]
 &=\mathbb{P}\Bigl(X\in\Bigl[\frac{k-1}{m},\frac{k}{m}\Bigr]\Bigr)\\[0.45em]
-&=\frac{1}{\,m\,},\ m=1,2,3,\ldots
+&=\frac{1}{m},\ m=1,2,3,\ldots
 \end{aligned}
 $$
 
@@ -626,7 +626,7 @@ $$
 當 $n\to\infty$ 時，$m$ 也趨於無窮大，故知
 
 $$
-\lim_{n\to\infty}\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)=\lim_{m\to\infty}\frac{1}{\,m\,}=0
+\lim_{n\to\infty}\mathbb{P}\bigl(\lvert X_n-X\rvert\geqslant\varepsilon\bigr)=\lim_{m\to\infty}\frac{1}{m}=0
 $$
 
 此即
@@ -635,7 +635,7 @@ $$
 X_n\pconv X
 $$
 
-又依題目之定義可知，$\lim_{n\to\infty}X_n$ 並不存在，舉例而言，當 $X=\frac{3}{\,8\,}$ 時 $X_n,\ n=1,2,\ldots$ 之值並不會是一個固定的值，可能是 $\frac{3}{\,8\,}$ 也有可能是 <span class="text-nowrap">$1+\frac{3}{\,8\,}$，</span>故極限不存在。
+又依題目之定義可知，$\lim_{n\to\infty}X_n$ 並不存在，舉例而言，當 $X=\frac{3}{8}$ 時 $X_n,\ n=1,2,\ldots$ 之值並不會是一個固定的值，可能是 $\frac{3}{8}$ 也有可能是 <span class="text-nowrap">$1+\frac{3}{8}$，</span>故極限不存在。
 
 事實上，對於 $X\in[0,1]$ 而言，$\lim_{n\to\infty}X_n$ 都不存在，因此可知 $X_n$ 並沒有幾乎確信收斂至 <span class="text-nowrap">$X$。</span>
 
@@ -667,13 +667,13 @@ $r$ 次均方收斂與幾乎確信收斂都是很強的收斂型態，但是這�
 Let $X_1,X_2,\ldots$ be a sequence of independent discrete random variables such that $X_n$ has pmf
 
 $$
-f_n(0)=1-\frac{1}{\,n\,},\quad f_n(n)=\frac{1}{\,n\,},\quad n=1,2,3,\ldots
+f_n(0)=1-\frac{1}{n},\quad f_n(n)=\frac{1}{n},\quad n=1,2,3,\ldots
 $$
 
 <ol class="topic-list-paren topic-list-paren--start-4">
   <li>Show that $X_n$ does not converge to $0$ almost surely.</li>
-  <li>If the pmf of $X_n$ is modified to $f_n(0)=1-\frac{1}{\,n^{2}\,}$, $f_n(n)=\frac{1}{\,n^{2}\,}$, <span class="text-nowrap">$n=1,2,3,\ldots$,</span> show that <span class="text-nowrap">$X_n\asconv0$</span> but $X_n$ does not converge to $0$ in $2$-nd mean.</li>
-  <li>If the pmf of $X_n$ is modified to $f_n(0)=1-\frac{1}{\,n\,}$, $f_n(1)=\frac{1}{\,n\,}$, <span class="text-nowrap">$n=1,2,3,\ldots$,</span> show that $X_n\xrightarrow{~~2~~}0$ but $X_n$ does not converge to $0$ almost surely.</li>
+  <li>If the pmf of $X_n$ is modified to $f_n(0)=1-\frac{1}{n^{2}}$, $f_n(n)=\frac{1}{n^{2}}$, <span class="text-nowrap">$n=1,2,3,\ldots$,</span> show that <span class="text-nowrap">$X_n\asconv0$</span> but $X_n$ does not converge to $0$ in $2$-nd mean.</li>
+  <li>If the pmf of $X_n$ is modified to $f_n(0)=1-\frac{1}{n}$, $f_n(1)=\frac{1}{n}$, <span class="text-nowrap">$n=1,2,3,\ldots$,</span> show that $X_n\xrightarrow{~~2~~}0$ but $X_n$ does not converge to $0$ almost surely.</li>
 </ol>
 </div>
 
@@ -683,7 +683,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k\,}\Bigr)=0
+\mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k}\Bigr)=0
 $$
 
 </div>
@@ -693,7 +693,7 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)&=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)\\[0.45em]
 &=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)\\[0.45em]
-&=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k\,}\Bigr)=0
+&=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k}\Bigr)=0
 \end{aligned}
 $$
 
@@ -715,7 +715,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)
+\mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k^{2}}\Bigr)
 $$
 
 </div>
@@ -725,7 +725,7 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)&=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)\\[0.45em]
 &=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)\\[0.45em]
-&=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)
+&=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k^{2}}\Bigr)
 \end{aligned}
 $$
 
@@ -737,7 +737,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)=e^{\ln\prod_{k=n}^{\infty}\left(1-\frac{1}{k^{2}}\right)}=e^{\sum_{k=n}^{\infty}\ln\left(1-\frac{1}{k^{2}}\right)},\ \forall\,n\in\mathbb{N}
+\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k^{2}}\Bigr)=e^{\ln\prod_{k=n}^{\infty}\left(1-\frac{1}{k^{2}}\right)}=e^{\sum_{k=n}^{\infty}\ln\left(1-\frac{1}{k^{2}}\right)},\ \forall\,n\in\mathbb{N}
 $$
 
 </div>
@@ -745,7 +745,7 @@ $$
 
 $$
 \begin{aligned}
-\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)&=e^{\ln\prod_{k=n}^{\infty}\left(1-\frac{1}{k^{2}}\right)}\\[0.45em]
+\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k^{2}}\Bigr)&=e^{\ln\prod_{k=n}^{\infty}\left(1-\frac{1}{k^{2}}\right)}\\[0.45em]
 &=e^{\sum_{k=n}^{\infty}\ln\left(1-\frac{1}{k^{2}}\right)},\\[0.45em]
 &\qquad\forall\,n\in\mathbb{N}
 \end{aligned}
@@ -757,21 +757,21 @@ $$
 {: .topic-paren-cont}
 
 $$
-\int_{1}^{\infty}\Bigl\lvert\ln\Bigl(1-\frac{1}{\,x^{2}\,}\Bigr)\Bigr\rvert\,dx=\ln4<\infty
+\int_{1}^{\infty}\Bigl\lvert\ln\Bigl(1-\frac{1}{x^{2}}\Bigr)\Bigr\rvert\,dx=\ln4<\infty
 $$
 
 故由積分審斂法可知 $\sum_{k=2}^{\infty}\bigl\lvert\ln\bigl(1-\frac{1}{k^{2}}\bigr)\bigr\rvert$ 收斂，此即
 {: .topic-paren-cont}
 
 $$
-\lim_{n\to\infty}\sum_{k=n}^{\infty}\Bigl\lvert\ln\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)\Bigr\rvert=0
+\lim_{n\to\infty}\sum_{k=n}^{\infty}\Bigl\lvert\ln\Bigl(1-\frac{1}{k^{2}}\Bigr)\Bigr\rvert=0
 $$
 
 故可知
 {: .topic-paren-cont}
 
 $$
-\lim_{n\to\infty}\sum_{k=n}^{\infty}\ln\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)=0
+\lim_{n\to\infty}\sum_{k=n}^{\infty}\ln\Bigl(1-\frac{1}{k^{2}}\Bigr)=0
 $$
 
 由此可得
@@ -809,7 +809,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl[\lvert X_n-0\rvert^{2}\bigr]=\mathbb{E}\bigl[\lvert X_n\rvert^{2}\bigr]=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{\,n^{2}\,}\Bigr)+\lvert n\rvert^{2}\times\frac{1}{\,n^{2}\,}=1
+\mathbb{E}\bigl[\lvert X_n-0\rvert^{2}\bigr]=\mathbb{E}\bigl[\lvert X_n\rvert^{2}\bigr]=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{n^{2}}\Bigr)+\lvert n\rvert^{2}\times\frac{1}{n^{2}}=1
 $$
 
 </div>
@@ -818,8 +818,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\lvert X_n-0\rvert^{2}\bigr]&=\mathbb{E}\bigl[\lvert X_n\rvert^{2}\bigr]\\[0.45em]
-&=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{\,n^{2}\,}\Bigr)\\[0.45em]
-&\qquad+\lvert n\rvert^{2}\times\frac{1}{\,n^{2}\,}\\[0.45em]
+&=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{n^{2}}\Bigr)\\[0.45em]
+&\qquad+\lvert n\rvert^{2}\times\frac{1}{n^{2}}\\[0.45em]
 &=1
 \end{aligned}
 $$
@@ -842,7 +842,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl[\lvert X_n-0\rvert^{2}\bigr]=\mathbb{E}\bigl[\lvert X_n\rvert^{2}\bigr]=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{\,n\,}\Bigr)+\lvert1\rvert^{2}\times\frac{1}{\,n\,}=\frac{1}{\,n\,}
+\mathbb{E}\bigl[\lvert X_n-0\rvert^{2}\bigr]=\mathbb{E}\bigl[\lvert X_n\rvert^{2}\bigr]=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{n}\Bigr)+\lvert1\rvert^{2}\times\frac{1}{n}=\frac{1}{n}
 $$
 
 </div>
@@ -851,9 +851,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\lvert X_n-0\rvert^{2}\bigr]&=\mathbb{E}\bigl[\lvert X_n\rvert^{2}\bigr]\\[0.45em]
-&=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{\,n\,}\Bigr)\\[0.45em]
-&\qquad+\lvert1\rvert^{2}\times\frac{1}{\,n\,}\\[0.45em]
-&=\frac{1}{\,n\,}
+&=\lvert0\rvert^{2}\times\Bigl(1-\frac{1}{n}\Bigr)\\[0.45em]
+&\qquad+\lvert1\rvert^{2}\times\frac{1}{n}\\[0.45em]
+&=\frac{1}{n}
 \end{aligned}
 $$
 
@@ -879,7 +879,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k\,}\Bigr)=0
+\mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k}\Bigr)=0
 $$
 
 </div>
@@ -889,7 +889,7 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X_k-0\rvert<\varepsilon,\ \forall\,k\geqslant n\bigr)&=\mathbb{P}\bigl(X_k=0,\ \forall\,k\geqslant n\bigr)\\[0.45em]
 &=\prod_{k=n}^{\infty}\mathbb{P}(X_k=0)\\[0.45em]
-&=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{\,k\,}\Bigr)=0
+&=\prod_{k=n}^{\infty}\Bigl(1-\frac{1}{k}\Bigr)=0
 \end{aligned}
 $$
 
@@ -913,13 +913,13 @@ $$
 
 [Definition 5.3](#def-converge-in-r-mean) 的 $r$ 次均方收斂以 $\mathbb{E}\bigl[\lvert X_n-X\rvert^{r}\bigr]$ 是否趨於零來界定。由於距離的 $r$ 次方是非負的，要讓這個期望值趨於零，機率或機率密度就必須把那些距離不為零的地方「抵銷」掉；機率收斂只要求距離不小於 $\varepsilon$ 的那些地方機率趨於零，並不必負擔抵銷的工作，兩者的強弱之別正在於此。[Theorem 5.4](#thm-rconv-implies-pconv) 把這件事寫成定理，證明只用到馬可夫不等式給出的 $\mathbb{P}(\lvert X_n-X\rvert\geqslant\varepsilon)\leqslant\frac{\mathbb{E}[\lvert X_n-X\rvert^{r}]}{\varepsilon^{r}}$ 這條界限，再讓 $n\to\infty$ 即可。
 
-[Example 5.13](#ex-pconv-without-first-mean) 說明反方向不成立，取值為 $0$ 與 $n$ 而機率分別為 $1-\frac{1}{\,n\,}$ 與 $\frac{1}{\,n\,}$ 的序列雖然機率收斂至零，但 $\mathbb{E}\bigl[\lvert X_n-0\rvert\bigr]$ 恆等於 <span class="text-nowrap">$1$，</span>不會趨於零。這一題是刻意設計的，因為取值隨 $n$ 成長的速度，恰好與機率隨 $n$ 遞減的速度一樣快，兩者相乘之後不隨 $n$ 改變。把機率改成 $\frac{1}{\,n^{m}\,}$ 之後，$m$ 次均方收斂仍然失敗，但一切 $0<r<m$ 的 $r$ 次均方收斂都成立。
+[Example 5.13](#ex-pconv-without-first-mean) 說明反方向不成立，取值為 $0$ 與 $n$ 而機率分別為 $1-\frac{1}{n}$ 與 $\frac{1}{n}$ 的序列雖然機率收斂至零，但 $\mathbb{E}\bigl[\lvert X_n-0\rvert\bigr]$ 恆等於 <span class="text-nowrap">$1$，</span>不會趨於零。這一題是刻意設計的，因為取值隨 $n$ 成長的速度，恰好與機率隨 $n$ 遞減的速度一樣快，兩者相乘之後不隨 $n$ 改變。把機率改成 $\frac{1}{n^{m}}$ 之後，$m$ 次均方收斂仍然失敗，但一切 $0<r<m$ 的 $r$ 次均方收斂都成立。
 
-[Theorem 5.5](#thm-2conv-implies-pconv) 把 $r=2$ 的情形單獨拿出來討論，只要期望值收斂至常數 $c$ 而變異數收斂至零，序列就二次均方收斂至 <span class="text-nowrap">$c$，</span>因而也機率收斂至 <span class="text-nowrap">$c$。</span>證明的作法是把 $\mathbb{E}\bigl[(X_n-c)^{2}\bigr]$ 展開，再以 [Theorem 2.11](/lecture-notes/variance/#thm-variance-formula) 的 $\mathrm{Var}(X)=\mathbb{E}(X^{2})-[\mathbb{E}(X)]^{2}$ 這條公式把二階原動差換掉，湊成 $\mathrm{Var}(X_n)+\bigl[\mathbb{E}(X_n)-c\bigr]^{2}$ 這個形式，兩項各自趨於零。二次均方收斂至母體參數的序列在數理統計中另有均方一致性這個名字，它比一般的一致性強。[Example 5.10 <span lang="en">(Continued)</span>](#ex-s-squared-mean-square-consistency) 即以這條判準重解一次 $S^{2}$ 的機率極限。在[常態分配](/lecture-notes/normal-distribution/#def-normal)的母體之下，由[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)算出 $\mathbb{E}\bigl(S^{2}\bigr)=\sigma^{2}$ 與 $\mathrm{Var}\bigl(S^{2}\bigr)=\frac{2\sigma^{4}}{\,n-1\,}$ 這兩個量，後者在 $n\to\infty$ 時趨於零，故 <span class="text-nowrap">$S^{2}\pconv\sigma^{2}$。</span>其中 $S^{2}$ 的伽瑪分配來自 [Theorem 4.23](/lecture-notes/chi-squared-distribution/#thm-cochran-theorem) 的 $\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)$ 這一抽樣分配結果。
+[Theorem 5.5](#thm-2conv-implies-pconv) 把 $r=2$ 的情形單獨拿出來討論，只要期望值收斂至常數 $c$ 而變異數收斂至零，序列就二次均方收斂至 <span class="text-nowrap">$c$，</span>因而也機率收斂至 <span class="text-nowrap">$c$。</span>證明的作法是把 $\mathbb{E}\bigl[(X_n-c)^{2}\bigr]$ 展開，再以 [Theorem 2.11](/lecture-notes/variance/#thm-variance-formula) 的 $\mathrm{Var}(X)=\mathbb{E}(X^{2})-[\mathbb{E}(X)]^{2}$ 這條公式把二階原動差換掉，湊成 $\mathrm{Var}(X_n)+\bigl[\mathbb{E}(X_n)-c\bigr]^{2}$ 這個形式，兩項各自趨於零。二次均方收斂至母體參數的序列在數理統計中另有均方一致性這個名字，它比一般的一致性強。[Example 5.10 <span lang="en">(Continued)</span>](#ex-s-squared-mean-square-consistency) 即以這條判準重解一次 $S^{2}$ 的機率極限。在[常態分配](/lecture-notes/normal-distribution/#def-normal)的母體之下，由[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)算出 $\mathbb{E}\bigl(S^{2}\bigr)=\sigma^{2}$ 與 $\mathrm{Var}\bigl(S^{2}\bigr)=\frac{2\sigma^{4}}{n-1}$ 這兩個量，後者在 $n\to\infty$ 時趨於零，故 <span class="text-nowrap">$S^{2}\pconv\sigma^{2}$。</span>其中 $S^{2}$ 的伽瑪分配來自 [Theorem 4.23](/lecture-notes/chi-squared-distribution/#thm-cochran-theorem) 的 $\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)$ 這一抽樣分配結果。
 
-[Definition 5.4](#def-converge-almost-surely) 的幾乎確信收斂換一個角度，它不看機率本身怎麼變化，而是看那些使 $\lim_{n\to\infty}X_n(\omega)$ 與 $X(\omega)$ 不相等的樣本點 $\omega$ 收集而成的「例外集合」，要求這個集合的發生機率是零。[Theorem 5.6](#thm-asconv-implies-pconv) 指出它同樣導致機率收斂。[Example 5.14](#ex-indicator-block-sequence) 給出反方向的反例，以[均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)的 $X$ 加上一段一段往右移動的指標函數，每一段的長度為 <span class="text-nowrap">$\frac{1}{\,m\,}$，</span>因此 $\mathbb{P}(\lvert X_n-X\rvert\geqslant\varepsilon)=\frac{1}{\,m\,}$ 會趨於零，機率收斂成立；但每一個 $X\in[0,1]$ 都會被無窮多段掃到，$\lim_{n\to\infty}X_n$ 根本不存在，幾乎確信收斂因而不成立。
+[Definition 5.4](#def-converge-almost-surely) 的幾乎確信收斂換一個角度，它不看機率本身怎麼變化，而是看那些使 $\lim_{n\to\infty}X_n(\omega)$ 與 $X(\omega)$ 不相等的樣本點 $\omega$ 收集而成的「例外集合」，要求這個集合的發生機率是零。[Theorem 5.6](#thm-asconv-implies-pconv) 指出它同樣導致機率收斂。[Example 5.14](#ex-indicator-block-sequence) 給出反方向的反例，以[均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)的 $X$ 加上一段一段往右移動的指標函數，每一段的長度為 <span class="text-nowrap">$\frac{1}{m}$，</span>因此 $\mathbb{P}(\lvert X_n-X\rvert\geqslant\varepsilon)=\frac{1}{m}$ 會趨於零，機率收斂成立；但每一個 $X\in[0,1]$ 都會被無窮多段掃到，$\lim_{n\to\infty}X_n$ 根本不存在，幾乎確信收斂因而不成立。
 
-最後，[Example 5.13 <span lang="en">(Continued)</span>](#ex-r-mean-and-almost-sure-are-independent) 把 $r$ 次均方收斂與幾乎確信收斂擺在一起比較。同一個序列既不幾乎確信收斂至零，也不一次均方收斂至零；把機率改為 $\frac{1}{\,n^{2}\,}$ 之後，$\prod_{k=n}^{\infty}\bigl(1-\frac{1}{k^{2}}\bigr)$ 的極限為 <span class="text-nowrap">$1$，</span>幾乎確信收斂成立，二次均方收斂卻失敗；把取值由 $n$ 改為 $1$ 之後，二次均方收斂成立，幾乎確信收斂又失敗。可見這兩個收斂型態之間並沒有互相導致的關係。
+最後，[Example 5.13 <span lang="en">(Continued)</span>](#ex-r-mean-and-almost-sure-are-independent) 把 $r$ 次均方收斂與幾乎確信收斂擺在一起比較。同一個序列既不幾乎確信收斂至零，也不一次均方收斂至零；把機率改為 $\frac{1}{n^{2}}$ 之後，$\prod_{k=n}^{\infty}\bigl(1-\frac{1}{k^{2}}\bigr)$ 的極限為 <span class="text-nowrap">$1$，</span>幾乎確信收斂成立，二次均方收斂卻失敗；把取值由 $n$ 改為 $1$ 之後，二次均方收斂成立，幾乎確信收斂又失敗。可見這兩個收斂型態之間並沒有互相導致的關係。
 
 至此，四種收斂型態與它們之間的關係都已經給齊。[下一篇](/lecture-notes/weak-law-and-central-limit-theorem/)轉入兩條直接用得上的極限定理，分別是弱大數法則與中央極限定理，前者說的是樣本平均數機率收斂至母體期望值，後者說的是標準化之後的樣本平均數分配收斂至標準常態分配。
 

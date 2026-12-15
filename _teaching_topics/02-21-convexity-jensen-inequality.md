@@ -229,7 +229,7 @@ $$
 
 </div>
 
-對照 [Definition 2.20](#def-convex-concave) 可見，凸函數與凹函數實質上是在比較兩點「**先平均再取函數值**」與「**先取函數值再平均**」的大小關係。取 $t=\frac{1}{\,2\,}$ 時最為直觀，此時 $t\,x+(1-t)\,y=\frac{1}{\,2\,}(x+y)$ 恰為兩點的算術平均，凸 (凹) 函數的定義即指出「先平均再取函數值」小於等於 (大於等於)「先取函數值再平均」。將兩點的加權平均 $t\,x+(1-t)\,y$ 推廣為一般機率分配下的期望值 <span class="text-nowrap">$\mathbb{E}(X)$，</span>便自然得到延森不等式；[Fig. 2.22](#fig-jensen-convex) 的上下兩個面板即以圖形呈現此直觀關係。
+對照 [Definition 2.20](#def-convex-concave) 可見，凸函數與凹函數實質上是在比較兩點「**先平均再取函數值**」與「**先取函數值再平均**」的大小關係。取 $t=\frac{1}{2}$ 時最為直觀，此時 $t\,x+(1-t)\,y=\frac{1}{2}(x+y)$ 恰為兩點的算術平均，凸 (凹) 函數的定義即指出「先平均再取函數值」小於等於 (大於等於)「先取函數值再平均」。將兩點的加權平均 $t\,x+(1-t)\,y$ 推廣為一般機率分配下的期望值 <span class="text-nowrap">$\mathbb{E}(X)$，</span>便自然得到延森不等式；[Fig. 2.22](#fig-jensen-convex) 的上下兩個面板即以圖形呈現此直觀關係。
 
 <figure id="fig-jensen-convex" class="topic-figure topic-figure--wide">
   <img src="/images/lecture-notes/jensen-inequality.svg" alt="上下並排的兩個面板，各畫一條橫軸，末端標為 x，沒有縱軸，軸上三個刻度由左至右標為 X_1、E(X) 與 X_2。上面的面板有一條開口向上的曲線，右端標為 g(x)，曲線上三個實心點由左至右標為 (X_1, g(X_1))、(E(X), g[E(X)]) 與 (X_2, g(X_2))；最左與最右兩點間的直線除兩端外都在曲線上方，直線上另有一個實心點，標為 (E(X), E[g(X)])，高於曲線上的中間那一點，兩者以一段垂直虛線相連。下面的面板結構相同，曲線開口向下、右端標為 h(x)，各點標示改用 h，直線除兩端外都在曲線下方，直線上那一點低於曲線上的中間那一點，兩者同樣以垂直虛線相連。">
@@ -245,7 +245,7 @@ $$
 Let $a_{1},\ldots,a_{n}$ be positive numbers whose arithmetic, geometric, and harmonic means are $m_{\sssig A}$, $m_{\sssig G}$, and $m_{\sssig H}$, respectively. Using Jensen’s inequality, prove that $m_{\sssig A}\geqslant m_{\sssig G}\geqslant m_{\sssig H}$.
 </div>
 
-令隨機變數 $X$ 滿足 $\mathbb{P}(X=a_i)=\frac{1}{\,n\,}$，$i=1,\ldots,n$，且令 <span class="text-nowrap">$h(x)=\ln x$，</span><span class="text-nowrap">$x>0$，</span>則 $h(x)$ 為一個凹函數，依[延森不等式](#thm-jensen)可知
+令隨機變數 $X$ 滿足 $\mathbb{P}(X=a_i)=\frac{1}{n}$，$i=1,\ldots,n$，且令 <span class="text-nowrap">$h(x)=\ln x$，</span><span class="text-nowrap">$x>0$，</span>則 $h(x)$ 為一個凹函數，依[延森不等式](#thm-jensen)可知
 
 $$
 \mathbb{E}(\ln X)\leqslant\ln\bigl(\mathbb{E}(X)\bigr)
@@ -257,8 +257,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}\bigl(\ln X\bigr)=\frac{1}{\,n\,}(\ln a_1+\cdots+\ln a_n)=\ln m_{\sssig G}\\[0.45em]
-\ln\bigl(\mathbb{E}(X)\bigr)=\ln\Bigl[\frac{1}{\,n\,}\bigl(a_1+\cdots+a_n\bigr)\Bigr]=\ln m_{\sssig A}
+\mathbb{E}\bigl(\ln X\bigr)=\frac{1}{n}(\ln a_1+\cdots+\ln a_n)=\ln m_{\sssig G}\\[0.45em]
+\ln\bigl(\mathbb{E}(X)\bigr)=\ln\Bigl[\frac{1}{n}\bigl(a_1+\cdots+a_n\bigr)\Bigr]=\ln m_{\sssig A}
 \end{gathered}
 $$
 
@@ -267,14 +267,14 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(\ln X\bigr)&=\frac{1}{\,n\,}(\ln a_1+\cdots+\ln a_n)\\[0.2em]
+\mathbb{E}\bigl(\ln X\bigr)&=\frac{1}{n}(\ln a_1+\cdots+\ln a_n)\\[0.2em]
 &=\ln m_{\sssig G}
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\ln\bigl(\mathbb{E}(X)\bigr)&=\ln\Bigl[\frac{1}{\,n\,}\bigl(a_1+\cdots+a_n\bigr)\Bigr]\\[0.2em]
+\ln\bigl(\mathbb{E}(X)\bigr)&=\ln\Bigl[\frac{1}{n}\bigl(a_1+\cdots+a_n\bigr)\Bigr]\\[0.2em]
 &=\ln m_{\sssig A}
 \end{aligned}
 $$
@@ -290,7 +290,7 @@ $$
 此即**算幾不等式 <span lang="en">(AM-GM inequality)</span>**。又依調和平均數之定義可知
 
 $$
-\frac{1}{\,m_{\sssig H}\,}=\frac{1}{\,n\,}\sum_{i=1}^{n}\frac{1}{\,a_i\,}
+\frac{1}{m_{\sssig H}}=\frac{1}{n}\sum_{i=1}^{n}\frac{1}{a_i}
 $$
 
 則由算幾不等式可知
@@ -298,7 +298,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{1}{\,m_{\sssig H}\,}=\frac{1}{\,n\,}\sum_{i=1}^{n}\frac{1}{\,a_i\,}\geqslant\biggl(\prod_{i=1}^{n}\frac{1}{\,a_i\,}\biggr)^{\frac{1}{\,n\,}}=\frac{1}{\,\bigl(\prod_{i=1}^{n}a_i\bigr)^{\frac{1}{\,n\,}}\,}=\frac{1}{\,m_{\sssig G}\,}
+\frac{1}{m_{\sssig H}}=\frac{1}{n}\sum_{i=1}^{n}\frac{1}{a_i}\geqslant\biggl(\prod_{i=1}^{n}\frac{1}{a_i}\biggr)^{\frac{1}{n}}=\frac{1}{\bigl(\prod_{i=1}^{n}a_i\bigr)^{\frac{1}{n}}}=\frac{1}{m_{\sssig G}}
 $$
 
 </div>
@@ -306,10 +306,10 @@ $$
 
 $$
 \begin{aligned}
-\frac{1}{\,m_{\sssig H}\,}&=\frac{1}{\,n\,}\sum_{i=1}^{n}\frac{1}{\,a_i\,}\\[0.45em]
-&\geqslant\biggl(\prod_{i=1}^{n}\frac{1}{\,a_i\,}\biggr)^{\frac{1}{\,n\,}}\\[0.45em]
-&=\frac{1}{\,\bigl(\prod_{i=1}^{n}a_i\bigr)^{\frac{1}{\,n\,}}\,}\\[.45em]
-&=\frac{1}{\,m_{\sssig G}\,}
+\frac{1}{m_{\sssig H}}&=\frac{1}{n}\sum_{i=1}^{n}\frac{1}{a_i}\\[0.45em]
+&\geqslant\biggl(\prod_{i=1}^{n}\frac{1}{a_i}\biggr)^{\frac{1}{n}}\\[0.45em]
+&=\frac{1}{\bigl(\prod_{i=1}^{n}a_i\bigr)^{\frac{1}{n}}}\\[.45em]
+&=\frac{1}{m_{\sssig G}}
 \end{aligned}
 $$
 
@@ -396,7 +396,7 @@ Let $f_{0}$ and $f_{1}$ be two probability density functions. The Kullback-Leibl
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-K(f_{0}, f_{1})=\mathbb{E}_{0}\biggl[\ln\frac{\,f_{0}(X)\,}{f_{1}(X)}\biggr]=\int_{\lbrace f_{0}>0\rbrace}\ln\frac{\,f_{0}(x)\,}{f_{1}(x)}\,f_{0}(x)\,dx
+K(f_{0}, f_{1})=\mathbb{E}_{0}\biggl[\ln\frac{f_{0}(X)}{f_{1}(X)}\biggr]=\int_{\lbrace f_{0}>0\rbrace}\ln\frac{f_{0}(x)}{f_{1}(x)}\,f_{0}(x)\,dx
 $$
 
 </div>
@@ -404,8 +404,8 @@ $$
 
 $$
 \begin{aligned}
-K(&f_{0}, f_{1})=\mathbb{E}_{0}\biggl[\ln\frac{\,f_{0}(X)\,}{f_{1}(X)}\biggr]\\[0.45em]
-&=\int_{\lbrace f_{0}>0\rbrace}\ln\frac{\,f_{0}(x)\,}{f_{1}(x)}\,f_{0}(x)\,dx
+K(&f_{0}, f_{1})=\mathbb{E}_{0}\biggl[\ln\frac{f_{0}(X)}{f_{1}(X)}\biggr]\\[0.45em]
+&=\int_{\lbrace f_{0}>0\rbrace}\ln\frac{f_{0}(x)}{f_{1}(x)}\,f_{0}(x)\,dx
 \end{aligned}
 $$
 
@@ -414,12 +414,12 @@ $$
 Show that $K(f_{0}, f_{1})\geqslant0$.
 </div>
 
-在 $\lbrace f_{0}>0\rbrace$ 的範圍內，不妨設 $f_{1}(x)>0$ 成立 (若 $f_{1}(x)$ 在某個使 $f_{0}(x)>0$ 的正機率區域上為零，則 $K(f_{0}, f_{1})=\infty\geqslant0$ 自然成立)。令 $W=\frac{\,f_{1}(X)\,}{\,f_{0}(X)\,}$，則
+在 $\lbrace f_{0}>0\rbrace$ 的範圍內，不妨設 $f_{1}(x)>0$ 成立 (若 $f_{1}(x)$ 在某個使 $f_{0}(x)>0$ 的正機率區域上為零，則 $K(f_{0}, f_{1})=\infty\geqslant0$ 自然成立)。令 $W=\frac{f_{1}(X)}{f_{0}(X)}$，則
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-K(f_{0}, f_{1})=\mathbb{E}_{0}\biggl[\ln\frac{\,f_{0}(X)\,}{f_{1}(X)}\biggr]=\mathbb{E}_{0}\biggl(\ln\frac{1}{\,W\,}\biggr)=\mathbb{E}_{0}\bigl(-\ln W\bigr)
+K(f_{0}, f_{1})=\mathbb{E}_{0}\biggl[\ln\frac{f_{0}(X)}{f_{1}(X)}\biggr]=\mathbb{E}_{0}\biggl(\ln\frac{1}{W}\biggr)=\mathbb{E}_{0}\bigl(-\ln W\bigr)
 $$
 
 </div>
@@ -427,8 +427,8 @@ $$
 
 $$
 \begin{aligned}
-K(f_{0}, f_{1})&=\mathbb{E}_{0}\biggl[\ln\frac{\,f_{0}(X)\,}{f_{1}(X)}\biggr]\\[0.45em]
-&=\mathbb{E}_{0}\biggl(\ln\frac{1}{\,W\,}\biggr)\\[.45em]
+K(f_{0}, f_{1})&=\mathbb{E}_{0}\biggl[\ln\frac{f_{0}(X)}{f_{1}(X)}\biggr]\\[0.45em]
+&=\mathbb{E}_{0}\biggl(\ln\frac{1}{W}\biggr)\\[.45em]
 &=\mathbb{E}_{0}\bigl(-\ln W\bigr)
 \end{aligned}
 $$
@@ -441,7 +441,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}_{0}(-\ln W)&\geqslant-\ln\bigl[\mathbb{E}_{0}(W)\bigr]=-\ln\biggl[\int_{\lbrace f_{0}>0\rbrace}\frac{\,f_{1}(x)\,}{\,f_{0}(x)\,}\,f_{0}(x)\,dx\biggr]\\[0.45em]
+\mathbb{E}_{0}(-\ln W)&\geqslant-\ln\bigl[\mathbb{E}_{0}(W)\bigr]=-\ln\biggl[\int_{\lbrace f_{0}>0\rbrace}\frac{f_{1}(x)}{f_{0}(x)}\,f_{0}(x)\,dx\biggr]\\[0.45em]
 &=-\ln\biggl[\int_{\lbrace f_{0}>0\rbrace}f_{1}(x)\,dx\biggr]
 \end{aligned}
 $$
@@ -452,7 +452,7 @@ $$
 $$
 \begin{aligned}
 &\mathbb{E}_{0}(-\ln W)\geqslant-\ln\bigl[\mathbb{E}_{0}(W)\bigr]\\[0.45em]
-&=-\ln\biggl[\int_{\lbrace f_{0}>0\rbrace}\frac{\,f_{1}(x)\,}{\,f_{0}(x)\,}\,f_{0}(x)\,dx\biggr]\\[0.45em]
+&=-\ln\biggl[\int_{\lbrace f_{0}>0\rbrace}\frac{f_{1}(x)}{f_{0}(x)}\,f_{0}(x)\,dx\biggr]\\[0.45em]
 &=-\ln\biggl[\int_{\lbrace f_{0}>0\rbrace}f_{1}(x)\,dx\biggr]
 \end{aligned}
 $$
@@ -503,7 +503,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-本題當中的 **KL 訊息數 <span lang="en">(Kullback-Leibler information)</span>** 在文獻上亦常被稱作 KL 散度 <span lang="en">(Kullback-Leibler divergence)</span> 或**相對熵 <span lang="en">(relative entropy)</span>**，在機率統計領域用來描述以分配 $f_{1}$ 近似真實分配 $f_{0}$ 時的訊息損失；式中的 $\frac{\,f_{0}(x)\,}{f_{1}(x)}$ 正是概似比，因此 KL 訊息數就是對數概似比在 $f_{0}$ 之下的期望值，這也是它與數理統計中**概似比檢定 <span lang="en">(likelihood ratio test, LRT)</span>** 的接點。
+本題當中的 **KL 訊息數 <span lang="en">(Kullback-Leibler information)</span>** 在文獻上亦常被稱作 KL 散度 <span lang="en">(Kullback-Leibler divergence)</span> 或**相對熵 <span lang="en">(relative entropy)</span>**，在機率統計領域用來描述以分配 $f_{1}$ 近似真實分配 $f_{0}$ 時的訊息損失；式中的 $\frac{f_{0}(x)}{f_{1}(x)}$ 正是概似比，因此 KL 訊息數就是對數概似比在 $f_{0}$ 之下的期望值，這也是它與數理統計中**概似比檢定 <span lang="en">(likelihood ratio test, LRT)</span>** 的接點。
 
 一般通俗說明常將 KL 訊息數解讀為兩分配之間的「差異性」；但因 $K(f\_{0}, f\_{1})$ 對 $f\_{0}$ 與 $f\_{1}$ 並不對稱，亦不滿足三角不等式，並非數學意義上的距離函數，故詮釋為以 $f\_{1}$ 近似 $f\_{0}$ 所產生的「訊息損失」更為貼切。
 

@@ -63,7 +63,7 @@ $\boldsymbol{\mu}\in\mathbb{R}^{n}$ 為 $\boldsymbol{X}$ 的期望值；$\mathbf
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig \boldsymbol{X}}(\boldsymbol{x})=\frac{1}{\,\sqrt{(2\pi)^{n}\lvert\mathbf{\Sigma}\rvert}\,}\,e^{-\frac{1}{\,2\,}(\boldsymbol{x}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{x}-\boldsymbol{\mu})},\ \boldsymbol{x}\in\mathbb{R}^{n}
+f_{\sssig \boldsymbol{X}}(\boldsymbol{x})=\frac{1}{\sqrt{(2\pi)^{n}\lvert\mathbf{\Sigma}\rvert}}\,e^{-\frac{1}{2}(\boldsymbol{x}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{x}-\boldsymbol{\mu})},\ \boldsymbol{x}\in\mathbb{R}^{n}
 $$
 
 </div>
@@ -71,8 +71,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\frac{1}{\,\sqrt{(2\pi)^{n}\lvert\mathbf{\Sigma}\rvert}\,}\\[0.45em]
-&\qquad e^{-\frac{1}{\,2\,}(\boldsymbol{x}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{x}-\boldsymbol{\mu})},\\[0.45em]
+f_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\frac{1}{\sqrt{(2\pi)^{n}\lvert\mathbf{\Sigma}\rvert}}\\[0.45em]
+&\qquad e^{-\frac{1}{2}(\boldsymbol{x}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{x}-\boldsymbol{\mu})},\\[0.45em]
 &\qquad\qquad \boldsymbol{x}\in\mathbb{R}^{n}
 \end{aligned}
 $$
@@ -86,7 +86,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(\boldsymbol{X})=\boldsymbol{\mu},\quad \mathrm{Var}(\boldsymbol{X})=\mathbf{\Sigma},\quad M_{\sssig \boldsymbol{X}}(\boldsymbol{t})=e^{\boldsymbol{\mu}^{\mathrm{T}}\boldsymbol{t}+\frac{1}{\,2\,}\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}},\ \boldsymbol{t}\in\mathbb{R}^{n}
+\mathbb{E}(\boldsymbol{X})=\boldsymbol{\mu},\quad \mathrm{Var}(\boldsymbol{X})=\mathbf{\Sigma},\quad M_{\sssig \boldsymbol{X}}(\boldsymbol{t})=e^{\boldsymbol{\mu}^{\mathrm{T}}\boldsymbol{t}+\frac{1}{2}\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}},\ \boldsymbol{t}\in\mathbb{R}^{n}
 $$
 
 </div>
@@ -95,7 +95,7 @@ $$
 $$
 \begin{gathered}
 \mathbb{E}(\boldsymbol{X})=\boldsymbol{\mu},\quad \mathrm{Var}(\boldsymbol{X})=\mathbf{\Sigma},\\[0.45em]
-M_{\sssig \boldsymbol{X}}(\boldsymbol{t})=e^{\boldsymbol{\mu}^{\mathrm{T}}\boldsymbol{t}+\frac{1}{\,2\,}\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}},\ \boldsymbol{t}\in\mathbb{R}^{n}
+M_{\sssig \boldsymbol{X}}(\boldsymbol{t})=e^{\boldsymbol{\mu}^{\mathrm{T}}\boldsymbol{t}+\frac{1}{2}\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}},\ \boldsymbol{t}\in\mathbb{R}^{n}
 \end{gathered}
 $$
 
@@ -215,8 +215,8 @@ $$
 
 $$
 \begin{gathered}
-X\mid(Y=y)\sim\mathcal{N}\left(\mu_1+\sigma_{12}\frac{1}{\,\sigma_2^{2}\,}(y-\mu_2),\ \sigma_1^{2}-\sigma_{12}\frac{1}{\,\sigma_2^{2}\,}\sigma_{21}\right)\\[0.45em]
-Y\mid(X=x)\sim\mathcal{N}\left(\mu_2+\sigma_{21}\frac{1}{\,\sigma_1^{2}\,}(x-\mu_1),\ \sigma_2^{2}-\sigma_{21}\frac{1}{\,\sigma_1^{2}\,}\sigma_{12}\right)
+X\mid(Y=y)\sim\mathcal{N}\left(\mu_1+\sigma_{12}\frac{1}{\sigma_2^{2}}(y-\mu_2),\ \sigma_1^{2}-\sigma_{12}\frac{1}{\sigma_2^{2}}\sigma_{21}\right)\\[0.45em]
+Y\mid(X=x)\sim\mathcal{N}\left(\mu_2+\sigma_{21}\frac{1}{\sigma_1^{2}}(x-\mu_1),\ \sigma_2^{2}-\sigma_{21}\frac{1}{\sigma_1^{2}}\sigma_{12}\right)
 \end{gathered}
 $$
 
@@ -225,15 +225,15 @@ $$
 
 $$
 \begin{aligned}
-X\mid(Y=y)&\sim\mathcal{N}\left(\mu_1+\sigma_{12}\frac{1}{\,\sigma_2^{2}\,}(y-\mu_2),\right.\\[0.3em]
-&\qquad\qquad \left.\sigma_1^{2}-\sigma_{12}\frac{1}{\,\sigma_2^{2}\,}\sigma_{21}\right)
+X\mid(Y=y)&\sim\mathcal{N}\left(\mu_1+\sigma_{12}\frac{1}{\sigma_2^{2}}(y-\mu_2),\right.\\[0.3em]
+&\qquad\qquad \left.\sigma_1^{2}-\sigma_{12}\frac{1}{\sigma_2^{2}}\sigma_{21}\right)
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-Y\mid(X=x)&\sim\mathcal{N}\left(\mu_2+\sigma_{21}\frac{1}{\,\sigma_1^{2}\,}(x-\mu_1),\right.\\[0.3em]
-&\qquad\qquad \left.\sigma_2^{2}-\sigma_{21}\frac{1}{\,\sigma_1^{2}\,}\sigma_{12}\right)
+Y\mid(X=x)&\sim\mathcal{N}\left(\mu_2+\sigma_{21}\frac{1}{\sigma_1^{2}}(x-\mu_1),\right.\\[0.3em]
+&\qquad\qquad \left.\sigma_2^{2}-\sigma_{21}\frac{1}{\sigma_1^{2}}\sigma_{12}\right)
 \end{aligned}
 $$
 
@@ -365,7 +365,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mu_1=\mu_2=0,\quad \sigma_1^{2}=\sigma_2^{2}=2,\quad \rho=\frac{1}{\,\sqrt{2\times2}\,}=\frac{1}{\,2\,}
+\mu_1=\mu_2=0,\quad \sigma_1^{2}=\sigma_2^{2}=2,\quad \rho=\frac{1}{\sqrt{2\times2}}=\frac{1}{2}
 $$
 
 </div>
@@ -374,7 +374,7 @@ $$
 $$
 \begin{gathered}
 \mu_1=\mu_2=0,\quad \sigma_1^{2}=\sigma_2^{2}=2,\\[0.45em]
-\rho=\frac{1}{\,\sqrt{2\times2}\,}=\frac{1}{\,2\,}
+\rho=\frac{1}{\sqrt{2\times2}}=\frac{1}{2}
 \end{gathered}
 $$
 
@@ -385,7 +385,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Y_1Y_2}(y_1,y_2)=\frac{1}{\,2\sqrt{3}\pi\,}e^{-\frac{\,y_1^{2}-y_1y_2+y_2^{2}\,}{3}},\ -\infty<y_1,y_2<\infty
+f_{\sssig Y_1Y_2}(y_1,y_2)=\frac{1}{2\sqrt{3}\pi}\,e^{-\frac{y_1^{2}-y_1y_2+y_2^{2}}{3}},\ -\infty<y_1,y_2<\infty
 $$
 
 </div>
@@ -393,7 +393,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_1Y_2}(y_1,y_2)&=\frac{1}{\,2\sqrt{3}\pi\,}e^{-\frac{\,y_1^{2}-y_1y_2+y_2^{2}\,}{3}},\\[0.3em]
+f_{\sssig Y_1Y_2}(y_1,y_2)&=\frac{1}{2\sqrt{3}\pi}\,e^{-\frac{y_1^{2}-y_1y_2+y_2^{2}}{3}},\\[0.3em]
 &\qquad\qquad -\infty<y_1,y_2<\infty
 \end{aligned}
 $$
@@ -440,7 +440,7 @@ $$
 \mathbf{A}\boldsymbol{\mu}=\begin{bmatrix} 5 & 1\\ 5 & -1 \end{bmatrix}\begin{bmatrix} 5\\ 10 \end{bmatrix}=\begin{bmatrix} 35\\ 15 \end{bmatrix}
 $$
 
-又由[前面的小題](/lecture-notes/bivariate-normal-examples/#ex-bivariate-normal-ex-1)已求得 <span class="text-nowrap">$\rho=\frac{3}{\,5\,}$，</span>代入之後可知
+又由[前面的小題](/lecture-notes/bivariate-normal-examples/#ex-bivariate-normal-ex-1)已求得 <span class="text-nowrap">$\rho=\frac{3}{5}$，</span>代入之後可知
 {: .topic-paren-cont}
 
 $$
@@ -487,17 +487,17 @@ Let <span class="text-nowrap">$Y_1,Y_2\overset{\mathrm{iid}}{\sim}\mathcal{N}(0,
 <ol class="topic-list-paren topic-list-paren--math">
   <li>
 $$
-\frac{\,(Y_1-Y_2)\,}{\sqrt{2}}
+\frac{(Y_1-Y_2)}{\sqrt{2}}
 $$
   </li>
   <li>
 $$
-\frac{\,(Y_1+Y_2)^{2}\,}{(Y_1-Y_2)^{2}}
+\frac{(Y_1+Y_2)^{2}}{(Y_1-Y_2)^{2}}
 $$
   </li>
   <li>
 $$
-\frac{Y_1+Y_2}{\,\sqrt{(Y_1-Y_2)^{2}}\,}
+\frac{Y_1+Y_2}{\sqrt{(Y_1-Y_2)^{2}}}
 $$
   </li>
 </ol>
@@ -542,7 +542,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\frac{\,(Y_1-Y_2)\,}{\sqrt{2}}\sim\mathcal{N}(0,1)
+\frac{(Y_1-Y_2)}{\sqrt{2}}\sim\mathcal{N}(0,1)
 $$
 
 (2) 由
@@ -556,21 +556,21 @@ $$
 {: .topic-paren-cont}
 
 $$
-\left(\frac{\,Y_1+Y_2\,}{\sqrt{2}}\right)^{2}\sim\chi^{2}(1)\ \indep\ \left(\frac{\,Y_1-Y_2\,}{\sqrt{2}}\right)^{2}\sim\chi^{2}(1)
+\left(\frac{Y_1+Y_2}{\sqrt{2}}\right)^{2}\sim\chi^{2}(1)\ \indep\ \left(\frac{Y_1-Y_2}{\sqrt{2}}\right)^{2}\sim\chi^{2}(1)
 $$
 
 故
 {: .topic-paren-cont}
 
 $$
-\frac{\,(Y_1+Y_2)^{2}\,}{(Y_1-Y_2)^{2}}=\frac{\,(Y_1+Y_2)^{2}/2\,}{(Y_1-Y_2)^{2}/2}\sim\mathcal{F}(1,1)
+\frac{(Y_1+Y_2)^{2}}{(Y_1-Y_2)^{2}}=\frac{(Y_1+Y_2)^{2}/2}{(Y_1-Y_2)^{2}/2}\sim\mathcal{F}(1,1)
 $$
 
 (3) 由前兩小題的結果可得
 {: .topic-paren-item}
 
 $$
-\frac{Y_1+Y_2}{\,\sqrt{(Y_1-Y_2)^{2}}\,}=\frac{\,\frac{\,Y_1+Y_2\,}{\sqrt{2}}\,}{\,\sqrt{\frac{\,\frac{\,(Y_1-Y_2)^{2}\,}{2}\,}{1}}\,}\sim t(1)
+\frac{Y_1+Y_2}{\sqrt{(Y_1-Y_2)^{2}}}=\frac{\frac{Y_1+Y_2}{\sqrt{2}}}{\sqrt{\frac{\frac{(Y_1-Y_2)^{2}}{2}}{1}}}\sim t(1)
 $$
 
 </div>
@@ -584,13 +584,13 @@ $$
 
 ## 本篇小結
 
-[Definition 4.26](#def-multivariate-normal) 的多元常態分配以期望值向量 $\boldsymbol{\mu}$ 與共變異數矩陣 $\mathbf{\Sigma}$ 兩個參數界定，值域為整個 <span class="text-nowrap">$\mathbb{R}^{n}$，</span>機率函數為 $\frac{1}{\,\sqrt{(2\pi)^{n}\lvert\mathbf{\Sigma}\rvert}\,}e^{-\frac{1}{2}(\boldsymbol{x}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{x}-\boldsymbol{\mu})}$ 這個式子，動差母函數則為 $e^{\boldsymbol{\mu}^{\mathrm{T}}\boldsymbol{t}+\frac{1}{2}\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}}$ 這個式子。其中共變異數矩陣 $\mathbf{\Sigma}$ 為對稱半正定方陣，而欲使聯合機率密度函數與 $\mathbf{\Sigma}^{-1}$ 存在，則須要求 $\mathbf{\Sigma}$ 為對稱且正定的 $n\times n$ 方陣。
+[Definition 4.26](#def-multivariate-normal) 的多元常態分配以期望值向量 $\boldsymbol{\mu}$ 與共變異數矩陣 $\mathbf{\Sigma}$ 兩個參數界定，值域為整個 <span class="text-nowrap">$\mathbb{R}^{n}$，</span>機率函數為 $\frac{1}{\sqrt{(2\pi)^{n}\lvert\mathbf{\Sigma}\rvert}}\,e^{-\frac{1}{2}(\boldsymbol{x}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{x}-\boldsymbol{\mu})}$ 這個式子，動差母函數則為 $e^{\boldsymbol{\mu}^{\mathrm{T}}\boldsymbol{t}+\frac{1}{2}\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}}$ 這個式子。其中共變異數矩陣 $\mathbf{\Sigma}$ 為對稱半正定方陣，而欲使聯合機率密度函數與 $\mathbf{\Sigma}^{-1}$ 存在，則須要求 $\mathbf{\Sigma}$ 為對稱且正定的 $n\times n$ 方陣。
 
 四項性質之中，前兩項處理的是把向量拆開來看的結果。邊際分配均為常態分配，而且把 $\boldsymbol{X}$ 分成 $\boldsymbol{X}\_1$ 與 $\boldsymbol{X}\_2$ 兩塊之後，每一塊各自服從以對應的 $\boldsymbol{\mu}\_i$ 與 $\mathbf{\Sigma}\_{ii}$ 為參數的多元常態分配。條件分配同樣是多元 (或單元) 常態分配，期望值為 $\boldsymbol{\mu}\_1+\mathbf{\Sigma}\_{12}\mathbf{\Sigma}\_{22}^{-1}(\boldsymbol{x}\_2-\boldsymbol{\mu}\_2)$ 這個式子、變異數為 $\mathbf{\Sigma}\_{11}-\mathbf{\Sigma}\_{12}\mathbf{\Sigma}\_{22}^{-1}\mathbf{\Sigma}\_{21}$ 這個式子，把矩陣換成純量之後，兩者恰好就是二元常態分配的條件期望值與條件變異數。要留意的是，邊際分配為常態分配這件事不能反過來說。任意 $n$ 個「不獨立」的常態分配未必能組成多元常態分配，但任意多個「獨立」的常態分配則必能組成共變異數矩陣為對角矩陣的多元常態分配。
 
 後兩項性質處理的是整個向量的轉換。仿射變換保證 $\boldsymbol{Y}=\mathbf{B}\boldsymbol{X}+\boldsymbol{c}$ 仍為多元常態分配，期望值向量與共變異數矩陣分別是 $\mathbf{B}\boldsymbol{\mu}+\boldsymbol{c}$ 與 <span class="text-nowrap">$\mathbf{B}\mathbf{\Sigma}\mathbf{B}^{\mathrm{T}}$；</span>它的等價敘述是任一個多元常態向量都可以寫成 $\boldsymbol{X}=\mathbf{D}\boldsymbol{Z}+\boldsymbol{\mu}$ 這個線性表示式，其中 $\boldsymbol{Z}$ 由獨立的標準常態分配構成且滿足 $\mathbf{\Sigma}=\mathbf{D}\mathbf{D}^{\mathrm{T}}$ 這一分解。這兩件事正是單變數的線性組合可加性與反標準化的矩陣版本，差別只在於多轉多在此也是可行的。二次形式 $(\boldsymbol{X}-\boldsymbol{\mu})^{\mathrm{T}}\mathbf{\Sigma}^{-1}(\boldsymbol{X}-\boldsymbol{\mu})$ 則服從自由度為 $n$ 的卡方分配，把它理解為「平方和除以變異數」便不難接受這個結果，而它開根號之值即為馬氏距離。
 
-三道例題都是仿射變換的演練。[Example 4.63](#ex-multivariate-normal-1) 把三個獨立標準常態變數排成 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{0},\mathbb{I}_3)$ 這個標準多元常態向量，再以 $\mathbf{A}=\begin{bmatrix} 1 & 1 & 0\\\\ 0 & 1 & 1 \end{bmatrix}$ 這個矩陣取出 $Y_1$ 與 <span class="text-nowrap">$Y_2$，</span>由 $\mathbf{A}\mathbb{I}_3\mathbf{A}^{\mathrm{T}}$ 讀得兩個變異數皆為 $2$ 而共變異數為 <span class="text-nowrap">$1$，</span>相關係數因而是 <span class="text-nowrap">$\frac{1}{\,2\,}$，</span>代回二元常態的機率函數即得所求。[Example 4.60 <span lang="en">(Continued)</span>](#ex-bivariate-normal-ex-1-continued) 則以 $\mathbf{A}=\begin{bmatrix} 5 & 1\\\\ 5 & -1 \end{bmatrix}$ 同時取得 $U$ 與 <span class="text-nowrap">$V$，</span>算出的 $\mathbf{A}\mathbf{\Sigma}\mathbf{A}^{\mathrm{T}}$ 是一個對角矩陣，兩者零相關；由於它們出自同一個二元常態分配，零相關便等價於獨立。[Example 4.64](#ex-multivariate-normal-2) 的三個小題共用同一個作法。先由 $\mathbf{A}=\begin{bmatrix} 1 & 1\\\\ 1 & -1 \end{bmatrix}$ 得知 $Y_1+Y_2$ 與 $Y_1-Y_2$ 各自服從 $\mathcal{N}(0,2)$ 且彼此獨立。第一個統計量本身就是標準常態變數，第二個是兩個獨立卡方變數的比值，第三個則是標準常態變數除以獨立卡方變數開根號之後的比值，答案依序為 <span class="text-nowrap">$\mathcal{N}(0,1)$、</span>$\mathcal{F}(1,1)$ 與 <span class="text-nowrap">$t(1)$。</span>
+三道例題都是仿射變換的演練。[Example 4.63](#ex-multivariate-normal-1) 把三個獨立標準常態變數排成 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{0},\mathbb{I}_3)$ 這個標準多元常態向量，再以 $\mathbf{A}=\begin{bmatrix} 1 & 1 & 0\\\\ 0 & 1 & 1 \end{bmatrix}$ 這個矩陣取出 $Y_1$ 與 <span class="text-nowrap">$Y_2$，</span>由 $\mathbf{A}\mathbb{I}_3\mathbf{A}^{\mathrm{T}}$ 讀得兩個變異數皆為 $2$ 而共變異數為 <span class="text-nowrap">$1$，</span>相關係數因而是 <span class="text-nowrap">$\frac{1}{2}$，</span>代回二元常態的機率函數即得所求。[Example 4.60 <span lang="en">(Continued)</span>](#ex-bivariate-normal-ex-1-continued) 則以 $\mathbf{A}=\begin{bmatrix} 5 & 1\\\\ 5 & -1 \end{bmatrix}$ 同時取得 $U$ 與 <span class="text-nowrap">$V$，</span>算出的 $\mathbf{A}\mathbf{\Sigma}\mathbf{A}^{\mathrm{T}}$ 是一個對角矩陣，兩者零相關；由於它們出自同一個二元常態分配，零相關便等價於獨立。[Example 4.64](#ex-multivariate-normal-2) 的三個小題共用同一個作法。先由 $\mathbf{A}=\begin{bmatrix} 1 & 1\\\\ 1 & -1 \end{bmatrix}$ 得知 $Y_1+Y_2$ 與 $Y_1-Y_2$ 各自服從 $\mathcal{N}(0,2)$ 且彼此獨立。第一個統計量本身就是標準常態變數，第二個是兩個獨立卡方變數的比值，第三個則是標準常態變數除以獨立卡方變數開根號之後的比值，答案依序為 <span class="text-nowrap">$\mathcal{N}(0,1)$、</span>$\mathcal{F}(1,1)$ 與 <span class="text-nowrap">$t(1)$。</span>
 
 最後兩道例題都用到二元常態分配中零相關等價於獨立這個性質。[下一篇](/lecture-notes/multivariate-normal-independence/)把這個性質推廣到多元常態分配的分塊之上，並以它證明常態母體之下樣本平均數與樣本變異數彼此獨立。
 

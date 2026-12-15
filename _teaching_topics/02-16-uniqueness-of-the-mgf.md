@@ -139,7 +139,7 @@ $$
 故 pdf 為
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,\sqrt{2\pi}\,}\,e^{-\frac{1}{2}x^{2}},\quad x\in\mathbb{R}
+f_{\sssig X}(x)=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{1}{2}x^{2}},\quad x\in\mathbb{R}
 $$
 
 </div>
@@ -249,9 +249,9 @@ $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{r=0}^{\infty}\mathbb{E}(X^{r})\,\frac{t^{r}}{r!}=1+\sum_{m=1}^{\infty}\mathbb{E}(X^{m})\,\frac{t^{m}}{m!}\\[0.45em]
 &=1+\sum_{m=1}^{\infty}\frac{(m+1)!\,(2t)^{m}}{m!}=\sum_{m=0}^{\infty}\frac{(m+1)!\,(2t)^{m}}{m!}\\[0.45em]
-&=\sum_{m=0}^{\infty}\left.\left(\frac{d}{\,du\,}\,u^{m+1}\right)\right\rvert_{u=2t}=\left.\frac{d}{\,du\,}\left(\sum_{m=0}^{\infty}u^{m+1}\right)\right\rvert_{u=2t}\\[0.45em]
-&=\left.\frac{d}{\,du\,}\left(\frac{u}{\,1-u\,}\right)\right\rvert_{u=2t}=\left.\frac{1}{\,(1-u)^{2}\,}\right\rvert_{u=2t}\\[0.45em]
-&=(1-2t)^{-2},\quad\lvert2t\rvert<1\Longleftrightarrow-\frac{1}{\,2\,}<t<\frac{1}{\,2\,}
+&=\sum_{m=0}^{\infty}\left.\left(\frac{d}{du}\,u^{m+1}\right)\right\rvert_{u=2t}=\left.\frac{d}{du}\left(\sum_{m=0}^{\infty}u^{m+1}\right)\right\rvert_{u=2t}\\[0.45em]
+&=\left.\frac{d}{du}\left(\frac{u}{1-u}\right)\right\rvert_{u=2t}=\left.\frac{1}{(1-u)^{2}}\right\rvert_{u=2t}\\[0.45em]
+&=(1-2t)^{-2},\quad\lvert2t\rvert<1\Longleftrightarrow-\frac{1}{2}<t<\frac{1}{2}
 \end{aligned}
 $$
 
@@ -264,11 +264,11 @@ M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{r=0}^{\infty}\mathbb{E}(X^{r
 &=1+\sum_{m=1}^{\infty}\mathbb{E}(X^{m})\,\frac{t^{m}}{m!}\\[0.45em]
 &=1+\sum_{m=1}^{\infty}\frac{(m+1)!\,(2t)^{m}}{m!}\\[0.45em]
 &=\sum_{m=0}^{\infty}\frac{(m+1)!\,(2t)^{m}}{m!}\\[0.45em]
-&=\sum_{m=0}^{\infty}\left.\left(\frac{d}{\,du\,}\,u^{m+1}\right)\right\rvert_{u=2t}\\[0.45em]
-&=\left.\frac{d}{\,du\,}\left(\sum_{m=0}^{\infty}u^{m+1}\right)\right\rvert_{u=2t}\\[0.45em]
-&=\left.\frac{d}{\,du\,}\left(\frac{u}{\,1-u\,}\right)\right\rvert_{u=2t}\\[0.45em]
-&=\left.\frac{1}{\,(1-u)^{2}\,}\right\rvert_{u=2t}=(1-2t)^{-2},\\[0.45em]
-&\qquad \lvert2t\rvert<1\Longleftrightarrow-\frac{1}{\,2\,}<t<\frac{1}{\,2\,}
+&=\sum_{m=0}^{\infty}\left.\left(\frac{d}{du}\,u^{m+1}\right)\right\rvert_{u=2t}\\[0.45em]
+&=\left.\frac{d}{du}\left(\sum_{m=0}^{\infty}u^{m+1}\right)\right\rvert_{u=2t}\\[0.45em]
+&=\left.\frac{d}{du}\left(\frac{u}{1-u}\right)\right\rvert_{u=2t}\\[0.45em]
+&=\left.\frac{1}{(1-u)^{2}}\right\rvert_{u=2t}=(1-2t)^{-2},\\[0.45em]
+&\qquad \lvert2t\rvert<1\Longleftrightarrow-\frac{1}{2}<t<\frac{1}{2}
 \end{aligned}
 $$
 

@@ -42,7 +42,7 @@ $$
 
 </div>
 
-若令 $U=\frac{X}{\,X+Y\,}$ 與 <span class="text-nowrap">$V=X+Y$，</span>則有
+若令 $U=\frac{X}{X+Y}$ 與 <span class="text-nowrap">$V=X+Y$，</span>則有
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
@@ -72,7 +72,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-U=\frac{X}{\,X+Y\,},\ V=X+Y\qquad\Longrightarrow\ X=UV,\ Y=V(1-U)
+U=\frac{X}{X+Y},\ V=X+Y\qquad\Longrightarrow\ X=UV,\ Y=V(1-U)
 $$
 
 </div>
@@ -81,7 +81,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-U=\frac{X}{\,X+Y\,},\quad V=X+Y
+U=\frac{X}{X+Y},\quad V=X+Y
 $$
 
 </div>
@@ -101,8 +101,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=\frac{1}{\,\beta^{a}\Gamma(a)\,}x^{a-1}e^{-\frac{x}{\beta}}\cdot\frac{1}{\,\beta^{b}\Gamma(b)\,}y^{b-1}e^{-\frac{y}{\beta}}\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}x^{a-1}y^{b-1}e^{-\frac{x+y}{\beta}},\ x>0,y>0
+f_{\sssig XY}(x,y)&=\frac{1}{\beta^{a}\Gamma(a)}\,x^{a-1}e^{-\frac{x}{\beta}}\cdot\frac{1}{\beta^{b}\Gamma(b)}\,y^{b-1}e^{-\frac{y}{\beta}}\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,x^{a-1}y^{b-1}e^{-\frac{x+y}{\beta}},\ x>0,y>0
 \end{aligned}
 $$
 
@@ -112,8 +112,8 @@ $$
 $$
 \begin{aligned}
 &f_{\sssig XY}(x,y)\\[0.45em]
-&=\frac{1}{\,\beta^{a}\Gamma(a)\,}x^{a-1}e^{-\frac{x}{\beta}}\cdot\frac{1}{\,\beta^{b}\Gamma(b)\,}y^{b-1}e^{-\frac{y}{\beta}}\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}x^{a-1}y^{b-1}e^{-\frac{x+y}{\beta}},\\[0.25em]
+&=\frac{1}{\beta^{a}\Gamma(a)}\,x^{a-1}e^{-\frac{x}{\beta}}\cdot\frac{1}{\beta^{b}\Gamma(b)}\,y^{b-1}e^{-\frac{y}{\beta}}\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,x^{a-1}y^{b-1}e^{-\frac{x+y}{\beta}},\\[0.25em]
 &\qquad\qquad x>0,y>0
 \end{aligned}
 $$
@@ -184,8 +184,8 @@ $$
 $$
 \begin{aligned}
 f_{\sssig UV}(u,v)&=f_{\sssig XY}\bigl(uv,\ v(1-u)\bigr)\lvert J\rvert\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}(uv)^{a-1}\bigl[v(1-u)\bigr]^{b-1}e^{-\frac{v}{\beta}}\lvert v\rvert\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}v^{a+b-1}e^{-\frac{v}{\beta}},\ 0<u<1,v>0
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}(uv)^{a-1}\bigl[v(1-u)\bigr]^{b-1}e^{-\frac{v}{\beta}}\lvert v\rvert\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}v^{a+b-1}e^{-\frac{v}{\beta}},\ 0<u<1,v>0
 \end{aligned}
 $$
 
@@ -195,25 +195,25 @@ $$
 $$
 \begin{aligned}
 f_{\sssig UV}(u,v)&=f_{\sssig XY}\bigl(uv,\ v(1-u)\bigr)\lvert J\rvert\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}(uv)^{a-1}\\[0.25em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}(uv)^{a-1}\\[0.25em]
 &\qquad\bigl[v(1-u)\bigr]^{b-1}e^{-\frac{v}{\beta}}\lvert v\rvert\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\\[0.25em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\\[0.25em]
 &\qquad v^{a+b-1}e^{-\frac{v}{\beta}},\ 0<u<1,v>0
 \end{aligned}
 $$
 
 </div>
 
-由此可知 $U=\frac{X}{\,X+Y\,}$ 與 $V=X+Y$ 的邊際 pdf 分別為
+由此可知 $U=\frac{X}{X+Y}$ 與 $V=X+Y$ 的邊際 pdf 分別為
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-f_{\sssig U}(u)&=\int_{0}^{\infty}\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}v^{a+b-1}e^{-\frac{v}{\beta}}\,dv\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\int_{0}^{\infty}v^{a+b-1}e^{-\frac{v}{\beta}}\,dv\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\cdot\beta^{a+b}\Gamma(a+b)\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1},\ 0<u<1
+f_{\sssig U}(u)&=\int_{0}^{\infty}\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}v^{a+b-1}e^{-\frac{v}{\beta}}\,dv\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\int_{0}^{\infty}v^{a+b-1}e^{-\frac{v}{\beta}}\,dv\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\cdot\beta^{a+b}\Gamma(a+b)\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1},\ 0<u<1
 \end{aligned}
 $$
 
@@ -222,13 +222,13 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig U}(u)&=\int_{0}^{\infty}\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\\[0.25em]
+f_{\sssig U}(u)&=\int_{0}^{\infty}\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\\[0.25em]
 &\qquad v^{a+b-1}e^{-\frac{v}{\beta}}\,dv\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\\[0.25em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\\[0.25em]
 &\qquad\int_{0}^{\infty}v^{a+b-1}e^{-\frac{v}{\beta}}\,dv\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\\[0.25em]
+&=\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\\[0.25em]
 &\qquad\cdot\beta^{a+b}\Gamma(a+b)\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1},\ 0<u<1
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1},\ 0<u<1
 \end{aligned}
 $$
 
@@ -238,9 +238,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig V}(v)&=\int_{0}^{1}\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}v^{a+b-1}e^{-\frac{v}{\beta}}\,du\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a+b)\,}v^{a+b-1}e^{-\frac{v}{\beta}}\int_{0}^{1}\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\,du\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a+b)\,}v^{a+b-1}e^{-\frac{v}{\beta}},\ v>0
+f_{\sssig V}(v)&=\int_{0}^{1}\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}v^{a+b-1}e^{-\frac{v}{\beta}}\,du\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a+b)}\,v^{a+b-1}e^{-\frac{v}{\beta}}\int_{0}^{1}\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\,du\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a+b)}\,v^{a+b-1}e^{-\frac{v}{\beta}},\ v>0
 \end{aligned}
 $$
 
@@ -249,11 +249,11 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig V}(v)&=\int_{0}^{1}\frac{1}{\,\beta^{a+b}\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\\[0.25em]
+f_{\sssig V}(v)&=\int_{0}^{1}\frac{1}{\beta^{a+b}\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\\[0.25em]
 &\qquad v^{a+b-1}e^{-\frac{v}{\beta}}\,du\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a+b)\,}v^{a+b-1}e^{-\frac{v}{\beta}}\\[0.25em]
-&\qquad\int_{0}^{1}\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}u^{a-1}(1-u)^{b-1}\,du\\[0.45em]
-&=\frac{1}{\,\beta^{a+b}\Gamma(a+b)\,}v^{a+b-1}e^{-\frac{v}{\beta}},\ v>0
+&=\frac{1}{\beta^{a+b}\Gamma(a+b)}\,v^{a+b-1}e^{-\frac{v}{\beta}}\\[0.25em]
+&\qquad\int_{0}^{1}\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,u^{a-1}(1-u)^{b-1}\,du\\[0.45em]
+&=\frac{1}{\beta^{a+b}\Gamma(a+b)}\,v^{a+b-1}e^{-\frac{v}{\beta}},\ v>0
 \end{aligned}
 $$
 
@@ -285,7 +285,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-直觀上，$U=\frac{X}{\,X+Y\,}$ 代表 $X$ 在總和 $X+Y$ 中所佔的比例；就平均而言，此比例對應 $X$ 與 $X+Y$ 兩者期望值的比值 $\frac{a\beta}{\,a\beta+b\beta\,}=\frac{a}{\,a+b\,}$ 這一結果，恰為 $\mathrm{Beta}(a,\ b)$ 分配的期望值。
+直觀上，$U=\frac{X}{X+Y}$ 代表 $X$ 在總和 $X+Y$ 中所佔的比例；就平均而言，此比例對應 $X$ 與 $X+Y$ 兩者期望值的比值 $\frac{a\beta}{a\beta+b\beta}=\frac{a}{a+b}$ 這一結果，恰為 $\mathrm{Beta}(a,\ b)$ 分配的期望值。
 
 此外，取 $a=b=1$ 即得指數分配的特例，若
 
@@ -310,7 +310,7 @@ $$
 則
 
 $$
-U=\frac{X}{\,X+Y\,}\sim\mathcal{U}(0,1)
+U=\frac{X}{X+Y}\sim\mathcal{U}(0,1)
 $$
 
 </div>
@@ -321,12 +321,12 @@ $$
 <div class="topic-box__label">Example 4.41</div>
 
 <div lang="en" markdown="1">
-Let $X_1$ and $X_2$ be two i.i.d. random variables with common pdf $f(x)=\frac{e^{-kx}}{\,k!\,},$ <span class="text-nowrap">$x>0$.</span>
+Let $X_1$ and $X_2$ be two i.i.d. random variables with common pdf $f(x)=\frac{e^{-kx}}{k!},$ <span class="text-nowrap">$x>0$.</span>
 
 <ol class="topic-list-paren">
   <li>Find the value of $k$ such that $f(x)$ is a valid pdf.</li>
   <li>Find the joint pdf of $X_1$ and <span class="text-nowrap">$X_2$.</span></li>
-  <li>Let $Y_1=X_1+X_2$ and <span class="text-nowrap">$Y_2=\frac{X_1}{\,X_1+X_2\,}$.</span> Find the joint pdf of $Y_1$ and <span class="text-nowrap">$Y_2$.</span></li>
+  <li>Let $Y_1=X_1+X_2$ and <span class="text-nowrap">$Y_2=\frac{X_1}{X_1+X_2}$.</span> Find the joint pdf of $Y_1$ and <span class="text-nowrap">$Y_2$.</span></li>
   <li>Find the marginal pdfs of $Y_1$ and <span class="text-nowrap">$Y_2$.</span></li>
   <li>Are $Y_1$ and $Y_2$ independent?</li>
 </ol>
@@ -338,7 +338,7 @@ Let $X_1$ and $X_2$ be two i.i.d. random variables with common pdf $f(x)=\frac{e
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-1=\int_{0}^{\infty}\frac{e^{-kx}}{\,k!\,}\,dx=\left[\frac{e^{-kx}}{\,(-k)\cdot k!\,}\right]_{0}^{\infty}=-\frac{1}{\,(-k)\cdot k!\,}\qquad\therefore\, k=1
+1=\int_{0}^{\infty}\frac{e^{-kx}}{k!}\,dx=\left[\frac{e^{-kx}}{(-k)\cdot k!}\right]_{0}^{\infty}=-\frac{1}{(-k)\cdot k!}\qquad\therefore\, k=1
 $$
 
 </div>
@@ -346,8 +346,8 @@ $$
 
 $$
 \begin{aligned}
-1&=\int_{0}^{\infty}\frac{e^{-kx}}{\,k!\,}\,dx=\left[\frac{e^{-kx}}{\,(-k)\cdot k!\,}\right]_{0}^{\infty}\\[0.45em]
-&=-\frac{1}{\,(-k)\cdot k!\,}\qquad\therefore\, k=1
+1&=\int_{0}^{\infty}\frac{e^{-kx}}{k!}\,dx=\left[\frac{e^{-kx}}{(-k)\cdot k!}\right]_{0}^{\infty}\\[0.45em]
+&=-\frac{1}{(-k)\cdot k!}\qquad\therefore\, k=1
 \end{aligned}
 $$
 
@@ -388,7 +388,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Y_1=X_1+X_2,\ Y_2=\frac{X_1}{\,X_1+X_2\,}\qquad\Longrightarrow\ X_1=Y_1Y_2,\ X_2=Y_1(1-Y_2)
+Y_1=X_1+X_2,\ Y_2=\frac{X_1}{X_1+X_2}\qquad\Longrightarrow\ X_1=Y_1Y_2,\ X_2=Y_1(1-Y_2)
 $$
 
 </div>
@@ -397,7 +397,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-Y_1=X_1+X_2,\quad Y_2=\frac{X_1}{\,X_1+X_2\,}
+Y_1=X_1+X_2,\quad Y_2=\frac{X_1}{X_1+X_2}
 $$
 
 </div>
@@ -601,10 +601,10 @@ Let $Y_1,\ldots,Y_n\overset{\mathrm{iid}}{\sim}\mathcal{U}(0,1)$ (<span class="t
 
 $$
 \begin{aligned}
-f_{\sssig Y_{(r)}Y_{(s)}}(u,v)&=\frac{n!}{\,(r-1)!(s-r-1)!(n-s)!\,}f_{\sssig Y}(u)f_{\sssig Y}(v)\\[0.45em]
+f_{\sssig Y_{(r)}Y_{(s)}}(u,v)&=\frac{n!}{(r-1)!(s-r-1)!(n-s)!}f_{\sssig Y}(u)f_{\sssig Y}(v)\\[0.45em]
 &\qquad \times\bigl[F_{\sssig Y}(u)\bigr]^{r-1}\bigl[F_{\sssig Y}(v)-F_{\sssig Y}(u)\bigr]^{s-r-1}\bigl[1-F_{\sssig Y}(v)\bigr]^{n-s},\\[0.25em]
 &\qquad\qquad 0<u\leqslant v<1\\[0.45em]
-&=\frac{n!}{\,(r-1)!(s-r-1)!(n-s)!\,}u^{r-1}(v-u)^{s-r-1}(1-v)^{n-s},\\[0.25em]
+&=\frac{n!}{(r-1)!(s-r-1)!(n-s)!}u^{r-1}(v-u)^{s-r-1}(1-v)^{n-s},\\[0.25em]
 &\qquad\qquad 0<u\leqslant v<1
 \end{aligned}
 $$
@@ -614,12 +614,12 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_{(r)}Y_{(s)}}(u,v)&=\frac{n!}{\,(r-1)!(s-r-1)!(n-s)!\,}\\[0.25em]
+f_{\sssig Y_{(r)}Y_{(s)}}(u,v)&=\frac{n!}{(r-1)!(s-r-1)!(n-s)!}\\[0.25em]
 &\qquad f_{\sssig Y}(u)f_{\sssig Y}(v)\\[0.25em]
 &\qquad\times\bigl[F_{\sssig Y}(u)\bigr]^{r-1}\bigl[F_{\sssig Y}(v)-F_{\sssig Y}(u)\bigr]^{s-r-1}\\[0.25em]
 &\qquad\bigl[1-F_{\sssig Y}(v)\bigr]^{n-s},\\[0.25em]
 &\qquad\qquad 0<u\leqslant v<1\\[0.45em]
-&=\frac{n!}{\,(r-1)!(s-r-1)!(n-s)!\,}\\[0.25em]
+&=\frac{n!}{(r-1)!(s-r-1)!(n-s)!}\\[0.25em]
 &\qquad u^{r-1}(v-u)^{s-r-1}(1-v)^{n-s},\\[0.25em]
 &\qquad\qquad 0<u\leqslant v<1
 \end{aligned}
@@ -634,10 +634,10 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}\bigl(Y_{\sssig (r)}Y_{\sssig (s)}\bigr)=\int_{0}^{1}\int_{0}^{v}uv\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv=\frac{\,(s+1)r\,}{\,(n+2)(n+1)\,}\\[0.7em]
-\mathbb{E}\bigl(Y_{\sssig (r)}\bigr)=\int_{0}^{1}\int_{0}^{v}u\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv=\frac{r}{\,n+1\,}\\[0.7em]
-\mathbb{E}\bigl(Y_{\sssig (s)}\bigr)=\int_{0}^{1}\int_{0}^{v}v\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv=\frac{s}{\,n+1\,}\\[0.7em]
-\mathrm{Cov}\bigl(Y_{\sssig (r)},Y_{\sssig (s)}\bigr)=\mathbb{E}\bigl(Y_{\sssig (r)}Y_{\sssig (s)}\bigr)-\mathbb{E}\bigl(Y_{\sssig (r)}\bigr)\mathbb{E}\bigl(Y_{\sssig (s)}\bigr)=\frac{r(n+1-s)}{\,(n+1)^2(n+2)\,},\ 1\leqslant r<s\leqslant n
+\mathbb{E}\bigl(Y_{\sssig (r)}Y_{\sssig (s)}\bigr)=\int_{0}^{1}\int_{0}^{v}uv\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv=\frac{(s+1)r}{(n+2)(n+1)}\\[0.7em]
+\mathbb{E}\bigl(Y_{\sssig (r)}\bigr)=\int_{0}^{1}\int_{0}^{v}u\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv=\frac{r}{n+1}\\[0.7em]
+\mathbb{E}\bigl(Y_{\sssig (s)}\bigr)=\int_{0}^{1}\int_{0}^{v}v\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv=\frac{s}{n+1}\\[0.7em]
+\mathrm{Cov}\bigl(Y_{\sssig (r)},Y_{\sssig (s)}\bigr)=\mathbb{E}\bigl(Y_{\sssig (r)}Y_{\sssig (s)}\bigr)-\mathbb{E}\bigl(Y_{\sssig (r)}\bigr)\mathbb{E}\bigl(Y_{\sssig (s)}\bigr)=\frac{r(n+1-s)}{(n+1)^2(n+2)},\ 1\leqslant r<s\leqslant n
 \end{gathered}
 $$
 
@@ -647,21 +647,21 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(Y_{\sssig (r)}Y_{\sssig (s)}\bigr)&=\int_{0}^{1}\int_{0}^{v}uv\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv\\[0.25em]
-&=\frac{\,(s+1)r\,}{\,(n+2)(n+1)\,}
+&=\frac{(s+1)r}{(n+2)(n+1)}
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
 \mathbb{E}\bigl(Y_{\sssig (r)}\bigr)&=\int_{0}^{1}\int_{0}^{v}u\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv\\[0.25em]
-&=\frac{r}{\,n+1\,}
+&=\frac{r}{n+1}
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
 \mathbb{E}\bigl(Y_{\sssig (s)}\bigr)&=\int_{0}^{1}\int_{0}^{v}v\,f_{\sssig Y_{(r)}Y_{(s)}}(u,v)\,du\,dv\\[0.25em]
-&=\frac{s}{\,n+1\,}
+&=\frac{s}{n+1}
 \end{aligned}
 $$
 
@@ -669,7 +669,7 @@ $$
 \begin{aligned}
 &\mathrm{Cov}\bigl(Y_{\sssig (r)},Y_{\sssig (s)}\bigr)\\[0.25em]
 &=\mathbb{E}\bigl(Y_{\sssig (r)}Y_{\sssig (s)}\bigr)-\mathbb{E}\bigl(Y_{\sssig (r)}\bigr)\mathbb{E}\bigl(Y_{\sssig (s)}\bigr)\\[0.25em]
-&=\frac{r(n+1-s)}{\,(n+1)^2(n+2)\,},\ 1\leqslant r<s\leqslant n
+&=\frac{r(n+1-s)}{(n+1)^2(n+2)},\ 1\leqslant r<s\leqslant n
 \end{aligned}
 $$
 
@@ -694,7 +694,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig RT}(r,t)=f_{\sssig Y_{\sssig (1)}Y_{\sssig (n)}}(t,\ r+t)\lvert\mathbf{J}\rvert=\frac{n!}{\,(n-2)!\,}r^{n-2},\ 0<t\leqslant r+t<1
+f_{\sssig RT}(r,t)=f_{\sssig Y_{\sssig (1)}Y_{\sssig (n)}}(t,\ r+t)\lvert\mathbf{J}\rvert=\frac{n!}{(n-2)!}r^{n-2},\ 0<t\leqslant r+t<1
 $$
 
 </div>
@@ -703,7 +703,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig RT}(r,t)&=f_{\sssig Y_{\sssig (1)}Y_{\sssig (n)}}(t,\ r+t)\lvert\mathbf{J}\rvert\\[0.45em]
-&=\frac{n!}{\,(n-2)!\,}r^{n-2},\ 0<t\leqslant r+t<1
+&=\frac{n!}{(n-2)!}r^{n-2},\ 0<t\leqslant r+t<1
 \end{aligned}
 $$
 
@@ -715,7 +715,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig R}(r)=\int_{0}^{1-r}f_{\sssig RT}(r,t)\,dt=\frac{n!}{\,(n-2)!\,}r^{n-2}(1-r),\ 0<r<1
+f_{\sssig R}(r)=\int_{0}^{1-r}f_{\sssig RT}(r,t)\,dt=\frac{n!}{(n-2)!}r^{n-2}(1-r),\ 0<r<1
 $$
 
 </div>
@@ -724,7 +724,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig R}(r)&=\int_{0}^{1-r}f_{\sssig RT}(r,t)\,dt\\[0.45em]
-&=\frac{n!}{\,(n-2)!\,}r^{n-2}(1-r),\ 0<r<1
+&=\frac{n!}{(n-2)!}r^{n-2}(1-r),\ 0<r<1
 \end{aligned}
 $$
 
@@ -736,7 +736,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-R=Y_{\sssig (n)}-Y_{\sssig (1)}\sim\mathrm{Beta}(a=n-1,\ b=2),\quad \mathrm{Var}(R)=\frac{2(n-1)}{\,(n+1)^2(n+2)\,}
+R=Y_{\sssig (n)}-Y_{\sssig (1)}\sim\mathrm{Beta}(a=n-1,\ b=2),\quad \mathrm{Var}(R)=\frac{2(n-1)}{(n+1)^2(n+2)}
 $$
 
 </div>
@@ -750,7 +750,7 @@ R&=Y_{\sssig (n)}-Y_{\sssig (1)}\\[0.5em]
 $$
 
 $$
-\mathrm{Var}(R)=\frac{2(n-1)}{\,(n+1)^2(n+2)\,}
+\mathrm{Var}(R)=\frac{2(n-1)}{(n+1)^2(n+2)}
 $$
 
 </div>
@@ -789,7 +789,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(Z)=\frac{n-1}{\,n+1\,},\quad \mathrm{Var}(Z)=\frac{2(n-1)}{\,(n+1)^2(n+2)\,}
+\mathbb{E}(Z)=\frac{n-1}{n+1},\quad \mathrm{Var}(Z)=\frac{2(n-1)}{(n+1)^2(n+2)}
 $$
 
 </div>
@@ -797,8 +797,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(Z)=\frac{n-1}{\,n+1\,},\\[0.5em]
-\mathrm{Var}(Z)=\frac{2(n-1)}{\,(n+1)^2(n+2)\,}
+\mathbb{E}(Z)=\frac{n-1}{n+1},\\[0.5em]
+\mathrm{Var}(Z)=\frac{2(n-1)}{(n+1)^2(n+2)}
 \end{gathered}
 $$
 
@@ -834,7 +834,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}\bigl(Y_{\sssig (s)}-Y_{\sssig (r)}\bigr)=\frac{\,(s-r)(n-s+r+1)\,}{\,(n+1)^2(n+2)\,}
+\mathrm{Var}\bigl(Y_{\sssig (s)}-Y_{\sssig (r)}\bigr)=\frac{(s-r)(n-s+r+1)}{(n+1)^2(n+2)}
 $$
 
 </div>
@@ -843,7 +843,7 @@ $$
 $$
 \begin{aligned}
 &\mathrm{Var}\bigl(Y_{\sssig (s)}-Y_{\sssig (r)}\bigr)\\[0.5em]
-&=\frac{\,(s-r)(n-s+r+1)\,}{\,(n+1)^2(n+2)\,}
+&=\frac{(s-r)(n-s+r+1)}{(n+1)^2(n+2)}
 \end{aligned}
 $$
 
@@ -874,7 +874,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}\bigl(Y_{\sssig (s)}\bigr)=\frac{\,s(n-s+1)\,}{(n+1)^2(n+2)},\quad \mathrm{Var}\bigl(Y_{\sssig (r)}\bigr)=\frac{\,r(n-r+1)\,}{(n+1)^2(n+2)}
+\mathrm{Var}\bigl(Y_{\sssig (s)}\bigr)=\frac{s(n-s+1)}{(n+1)^2(n+2)},\quad \mathrm{Var}\bigl(Y_{\sssig (r)}\bigr)=\frac{r(n-r+1)}{(n+1)^2(n+2)}
 $$
 
 </div>
@@ -882,8 +882,8 @@ $$
 
 $$
 \begin{gathered}
-\mathrm{Var}\bigl(Y_{\sssig (s)}\bigr)=\frac{\,s(n-s+1)\,}{(n+1)^2(n+2)},\\[0.5em]
-\mathrm{Var}\bigl(Y_{\sssig (r)}\bigr)=\frac{\,r(n-r+1)\,}{(n+1)^2(n+2)}
+\mathrm{Var}\bigl(Y_{\sssig (s)}\bigr)=\frac{s(n-s+1)}{(n+1)^2(n+2)},\\[0.5em]
+\mathrm{Var}\bigl(Y_{\sssig (r)}\bigr)=\frac{r(n-r+1)}{(n+1)^2(n+2)}
 \end{gathered}
 $$
 
@@ -921,7 +921,7 @@ Let $X_1,X_2,X_3$ be independent $\mathcal{U}(0,1)$ random variables. Let $Y_1$ 
 
 <ol class="topic-list-paren">
   <li>Find the pdf of <span class="text-nowrap">$Y_3-Y_1$.</span></li>
-  <li>Find $\mathbb{E}\left[\frac{1}{\,2\,}(Y_1+Y_3)\right]$ and $\mathrm{Var}\left[\frac{1}{\,2\,}(Y_1+Y_3)\right]$.</li>
+  <li>Find $\mathbb{E}\left[\frac{1}{2}(Y_1+Y_3)\right]$ and $\mathrm{Var}\left[\frac{1}{2}(Y_1+Y_3)\right]$.</li>
 </ol>
 </div>
 
@@ -945,7 +945,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\left[\frac{1}{\,2\,}(Y_1+Y_3)\right]=\frac{1}{\,2\,}\mathbb{E}(Y_1)+\frac{1}{\,2\,}\mathbb{E}(Y_3)=\frac{1}{\,2\,}
+\mathbb{E}\left[\frac{1}{2}(Y_1+Y_3)\right]=\frac{1}{2}\mathbb{E}(Y_1)+\frac{1}{2}\mathbb{E}(Y_3)=\frac{1}{2}
 $$
 
 </div>
@@ -953,7 +953,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\left[\frac{1}{\,2\,}(Y_1+Y_3)\right]&=\frac{1}{\,2\,}\mathbb{E}(Y_1)+\frac{1}{\,2\,}\mathbb{E}(Y_3)=\frac{1}{\,2\,}
+\mathbb{E}\left[\frac{1}{2}(Y_1+Y_3)\right]&=\frac{1}{2}\mathbb{E}(Y_1)+\frac{1}{2}\mathbb{E}(Y_3)=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -965,7 +965,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}\left[\frac{1}{\,2\,}(Y_1+Y_3)\right]=\frac{1}{\,4\,}\mathrm{Var}(Y_1)+\frac{1}{\,4\,}\mathrm{Var}(Y_3)+\frac{2}{\,2\times 2\,}\mathrm{Cov}(Y_1,Y_3)=\frac{1}{\,40\,}
+\mathrm{Var}\left[\frac{1}{2}(Y_1+Y_3)\right]=\frac{1}{4}\mathrm{Var}(Y_1)+\frac{1}{4}\mathrm{Var}(Y_3)+\frac{2}{2\times 2}\mathrm{Cov}(Y_1,Y_3)=\frac{1}{40}
 $$
 
 </div>
@@ -973,10 +973,10 @@ $$
 
 $$
 \begin{aligned}
-&\mathrm{Var}\left[\frac{1}{\,2\,}(Y_1+Y_3)\right]\\[0.45em]
-&=\frac{1}{\,4\,}\mathrm{Var}(Y_1)+\frac{1}{\,4\,}\mathrm{Var}(Y_3)\\[0.25em]
-&\qquad+\frac{2}{\,2\times 2\,}\mathrm{Cov}(Y_1,Y_3)\\[0.45em]
-&=\frac{1}{\,40\,}
+&\mathrm{Var}\left[\frac{1}{2}(Y_1+Y_3)\right]\\[0.45em]
+&=\frac{1}{4}\mathrm{Var}(Y_1)+\frac{1}{4}\mathrm{Var}(Y_3)\\[0.25em]
+&\qquad+\frac{2}{2\times 2}\mathrm{Cov}(Y_1,Y_3)\\[0.45em]
+&=\frac{1}{40}
 \end{aligned}
 $$
 
@@ -989,8 +989,8 @@ $$
 
 $$
 \begin{gathered}
-\mathrm{Var}(Y_1)=\frac{1\times 3}{\,(1+3)^2(1+3+1)\,}=\frac{3}{\,80\,},\quad \mathrm{Var}(Y_3)=\frac{3\times 1}{\,(3+1)^2(3+1+1)\,}=\frac{3}{\,80\,}\\[0.7em]
-\mathrm{Cov}(Y_1,Y_3)=\frac{1(3+1-3)}{\,(3+1)^2(3+2)\,}=\frac{1}{\,80\,}
+\mathrm{Var}(Y_1)=\frac{1\times 3}{(1+3)^2(1+3+1)}=\frac{3}{80},\quad \mathrm{Var}(Y_3)=\frac{3\times 1}{(3+1)^2(3+1+1)}=\frac{3}{80}\\[0.7em]
+\mathrm{Cov}(Y_1,Y_3)=\frac{1(3+1-3)}{(3+1)^2(3+2)}=\frac{1}{80}
 \end{gathered}
 $$
 
@@ -999,9 +999,9 @@ $$
 
 $$
 \begin{gathered}
-\mathrm{Var}(Y_1)=\frac{1\times 3}{\,(1+3)^2(1+3+1)\,}=\frac{3}{\,80\,},\\[0.5em]
-\mathrm{Var}(Y_3)=\frac{3\times 1}{\,(3+1)^2(3+1+1)\,}=\frac{3}{\,80\,}\\[0.5em]
-\mathrm{Cov}(Y_1,Y_3)=\frac{1(3+1-3)}{\,(3+1)^2(3+2)\,}=\frac{1}{\,80\,}
+\mathrm{Var}(Y_1)=\frac{1\times 3}{(1+3)^2(1+3+1)}=\frac{3}{80},\\[0.5em]
+\mathrm{Var}(Y_3)=\frac{3\times 1}{(3+1)^2(3+1+1)}=\frac{3}{80}\\[0.5em]
+\mathrm{Cov}(Y_1,Y_3)=\frac{1(3+1-3)}{(3+1)^2(3+2)}=\frac{1}{80}
 \end{gathered}
 $$
 
@@ -1011,11 +1011,11 @@ $$
 
 ## 本篇小結
 
-[Theorem 4.19](#thm-gamma-to-beta) 把伽瑪分配與貝塔分配接了起來。兩個比例參數同為 $\beta$ 而形狀參數分別為 $a$ 與 $b$ 的獨立伽瑪變數，其中一個在兩者之和中所佔的比例 $U=\frac{X}{\,X+Y\,}$ 服從 <span class="text-nowrap">$\mathrm{Beta}(a,\ b)$，</span>兩者之和 $V=X+Y$ 則服從形狀參數相加的 <span class="text-nowrap">$\mathrm{Gamma}(a+b,\ \beta)$，</span>而且 $U$ 與 $V$ 彼此獨立。證明採 Jacobian 法，先寫出兩個伽瑪變數的聯合機率密度函數，換元之後所得到的聯合機率密度函數恰好可以拆成只含 $u$ 的一段與只含 $v$ 的一段，兩段各自積分之後，貝塔分配與伽瑪分配的機率函數就分別出現在 $U$ 與 $V$ 的邊際機率密度函數上。
+[Theorem 4.19](#thm-gamma-to-beta) 把伽瑪分配與貝塔分配接了起來。兩個比例參數同為 $\beta$ 而形狀參數分別為 $a$ 與 $b$ 的獨立伽瑪變數，其中一個在兩者之和中所佔的比例 $U=\frac{X}{X+Y}$ 服從 <span class="text-nowrap">$\mathrm{Beta}(a,\ b)$，</span>兩者之和 $V=X+Y$ 則服從形狀參數相加的 <span class="text-nowrap">$\mathrm{Gamma}(a+b,\ \beta)$，</span>而且 $U$ 與 $V$ 彼此獨立。證明採 Jacobian 法，先寫出兩個伽瑪變數的聯合機率密度函數，換元之後所得到的聯合機率密度函數恰好可以拆成只含 $u$ 的一段與只含 $v$ 的一段，兩段各自積分之後，貝塔分配與伽瑪分配的機率函數就分別出現在 $U$ 與 $V$ 的邊際機率密度函數上。
 
-定理之後的說明給出一個稍不嚴謹但簡單直接的想法。比例的平均是兩個期望值之間的比例，也就是 $\frac{a\beta}{\,a\beta+b\beta\,}=\frac{a}{\,a+b\,}$ 這個比值，恰好是貝塔分配的期望值。同一段也指出一個特例，即兩個比例參數相同且彼此獨立的指數分配變數，其比例服從標準均勻分配。
+定理之後的說明給出一個稍不嚴謹但簡單直接的想法。比例的平均是兩個期望值之間的比例，也就是 $\frac{a\beta}{a\beta+b\beta}=\frac{a}{a+b}$ 這個比值，恰好是貝塔分配的期望值。同一段也指出一個特例，即兩個比例參數相同且彼此獨立的指數分配變數，其比例服從標準均勻分配。
 
-三道例題各練一種用法。[Example 4.41](#ex-gamma-beta-1) 先由機率密度函數的合法性定出 <span class="text-nowrap">$k=1$，</span>辨識出兩個變數服從 <span class="text-nowrap">$\mathrm{Exp}(\beta=1)$，</span>再依 Jacobian 法逐步算出 $Y_1=X_1+X_2$ 與 $Y_2=\frac{X_1}{\,X_1+X_2\,}$ 的聯合與邊際機率密度函數，最後由聯合機率密度函數可以拆成兩個邊際機率密度函數的乘積、且範圍互不影響，判定兩者獨立，這正是 [Theorem 4.19](#thm-gamma-to-beta) 在 $a=b=1$ 時的情形。[Example 4.42](#ex-gamma-beta-2) 處理標準均勻分配的順序統計量。由兩個順序統計量的聯合機率密度函數算出共變異數 $\frac{r(n+1-s)}{\,(n+1)^2(n+2)\,}$ 這一結果，再以變數變換求得全距 $R=Y_{\sssig (n)}-Y_{\sssig (1)}$ 服從 <span class="text-nowrap">$\mathrm{Beta}(a=n-1,\ b=2)$；</span>第三小題則以機率積分轉換把韋伯變數換成標準均勻變數，所求的量因而與第二小題完全相同。該題之後的說明另給一個省事的作法。直接引用順序統計量之差服從貝塔分配這個結果，再由變異數的展開式反解共變異數。[Example 4.43](#ex-gamma-beta-3) 是同一組結果在 $n=3$ 上的演練，$Y_3-Y_1$ 服從 <span class="text-nowrap">$\mathrm{Beta}(a=2,\ b=2)$，</span>而極小值與極大值之平均的期望值為 <span class="text-nowrap">$\frac{1}{\,2\,}$、</span>變異數為 <span class="text-nowrap">$\frac{1}{\,40\,}$。</span>
+三道例題各練一種用法。[Example 4.41](#ex-gamma-beta-1) 先由機率密度函數的合法性定出 <span class="text-nowrap">$k=1$，</span>辨識出兩個變數服從 <span class="text-nowrap">$\mathrm{Exp}(\beta=1)$，</span>再依 Jacobian 法逐步算出 $Y_1=X_1+X_2$ 與 $Y_2=\frac{X_1}{X_1+X_2}$ 的聯合與邊際機率密度函數，最後由聯合機率密度函數可以拆成兩個邊際機率密度函數的乘積、且範圍互不影響，判定兩者獨立，這正是 [Theorem 4.19](#thm-gamma-to-beta) 在 $a=b=1$ 時的情形。[Example 4.42](#ex-gamma-beta-2) 處理標準均勻分配的順序統計量。由兩個順序統計量的聯合機率密度函數算出共變異數 $\frac{r(n+1-s)}{(n+1)^2(n+2)}$ 這一結果，再以變數變換求得全距 $R=Y_{\sssig (n)}-Y_{\sssig (1)}$ 服從 <span class="text-nowrap">$\mathrm{Beta}(a=n-1,\ b=2)$；</span>第三小題則以機率積分轉換把韋伯變數換成標準均勻變數，所求的量因而與第二小題完全相同。該題之後的說明另給一個省事的作法。直接引用順序統計量之差服從貝塔分配這個結果，再由變異數的展開式反解共變異數。[Example 4.43](#ex-gamma-beta-3) 是同一組結果在 $n=3$ 上的演練，$Y_3-Y_1$ 服從 <span class="text-nowrap">$\mathrm{Beta}(a=2,\ b=2)$，</span>而極小值與極大值之平均的期望值為 <span class="text-nowrap">$\frac{1}{2}$、</span>變異數為 <span class="text-nowrap">$\frac{1}{40}$。</span>
 
 [下一篇](/lecture-notes/normal-distribution/)轉入常態相關的機率模型，先給出高斯積分，再定義常態分配，並說明標準化與線性組合的可加性。
 

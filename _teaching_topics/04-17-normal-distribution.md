@@ -139,7 +139,7 @@ $\mu$ 為該分配的期望值、$\sigma^{2}>0$ 為該分配的變異數。
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,\sqrt{2\pi\sigma^{2}}\,}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}},\ -\infty<x<\infty
+f_{\sssig X}(x)=\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}},\ -\infty<x<\infty
 $$
 
 </div>
@@ -147,7 +147,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{1}{\,\sqrt{2\pi\sigma^{2}}\,}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}},\\[0.45em]
+f_{\sssig X}(x)&=\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}},\\[0.45em]
 &\qquad-\infty<x<\infty
 \end{aligned}
 $$
@@ -190,7 +190,7 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}e^{-\frac{1}{2}u^{2}}\,du\\[0.25em]
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}e^{-\frac{1}{2}u^{2}}\,du\\[0.25em]
 &\qquad\qquad\qquad\qquad\qquad\qquad\Bigl[\,\text{令}\ u=\frac{x-\mu}{\sigma}\,\Bigr]\\[0.45em]
 &=\frac{1}{\sqrt{2\pi}}\times\sqrt{2\pi}=1
 \end{aligned}
@@ -201,7 +201,7 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
 &=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}e^{-\frac{1}{2}u^{2}}\,du\\[0.25em]
 &\qquad\qquad \Bigl[\,\text{令}\ u=\frac{x-\mu}{\sigma}\,\Bigr]\\[0.45em]
 &=\frac{1}{\sqrt{2\pi}}\times\sqrt{2\pi}=1
@@ -216,8 +216,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\int_{-\infty}^{\infty}e^{tx}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{x^{2}-2(\mu+\sigma^{2}t)x+\mu^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
-&=e^{\frac{2\mu\sigma^{2}t+(\sigma^{2}t)^{2}}{2\sigma^{2}}}\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{\bigl[x-(\mu+\sigma^{2}t)\bigr]^{2}}{2\sigma^{2}}}\,dx=e^{\mu t+\frac{1}{2}\sigma^{2}t^{2}},\ t\in\mathbb{R}
+M_{\sssig X}(t)&=\int_{-\infty}^{\infty}e^{tx}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{x^{2}-2(\mu+\sigma^{2}t)x+\mu^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
+&=e^{\frac{2\mu\sigma^{2}t+(\sigma^{2}t)^{2}}{2\sigma^{2}}}\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{\bigl[x-(\mu+\sigma^{2}t)\bigr]^{2}}{2\sigma^{2}}}\,dx=e^{\mu t+\frac{1}{2}\sigma^{2}t^{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -226,10 +226,10 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\int_{-\infty}^{\infty}e^{tx}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
-&=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{x^{2}-2(\mu+\sigma^{2}t)x+\mu^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
+M_{\sssig X}(t)&=\int_{-\infty}^{\infty}e^{tx}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
+&=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{x^{2}-2(\mu+\sigma^{2}t)x+\mu^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
 &=e^{\frac{2\mu\sigma^{2}t+(\sigma^{2}t)^{2}}{2\sigma^{2}}}\\[0.25em]
-&\qquad\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{\bigl[x-(\mu+\sigma^{2}t)\bigr]^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
+&\qquad\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{\bigl[x-(\mu+\sigma^{2}t)\bigr]^{2}}{2\sigma^{2}}}\,dx\\[0.45em]
 &=e^{\mu t+\frac{1}{2}\sigma^{2}t^{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -303,7 +303,7 @@ $$
 {: .topic-paren-cont}
 
 - 表示式: $Z\sim\mathcal{N}(0,1)$
-- 機率密度函數: $\phi(z)=\frac{1}{\sqrt{2\pi}}e^{-\frac{1}{2}z^{2}},\ -\infty<z<\infty$
+- 機率密度函數: $\phi(z)=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{1}{2}z^{2}},\ -\infty<z<\infty$
 - 累積分配函數: $\Phi(z)=\int_{-\infty}^{z}\phi(t)\,dt,\ z\in\mathbb{R}$
 - $\mathbb{E}(Z)=0$
 - $\mathrm{Var}(Z)=1$
@@ -322,7 +322,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\text{若}\ X\sim\mathcal{N}(\mu,\sigma^{2})\text{，令}\ Z=\frac{\,X-\mu\,}{\sigma}\text{，則}\ Z\sim\mathcal{N}(0,1)
+\text{若}\ X\sim\mathcal{N}(\mu,\sigma^{2})\text{，令}\ Z=\frac{X-\mu}{\sigma}\text{，則}\ Z\sim\mathcal{N}(0,1)
 $$
 
 </div>
@@ -330,7 +330,7 @@ $$
 
 $$
 \begin{gathered}
-\text{若}\ X\sim\mathcal{N}(\mu,\sigma^{2})\text{，令}\ Z=\frac{\,X-\mu\,}{\sigma}\text{，}\\[0.45em]
+\text{若}\ X\sim\mathcal{N}(\mu,\sigma^{2})\text{，令}\ Z=\frac{X-\mu}{\sigma}\text{，}\\[0.45em]
 \text{則}\ Z\sim\mathcal{N}(0,1)
 \end{gathered}
 $$
@@ -343,7 +343,7 @@ $$
 由於
 
 $$
-Z=\frac{\,X-\mu\,}{\sigma}=\frac{1}{\,\sigma\,}X-\frac{\mu}{\,\sigma\,}
+Z=\frac{X-\mu}{\sigma}=\frac{1}{\sigma}X-\frac{\mu}{\sigma}
 $$
 
 由 [Theorem 2.39](/lecture-notes/one-to-one-transformations/#thm-mgf-linear-transformation) 可知
@@ -379,7 +379,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-將隨機變數減去期望值 $\mu$ 再除以標準差 $\sigma$ 的轉換 $\frac{\,X-\mu\,}{\sigma}$ 稱為**標準化**。此一運算不限於常態分配；凡期望值有限且變異數為正的隨機變數，經平移與伸縮後皆可化為期望值為 <span class="text-nowrap">$0$、</span>變異數為 $1$ 的隨機變數。對常態分配而言，標準化進一步將任意 $\mathcal{N}(\mu,\sigma^{2})$ 轉為標準常態分配；反之，亦可將標準常態分配還原為任意期望值與變異數的常態分配，如下列性質所示。
+將隨機變數減去期望值 $\mu$ 再除以標準差 $\sigma$ 的轉換 $\frac{X-\mu}{\sigma}$ 稱為**標準化**。此一運算不限於常態分配；凡期望值有限且變異數為正的隨機變數，經平移與伸縮後皆可化為期望值為 <span class="text-nowrap">$0$、</span>變異數為 $1$ 的隨機變數。對常態分配而言，標準化進一步將任意 $\mathcal{N}(\mu,\sigma^{2})$ 轉為標準常態分配；反之，亦可將標準常態分配還原為任意期望值與變異數的常態分配，如下列性質所示。
 
 </div>
 
@@ -653,7 +653,7 @@ $$
 
 本篇由 [Theorem 4.20](#thm-gaussian-integral) 的高斯積分開場，這條積分恆等式是後續一切常態分配計算的基礎。把兩個相同的積分相乘化為平面上的重積分，再以極座標轉換算出 <span class="text-nowrap">$I^{2}=2\pi$，</span>因而得到 $\int_{-\infty}^{\infty}e^{-\frac{1}{2}x^{2}}\,dx=\sqrt{2\pi}$ 這個結果。一般所稱的高斯積分指的是 $e^{-x^{2}}$ 在整個實數域上的定積分，本篇用的是為了計算方便而改寫過的版本。
 
-[Definition 4.21](#def-normal) 的常態分配以 $\mu$ 與 $\sigma^{2}$ 兩個參數界定，值域為整條實數線，機率函數為 $\frac{1}{\sqrt{2\pi\sigma^{2}}}e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}$ 這個式子。證明的四個步驟依序為以 $u=\frac{x-\mu}{\sigma}$ 的代換把積分化到標準形，再套高斯積分驗證積分為 <span class="text-nowrap">$1$；</span>把指數上的兩項併成完全平方，湊出另一個常態密度而得到 $M_{\sssig X}(t)=e^{\mu t+\frac{1}{2}\sigma^{2}t^{2}}$ 這個式子；再由這個動差母函數的一階與二階導數在 $t=0$ 的值得到 $\mathbb{E}(X)$ 與 <span class="text-nowrap">$\mathbb{E}\bigl(X^{2}\bigr)$；</span>最後相減得到 <span class="text-nowrap">$\mathrm{Var}(X)=\sigma^{2}$。</span>由於直接積分相當繁複，這裡採用的次序是先求動差母函數，再由它回頭算期望值與變異數。
+[Definition 4.21](#def-normal) 的常態分配以 $\mu$ 與 $\sigma^{2}$ 兩個參數界定，值域為整條實數線，機率函數為 $\frac{1}{\sqrt{2\pi\sigma^{2}}}\,e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}$ 這個式子。證明的四個步驟依序為以 $u=\frac{x-\mu}{\sigma}$ 的代換把積分化到標準形，再套高斯積分驗證積分為 <span class="text-nowrap">$1$；</span>把指數上的兩項併成完全平方，湊出另一個常態密度而得到 $M_{\sssig X}(t)=e^{\mu t+\frac{1}{2}\sigma^{2}t^{2}}$ 這個式子；再由這個動差母函數的一階與二階導數在 $t=0$ 的值得到 $\mathbb{E}(X)$ 與 <span class="text-nowrap">$\mathbb{E}\bigl(X^{2}\bigr)$；</span>最後相減得到 <span class="text-nowrap">$\mathrm{Var}(X)=\sigma^{2}$。</span>由於直接積分相當繁複，這裡採用的次序是先求動差母函數，再由它回頭算期望值與變異數。
 
 定義之後的六點說明之中，第二點給出四款延伸性質。取 $\mu=0$ 與 $\sigma^{2}=1$ 得到的標準常態分配另有專屬的記號 $\phi(z)$ 與 <span class="text-nowrap">$\Phi(z)$，</span>其中 $\Phi(z)$ 只能以積分式存在，沒有解析解。標準化 $Z=\frac{X-\mu}{\sigma}$ 與反標準化 $X=\sigma Z+\mu$ (<span class="text-nowrap">$\sigma>0$</span>) 是一對互逆的線性轉換，兩者的證明都是把 [Theorem 2.39](/lecture-notes/one-to-one-transformations/#thm-mgf-linear-transformation) 的線性轉換公式套上去，算出來的動差母函數再由 mgf 的唯一性辨識分配。線性組合可加性把這件事推到 $n$ 個彼此獨立的常態變數，對不全為 $0$ 的係數有 $Y=\sum_{i=1}^{n}a_iX_i+b$ 仍為常態分配，期望值與變異數分別是 $\sum_{i=1}^{n}a_i\mu_i+b$ 與變異數和 $\sum_{i=1}^{n}a_i^{2}\sigma_i^{2}$ 這一和式。取 $a_i=\frac{1}{n}$ 與 $b=0$ 即得常態隨機樣本的樣本平均數服從 $\mathcal{N}\bigl(\mu,\frac{\sigma^{2}}{n}\bigr)$ 這個結果，它在後續的統計推論中舉足輕重。
 

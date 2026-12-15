@@ -37,7 +37,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\int_{0}^{\infty}t\,f_{\sssig X}(t)\,dt\geqslant\int_{0}^{x}t\,f_{\sssig X}(t)\,dt\geqslant\int_{0}^{x}t\,f_{\sssig X}(x)\,dt\\[0.45em]
-&=f_{\sssig X}(x)\int_{0}^{x}t\,dt=\frac{\,x^{2}\,}{2}\,f_{\sssig X}(x),\quad\forall\,x>0
+&=f_{\sssig X}(x)\int_{0}^{x}t\,dt=\frac{x^{2}}{2}\,f_{\sssig X}(x),\quad\forall\,x>0
 \end{aligned}
 $$
 
@@ -50,7 +50,7 @@ $$
 &\geqslant\int_{0}^{x}t\,f_{\sssig X}(t)\,dt\\[.45em]
 &\geqslant\int_{0}^{x}t\,f_{\sssig X}(x)\,dt\\[0.45em]
 &=f_{\sssig X}(x)\int_{0}^{x}t\,dt\\[0.45em]
-&=\frac{\,x^{2}\,}{2}\,f_{\sssig X}(x),\quad\forall\,x>0
+&=\frac{x^{2}}{2}\,f_{\sssig X}(x),\quad\forall\,x>0
 \end{aligned}
 $$
 
@@ -80,7 +80,7 @@ $$
 Let $X$ be a positive-integer-valued random variable such that $\mathbb{P}(X=a)$ is a decreasing function of <span class="text-nowrap">$a$.</span> Prove that
 
 $$
-\mathbb{P}(X=a)\leqslant\frac{\,2\,\mathbb{E}(X)\,}{a^{2}}
+\mathbb{P}(X=a)\leqslant\frac{2\,\mathbb{E}(X)}{a^{2}}
 $$
 
 </div>
@@ -93,7 +93,7 @@ $$
 \begin{aligned}
 \mathbb{E}(X)&=\sum_{n=1}^{\infty}n\,\mathbb{P}(X=n)\geqslant\sum_{n=1}^{a}n\,\mathbb{P}(X=n)\\[0.45em]
 &\geqslant\sum_{n=1}^{a}n\,\mathbb{P}(X=a)=\mathbb{P}(X=a)\sum_{n=1}^{a}n\\[0.45em]
-&=\mathbb{P}(X=a)\,\frac{\,a\,(a+1)\,}{2}\geqslant\mathbb{P}(X=a)\,\frac{\,a^{2}\,}{2},\quad\forall\,a\in\mathbb{N}
+&=\mathbb{P}(X=a)\,\frac{a\,(a+1)}{2}\geqslant\mathbb{P}(X=a)\,\frac{a^{2}}{2},\quad\forall\,a\in\mathbb{N}
 \end{aligned}
 $$
 
@@ -106,8 +106,8 @@ $$
 &\geqslant\sum_{n=1}^{a}n\,\mathbb{P}(X=n)\\[0.45em]
 &\geqslant\sum_{n=1}^{a}n\,\mathbb{P}(X=a)\\[0.45em]
 &=\mathbb{P}(X=a)\sum_{n=1}^{a}n\\[0.45em]
-&=\mathbb{P}(X=a)\,\frac{\,a\,(a+1)\,}{2}\\[0.45em]
-&\geqslant\mathbb{P}(X=a)\,\frac{\,a^{2}\,}{2},\quad\forall\,a\in\mathbb{N}
+&=\mathbb{P}(X=a)\,\frac{a\,(a+1)}{2}\\[0.45em]
+&\geqslant\mathbb{P}(X=a)\,\frac{a^{2}}{2},\quad\forall\,a\in\mathbb{N}
 \end{aligned}
 $$
 
@@ -116,7 +116,7 @@ $$
 此即
 
 $$
-\mathbb{P}(X=a)\leqslant\frac{\,2\,\mathbb{E}(X)\,}{a^{2}}
+\mathbb{P}(X=a)\leqslant\frac{2\,\mathbb{E}(X)}{a^{2}}
 $$
 
 原式得證。
@@ -140,14 +140,14 @@ Let $X$ be a random variable with $\mathbb{E}(X)=\mu_{\sssig X}$ and $\mathrm{Va
 {: .topic-paren-item}
 
 $$
-\mathbb{P}\bigl(h(X)\geqslant c\bigr)\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{c}
+\mathbb{P}\bigl(h(X)\geqslant c\bigr)\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{c}
 $$
 
 (2) Use the result in (1) to prove Chebyshev’s inequality
 {: .topic-paren-item}
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,k^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{k^{2}}
 $$
 
 for any $k>0$, provided that <span class="text-nowrap">$\sigma_{\sssig X}>0$.</span>
@@ -191,7 +191,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}\bigl(h(X)\geqslant c\bigr)\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{c}
+\mathbb{P}\bigl(h(X)\geqslant c\bigr)\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{c}
 $$
 
 (2) 令 $h(x)=(x-\mu_{\sssig X})^{2}$，則根據 (1) 可知
@@ -202,7 +202,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)&=\mathbb{P}\bigl(h(X)=(X-\mu_{\sssig X})^{2}\geqslant k^{2}\,\sigma_{\sssig X}^{2}\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]\,}{k^{2}\,\sigma_{\sssig X}^{2}}=\frac{\,\sigma_{\sssig X}^{2}\,}{\,k^{2}\,\sigma_{\sssig X}^{2}\,}=\frac{1}{\,k^{2}\,}
+&\leqslant\frac{\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]}{k^{2}\,\sigma_{\sssig X}^{2}}=\frac{\sigma_{\sssig X}^{2}}{k^{2}\,\sigma_{\sssig X}^{2}}=\frac{1}{k^{2}}
 \end{aligned}
 $$
 
@@ -213,8 +213,8 @@ $$
 \begin{aligned}
 &\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\\[.45em]
 &=\mathbb{P}\bigl(h(X)=(X-\mu_{\sssig X})^{2}\geqslant k^{2}\,\sigma_{\sssig X}^{2}\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]\,}{k^{2}\,\sigma_{\sssig X}^{2}}\\[0.45em]
-&=\frac{\,\sigma_{\sssig X}^{2}\,}{\,k^{2}\,\sigma_{\sssig X}^{2}\,}=\frac{1}{\,k^{2}\,}
+&\leqslant\frac{\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]}{k^{2}\,\sigma_{\sssig X}^{2}}\\[0.45em]
+&=\frac{\sigma_{\sssig X}^{2}}{k^{2}\,\sigma_{\sssig X}^{2}}=\frac{1}{k^{2}}
 \end{aligned}
 $$
 
@@ -263,7 +263,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(10<X<20)&=\mathbb{P}(15-5<X<15+5)\\[0.45em]
-&=\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<5\bigr)\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{5^{2}}
+&=\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<5\bigr)\geqslant1-\frac{\sigma_{\sssig X}^{2}}{5^{2}}
 \end{aligned}
 $$
 
@@ -275,7 +275,7 @@ $$
 &\mathbb{P}(10<X<20)\\[.45em]
 &=\mathbb{P}(15-5<X<15+5)\\[0.45em]
 &=\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<5\bigr)\\[.45em]
-&\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{5^{2}}
+&\geqslant1-\frac{\sigma_{\sssig X}^{2}}{5^{2}}
 \end{aligned}
 $$
 
@@ -284,7 +284,7 @@ $$
 則
 
 $$
-0.3\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{25}
+0.3\geqslant1-\frac{\sigma_{\sssig X}^{2}}{25}
 $$
 
 所求為
@@ -302,7 +302,7 @@ $$
 Let $X$ be a random variable with mean $\mu_{\sssig X}$ and variance <span class="text-nowrap">$0<\sigma_{\sssig X}^{2}<\infty$.</span> Consider Chebyshev’s inequality
 
 $$
-\mathbb{P}(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X})\leqslant\frac{1}{\,k^{2}\,},\quad k>0
+\mathbb{P}(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X})\leqslant\frac{1}{k^{2}},\quad k>0
 $$
 
 (1) Show that the upper bound above is not close to the true probability when $X$ is uniformly distributed on <span class="text-nowrap">$(0,1)$.</span>
@@ -317,8 +317,8 @@ $$
 \mathbb{P}(X=x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{1}{\,2k^{2}\,}, & x=-1, 1\\[0.8em]
-1-\dfrac{1}{\,k^{2}\,}, & x=0\\[0.8em]
+\dfrac{1}{2k^{2}}, & x=-1, 1\\[0.8em]
+1-\dfrac{1}{k^{2}}, & x=0\\[0.8em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -331,8 +331,8 @@ $$
 \mathbb{P}(X=x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{1}{\,2k^{2}\,}, &  x=-1, 1\\[0.7em]
-1-\dfrac{1}{\,k^{2}\,}, &  x=0\\[0.7em]
+\dfrac{1}{2k^{2}}, &  x=-1, 1\\[0.7em]
+1-\dfrac{1}{k^{2}}, &  x=0\\[0.7em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -342,13 +342,13 @@ $$
 
 </div>
 
-(1) 若已知 $X\sim\mathcal{U}(0,1)$，則 <span class="text-nowrap">$\mathbb{E}(X)=\frac{1}{\,2\,}$，</span>$\mathrm{Var}(X)=\frac{1}{\,12\,}$，故
+(1) 若已知 $X\sim\mathcal{U}(0,1)$，則 <span class="text-nowrap">$\mathbb{E}(X)=\frac{1}{2}$，</span>$\mathrm{Var}(X)=\frac{1}{12}$，故
 {: .topic-paren-item}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{\,2\,}\Bigr\rvert\geqslant k\,\sqrt{\frac{1}{\,12\,}}\biggr)
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{2}\Bigr\rvert\geqslant k\,\sqrt{\frac{1}{12}}\biggr)
 $$
 
 </div>
@@ -357,7 +357,7 @@ $$
 $$
 \begin{aligned}
 &\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\\[.45em]
-&=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{\,2\,}\Bigr\rvert\geqslant k\,\sqrt{\frac{1}{\,12\,}}\biggr)
+&=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{2}\Bigr\rvert\geqslant k\,\sqrt{\frac{1}{12}}\biggr)
 \end{aligned}
 $$
 
@@ -370,7 +370,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{\,2\,}\Bigr\rvert\geqslant\sqrt{3}\cdot\sqrt{\frac{1}{\,12\,}}\biggr)&=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{\,2\,}\Bigr\rvert\geqslant\frac{1}{\,2\,}\biggr)\\[0.45em]
+\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{2}\Bigr\rvert\geqslant\sqrt{3}\cdot\sqrt{\frac{1}{12}}\biggr)&=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{2}\Bigr\rvert\geqslant\frac{1}{2}\biggr)\\[0.45em]
 &=\mathbb{P}(X\leqslant0\ \text{或}\ X\geqslant1)=0
 \end{aligned}
 $$
@@ -380,8 +380,8 @@ $$
 
 $$
 \begin{aligned}
-&\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{\,2\,}\Bigr\rvert\geqslant\sqrt{3}\cdot\sqrt{\frac{1}{\,12\,}}\biggr)\\[.45em]
-&=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{\,2\,}\Bigr\rvert\geqslant\frac{1}{\,2\,}\biggr)\\[0.45em]
+&\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{2}\Bigr\rvert\geqslant\sqrt{3}\cdot\sqrt{\frac{1}{12}}\biggr)\\[.45em]
+&=\mathbb{P}\biggl(\Bigl\lvert X-\frac{1}{2}\Bigr\rvert\geqslant\frac{1}{2}\biggr)\\[0.45em]
 &=\mathbb{P}(X\leqslant0\ \text{或}\ X\geqslant1)=0
 \end{aligned}
 $$
@@ -392,21 +392,21 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant\sqrt{3}\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,3\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant\sqrt{3}\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{3}
 $$
 
 則可知[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)可提供之機率上界，在此例中並不好。
 {: .topic-paren-cont}
 
-(2) 為使題目所給的 $\mathbb{P}(X=x)$ 滿足機率非負性 (即 $1-\frac{1}{\,k^{2}\,}\geqslant0$ 成立)，我們考慮 $k\geqslant1$ 的情形。由 $X$ 之分配可知
+(2) 為使題目所給的 $\mathbb{P}(X=x)$ 滿足機率非負性 (即 $1-\frac{1}{k^{2}}\geqslant0$ 成立)，我們考慮 $k\geqslant1$ 的情形。由 $X$ 之分配可知
 {: .topic-paren-item}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=-1\cdot\frac{1}{\,2k^{2}\,}+0\cdot\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)+1\cdot\frac{1}{\,2k^{2}\,}=0\\[0.7em]
-\mathbb{E}(X^{2})=(-1)^{2}\cdot\frac{1}{\,2k^{2}\,}+0^{2}\cdot\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)+1^{2}\cdot\frac{1}{\,2k^{2}\,}=\frac{1}{\,k^{2}\,}
+\mathbb{E}(X)=-1\cdot\frac{1}{2k^{2}}+0\cdot\Bigl(1-\frac{1}{k^{2}}\Bigr)+1\cdot\frac{1}{2k^{2}}=0\\[0.7em]
+\mathbb{E}(X^{2})=(-1)^{2}\cdot\frac{1}{2k^{2}}+0^{2}\cdot\Bigl(1-\frac{1}{k^{2}}\Bigr)+1^{2}\cdot\frac{1}{2k^{2}}=\frac{1}{k^{2}}
 \end{gathered}
 $$
 
@@ -415,15 +415,15 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=-1\cdot\frac{1}{\,2k^{2}\,}+0\cdot\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)+1\cdot\frac{1}{\,2k^{2}\,}\\[0.35em]
+\mathbb{E}(X)&=-1\cdot\frac{1}{2k^{2}}+0\cdot\Bigl(1-\frac{1}{k^{2}}\Bigr)+1\cdot\frac{1}{2k^{2}}\\[0.35em]
 &=0
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X^{2})&=(-1)^{2}\cdot\frac{1}{\,2k^{2}\,}+0^{2}\cdot\Bigl(1-\frac{1}{\,k^{2}\,}\Bigr)+1^{2}\cdot\frac{1}{\,2k^{2}\,}\\[0.35em]
-&=\frac{1}{\,k^{2}\,}
+\mathbb{E}(X^{2})&=(-1)^{2}\cdot\frac{1}{2k^{2}}+0^{2}\cdot\Bigl(1-\frac{1}{k^{2}}\Bigr)+1^{2}\cdot\frac{1}{2k^{2}}\\[0.35em]
+&=\frac{1}{k^{2}}
 \end{aligned}
 $$
 
@@ -435,7 +435,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}(X^{2})-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{1}{\,k^{2}\,}
+\mathrm{Var}(X)=\mathbb{E}(X^{2})-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{1}{k^{2}}
 $$
 
 </div>
@@ -443,7 +443,7 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(X)&=\mathbb{E}(X^{2})-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{1}{\,k^{2}\,}
+\mathrm{Var}(X)&=\mathbb{E}(X^{2})-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{1}{k^{2}}
 \end{aligned}
 $$
 
@@ -455,7 +455,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)=\mathbb{P}\biggl(\lvert X\rvert\geqslant k\,\sqrt{\frac{1}{\,k^{2}\,}}\biggr)=\mathbb{P}\bigl(\lvert X\rvert\geqslant1\bigr)=\frac{1}{\,k^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)=\mathbb{P}\biggl(\lvert X\rvert\geqslant k\,\sqrt{\frac{1}{k^{2}}}\biggr)=\mathbb{P}\bigl(\lvert X\rvert\geqslant1\bigr)=\frac{1}{k^{2}}
 $$
 
 </div>
@@ -464,8 +464,8 @@ $$
 $$
 \begin{aligned}
 &\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\\[.45em]
-&=\mathbb{P}\biggl(\lvert X\rvert\geqslant k\,\sqrt{\frac{1}{\,k^{2}\,}}\biggr)\\[0.45em]
-&=\mathbb{P}\bigl(\lvert X\rvert\geqslant1\bigr)=\frac{1}{\,k^{2}\,}
+&=\mathbb{P}\biggl(\lvert X\rvert\geqslant k\,\sqrt{\frac{1}{k^{2}}}\biggr)\\[0.45em]
+&=\mathbb{P}\bigl(\lvert X\rvert\geqslant1\bigr)=\frac{1}{k^{2}}
 \end{aligned}
 $$
 
@@ -475,7 +475,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,k^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{k^{2}}
 $$
 
 則可知[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)可提供之機率上界，在此例中不可改進。
@@ -486,7 +486,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-評估機率不等式上界的鬆緊程度，關鍵在於比較上界與真實尾端機率的差距。第 (1) 小題針對 $\mathcal{U}(0,1)$ 取 <span class="text-nowrap">$k=\sqrt{3}$，</span>真實尾端機率已為 $0$ 而[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)仍給出上界 <span class="text-nowrap">$\frac{1}{\,3\,}$，</span>顯示該界限在此分配下相當寬鬆；第 (2) 小題的三點對稱分配則對任意 $k\geqslant1$ 皆使真實尾端機率恰好等於上界 <span class="text-nowrap">$\frac{1}{\,k^{2}\,}$，</span>證實僅憑一、二階動差無法將此普適上界進一步壓低 (至於 $0<k<1$ 時，上界 $\frac{1}{\,k^{2}\,}>1$ 本不具實質約束力，且 $1-\frac{1}{\,k^{2}\,}<0$ 亦不構成合法的 pmf)。
+評估機率不等式上界的鬆緊程度，關鍵在於比較上界與真實尾端機率的差距。第 (1) 小題針對 $\mathcal{U}(0,1)$ 取 <span class="text-nowrap">$k=\sqrt{3}$，</span>真實尾端機率已為 $0$ 而[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)仍給出上界 <span class="text-nowrap">$\frac{1}{3}$，</span>顯示該界限在此分配下相當寬鬆；第 (2) 小題的三點對稱分配則對任意 $k\geqslant1$ 皆使真實尾端機率恰好等於上界 <span class="text-nowrap">$\frac{1}{k^{2}}$，</span>證實僅憑一、二階動差無法將此普適上界進一步壓低 (至於 $0<k<1$ 時，上界 $\frac{1}{k^{2}}>1$ 本不具實質約束力，且 $1-\frac{1}{k^{2}}<0$ 亦不構成合法的 pmf)。
 
 </div>
 
@@ -497,7 +497,7 @@ $$
 Assume that a random variable $X$ follows a Poisson distribution with parameter <span class="text-nowrap">$\lambda$.</span> Using Chebyshev’s inequality, verify that
 
 $$
-\mathbb{P}\Bigl(X\leqslant\frac{\,\lambda\,}{2}\Bigr)\leqslant\frac{4}{\,\lambda\,}
+\mathbb{P}\Bigl(X\leqslant\frac{\lambda}{2}\Bigr)\leqslant\frac{4}{\lambda}
 $$
 
 </div>
@@ -508,8 +508,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\Bigl(X\leqslant\frac{\,\lambda\,}{2}\Bigr)&=\mathbb{P}\Bigl(X-\lambda\leqslant-\frac{\,\lambda\,}{2}\Bigr)\leqslant\mathbb{P}\Bigl(\lvert X-\lambda\rvert\geqslant\frac{\,\lambda\,}{2}\Bigr)\\[0.45em]
-&\leqslant\frac{\lambda}{\,\bigl(\frac{\,\lambda\,}{2}\bigr)^{2}\,}=\frac{4}{\,\lambda\,}
+\mathbb{P}\Bigl(X\leqslant\frac{\lambda}{2}\Bigr)&=\mathbb{P}\Bigl(X-\lambda\leqslant-\frac{\lambda}{2}\Bigr)\leqslant\mathbb{P}\Bigl(\lvert X-\lambda\rvert\geqslant\frac{\lambda}{2}\Bigr)\\[0.45em]
+&\leqslant\frac{\lambda}{\bigl(\frac{\lambda}{2}\bigr)^{2}}=\frac{4}{\lambda}
 \end{aligned}
 $$
 
@@ -518,9 +518,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\Bigl(X\leqslant\frac{\,\lambda\,}{2}\Bigr)&=\mathbb{P}\Bigl(X-\lambda\leqslant-\frac{\,\lambda\,}{2}\Bigr)\\[0.45em]
-&\leqslant\mathbb{P}\Bigl(\lvert X-\lambda\rvert\geqslant\frac{\,\lambda\,}{2}\Bigr)\\[0.45em]
-&\leqslant\frac{\lambda}{\,\bigl(\frac{\,\lambda\,}{2}\bigr)^{2}\,}=\frac{4}{\,\lambda\,}
+\mathbb{P}\Bigl(X\leqslant\frac{\lambda}{2}\Bigr)&=\mathbb{P}\Bigl(X-\lambda\leqslant-\frac{\lambda}{2}\Bigr)\\[0.45em]
+&\leqslant\mathbb{P}\Bigl(\lvert X-\lambda\rvert\geqslant\frac{\lambda}{2}\Bigr)\\[0.45em]
+&\leqslant\frac{\lambda}{\bigl(\frac{\lambda}{2}\bigr)^{2}}=\frac{4}{\lambda}
 \end{aligned}
 $$
 
@@ -548,7 +548,7 @@ Suppose that families in a certain area have an average income of <span class="t
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant500{,}000)\leqslant\frac{\mathbb{E}(X)}{\,500{,}000\,}=\frac{100{,}000}{\,500{,}000\,}=0.2
+\mathbb{P}(X\geqslant500{,}000)\leqslant\frac{\mathbb{E}(X)}{500{,}000}=\frac{100{,}000}{500{,}000}=0.2
 $$
 
 </div>
@@ -556,8 +556,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant500{,}000)&\leqslant\frac{\mathbb{E}(X)}{\,500{,}000\,}\\[0.45em]
-&=\frac{100{,}000}{\,500{,}000\,}\\[.45em]
+\mathbb{P}(X\geqslant500{,}000)&\leqslant\frac{\mathbb{E}(X)}{500{,}000}\\[0.45em]
+&=\frac{100{,}000}{500{,}000}\\[.45em]
 &=0.2
 \end{aligned}
 $$
@@ -572,7 +572,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant500{,}000)&=\mathbb{P}\bigl(X-\mathbb{E}(X)\geqslant500{,}000-\mathbb{E}(X)\bigr)\\[0.45em]
-&\leqslant\frac{80{,}000^{2}}{\,80{,}000^{2}+400{,}000^{2}\,}\fallingdotseq0.03846
+&\leqslant\frac{80{,}000^{2}}{80{,}000^{2}+400{,}000^{2}}\fallingdotseq0.03846
 \end{aligned}
 $$
 
@@ -583,7 +583,7 @@ $$
 \begin{aligned}
 &\mathbb{P}(X\geqslant500{,}000)\\[.45em]
 &=\mathbb{P}\bigl(X-\mathbb{E}(X)\geqslant500{,}000-\mathbb{E}(X)\bigr)\\[0.45em]
-&\leqslant\frac{80{,}000^{2}}{\,80{,}000^{2}+400{,}000^{2}\,}\\[0.2em]
+&\leqslant\frac{80{,}000^{2}}{80{,}000^{2}+400{,}000^{2}}\\[0.2em]
 &\fallingdotseq0.03846
 \end{aligned}
 $$
@@ -606,7 +606,7 @@ $$
 Let $X$ be a Poisson random variable with parameter $\lambda$, and let $a$ be a positive integer with <span class="text-nowrap">$a>\lambda$.</span> Using the Chernoff inequality, show that
 
 $$
-\mathbb{P}(X\geqslant a)\leqslant\frac{\,e^{-\lambda}(e\,\lambda)^{a}\,}{a!}
+\mathbb{P}(X\geqslant a)\leqslant\frac{e^{-\lambda}(e\,\lambda)^{a}}{a!}
 $$
 
 </div>
@@ -643,7 +643,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\frac{d}{\,d\,t\,}g(t)=e^{\lambda e^{t}-ta}\bigl(\lambda e^{t}-a\bigr)=0
+\frac{d}{dt}g(t)=e^{\lambda e^{t}-ta}\bigl(\lambda e^{t}-a\bigr)=0
 $$
 
 </div>
@@ -651,7 +651,7 @@ $$
 <div class="topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ t^{*}=\ln\frac{a}{\,\lambda\,}
+\Longrightarrow\ t^{*}=\ln\frac{a}{\lambda}
 $$
 
 </div>
@@ -662,8 +662,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{d^{2}}{\,d\,t^{2}\,}g(t)\biggr\rvert_{t=t^{*}}&=\biggl[e^{\lambda e^{t}-ta}\bigl(\lambda e^{t}-a\bigr)^{2}+e^{\lambda e^{t}-ta}\,\lambda e^{t}\biggr]_{t=\ln\frac{a}{\,\lambda\,}}\\[0.45em]
-&=e^{a}\Bigl(\frac{\,\lambda\,}{a}\Bigr)^{a}a>0
+\frac{d^{2}}{dt^{2}}g(t)\biggr\rvert_{t=t^{*}}&=\biggl[e^{\lambda e^{t}-ta}\bigl(\lambda e^{t}-a\bigr)^{2}+e^{\lambda e^{t}-ta}\,\lambda e^{t}\biggr]_{t=\ln\frac{a}{\lambda}}\\[0.45em]
+&=e^{a}\Bigl(\frac{\lambda}{a}\Bigr)^{a}a>0
 \end{aligned}
 $$
 
@@ -672,20 +672,20 @@ $$
 
 $$
 \begin{aligned}
-&\frac{d^{2}}{\,d\,t^{2}\,}g(t)\biggr\rvert_{t=t^{*}}\\[.45em]
-&=\biggl[e^{\lambda e^{t}-ta}\bigl(\lambda e^{t}-a\bigr)^{2}+e^{\lambda e^{t}-ta}\,\lambda e^{t}\biggr]_{t=\ln\frac{a}{\,\lambda\,}}\\[0.45em]
-&=e^{a}\Bigl(\frac{\,\lambda\,}{a}\Bigr)^{a}a>0
+&\frac{d^{2}}{dt^{2}}g(t)\biggr\rvert_{t=t^{*}}\\[.45em]
+&=\biggl[e^{\lambda e^{t}-ta}\bigl(\lambda e^{t}-a\bigr)^{2}+e^{\lambda e^{t}-ta}\,\lambda e^{t}\biggr]_{t=\ln\frac{a}{\lambda}}\\[0.45em]
+&=e^{a}\Bigl(\frac{\lambda}{a}\Bigr)^{a}a>0
 \end{aligned}
 $$
 
 </div>
 
-此即 $g(t)$ 在 $t=\ln\frac{a}{\,\lambda\,}$ 具有最小值
+此即 $g(t)$ 在 $t=\ln\frac{a}{\lambda}$ 具有最小值
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-g\Bigl(\ln\frac{a}{\,\lambda\,}\Bigr)=e^{a-a\ln(\frac{a}{\,\lambda\,})}=e^{a}\,e^{\ln(\frac{a}{\,\lambda\,})^{-a}}=\frac{\,(e\,\lambda)^{a}\,}{a^{a}}
+g\Bigl(\ln\frac{a}{\lambda}\Bigr)=e^{a-a\ln(\frac{a}{\lambda})}=e^{a}\,e^{\ln(\frac{a}{\lambda})^{-a}}=\frac{(e\,\lambda)^{a}}{a^{a}}
 $$
 
 </div>
@@ -693,9 +693,9 @@ $$
 
 $$
 \begin{aligned}
-g\Bigl(\ln\frac{a}{\,\lambda\,}\Bigr)&=e^{a-a\ln(\frac{a}{\,\lambda\,})}\\[0.45em]
-&=e^{a}\,e^{\ln(\frac{a}{\,\lambda\,})^{-a}}\\[.45em]
-&=\frac{\,(e\,\lambda)^{a}\,}{a^{a}}
+g\Bigl(\ln\frac{a}{\lambda}\Bigr)&=e^{a-a\ln(\frac{a}{\lambda})}\\[0.45em]
+&=e^{a}\,e^{\ln(\frac{a}{\lambda})^{-a}}\\[.45em]
+&=\frac{(e\,\lambda)^{a}}{a^{a}}
 \end{aligned}
 $$
 
@@ -706,7 +706,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant a)\leqslant e^{-\lambda}\cdot\inf_{t>0}\,e^{\lambda e^{t}-ta}=e^{-\lambda}\,\frac{\,(e\,\lambda)^{a}\,}{a^{a}}\leqslant\frac{\,e^{-\lambda}(e\,\lambda)^{a}\,}{a!}
+\mathbb{P}(X\geqslant a)\leqslant e^{-\lambda}\cdot\inf_{t>0}\,e^{\lambda e^{t}-ta}=e^{-\lambda}\,\frac{(e\,\lambda)^{a}}{a^{a}}\leqslant\frac{e^{-\lambda}(e\,\lambda)^{a}}{a!}
 $$
 
 </div>
@@ -715,8 +715,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant a)&\leqslant e^{-\lambda}\cdot\inf_{t>0}\,e^{\lambda e^{t}-ta}\\[0.45em]
-&=e^{-\lambda}\,\frac{\,(e\,\lambda)^{a}\,}{a^{a}}\\[.45em]
-&\leqslant\frac{\,e^{-\lambda}(e\,\lambda)^{a}\,}{a!}
+&=e^{-\lambda}\,\frac{(e\,\lambda)^{a}}{a^{a}}\\[.45em]
+&\leqslant\frac{e^{-\lambda}(e\,\lambda)^{a}}{a!}
 \end{aligned}
 $$
 
@@ -739,7 +739,7 @@ $$
 
 [Example 2.41](#ex-chebyshev-sharpness) 說明同一個上界在 $\mathcal{U}(0,1)$ 之下離真實機率甚遠，在三點分配之下卻恰好相等，[Example 2.42](#ex-poisson-chebyshev) 示範[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)在卜瓦松分配上的代入。[Example 2.43](#ex-household-income-bounds) 先以[馬可夫不等式](/lecture-notes/probability-inequalities/#thm-markov)只用[期望值](/lecture-notes/expectation/#def-expectation)求得一個上界，再以[單邊柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-one-tailed-chebyshev)加入[標準差](/lecture-notes/variance-standard-deviation/#def-standard-deviation)求得更小的上界，同一題的兩個小問正好對照出動差訊息愈多、機率上界愈精確。
 
-[Example 2.44](#ex-poisson-chernoff-tail) 是[車諾夫不等式](/lecture-notes/probability-inequalities/#thm-chernoff)的完整示範。代入卜瓦松分配的 mgf 之後，以一階與二階條件求出使上界最小的 $t^{*}=\ln\frac{a}{\,\lambda\,}$，再由 $a^{a}\geqslant a!$ 得到 $\mathbb{P}(X\geqslant a)\leqslant\frac{\,e^{-\lambda}(e\,\lambda)^{a}\,}{a!}$。[下一篇](/lecture-notes/convexity-jensen-inequality/)轉向另一種不等式。它比較的不再是尾機率與動差，而是 $\mathbb{E}[g(X)]$ 與 $g[\mathbb{E}(X)]$ 兩者的大小，[凸函數與凹函數](/lecture-notes/convexity-jensen-inequality/#def-convex-concave)的幾何性質正是其中的關鍵。
+[Example 2.44](#ex-poisson-chernoff-tail) 是[車諾夫不等式](/lecture-notes/probability-inequalities/#thm-chernoff)的完整示範。代入卜瓦松分配的 mgf 之後，以一階與二階條件求出使上界最小的 $t^{*}=\ln\frac{a}{\lambda}$，再由 $a^{a}\geqslant a!$ 得到 $\mathbb{P}(X\geqslant a)\leqslant\frac{e^{-\lambda}(e\,\lambda)^{a}}{a!}$。[下一篇](/lecture-notes/convexity-jensen-inequality/)轉向另一種不等式。它比較的不再是尾機率與動差，而是 $\mathbb{E}[g(X)]$ 與 $g[\mathbb{E}(X)]$ 兩者的大小，[凸函數與凹函數](/lecture-notes/convexity-jensen-inequality/#def-convex-concave)的幾何性質正是其中的關鍵。
 
 ## 參考文獻與延伸閱讀
 

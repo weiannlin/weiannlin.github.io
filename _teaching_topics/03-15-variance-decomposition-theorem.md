@@ -172,7 +172,7 @@ $$
 p_{\sssig X\mid P}(x\mid p)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\binom{n}{x}p^{x}(1-p)^{(n-x)}, & x=0,1,\ldots,n\\[0.8em]
+\binom{n}{x}\,p^{x}(1-p)^{(n-x)}, & x=0,1,\ldots,n\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -186,7 +186,7 @@ $$
 &p_{\sssig X\mid P}(x\mid p)\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{}l}
-\binom{n}{x}p^{x}(1-p)^{(n-x)}, & x=0,1,\ldots,n\\[0.8em]
+\binom{n}{x}\,p^{x}(1-p)^{(n-x)}, & x=0,1,\ldots,n\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -227,13 +227,13 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{E}(X)=n\,\mathbb{E}(P)=\frac{n}{\,2\,}
+\mathbb{E}(X)=n\,\mathbb{E}(P)=\frac{n}{2}
 $$
 
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-此處用到的 $\mathrm{Bin}(n,p)$ 為後文將介紹的[二項分配](/lecture-notes/binomial-distribution/#def-binomial) <span lang="en">(binomial distribution)</span>，其期望值為 <span class="text-nowrap">$np$、</span>變異數為 <span class="text-nowrap">$np(1-p)$；</span>而[標準均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution) <span lang="en">(standard uniform distribution)</span> $\mathcal{U}(0,1)$ 的期望值為 <span class="text-nowrap">$\frac{\,1+0\,}{2}=\frac{1}{\,2\,}$、</span>變異數為 <span class="text-nowrap">$\frac{\,(1-0)^{2}\,}{12}=\frac{1}{\,12\,}$。</span>
+此處用到的 $\mathrm{Bin}(n,p)$ 為後文將介紹的[二項分配](/lecture-notes/binomial-distribution/#def-binomial) <span lang="en">(binomial distribution)</span>，其期望值為 <span class="text-nowrap">$np$、</span>變異數為 <span class="text-nowrap">$np(1-p)$；</span>而[標準均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution) <span lang="en">(standard uniform distribution)</span> $\mathcal{U}(0,1)$ 的期望值為 <span class="text-nowrap">$\frac{1+0}{2}=\frac{1}{2}$、</span>變異數為 <span class="text-nowrap">$\frac{(1-0)^{2}}{12}=\frac{1}{12}$。</span>
 
 </div>
 
@@ -243,7 +243,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\mathrm{Var}(P)=\mathbb{E}\bigl(P^{2}\bigr)-\bigl[\mathbb{E}(P)\bigr]^{2}=\frac{1}{\,12\,}
+\mathrm{Var}(P)=\mathbb{E}\bigl(P^{2}\bigr)-\bigl[\mathbb{E}(P)\bigr]^{2}=\frac{1}{12}
 $$
 
 </div>
@@ -251,7 +251,7 @@ $$
 <div class="topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ \ \mathbb{E}\bigl(P^{2}\bigr)=\frac{1}{12}+\Bigl(\frac{1}{2}\Bigr)^{2}=\frac{1}{\,3\,}
+\Longrightarrow\ \ \mathbb{E}\bigl(P^{2}\bigr)=\frac{1}{12}+\Bigl(\frac{1}{2}\Bigr)^{2}=\frac{1}{3}
 $$
 
 </div>
@@ -266,7 +266,7 @@ $$
 \mathrm{Var}(X)&=\mathbb{E}\bigl[\mathrm{Var}(X\mid P)\bigr]+\mathrm{Var}\bigl[\mathbb{E}(X\mid P)\bigr]\\[0.45em]
 &=\mathbb{E}\bigl[nP(1-P)\bigr]+\mathrm{Var}\bigl(nP\bigr)\\[0.45em]
 &=n\Bigl[\mathbb{E}(P)-\mathbb{E}\bigl(P^{2}\bigr)\Bigr]+n^{2}\,\mathrm{Var}(P)\\[0.45em]
-&=n\Bigl(\frac{1}{2}-\frac{1}{3}\Bigr)+n^{2}\times\frac{1}{12}=\frac{\,2n+n^{2}\,}{12}
+&=n\Bigl(\frac{1}{2}-\frac{1}{3}\Bigr)+n^{2}\times\frac{1}{12}=\frac{2n+n^{2}}{12}
 \end{aligned}
 $$
 
@@ -281,7 +281,7 @@ $$
 &=n\Bigl[\mathbb{E}(P)-\mathbb{E}\bigl(P^{2}\bigr)\Bigr]\\[0.2em]
 &\qquad+n^{2}\,\mathrm{Var}(P)\\[0.45em]
 &=n\Bigl(\frac{1}{2}-\frac{1}{3}\Bigr)+n^{2}\times\frac{1}{12}\\[0.45em]
-&=\frac{\,2n+n^{2}\,}{12}
+&=\frac{2n+n^{2}}{12}
 \end{aligned}
 $$
 
@@ -295,7 +295,7 @@ $$
 $$
 \begin{aligned}
 p_{\sssig X}(x)&=\mathbb{E}\bigl[p_{\sssig X\mid P}(x\mid P)\bigr]=\int_{0}^{1}p_{\sssig X\mid P}(x\mid p)\,f_{\sssig P}(p)\,dp\\[0.45em]
-&=\int_{0}^{1}\binom{n}{x}p^{x}(1-p)^{(n-x)}\,dp=\binom{n}{x}\int_{0}^{1}p^{x}(1-p)^{(n-x)}\,dp\\[0.45em]
+&=\int_{0}^{1}\binom{n}{x}\,p^{x}(1-p)^{(n-x)}\,dp=\binom{n}{x}\int_{0}^{1}p^{x}(1-p)^{(n-x)}\,dp\\[0.45em]
 &=\binom{n}{x}\frac{\Gamma(x+1)\Gamma(n-x+1)}{\Gamma(n+2)}\\[0.45em]
 &=\frac{n!}{x!(n-x)!}\frac{x!(n-x)!}{(n+1)!}=\frac{1}{n+1},\ x=0,1,\ldots,n
 \end{aligned}
@@ -308,7 +308,7 @@ $$
 \begin{aligned}
 p_{\sssig X}(x)&=\mathbb{E}\bigl[p_{\sssig X\mid P}(x\mid P)\bigr]\\[0.45em]
 &=\int_{0}^{1}p_{\sssig X\mid P}(x\mid p)\,f_{\sssig P}(p)\,dp\\[0.45em]
-&=\int_{0}^{1}\binom{n}{x}p^{x}(1-p)^{(n-x)}\,dp\\[0.45em]
+&=\int_{0}^{1}\binom{n}{x}\,p^{x}(1-p)^{(n-x)}\,dp\\[0.45em]
 &=\binom{n}{x}\int_{0}^{1}p^{x}(1-p)^{(n-x)}\,dp\\[0.45em]
 &=\binom{n}{x}\frac{\Gamma(x+1)\Gamma(n-x+1)}{\Gamma(n+2)}\\[0.45em]
 &=\frac{n!}{x!(n-x)!}\frac{x!(n-x)!}{(n+1)!}\\[0.45em]
@@ -335,7 +335,7 @@ $$
 
 [Example 3.29](#ex-variance-decomposition-basic) 是這條定理最直接的用法。題目給的 $\mathbb{E}(X\mid Y=y)$ 與 $\mathrm{Var}(X\mid Y=y)$ 都是 $y$ 的函數，把 $y$ 換回 $Y$ 之後便得到兩個隨機變數，再依定理各取一次期望值與變異數，得到 $\mathbb{E}(X)=10$ 與 <span class="text-nowrap">$\mathrm{Var}(X)=166$。</span>
 
-[Example 3.30](#ex-uniform-p-binomial) 的 $X$ 則是一個參數為隨機變數的分配。二項分配的成功機率 $P$ 本身是一個服從標準均勻分配的隨機變數，必須先給定 <span class="text-nowrap">$P=p$，</span>$X$ 才是我們所認知的二項分配。這種狀況正是[雙重期望值定理](/lecture-notes/double-expectation-theorem/#thm-double-expectation)、[全機率定理](/lecture-notes/conditional-law-of-total-probability/#thm-law-of-total-prob-r-v)與[變異數分解定理](#thm-var-decom-thm)的最佳使用時機，三個小題依序求得 $\mathbb{E}(X)$ $=$ <span class="text-nowrap">$\frac{n}{2}$、</span>$\mathrm{Var}(X)$ $=$ $\frac{\,2n+n^{2}\,}{12}$ 與 $p_{\sssig X}(x)$ $=$ $\frac{1}{\,n+1\,}$ 這三個答案，最後一個答案指出 $X$ 取 $0,1,\ldots,n$ 之中每一個值的機率都相同。同樣的層層設定在階層模型中必然會出現，讀者不妨在此先把這個觀念熟悉。
+[Example 3.30](#ex-uniform-p-binomial) 的 $X$ 則是一個參數為隨機變數的分配。二項分配的成功機率 $P$ 本身是一個服從標準均勻分配的隨機變數，必須先給定 <span class="text-nowrap">$P=p$，</span>$X$ 才是我們所認知的二項分配。這種狀況正是[雙重期望值定理](/lecture-notes/double-expectation-theorem/#thm-double-expectation)、[全機率定理](/lecture-notes/conditional-law-of-total-probability/#thm-law-of-total-prob-r-v)與[變異數分解定理](#thm-var-decom-thm)的最佳使用時機，三個小題依序求得 $\mathbb{E}(X)$ $=$ <span class="text-nowrap">$\frac{n}{2}$、</span>$\mathrm{Var}(X)$ $=$ $\frac{2n+n^{2}}{12}$ 與 $p_{\sssig X}(x)$ $=$ $\frac{1}{n+1}$ 這三個答案，最後一個答案指出 $X$ 取 $0,1,\ldots,n$ 之中每一個值的機率都相同。同樣的層層設定在階層模型中必然會出現，讀者不妨在此先把這個觀念熟悉。
 
 [下一篇](/lecture-notes/wald-identity-gamblers-ruin/)接著介紹[雙重期望值定理](/lecture-notes/double-expectation-theorem/#thm-double-expectation)與[變異數分解定理](#thm-var-decom-thm)所衍生的特殊應用，也就是隨機個數之和的期望值與變異數。
 

@@ -252,7 +252,7 @@ $$
 p_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,y-1\,}{20}, & y=3, 5, 7, 9\\[0.7em]
+\dfrac{y-1}{20}, & y=3, 5, 7, 9\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -266,8 +266,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y=y)&=\mathbb{P}\bigl(g(X)=y\bigr)=\mathbb{P}(2X+1=y)=\mathbb{P}\Bigl(X=\frac{\,y-1\,}{2}\Bigr)\\[0.45em]
-&=p_{\sssig X}\Bigl(\frac{\,y-1\,}{2}\Bigr)=\frac{\frac{\,y-1\,}{2}}{10}=\frac{\,y-1\,}{20},\quad y=3, 5, 7, 9
+\mathbb{P}(Y=y)&=\mathbb{P}\bigl(g(X)=y\bigr)=\mathbb{P}(2X+1=y)=\mathbb{P}\Bigl(X=\frac{y-1}{2}\Bigr)\\[0.45em]
+&=p_{\sssig X}\Bigl(\frac{y-1}{2}\Bigr)=\frac{\frac{y-1}{2}}{10}=\frac{y-1}{20},\quad y=3, 5, 7, 9
 \end{aligned}
 $$
 
@@ -278,10 +278,10 @@ $$
 \begin{aligned}
 \mathbb{P}(Y=y)&=\mathbb{P}\bigl(g(X)=y\bigr)\\[0.45em]
 &=\mathbb{P}(2X+1=y)\\[0.45em]
-&=\mathbb{P}\Bigl(X=\frac{\,y-1\,}{2}\Bigr)\\[0.45em]
-&=p_{\sssig X}\Bigl(\frac{\,y-1\,}{2}\Bigr)\\[.45em]
-&=\frac{\frac{\,y-1\,}{2}}{10}\\[0.45em]
-&=\frac{\,y-1\,}{20},\quad y=3, 5, 7, 9
+&=\mathbb{P}\Bigl(X=\frac{y-1}{2}\Bigr)\\[0.45em]
+&=p_{\sssig X}\Bigl(\frac{y-1}{2}\Bigr)\\[.45em]
+&=\frac{\frac{y-1}{2}}{10}\\[0.45em]
+&=\frac{y-1}{20},\quad y=3, 5, 7, 9
 \end{aligned}
 $$
 
@@ -293,7 +293,7 @@ $$
 p_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,y-1\,}{20}, & y=3, 5, 7, 9\\[0.7em]
+\dfrac{y-1}{20}, & y=3, 5, 7, 9\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -331,8 +331,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{4}e^{tx}\cdot\frac{x}{\,10\,}\\[0.45em]
-&=\frac{1}{10}e^{t}+\frac{2}{10}e^{2t}+\frac{3}{10}e^{3t}+\frac{4}{10}e^{4t},\quad t\in\mathbb{R}
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{4}e^{tx}\cdot\frac{x}{10}\\[0.45em]
+&=\frac{1}{10}\,e^{t}+\frac{2}{10}\,e^{2t}+\frac{3}{10}\,e^{3t}+\frac{4}{10}\,e^{4t},\quad t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -341,9 +341,9 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{4}e^{tx}\cdot\frac{x}{\,10\,}\\[0.45em]
-&=\frac{1}{10}e^{t}+\frac{2}{10}e^{2t}\\[0.45em]
-&\qquad+\frac{3}{10}e^{3t}+\frac{4}{10}e^{4t},\quad t\in\mathbb{R}
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{4}e^{tx}\cdot\frac{x}{10}\\[0.45em]
+&=\frac{1}{10}\,e^{t}+\frac{2}{10}\,e^{2t}\\[0.45em]
+&\qquad+\frac{3}{10}\,e^{3t}+\frac{4}{10}\,e^{4t},\quad t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -356,8 +356,8 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=e^{t}\,M_{\sssig X}(2t)\\[0.45em]
-&=e^{t}\Bigl[\frac{1}{10}e^{(2t)}+\frac{2}{10}e^{2\cdot(2t)}+\frac{3}{10}e^{3\cdot(2t)}+\frac{4}{10}e^{4\cdot(2t)}\Bigr]\\[0.45em]
-&=\frac{1}{10}e^{3t}+\frac{2}{10}e^{5t}+\frac{3}{10}e^{7t}+\frac{4}{10}e^{9t},\quad t\in\mathbb{R}
+&=e^{t}\Bigl[\frac{1}{10}\,e^{(2t)}+\frac{2}{10}\,e^{2\cdot(2t)}+\frac{3}{10}\,e^{3\cdot(2t)}+\frac{4}{10}\,e^{4\cdot(2t)}\Bigr]\\[0.45em]
+&=\frac{1}{10}\,e^{3t}+\frac{2}{10}\,e^{5t}+\frac{3}{10}\,e^{7t}+\frac{4}{10}\,e^{9t},\quad t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -367,10 +367,10 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=e^{t}\,M_{\sssig X}(2t)\\[0.45em]
-&=e^{t}\Bigl[\frac{1}{10}e^{(2t)}+\frac{2}{10}e^{2\cdot(2t)}\\[0.2em]
-&\qquad\quad +\frac{3}{10}e^{3\cdot(2t)}+\frac{4}{10}e^{4\cdot(2t)}\Bigr]\\[0.45em]
-&=\frac{1}{10}e^{3t}+\frac{2}{10}e^{5t}\\[0.45em]
-&\qquad+\frac{3}{10}e^{7t}+\frac{4}{10}e^{9t},\quad t\in\mathbb{R}
+&=e^{t}\Bigl[\frac{1}{10}\,e^{(2t)}+\frac{2}{10}\,e^{2\cdot(2t)}\\[0.2em]
+&\qquad\quad +\frac{3}{10}\,e^{3\cdot(2t)}+\frac{4}{10}\,e^{4\cdot(2t)}\Bigr]\\[0.45em]
+&=\frac{1}{10}\,e^{3t}+\frac{2}{10}\,e^{5t}\\[0.45em]
+&\qquad+\frac{3}{10}\,e^{7t}+\frac{4}{10}\,e^{9t},\quad t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -382,7 +382,7 @@ $$
 p_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,y-1\,}{20}, & y=3, 5, 7, 9\\[0.7em]
+\dfrac{y-1}{20}, & y=3, 5, 7, 9\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -430,7 +430,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig X}(t)=\mathbb{E}\bigl(e^{tX}\bigr)=\frac{3}{\,5\,}\,e^{-3t}+\frac{2}{\,5\,}\,e^{5t},\quad t\in\mathbb{R}
+M_{\sssig X}(t)=\mathbb{E}\bigl(e^{tX}\bigr)=\frac{3}{5}\,e^{-3t}+\frac{2}{5}\,e^{5t},\quad t\in\mathbb{R}
 $$
 
 </div>
@@ -439,7 +439,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.45em]
-&=\frac{3}{\,5\,}\,e^{-3t}+\frac{2}{\,5\,}\,e^{5t},\quad t\in\mathbb{R}
+&=\frac{3}{5}\,e^{-3t}+\frac{2}{5}\,e^{5t},\quad t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -460,7 +460,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\boxed{\ \text{以 }Y=g(X)\text{ 求出 }Y\text{ 的 cdf}\ }\quad\Longrightarrow\quad\boxed{\ \frac{d\,F_{\sssig Y}(y)}{d\,y}=f_{\sssig Y}(y)\ }
+\boxed{\ \text{以 }Y=g(X)\text{ 求出 }Y\text{ 的 cdf}\ }\quad\Longrightarrow\quad\boxed{\ \frac{dF_{\sssig Y}(y)}{dy}=f_{\sssig Y}(y)\ }
 $$
 
 </div>
@@ -470,7 +470,7 @@ $$
 \begin{array}{c}
 \boxed{\ \text{以 }Y=g(X)\text{ 求出 }Y\text{ 的 cdf}\ }\\[0.55em]
 \Downarrow\\[0.55em]
-\boxed{\ \dfrac{d\,F_{\sssig Y}(y)}{d\,y}=f_{\sssig Y}(y)\ }
+\boxed{\ \dfrac{dF_{\sssig Y}(y)}{dy}=f_{\sssig Y}(y)\ }
 \end{array}
 $$
 
@@ -520,7 +520,7 @@ $$
 第二個步驟為
 
 $$
-\frac{d\,F_{\sssig Y}(y)}{d\,y}=f_{\sssig Y}(y)
+\frac{dF_{\sssig Y}(y)}{dy}=f_{\sssig Y}(y)
 $$
 
 </div>
@@ -546,7 +546,7 @@ $$
 其中
 
 $$
-\mathbf{J}=\frac{d\,g^{-1}(y)}{d\,y}
+\mathbf{J}=\frac{dg^{-1}(y)}{dy}
 $$
 
 </div>
@@ -606,7 +606,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\mathbf{J}=\frac{d\,x}{d\,y}=\frac{-1}{\,y^{2}\,}
+\mathbf{J}=\frac{dx}{dy}=\frac{-1}{y^{2}}
 $$
 
 由 [Proposition 2.3](#prop-jacobian-method) 可知
@@ -731,7 +731,7 @@ $$
 Let $X$ have the logistic pdf
 
 $$
-f_{\sssig X}(x)=\frac{e^{-x}}{\,(1+e^{-x})^{2}\,},\quad -\infty<x<\infty
+f_{\sssig X}(x)=\frac{e^{-x}}{(1+e^{-x})^{2}},\quad -\infty<x<\infty
 $$
 
 <ol class="topic-list-paren topic-list-paren--start-4">
@@ -742,16 +742,16 @@ $$
 (4) **cdf 法**
 {: .topic-paren-item}
 
-由 [cdf 定義](/lecture-notes/cumulative-distribution-functions/#def-cdf)與 [Example 2.31](/lecture-notes/moment-generating-functions/#ex-logistic-cdf) 第 (1) 小題所得 $F\_{\sssig X}(x)=\frac{1}{\,1+e^{-x}\,}$ 知
+由 [cdf 定義](/lecture-notes/cumulative-distribution-functions/#def-cdf)與 [Example 2.31](/lecture-notes/moment-generating-functions/#ex-logistic-cdf) 第 (1) 小題所得 $F\_{\sssig X}(x)=\frac{1}{1+e^{-x}}$ 知
 {: .topic-paren-cont}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-F_{\sssig Y}(y)&=\mathbb{P}(Y\leqslant y)=\mathbb{P}\Bigl(\frac{1}{\,1+e^{-X}\,}\leqslant y\Bigr)\\[0.45em]
+F_{\sssig Y}(y)&=\mathbb{P}(Y\leqslant y)=\mathbb{P}\Bigl(\frac{1}{1+e^{-X}}\leqslant y\Bigr)\\[0.45em]
 &=\mathbb{P}\bigl(X\leqslant\ln y-\ln(1-y)\bigr)=F_{\sssig X}\bigl(\ln y-\ln(1-y)\bigr)\\[0.45em]
-&=\frac{1}{\,1+e^{-(\ln y-\ln(1-y))}\,}=y,\quad 0<y<1
+&=\frac{1}{1+e^{-(\ln y-\ln(1-y))}}=y,\quad 0<y<1
 \end{aligned}
 $$
 
@@ -761,10 +761,10 @@ $$
 $$
 \begin{aligned}
 F_{\sssig Y}(y)&=\mathbb{P}(Y\leqslant y)\\[0.45em]
-&=\mathbb{P}\Bigl(\frac{1}{\,1+e^{-X}\,}\leqslant y\Bigr)\\[0.45em]
+&=\mathbb{P}\Bigl(\frac{1}{1+e^{-X}}\leqslant y\Bigr)\\[0.45em]
 &=\mathbb{P}\bigl(X\leqslant\ln y-\ln(1-y)\bigr)\\[0.45em]
 &=F_{\sssig X}\bigl(\ln y-\ln(1-y)\bigr)\\[0.45em]
-&=\frac{1}{\,1+e^{-(\ln y-\ln(1-y))}\,}\\[0.45em]
+&=\frac{1}{1+e^{-(\ln y-\ln(1-y))}}\\[0.45em]
 &=y,\quad 0<y<1
 \end{aligned}
 $$
@@ -781,13 +781,13 @@ $$
 **Jacobian 法**
 {: .topic-paren-cont}
 
-由 $Y=\frac{1}{\,1+e^{-X}\,}$ 可反求得 $X=\ln Y-\ln(1-Y)$，故
+由 $Y=\frac{1}{1+e^{-X}}$ 可反求得 $X=\ln Y-\ln(1-Y)$，故
 {: .topic-paren-cont}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbf{J}=\frac{\,d\,x\,}{\,d\,y\,}=\frac{1}{\,y\,}+\frac{1}{\,1-y\,}=\frac{1}{\,y(1-y)\,}
+\mathbf{J}=\frac{dx}{dy}=\frac{1}{y}+\frac{1}{1-y}=\frac{1}{y(1-y)}
 $$
 
 </div>
@@ -795,9 +795,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbf{J}&=\frac{\,d\,x\,}{\,d\,y\,}\\[.45em]
-&=\frac{1}{\,y\,}+\frac{1}{\,1-y\,}\\[0.45em]
-&=\frac{1}{\,y(1-y)\,}
+\mathbf{J}&=\frac{dx}{dy}\\[.45em]
+&=\frac{1}{y}+\frac{1}{1-y}\\[0.45em]
+&=\frac{1}{y(1-y)}
 \end{aligned}
 $$
 
@@ -811,7 +811,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig Y}(y)&=f_{\sssig X}\bigl(\ln y-\ln(1-y)\bigr)\,\bigl\lvert\mathbf{J}\bigr\rvert\\[0.45em]
-&=\frac{e^{-(\ln y-\ln(1-y))}}{\,\bigl(1+e^{-(\ln y-\ln(1-y))}\bigr)^{2}\,}\cdot\frac{1}{\,y(1-y)\,}=1,\quad 0<y<1
+&=\frac{e^{-(\ln y-\ln(1-y))}}{\bigl(1+e^{-(\ln y-\ln(1-y))}\bigr)^{2}}\cdot\frac{1}{y(1-y)}=1,\quad 0<y<1
 \end{aligned}
 $$
 
@@ -821,7 +821,7 @@ $$
 $$
 \begin{aligned}
 &f_{\sssig Y}(y)=f_{\sssig X}\bigl(\ln y-\ln(1-y)\bigr)\,\bigl\lvert\mathbf{J}\bigr\rvert\\[0.45em]
-&=\frac{e^{-(\ln y-\ln(1-y))}}{\,\bigl(1+e^{-(\ln y-\ln(1-y))}\bigr)^{2}\,}\cdot\frac{1}{\,y(1-y)\,}\\[0.45em]
+&=\frac{e^{-(\ln y-\ln(1-y))}}{\bigl(1+e^{-(\ln y-\ln(1-y))}\bigr)^{2}}\cdot\frac{1}{y(1-y)}\\[0.45em]
 &=1,\quad 0<y<1
 \end{aligned}
 $$

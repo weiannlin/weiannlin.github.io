@@ -85,7 +85,7 @@ $$
 {: .topic-paren-item}
 
 $$
-S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}\bigl(X_{i}-\overline{X}\bigr)^{2}
+S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}\bigl(X_{i}-\overline{X}\bigr)^{2}
 $$
 
 <div id="thm-variance-formula" class="topic-box topic-box--theorem" markdown="1">
@@ -492,7 +492,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\int_{0}^{4}x\cdot\frac{1}{64}x^{3}\,dx=\left[\frac{1}{\,320\,}x^{5}\right]_{0}^{4}=\frac{\,16\,}{5}
+\mathbb{E}(X)=\int_{0}^{4}x\cdot\frac{1}{64}x^{3}\,dx=\left[\frac{1}{320}x^{5}\right]_{0}^{4}=\frac{16}{5}
 $$
 
 </div>
@@ -501,7 +501,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\int_{0}^{4}x\cdot\frac{1}{64}x^{3}\,dx\\[0.45em]
-&=\left[\frac{1}{\,320\,}x^{5}\right]_{0}^{4}=\frac{\,16\,}{5}
+&=\left[\frac{1}{320}x^{5}\right]_{0}^{4}=\frac{16}{5}
 \end{aligned}
 $$
 
@@ -513,7 +513,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(X^{2}\bigr)=\int_{0}^{4}x^{2}\cdot\frac{1}{64}x^{3}\,dx=\left[\frac{1}{\,384\,}x^{6}\right]_{0}^{4}=\frac{\,32\,}{3}
+\mathbb{E}\bigl(X^{2}\bigr)=\int_{0}^{4}x^{2}\cdot\frac{1}{64}x^{3}\,dx=\left[\frac{1}{384}x^{6}\right]_{0}^{4}=\frac{32}{3}
 $$
 
 </div>
@@ -522,7 +522,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\int_{0}^{4}x^{2}\cdot\frac{1}{64}x^{3}\,dx\\[0.45em]
-&=\left[\frac{1}{\,384\,}x^{6}\right]_{0}^{4}=\frac{\,32\,}{3}
+&=\left[\frac{1}{384}x^{6}\right]_{0}^{4}=\frac{32}{3}
 \end{aligned}
 $$
 
@@ -534,7 +534,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{\,32\,}{3}-\left(\frac{16}{5}\right)^{2}=\frac{\,32\,}{75}\fallingdotseq0.4267
+\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{32}{3}-\left(\frac{16}{5}\right)^{2}=\frac{32}{75}\fallingdotseq0.4267
 $$
 
 </div>
@@ -543,8 +543,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(X)&=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
-&=\frac{\,32\,}{3}-\left(\frac{16}{5}\right)^{2}\\[0.45em]
-&=\frac{\,32\,}{75}\fallingdotseq0.4267
+&=\frac{32}{3}-\left(\frac{16}{5}\right)^{2}\\[0.45em]
+&=\frac{32}{75}\fallingdotseq0.4267
 \end{aligned}
 $$
 

@@ -206,7 +206,7 @@ $$
 其中不等號同樣由 $\lvert\mathbb{E}(Z)\rvert\leqslant\mathbb{E}(\lvert Z\rvert)$ 與 $\lvert e^{itX}\rvert=1$ 得到。右側已經與 $t$ 無關，因此只要證明它可以隨著 $h$ 變小而一致地變小即可。給定 $\varepsilon>0$，先取 $c>0$ 夠大，使得
 
 $$
-\mathbb{P}\bigl(\lvert X\rvert>c\bigr)<\frac{\,\varepsilon\,}{4}
+\mathbb{P}\bigl(\lvert X\rvert>c\bigr)<\frac{\varepsilon}{4}
 $$
 
 再把右側的期望值依 $\lvert x\rvert\leqslant c$ 與 $\lvert x\rvert>c$ 拆成兩段，可得
@@ -234,7 +234,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\bigl\lvert e^{iu}-1\bigr\rvert^{2}=(\cos u-1)^{2}+\sin^{2}u=2(1-\cos u)=4\sin^{2}\frac{u}{\,2\,}
+\bigl\lvert e^{iu}-1\bigr\rvert^{2}=(\cos u-1)^{2}+\sin^{2}u=2(1-\cos u)=4\sin^{2}\frac{u}{2}
 $$
 
 </div>
@@ -243,18 +243,18 @@ $$
 $$
 \begin{aligned}
 \bigl\lvert e^{iu}-1\bigr\rvert^{2}&=(\cos u-1)^{2}+\sin^{2}u\\[0.45em]
-&=2(1-\cos u)=4\sin^{2}\frac{u}{\,2\,}
+&=2(1-\cos u)=4\sin^{2}\frac{u}{2}
 \end{aligned}
 $$
 
 </div>
 
-再由 $\lvert\sin\frac{u}{\,2\,}\rvert\leqslant\bigl\lvert\frac{u}{\,2\,}\bigr\rvert$ 即得 $\lvert e^{iu}-1\rvert=2\lvert\sin\frac{u}{\,2\,}\rvert\leqslant\lvert u\rvert$。第一段之中 <span class="text-nowrap">$\lvert x\rvert\leqslant c$，</span>因而 $\lvert e^{ihx}-1\rvert\leqslant\lvert hx\rvert\leqslant\lvert h\rvert c$，只要取 $\lvert h\rvert<\frac{\varepsilon}{\,2c\,}$ 便有 $\lvert e^{ihx}-1\rvert<\frac{\varepsilon}{\,2\,}$；第二段之中被積函數以 $\lvert e^{ihx}-1\rvert\leqslant2$ 為界，故
+再由 $\lvert\sin\frac{u}{2}\rvert\leqslant\bigl\lvert\frac{u}{2}\bigr\rvert$ 即得 $\lvert e^{iu}-1\rvert=2\lvert\sin\frac{u}{2}\rvert\leqslant\lvert u\rvert$。第一段之中 <span class="text-nowrap">$\lvert x\rvert\leqslant c$，</span>因而 $\lvert e^{ihx}-1\rvert\leqslant\lvert hx\rvert\leqslant\lvert h\rvert c$，只要取 $\lvert h\rvert<\frac{\varepsilon}{2c}$ 便有 $\lvert e^{ihx}-1\rvert<\frac{\varepsilon}{2}$；第二段之中被積函數以 $\lvert e^{ihx}-1\rvert\leqslant2$ 為界，故
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(\bigl\lvert e^{ihX}-1\bigr\rvert\bigr)\leqslant\frac{\,\varepsilon\,}{2}+2\times\frac{\,\varepsilon\,}{4}=\varepsilon
+\mathbb{E}\bigl(\bigl\lvert e^{ihX}-1\bigr\rvert\bigr)\leqslant\frac{\varepsilon}{2}+2\times\frac{\varepsilon}{4}=\varepsilon
 $$
 
 </div>
@@ -262,7 +262,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(\bigl\lvert e^{ihX}-1\bigr\rvert\bigr)&\leqslant\frac{\,\varepsilon\,}{2}+2\times\frac{\,\varepsilon\,}{4}=\varepsilon
+\mathbb{E}\bigl(\bigl\lvert e^{ihX}-1\bigr\rvert\bigr)&\leqslant\frac{\varepsilon}{2}+2\times\frac{\varepsilon}{4}=\varepsilon
 \end{aligned}
 $$
 
@@ -324,7 +324,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\phi^{(r)}_{\sssig X}(0)=\left.\frac{d^{r}\phi_{\sssig X}(t)}{d\,t^{r}}\right|_{t=0}=i^{r}\,\mathbb{E}\bigl(X^{r}\bigr)=i^{r}\mu_{\sssig r}^{\prime}
+\phi^{(r)}_{\sssig X}(0)=\left.\frac{d^{r}\phi_{\sssig X}(t)}{dt^{r}}\right|_{t=0}=i^{r}\,\mathbb{E}\bigl(X^{r}\bigr)=i^{r}\mu_{\sssig r}^{\prime}
 $$
 
 </div>
@@ -332,7 +332,7 @@ $$
 
 $$
 \begin{aligned}
-\phi^{(r)}_{\sssig X}(0)&=\left.\frac{d^{r}\phi_{\sssig X}(t)}{d\,t^{r}}\right|_{t=0}\\[0.45em]
+\phi^{(r)}_{\sssig X}(0)&=\left.\frac{d^{r}\phi_{\sssig X}(t)}{dt^{r}}\right|_{t=0}\\[0.45em]
 &=i^{r}\,\mathbb{E}\bigl(X^{r}\bigr)=i^{r}\mu_{\sssig r}^{\prime}
 \end{aligned}
 $$
@@ -350,7 +350,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{d^{r}\phi_{\sssig X}(t)}{d\,t^{r}}&=\frac{d^{r}}{d\,t^{r}}\int_{-\infty}^{\infty}e^{itx}\,f_{\sssig X}(x)\,dx=\int_{-\infty}^{\infty}\frac{d^{r}}{d\,t^{r}}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
+\frac{d^{r}\phi_{\sssig X}(t)}{dt^{r}}&=\frac{d^{r}}{dt^{r}}\int_{-\infty}^{\infty}e^{itx}\,f_{\sssig X}(x)\,dx=\int_{-\infty}^{\infty}\frac{d^{r}}{dt^{r}}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=\int_{-\infty}^{\infty}(ix)^{r}e^{itx}\,f_{\sssig X}(x)\,dx=i^{r}\int_{-\infty}^{\infty}x^{r}e^{itx}\,f_{\sssig X}(x)\,dx
 \end{aligned}
 $$
@@ -360,8 +360,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{d^{r}\phi_{\sssig X}(t)}{d\,t^{r}}&=\frac{d^{r}}{d\,t^{r}}\int_{-\infty}^{\infty}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{-\infty}^{\infty}\frac{d^{r}}{d\,t^{r}}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
+\frac{d^{r}\phi_{\sssig X}(t)}{dt^{r}}&=\frac{d^{r}}{dt^{r}}\int_{-\infty}^{\infty}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
+&=\int_{-\infty}^{\infty}\frac{d^{r}}{dt^{r}}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=\int_{-\infty}^{\infty}(ix)^{r}e^{itx}\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=i^{r}\int_{-\infty}^{\infty}x^{r}e^{itx}\,f_{\sssig X}(x)\,dx
 \end{aligned}
@@ -505,7 +505,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F_{\sssig X}(b)-F_{\sssig X}(a)=\frac{1}{\,2\pi\,}\lim_{c\to\infty}\int_{-c}^{c}\frac{e^{-ita}-e^{-itb}}{it}\,\phi_{\sssig X}(t)\,dt
+F_{\sssig X}(b)-F_{\sssig X}(a)=\frac{1}{2\pi}\lim_{c\to\infty}\int_{-c}^{c}\frac{e^{-ita}-e^{-itb}}{it}\,\phi_{\sssig X}(t)\,dt
 $$
 
 </div>
@@ -514,7 +514,7 @@ $$
 $$
 \begin{aligned}
 &F_{\sssig X}(b)-F_{\sssig X}(a)\\[.45em]
-&=\frac{1}{\,2\pi\,}\lim_{c\to\infty}\int_{-c}^{c}\frac{e^{-ita}-e^{-itb}}{it}\,\phi_{\sssig X}(t)\,dt
+&=\frac{1}{2\pi}\lim_{c\to\infty}\int_{-c}^{c}\frac{e^{-ita}-e^{-itb}}{it}\,\phi_{\sssig X}(t)\,dt
 \end{aligned}
 $$
 
@@ -527,7 +527,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,2\pi\,}\int_{-\infty}^{\infty}e^{-itx}\,\phi_{\sssig X}(t)\,dt,\quad x\in\mathbb{R}
+f_{\sssig X}(x)=\frac{1}{2\pi}\int_{-\infty}^{\infty}e^{-itx}\,\phi_{\sssig X}(t)\,dt,\quad x\in\mathbb{R}
 $$
 
 </div>
@@ -535,7 +535,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{1}{\,2\pi\,}\int_{-\infty}^{\infty}e^{-itx}\,\phi_{\sssig X}(t)\,dt, ~x\in\mathbb{R}
+f_{\sssig X}(x)&=\frac{1}{2\pi}\int_{-\infty}^{\infty}e^{-itx}\,\phi_{\sssig X}(t)\,dt, ~x\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -571,7 +571,7 @@ $$
 Let $X_{1}, X_{2}, \ldots, X_{n}$ be independent and identically distributed random variables, each having the standard Cauchy pdf
 
 $$
-f(x)=\frac{1}{\,\pi(1+x^{2})\,},\quad x\in\mathbb{R}
+f(x)=\frac{1}{\pi(1+x^{2})},\quad x\in\mathbb{R}
 $$
 
 with common characteristic function $\phi(t)=e^{-\lvert t\rvert}$. Show that $\overline{X}\_{n}=\frac{1}{n}\sum\_{j=1}^{n}X\_{j}$ has the same distribution as $X\_{1}$.
@@ -584,7 +584,7 @@ with common characteristic function $\phi(t)=e^{-\lvert t\rvert}$. Show that $\o
 $$
 \begin{aligned}
 \phi_{\sssig \overline{X}_{n}}(t)&=\mathbb{E}\bigl(e^{it\overline{X}_{n}}\bigr)=\mathbb{E}\Bigl(e^{\sum_{j=1}^{n}i\frac{t}{n}X_{j}}\Bigr)=\mathbb{E}\Bigl(\prod_{j=1}^{n}e^{i\frac{t}{n}X_{j}}\Bigr)\\[0.45em]
-&=\prod_{j=1}^{n}\mathbb{E}\Bigl(e^{i\frac{t}{n}X_{j}}\Bigr)=\prod_{j=1}^{n}\phi_{\sssig X_{j}}\Bigl(\frac{t}{\,n\,}\Bigr)\\[0.45em]
+&=\prod_{j=1}^{n}\mathbb{E}\Bigl(e^{i\frac{t}{n}X_{j}}\Bigr)=\prod_{j=1}^{n}\phi_{\sssig X_{j}}\Bigl(\frac{t}{n}\Bigr)\\[0.45em]
 &=\prod_{j=1}^{n}e^{-\left\lvert\frac{t}{n}\right\rvert}=\Bigl(e^{-\left\lvert\frac{t}{n}\right\rvert}\Bigr)^{n}=e^{-\lvert t\rvert},\quad t\in\mathbb{R}
 \end{aligned}
 $$
@@ -596,7 +596,7 @@ $$
 \begin{aligned}
 &\phi_{\sssig \overline{X}_{n}}(t)=\mathbb{E}\bigl(e^{it\overline{X}_{n}}\bigr)=\mathbb{E}\Bigl(e^{\sum_{j=1}^{n}i\frac{t}{n}X_{j}}\Bigr)\\[0.45em]
 &=\mathbb{E}\Bigl(\prod_{j=1}^{n}e^{i\frac{t}{n}X_{j}}\Bigr)=\prod_{j=1}^{n}\mathbb{E}\Bigl(e^{i\frac{t}{n}X_{j}}\Bigr)\\[0.45em]
-&=\prod_{j=1}^{n}\phi_{\sssig X_{j}}\Bigl(\frac{t}{\,n\,}\Bigr)=\prod_{j=1}^{n}e^{-\left\lvert\frac{t}{n}\right\rvert}\\[0.45em]
+&=\prod_{j=1}^{n}\phi_{\sssig X_{j}}\Bigl(\frac{t}{n}\Bigr)=\prod_{j=1}^{n}e^{-\left\lvert\frac{t}{n}\right\rvert}\\[0.45em]
 &=\Bigl(e^{-\left\lvert\frac{t}{n}\right\rvert}\Bigr)^{n}=e^{-\lvert t\rvert},\quad t\in\mathbb{R}
 \end{aligned}
 $$

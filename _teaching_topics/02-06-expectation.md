@@ -432,7 +432,7 @@ f_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 \dfrac{1}{4}, & y=0\\[0.6em]
-\dfrac{3}{4}e^{-y}, & y>0\\[0.6em]
+\dfrac{3}{4}\,e^{-y}, & y>0\\[0.6em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -445,7 +445,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}e^{-y}\,dy=\frac{3}{4}\int_{0}^{\infty}y^{2-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
+\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}\,e^{-y}\,dy=\frac{3}{4}\int_{0}^{\infty}y^{2-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
 &=\frac{3}{4}\times1^{2}\times\Gamma(2)=\frac{3}{4}\times(2-1)!=\frac{3}{4}
 \end{aligned}
 $$
@@ -455,7 +455,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}e^{-y}\,dy\\[0.45em]
+\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}\,e^{-y}\,dy\\[0.45em]
 &=\frac{3}{4}\int_{0}^{\infty}y^{2-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
 &=\frac{3}{4}\times1^{2}\times\Gamma(2)\\[0.45em]
 &=\frac{3}{4}\times(2-1)!=\frac{3}{4}

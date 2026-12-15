@@ -15,7 +15,7 @@ excerpt: "一組隨機變數線性組合的變異數，等於各項變異數的�
 
 [上一篇](/lecture-notes/covariance/)以 [Definition 3.16](/lecture-notes/covariance/#def-covariance) 給出[共變異數](/lecture-notes/covariance/#def-covariance)，並以 [Theorem 3.15](/lecture-notes/covariance/#thm-covar-proper) 列出它的六款性質，其中第 (3) 款說一個變數與自己的共變異數就是變異數，第 (4) 款說常數的伸縮會原封不動地反映在共變異數上。
 
-本篇把這兩款整合起來，得到 [Theorem 3.16](#thm-covar-proper2) 的線性組合的變異數展開式。一組[隨機變數](/lecture-notes/random-variables-and-pmf/#def-random-variable)的線性組合，其變異數等於各項變異數的加權和，再加上兩倍的各對共變異數之和。接著說明各項彼此獨立或零相關的時候這個式子如何簡化，並由這個特例得到 $\mathrm{Var}\bigl(\overline{X}\bigr)$ $=$ $\frac{\,\sigma_{\sssig X}^{2}\,}{n}$ 這個往後經常用到的結果。
+本篇把這兩款整合起來，得到 [Theorem 3.16](#thm-covar-proper2) 的線性組合的變異數展開式。一組[隨機變數](/lecture-notes/random-variables-and-pmf/#def-random-variable)的線性組合，其變異數等於各項變異數的加權和，再加上兩倍的各對共變異數之和。接著說明各項彼此獨立或零相關的時候這個式子如何簡化，並由這個特例得到 $\mathrm{Var}\bigl(\overline{X}\bigr)$ $=$ $\frac{\sigma_{\sssig X}^{2}}{n}$ 這個往後經常用到的結果。
 
 本篇最後有兩道例題，兩題所加總的各項都不是彼此獨立的。第一道給定任兩項同時取值為 $1$ 的機率，求 $n$ 項加總的變異數，並說明 $X_i-\overline{X}$ 與 $\overline{X}$ 的共變異數為 <span class="text-nowrap">$0$；</span>第二道則是有限母體之下的取後不放回抽樣。
 
@@ -89,7 +89,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}\bigl(\overline{X}\bigr)=\mathrm{Var}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_i\biggr)=\frac{1}{\,n^{2}\,}\sum_{i=1}^{n}\mathrm{Var}(X_i)=\frac{\,\sigma_{\sssig X}^{2}\,}{n}
+\mathrm{Var}\bigl(\overline{X}\bigr)=\mathrm{Var}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_i\biggr)=\frac{1}{n^{2}}\sum_{i=1}^{n}\mathrm{Var}(X_i)=\frac{\sigma_{\sssig X}^{2}}{n}
 $$
 
 </div>
@@ -97,8 +97,8 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Var}\bigl(\overline{X}\bigr)&=\mathrm{Var}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_i\biggr)\\[0.45em]
-&=\frac{1}{\,n^{2}\,}\sum_{i=1}^{n}\mathrm{Var}(X_i)=\frac{\,\sigma_{\sssig X}^{2}\,}{n}
+\mathrm{Var}\bigl(\overline{X}\bigr)&=\mathrm{Var}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_i\biggr)\\[0.45em]
+&=\frac{1}{n^{2}}\sum_{i=1}^{n}\mathrm{Var}(X_i)=\frac{\sigma_{\sssig X}^{2}}{n}
 \end{aligned}
 $$
 
@@ -187,10 +187,10 @@ $$
 
 $$
 \begin{aligned}
-\operatorname{Cov}(X_i,\overline{X})&=\operatorname{Cov}\biggl[\,X_i,\ \frac{1}{\,n\,}(X_1+\cdots+X_n)\,\biggr]\\[0.45em]
-&=\frac{1}{\,n\,}\Bigl[\,\operatorname{Cov}(X_i,X_1)+\cdots+\operatorname{Cov}(X_i,X_i)\\[0.2em]
+\operatorname{Cov}(X_i,\overline{X})&=\operatorname{Cov}\biggl[\,X_i,\ \frac{1}{n}(X_1+\cdots+X_n)\,\biggr]\\[0.45em]
+&=\frac{1}{n}\Bigl[\,\operatorname{Cov}(X_i,X_1)+\cdots+\operatorname{Cov}(X_i,X_i)\\[0.2em]
 &\qquad\qquad +\cdots+\operatorname{Cov}(X_i,X_n)\,\Bigr]\\[0.45em]
-&=\frac{1}{\,n\,}\Bigl[\,0+\cdots+\mathrm{Var}(X_i)+\cdots+0\,\Bigr]=\frac{\,\sigma^{2}\,}{\,n\,}
+&=\frac{1}{n}\Bigl[\,0+\cdots+\mathrm{Var}(X_i)+\cdots+0\,\Bigr]=\frac{\sigma^{2}}{n}
 \end{aligned}
 $$
 
@@ -199,22 +199,22 @@ $$
 
 $$
 \begin{aligned}
-\operatorname{Cov}(X_i,\overline{X})&=\operatorname{Cov}\biggl[\,X_i,\ \frac{1}{\,n\,}(X_1+\cdots+X_n)\,\biggr]\\[0.45em]
-&=\frac{1}{\,n\,}\Bigl[\,\operatorname{Cov}(X_i,X_1)+\cdots\\[0.2em]
+\operatorname{Cov}(X_i,\overline{X})&=\operatorname{Cov}\biggl[\,X_i,\ \frac{1}{n}(X_1+\cdots+X_n)\,\biggr]\\[0.45em]
+&=\frac{1}{n}\Bigl[\,\operatorname{Cov}(X_i,X_1)+\cdots\\[0.2em]
 &\qquad +\operatorname{Cov}(X_i,X_i)+\cdots\\[0.2em]
 &\qquad +\operatorname{Cov}(X_i,X_n)\,\Bigr]\\[0.45em]
-&=\frac{1}{\,n\,}\Bigl[\,0+\cdots+\mathrm{Var}(X_i)+\cdots+0\,\Bigr]\\[0.2em]
-&=\frac{\,\sigma^{2}\,}{\,n\,}
+&=\frac{1}{n}\Bigl[\,0+\cdots+\mathrm{Var}(X_i)+\cdots+0\,\Bigr]\\[0.2em]
+&=\frac{\sigma^{2}}{n}
 \end{aligned}
 $$
 
 </div>
 
-又 $\operatorname{Cov}(\overline{X},\overline{X})$ $=$ $\mathrm{Var}\bigl(\overline{X}\bigr)$ $=$ <span class="text-nowrap">$\frac{\,\sigma^{2}\,}{n}$，</span>兩項相減可得
+又 $\operatorname{Cov}(\overline{X},\overline{X})$ $=$ $\mathrm{Var}\bigl(\overline{X}\bigr)$ $=$ <span class="text-nowrap">$\frac{\sigma^{2}}{n}$，</span>兩項相減可得
 {: .topic-paren-cont}
 
 $$
-\operatorname{Cov}(X_i-\overline{X},\overline{X})=\frac{\,\sigma^{2}\,}{\,n\,}-\frac{\,\sigma^{2}\,}{\,n\,}=0
+\operatorname{Cov}(X_i-\overline{X},\overline{X})=\frac{\sigma^{2}}{n}-\frac{\sigma^{2}}{n}=0
 $$
 
 </div>
@@ -243,8 +243,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X_i)=\mathbb{E}(X_i^{2})=\mathbb{P}(X_i=1)=\frac{\,M\,}{N}\\[0.45em]
-\mathrm{Var}(X_i)=\mathbb{E}(X_i^{2})-\bigl[\mathbb{E}(X_i)\bigr]^{2}=\frac{\,M\,}{N}\times\frac{\,(N-M)\,}{N}
+\mathbb{E}(X_i)=\mathbb{E}(X_i^{2})=\mathbb{P}(X_i=1)=\frac{M}{N}\\[0.45em]
+\mathrm{Var}(X_i)=\mathbb{E}(X_i^{2})-\bigl[\mathbb{E}(X_i)\bigr]^{2}=\frac{M}{N}\times\frac{(N-M)}{N}
 \end{gathered}
 $$
 
@@ -254,14 +254,14 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X_i)&=\mathbb{E}(X_i^{2})=\mathbb{P}(X_i=1)\\[0.2em]
-&=\frac{\,M\,}{N}
+&=\frac{M}{N}
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
 \mathrm{Var}(X_i)&=\mathbb{E}(X_i^{2})-\bigl[\mathbb{E}(X_i)\bigr]^{2}\\[0.2em]
-&=\frac{\,M\,}{N}\times\frac{\,(N-M)\,}{N}
+&=\frac{M}{N}\times\frac{(N-M)}{N}
 \end{aligned}
 $$
 
@@ -272,7 +272,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\mathbb{E}(X_i\,X_j)=\frac{\,M(M-1)\,}{N(N-1)}
+\mathbb{E}(X_i\,X_j)=\frac{M(M-1)}{N(N-1)}
 $$
 
 </div>
@@ -282,7 +282,7 @@ $$
 $$
 \begin{aligned}
 \Longrightarrow\ \operatorname{Cov}(X_i,X_j)&=\mathbb{E}(X_iX_j)-\mathbb{E}(X_i)\,\mathbb{E}(X_j)\\[0.2em]
-&=\frac{\,M(M-1)\,}{N(N-1)}-\frac{\,M^{2}\,}{N^{2}}
+&=\frac{M(M-1)}{N(N-1)}-\frac{M^{2}}{N^{2}}
 \end{aligned}
 $$
 
@@ -293,7 +293,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(Y)=\mathbb{E}\biggl(\sum_{i=1}^{n}X_i\biggr)=\sum_{i=1}^{n}\mathbb{E}(X_i)=n\,\frac{\,M\,}{N}
+\mathbb{E}(Y)=\mathbb{E}\biggl(\sum_{i=1}^{n}X_i\biggr)=\sum_{i=1}^{n}\mathbb{E}(X_i)=n\,\frac{M}{N}
 $$
 
 </div>
@@ -302,7 +302,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y)&=\mathbb{E}\biggl(\sum_{i=1}^{n}X_i\biggr)\\[0.2em]
-&=\sum_{i=1}^{n}\mathbb{E}(X_i)=n\,\frac{\,M\,}{N}
+&=\sum_{i=1}^{n}\mathbb{E}(X_i)=n\,\frac{M}{N}
 \end{aligned}
 $$
 
@@ -316,14 +316,14 @@ $$
 \begin{aligned}
 \mathrm{Var}(Y)&=\mathrm{Var}\biggl(\sum_{i=1}^{n}X_i\biggr)\\[0.2em]
 &=\sum_{i=1}^{n}\mathrm{Var}(X_i)+2\mathop{\sum\sum}\limits_{i<j}\operatorname{Cov}(X_i,X_j)\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\frac{\,(N-M)\,}{N}+n(n-1)\,\biggl[\,\frac{\,M(M-1)\,}{N(N-1)}-\frac{\,M^{2}\,}{N^{2}}\,\biggr]\\[0.45em]
-&=n\,\frac{\,M\,}{N}-n\,\frac{\,M^{2}\,}{N^{2}}+n(n-1)\,\frac{\,M(M-1)\,}{N(N-1)}\\[0.2em]
-&\qquad -n^{2}\,\frac{\,M^{2}\,}{N^{2}}+n\,\frac{\,M^{2}\,}{N^{2}}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\biggl[1+(n-1)\,\frac{\,(M-1)\,}{(N-1)}-n\,\frac{\,M\,}{N}\biggr]\\[0.45em]
-&=n\,\frac{\,M\,}{N}\times\frac{\,N(N-1)+(n-1)N(M-1)-nM(N-1)\,}{N(N-1)}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\frac{\,N^{2}-MN-nN+nM\,}{N(N-1)}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\frac{\,(N-M)(N-n)\,}{N(N-1)}\\[0.2em]
-&=n\,\frac{\,M\,}{N}\,\biggl(1-\frac{\,M\,}{N}\biggr)\,\biggl(\frac{\,N-n\,}{N-1}\biggr)
+&=n\,\frac{M}{N}\,\frac{(N-M)}{N}+n(n-1)\,\biggl[\,\frac{M(M-1)}{N(N-1)}-\frac{M^{2}}{N^{2}}\,\biggr]\\[0.45em]
+&=n\,\frac{M}{N}-n\,\frac{M^{2}}{N^{2}}+n(n-1)\,\frac{M(M-1)}{N(N-1)}\\[0.2em]
+&\qquad -n^{2}\,\frac{M^{2}}{N^{2}}+n\,\frac{M^{2}}{N^{2}}\\[0.45em]
+&=n\,\frac{M}{N}\,\biggl[1+(n-1)\,\frac{(M-1)}{(N-1)}-n\,\frac{M}{N}\biggr]\\[0.45em]
+&=n\,\frac{M}{N}\times\frac{N(N-1)+(n-1)N(M-1)-nM(N-1)}{N(N-1)}\\[0.45em]
+&=n\,\frac{M}{N}\,\frac{N^{2}-MN-nN+nM}{N(N-1)}\\[0.45em]
+&=n\,\frac{M}{N}\,\frac{(N-M)(N-n)}{N(N-1)}\\[0.2em]
+&=n\,\frac{M}{N}\,\biggl(1-\frac{M}{N}\biggr)\,\biggl(\frac{N-n}{N-1}\biggr)
 \end{aligned}
 $$
 
@@ -335,19 +335,19 @@ $$
 \mathrm{Var}(Y)&=\mathrm{Var}\biggl(\sum_{i=1}^{n}X_i\biggr)\\[0.45em]
 &=\sum_{i=1}^{n}\mathrm{Var}(X_i)\\[0.2em]
 &\qquad+2\mathop{\sum\sum}\limits_{i<j}\operatorname{Cov}(X_i,X_j)\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\frac{\,(N-M)\,}{N}\\[0.2em]
-&\qquad+n(n-1)\,\biggl[\,\frac{\,M(M-1)\,}{N(N-1)}\\[0.2em]
-&\qquad -\frac{\,M^{2}\,}{N^{2}}\,\biggr]\\[0.45em]
-&=n\,\frac{\,M\,}{N}-n\,\frac{\,M^{2}\,}{N^{2}}\\[0.2em]
-&\qquad+n(n-1)\,\frac{\,M(M-1)\,}{N(N-1)}\\[0.2em]
-&\qquad-n^{2}\,\frac{\,M^{2}\,}{N^{2}}+n\,\frac{\,M^{2}\,}{N^{2}}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\biggl[1+(n-1)\,\frac{\,(M-1)\,}{(N-1)}\\[0.2em]
-&\qquad -n\,\frac{\,M\,}{N}\biggr]\\[0.45em]
-&=n\,\frac{\,M\,}{N}\\[0.2em]
-&\qquad\times\frac{\,N(N-1)+(n-1)N(M-1)-nM(N-1)\,}{N(N-1)}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\frac{\,N^{2}-MN-nN+nM\,}{N(N-1)}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\frac{\,(N-M)(N-n)\,}{N(N-1)}\\[0.45em]
-&=n\,\frac{\,M\,}{N}\,\biggl(1-\frac{\,M\,}{N}\biggr)\,\biggl(\frac{\,N-n\,}{N-1}\biggr)
+&=n\,\frac{M}{N}\,\frac{(N-M)}{N}\\[0.2em]
+&\qquad+n(n-1)\,\biggl[\,\frac{M(M-1)}{N(N-1)}\\[0.2em]
+&\qquad -\frac{M^{2}}{N^{2}}\,\biggr]\\[0.45em]
+&=n\,\frac{M}{N}-n\,\frac{M^{2}}{N^{2}}\\[0.2em]
+&\qquad+n(n-1)\,\frac{M(M-1)}{N(N-1)}\\[0.2em]
+&\qquad-n^{2}\,\frac{M^{2}}{N^{2}}+n\,\frac{M^{2}}{N^{2}}\\[0.45em]
+&=n\,\frac{M}{N}\,\biggl[1+(n-1)\,\frac{(M-1)}{(N-1)}\\[0.2em]
+&\qquad -n\,\frac{M}{N}\biggr]\\[0.45em]
+&=n\,\frac{M}{N}\\[0.2em]
+&\qquad\times\frac{N(N-1)+(n-1)N(M-1)-nM(N-1)}{N(N-1)}\\[0.45em]
+&=n\,\frac{M}{N}\,\frac{N^{2}-MN-nN+nM}{N(N-1)}\\[0.45em]
+&=n\,\frac{M}{N}\,\frac{(N-M)(N-n)}{N(N-1)}\\[0.45em]
+&=n\,\frac{M}{N}\,\biggl(1-\frac{M}{N}\biggr)\,\biggl(\frac{N-n}{N-1}\biggr)
 \end{aligned}
 $$
 
@@ -368,9 +368,9 @@ $$
 
 [Theorem 3.16](#thm-covar-proper2) 由[共變異數性質](/lecture-notes/covariance/#thm-covar-proper)的第 (3) 與 (4) 兩款整合而得。線性組合的變異數，等於各項變異數乘上係數平方之後的加總，再加上兩倍的各對共變異數乘上兩個係數之後的加總。證明的作法是先把變異數寫成同一個線性組合與自己的共變異數，再逐項展開。兩個指標相同的那 $n$ 項各給出一個 <span class="text-nowrap">$a_i^{2}\mathrm{Var}(X_i)$，</span>指標不同的則兩兩成對，因而是 $i<j$ 之和的兩倍。
 
-當各項彼此[獨立](/lecture-notes/independent-random-variables/#def-indep-r-v)或零相關的時候，所有的共變異數都是 <span class="text-nowrap">$0$，</span>式子簡化為 $\mathrm{Var}\bigl(\sum_{i=1}^{n}a_iX_i\bigr)$ $=$ <span class="text-nowrap">$\sum_{i=1}^{n}a_i^{2}\mathrm{Var}(X_i)$，</span>這正是變異數[平方伸縮性](/lecture-notes/variance/#thm-variance-properties)的推廣；[沃德等式](/lecture-notes/wald-identity-gamblers-ruin/#thm-wald-identity)第二式在推導過程中所用到的 $\mathrm{Var}(S_{\sssig N}\mid N=n)$ $=$ $n\sigma_{\sssig X}^{2}$ 也由此而來。這個特例又衍生出 $\mathrm{Var}\bigl(\overline{X}\bigr)$ $=$ $\frac{\,\sigma_{\sssig X}^{2}\,}{n}$ 這個往後經常用到的結果。
+當各項彼此[獨立](/lecture-notes/independent-random-variables/#def-indep-r-v)或零相關的時候，所有的共變異數都是 <span class="text-nowrap">$0$，</span>式子簡化為 $\mathrm{Var}\bigl(\sum_{i=1}^{n}a_iX_i\bigr)$ $=$ <span class="text-nowrap">$\sum_{i=1}^{n}a_i^{2}\mathrm{Var}(X_i)$，</span>這正是變異數[平方伸縮性](/lecture-notes/variance/#thm-variance-properties)的推廣；[沃德等式](/lecture-notes/wald-identity-gamblers-ruin/#thm-wald-identity)第二式在推導過程中所用到的 $\mathrm{Var}(S_{\sssig N}\mid N=n)$ $=$ $n\sigma_{\sssig X}^{2}$ 也由此而來。這個特例又衍生出 $\mathrm{Var}\bigl(\overline{X}\bigr)$ $=$ $\frac{\sigma_{\sssig X}^{2}}{n}$ 這個往後經常用到的結果。
 
-兩道例題所加總的各項都不是彼此獨立的。[Example 3.39](#ex-bernoulli-sum-covariance) 由 $\mathbb{P}(X_i=1,X_j=1)=q$ 求得每一對的共變異數為 <span class="text-nowrap">$q-p^{2}$，</span>$n$ 項加總的變異數因而是 <span class="text-nowrap">$n\,p(1-p)+n(n-1)(q-p^{2})$；</span>該題的第二小題則說明 $X_i-\overline{X}$ 與 $\overline{X}$ 的共變異數為 <span class="text-nowrap">$0$，</span>關鍵是獨立使 $\operatorname{Cov}(X_i,\overline{X})$ 只留下 $\mathrm{Var}(X_i)$ 這一項，恰好與 $\mathrm{Var}\bigl(\overline{X}\bigr)$ 相消。[Example 3.40](#ex-hypergeometric-variance) 的取後不放回使各次抽取不獨立，變異數因而多出共變異數的部分，整理之後為 $n\frac{\,M\,}{N}\bigl(1-\frac{\,M\,}{N}\bigr)\frac{\,N-n\,}{N-1}$ 這一式，其中的 $\frac{\,N-n\,}{N-1}$ 即有限母體校正因子，而這一題的結果正是超幾何分配。
+兩道例題所加總的各項都不是彼此獨立的。[Example 3.39](#ex-bernoulli-sum-covariance) 由 $\mathbb{P}(X_i=1,X_j=1)=q$ 求得每一對的共變異數為 <span class="text-nowrap">$q-p^{2}$，</span>$n$ 項加總的變異數因而是 <span class="text-nowrap">$n\,p(1-p)+n(n-1)(q-p^{2})$；</span>該題的第二小題則說明 $X_i-\overline{X}$ 與 $\overline{X}$ 的共變異數為 <span class="text-nowrap">$0$，</span>關鍵是獨立使 $\operatorname{Cov}(X_i,\overline{X})$ 只留下 $\mathrm{Var}(X_i)$ 這一項，恰好與 $\mathrm{Var}\bigl(\overline{X}\bigr)$ 相消。[Example 3.40](#ex-hypergeometric-variance) 的取後不放回使各次抽取不獨立，變異數因而多出共變異數的部分，整理之後為 $n\frac{M}{N}\bigl(1-\frac{M}{N}\bigr)\frac{N-n}{N-1}$ 這一式，其中的 $\frac{N-n}{N-1}$ 即有限母體校正因子，而這一題的結果正是超幾何分配。
 
 [下一篇](/lecture-notes/covariance-matrix/)改以向量與矩陣的形式來表示一組多元隨機變數，並由此給出共變異數矩陣的定義。
 

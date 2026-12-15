@@ -105,14 +105,14 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}\biggl(Z>\frac{5}{\,\sigma\,}\biggr)=\mathbb{P}\biggl(Z<\frac{\,-5\,}{\sigma}\biggr)=0.005
+\mathbb{P}\biggl(Z>\frac{5}{\sigma}\biggr)=\mathbb{P}\biggl(Z<\frac{-5}{\sigma}\biggr)=0.005
 $$
 
 由此可得
 {: .topic-paren-cont}
 
 $$
-\frac{5}{\,\sigma\,}=2.575\qquad\therefore\,\sigma=\frac{5}{\,2.575\,}\fallingdotseq1.942
+\frac{5}{\sigma}=2.575\qquad\therefore\,\sigma=\frac{5}{2.575}\fallingdotseq1.942
 $$
 
 </div>
@@ -157,7 +157,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X<0.05)=\mathbb{P}\biggl(Z<\frac{\,0.05-0.08\,}{0.015}=-2\biggr)=0.0228
+\mathbb{P}(X<0.05)=\mathbb{P}\biggl(Z<\frac{0.05-0.08}{0.015}=-2\biggr)=0.0228
 $$
 
 </div>
@@ -165,7 +165,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X<0.05)&=\mathbb{P}\biggl(Z<\frac{\,0.05-0.08\,}{0.015}=-2\biggr)\\[0.3em]
+\mathbb{P}(X<0.05)&=\mathbb{P}\biggl(Z<\frac{0.05-0.08}{0.015}=-2\biggr)\\[0.3em]
 &=0.0228
 \end{aligned}
 $$
@@ -256,7 +256,7 @@ $$
 \mathbb{P}\bigl(\,&\lbrace0.05<Y\leqslant0.10\rbrace\mid 0.05<X\leqslant0.10\,\bigr)\\[0.45em]
 &=\frac{\mathbb{P}\bigl(\,\lbrace0.05<X\leqslant0.10\rbrace\ \cap\ \lbrace0.05<Y\leqslant0.10\rbrace\,\bigr)}{\mathbb{P}(\,0.05<X\leqslant0.10\,)}\\[0.45em]
 &=\frac{\mathbb{P}(\,0.05<X\leqslant0.10\,)\times\mathbb{P}(\,0.05<Y\leqslant0.10\,)}{\mathbb{P}(\,0.05<X\leqslant0.10\,)}\qquad(\,\because\ X\indep Y\,)\\[0.45em]
-&=\mathbb{P}(\,0.05<Y\leqslant0.10\,)=\mathbb{P}\biggl(\frac{\,0.05-0.095\,}{0.02}<Z<\frac{\,0.1-0.095\,}{0.02}\biggr)\\[0.45em]
+&=\mathbb{P}(\,0.05<Y\leqslant0.10\,)=\mathbb{P}\biggl(\frac{0.05-0.095}{0.02}<Z<\frac{0.1-0.095}{0.02}\biggr)\\[0.45em]
 &=\mathbb{P}(-2.25<Z<0.25)=0.5865
 \end{aligned}
 $$
@@ -276,8 +276,8 @@ $$
 &\qquad\Big/\mathbb{P}(\,0.05<X\leqslant0.10\,)\\[0.3em]
 &\qquad\qquad (\,\because\ X\indep Y\,)\\[0.3em]
 &=\mathbb{P}(\,0.05<Y\leqslant0.10\,)\\[0.3em]
-&=\mathbb{P}\biggl(\frac{\,0.05-0.095\,}{0.02}<Z\\[0.2em]
-&\qquad\qquad <\frac{\,0.1-0.095\,}{0.02}\biggr)\\[0.3em]
+&=\mathbb{P}\biggl(\frac{0.05-0.095}{0.02}<Z\\[0.2em]
+&\qquad\qquad <\frac{0.1-0.095}{0.02}\biggr)\\[0.3em]
 &=\mathbb{P}(-2.25<Z<0.25)=0.5865
 \end{aligned}
 $$
@@ -299,7 +299,7 @@ If <span class="text-nowrap">$Y\sim\mathcal{N}(2,4)$,</span> find $\mathbb{P}(1\
 
 $$
 \begin{aligned}
-\mathbb{P}(1\leqslant Y\leqslant4)&=\mathbb{P}(1<Y\leqslant4)=\mathbb{P}\biggl(\frac{\,1-2\,}{\sqrt{4}}<Z\leqslant\frac{\,4-2\,}{\sqrt{4}}\biggr)\\[0.45em]
+\mathbb{P}(1\leqslant Y\leqslant4)&=\mathbb{P}(1<Y\leqslant4)=\mathbb{P}\biggl(\frac{1-2}{\sqrt{4}}<Z\leqslant\frac{4-2}{\sqrt{4}}\biggr)\\[0.45em]
 &=\mathbb{P}(-0.5<Z\leqslant1)=\mathbb{P}(Z\leqslant1)-\mathbb{P}(Z\leqslant-0.5)\\[0.45em]
 &=\Phi(1)-\Phi(-0.5)
 \end{aligned}
@@ -311,7 +311,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(1\leqslant Y\leqslant4)&=\mathbb{P}(1<Y\leqslant4)\\[0.3em]
-&=\mathbb{P}\biggl(\frac{\,1-2\,}{\sqrt{4}}<Z\leqslant\frac{\,4-2\,}{\sqrt{4}}\biggr)\\[0.3em]
+&=\mathbb{P}\biggl(\frac{1-2}{\sqrt{4}}<Z\leqslant\frac{4-2}{\sqrt{4}}\biggr)\\[0.3em]
 &=\mathbb{P}(-0.5<Z\leqslant1)\\[0.3em]
 &=\mathbb{P}(Z\leqslant1)-\mathbb{P}(Z\leqslant-0.5)\\[0.3em]
 &=\Phi(1)-\Phi(-0.5)
@@ -356,7 +356,7 @@ $$
 &\qquad\qquad (\,\text{令}\ z=-t\,)\\[0.45em]
 &=\int^{\infty}_{0}2\,\phi(t)\bigl[1-\Phi(\lambda t)\bigr]\,dt+\int_{0}^{\infty}2\,\phi(z)\Phi(\lambda z)\,dz\\[0.45em]
 &=\int_{0}^{\infty}2\,\phi(z)\bigl[\bigl(1-\Phi(\lambda z)\bigr)+\Phi(\lambda z)\bigr]\,dz\\[0.45em]
-&=2\int_{0}^{\infty}\phi(z)\,dz=2\times\frac{1}{\,2\,}=1
+&=2\int_{0}^{\infty}\phi(z)\,dz=2\times\frac{1}{2}=1
 \end{aligned}
 $$
 
@@ -376,7 +376,7 @@ $$
 &\qquad+\int_{0}^{\infty}2\,\phi(z)\Phi(\lambda z)\,dz\\[0.3em]
 &=\int_{0}^{\infty}2\,\phi(z)\bigl[\bigl(1-\Phi(\lambda z)\bigr)\\[0.2em]
 &\qquad\qquad +\Phi(\lambda z)\bigr]\,dz\\[0.3em]
-&=2\int_{0}^{\infty}\phi(z)\,dz=2\times\frac{1}{\,2\,}=1
+&=2\int_{0}^{\infty}\phi(z)\,dz=2\times\frac{1}{2}=1
 \end{aligned}
 $$
 
@@ -437,10 +437,10 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}(y)&=\frac{\,d\,F_{\sssig Y}(y)\,}{d\,y}=\frac{d}{\,d\,y\,}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\\[0.45em]
-&=\frac{d}{\,d\,\sqrt{y}\,}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\times\frac{\,d\,\sqrt{y}\,}{d\,y}\\[0.45em]
-&=2\phi(\sqrt{y})\times\frac{1}{\,2\sqrt{y}\,}=2\,\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,(\sqrt{y})^{2}\,}{2}}\times\frac{1}{\,2\sqrt{y}\,}\\[0.45em]
-&=\frac{\,y^{-\frac{1}{2}}e^{-\frac{y}{2}}\,}{\sqrt{2\pi}}=\frac{\,y^{\frac{1}{2}-1}e^{-\frac{y}{2}}\,}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\ y\geqslant0
+f_{\sssig Y}(y)&=\frac{dF_{\sssig Y}(y)}{dy}=\frac{d}{dy}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\\[0.45em]
+&=\frac{d}{d\,\sqrt{y}}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\times\frac{d\sqrt{y}}{dy}\\[0.45em]
+&=2\phi(\sqrt{y})\times\frac{1}{2\sqrt{y}}=2\,\frac{1}{\sqrt{2\pi}}\,e^{-\frac{(\sqrt{y})^{2}}{2}}\times\frac{1}{2\sqrt{y}}\\[0.45em]
+&=\frac{y^{-\frac{1}{2}}e^{-\frac{y}{2}}}{\sqrt{2\pi}}=\frac{y^{\frac{1}{2}-1}e^{-\frac{y}{2}}}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\ y\geqslant0
 \end{aligned}
 $$
 
@@ -449,13 +449,13 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}(y)&=\frac{\,d\,F_{\sssig Y}(y)\,}{d\,y}\\[0.3em]
-&=\frac{d}{\,d\,y\,}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\\[0.3em]
-&=\frac{d}{\,d\,\sqrt{y}\,}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\\[0.2em]
-&\qquad\times\frac{\,d\,\sqrt{y}\,}{d\,y}\\[0.3em]
-&=2\phi(\sqrt{y})\times\frac{1}{\,2\sqrt{y}\,}\\[0.3em]
-&=2\,\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,(\sqrt{y})^{2}\,}{2}}\times\frac{1}{\,2\sqrt{y}\,}\\[0.3em]
-&=\frac{\,y^{-\frac{1}{2}}e^{-\frac{y}{2}}\,}{\sqrt{2\pi}}=\frac{\,y^{\frac{1}{2}-1}e^{-\frac{y}{2}}\,}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\\[0.3em]
+f_{\sssig Y}(y)&=\frac{dF_{\sssig Y}(y)}{dy}\\[0.3em]
+&=\frac{d}{dy}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\\[0.3em]
+&=\frac{d}{d\,\sqrt{y}}\left(2\int_{0}^{\sqrt{y}}\phi(z)\,dz\right)\\[0.2em]
+&\qquad\times\frac{d\sqrt{y}}{dy}\\[0.3em]
+&=2\phi(\sqrt{y})\times\frac{1}{2\sqrt{y}}\\[0.3em]
+&=2\,\frac{1}{\sqrt{2\pi}}\,e^{-\frac{(\sqrt{y})^{2}}{2}}\times\frac{1}{2\sqrt{y}}\\[0.3em]
+&=\frac{y^{-\frac{1}{2}}e^{-\frac{y}{2}}}{\sqrt{2\pi}}=\frac{y^{\frac{1}{2}-1}e^{-\frac{y}{2}}}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\\[0.3em]
 &\qquad\qquad y\geqslant0
 \end{aligned}
 $$
@@ -466,7 +466,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-Y=Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\Bigr)
+Y=Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{2},\ \beta=2\Bigr)
 $$
 
 此即
@@ -482,7 +482,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-[\,Z\geqslant0\,]\quad Y=Z^{2}\qquad\therefore\, Z=\sqrt{Y}\ \text{且}\ \mathbf{J}=\frac{\,d\,z\,}{\,d\,y\,}=\frac{1}{\,2\sqrt{y}\,}
+[\,Z\geqslant0\,]\quad Y=Z^{2}\qquad\therefore\, Z=\sqrt{Y}\ \text{且}\ \mathbf{J}=\frac{dz}{dy}=\frac{1}{2\sqrt{y}}
 $$
 
 </div>
@@ -492,7 +492,7 @@ $$
 \begin{aligned}
 [\,Z\geqslant0\,]\quad Y&=Z^{2}\\[0.35em]
 &\qquad\therefore\, Z=\sqrt{Y}\\[0.35em]
-&\qquad\text{且}\ \mathbf{J}=\frac{\,d\,z\,}{\,d\,y\,}=\frac{1}{\,2\sqrt{y}\,}
+&\qquad\text{且}\ \mathbf{J}=\frac{dz}{dy}=\frac{1}{2\sqrt{y}}
 \end{aligned}
 $$
 
@@ -504,7 +504,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Y}^{*}(y)=f_{\sssig Z}(\sqrt{y})\left\lvert\frac{1}{\,2\sqrt{y}\,}\right\rvert=2\,\phi(\sqrt{y})\Phi(\lambda\sqrt{y})\,\frac{1}{\,2\sqrt{y}\,}
+f_{\sssig Y}^{*}(y)=f_{\sssig Z}(\sqrt{y})\left\lvert\frac{1}{2\sqrt{y}}\right\rvert=2\,\phi(\sqrt{y})\Phi(\lambda\sqrt{y})\,\frac{1}{2\sqrt{y}}
 $$
 
 </div>
@@ -512,8 +512,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}^{*}(y)&=f_{\sssig Z}(\sqrt{y})\left\lvert\frac{1}{\,2\sqrt{y}\,}\right\rvert\\[0.3em]
-&=2\,\phi(\sqrt{y})\Phi(\lambda\sqrt{y})\,\frac{1}{\,2\sqrt{y}\,}
+f_{\sssig Y}^{*}(y)&=f_{\sssig Z}(\sqrt{y})\left\lvert\frac{1}{2\sqrt{y}}\right\rvert\\[0.3em]
+&=2\,\phi(\sqrt{y})\Phi(\lambda\sqrt{y})\,\frac{1}{2\sqrt{y}}
 \end{aligned}
 $$
 
@@ -522,7 +522,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-[\,Z<0\,]\quad Y=Z^{2}\qquad\therefore\, Z=-\sqrt{Y}\ \text{且}\ \mathbf{J}=\frac{\,d\,z\,}{\,d\,y\,}=\frac{-1}{\,2\sqrt{y}\,}
+[\,Z<0\,]\quad Y=Z^{2}\qquad\therefore\, Z=-\sqrt{Y}\ \text{且}\ \mathbf{J}=\frac{dz}{dy}=\frac{-1}{2\sqrt{y}}
 $$
 
 </div>
@@ -532,7 +532,7 @@ $$
 \begin{aligned}
 [\,Z<0\,]\quad Y&=Z^{2}\\[0.35em]
 &\qquad\therefore\, Z=-\sqrt{Y}\\[0.35em]
-&\qquad\text{且}\ \mathbf{J}=\frac{\,d\,z\,}{\,d\,y\,}=\frac{-1}{\,2\sqrt{y}\,}
+&\qquad\text{且}\ \mathbf{J}=\frac{dz}{dy}=\frac{-1}{2\sqrt{y}}
 \end{aligned}
 $$
 
@@ -545,8 +545,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}^{**}(y)&=f_{\sssig Z}(-\sqrt{y})\left\lvert\frac{-1}{\,2\sqrt{y}\,}\right\rvert=2\,\phi(-\sqrt{y})\Phi(-\lambda\sqrt{y})\,\frac{1}{\,2\sqrt{y}\,}\\[0.45em]
-&=2\,\phi(\sqrt{y})\bigl[1-\Phi(\lambda\sqrt{y})\bigr]\,\frac{1}{\,2\sqrt{y}\,}
+f_{\sssig Y}^{**}(y)&=f_{\sssig Z}(-\sqrt{y})\left\lvert\frac{-1}{2\sqrt{y}}\right\rvert=2\,\phi(-\sqrt{y})\Phi(-\lambda\sqrt{y})\,\frac{1}{2\sqrt{y}}\\[0.45em]
+&=2\,\phi(\sqrt{y})\bigl[1-\Phi(\lambda\sqrt{y})\bigr]\,\frac{1}{2\sqrt{y}}
 \end{aligned}
 $$
 
@@ -555,9 +555,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}^{**}(y)&=f_{\sssig Z}(-\sqrt{y})\left\lvert\frac{-1}{\,2\sqrt{y}\,}\right\rvert\\[0.3em]
-&=2\,\phi(-\sqrt{y})\Phi(-\lambda\sqrt{y})\,\frac{1}{\,2\sqrt{y}\,}\\[0.3em]
-&=2\,\phi(\sqrt{y})\bigl[1-\Phi(\lambda\sqrt{y})\bigr]\,\frac{1}{\,2\sqrt{y}\,}
+f_{\sssig Y}^{**}(y)&=f_{\sssig Z}(-\sqrt{y})\left\lvert\frac{-1}{2\sqrt{y}}\right\rvert\\[0.3em]
+&=2\,\phi(-\sqrt{y})\Phi(-\lambda\sqrt{y})\,\frac{1}{2\sqrt{y}}\\[0.3em]
+&=2\,\phi(\sqrt{y})\bigl[1-\Phi(\lambda\sqrt{y})\bigr]\,\frac{1}{2\sqrt{y}}
 \end{aligned}
 $$
 
@@ -570,8 +570,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}(y)&=f_{\sssig Y}^{*}(y)+f_{\sssig Y}^{**}(y)=2\,\phi(\sqrt{y})\,\frac{1}{\,2\sqrt{y}\,}\\[0.45em]
-&=\frac{\,y^{\frac{1}{2}-1}e^{-\frac{y}{2}}\,}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\ y\geqslant0
+f_{\sssig Y}(y)&=f_{\sssig Y}^{*}(y)+f_{\sssig Y}^{**}(y)=2\,\phi(\sqrt{y})\,\frac{1}{2\sqrt{y}}\\[0.45em]
+&=\frac{y^{\frac{1}{2}-1}e^{-\frac{y}{2}}}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\ y\geqslant0
 \end{aligned}
 $$
 
@@ -581,8 +581,8 @@ $$
 $$
 \begin{aligned}
 f_{\sssig Y}(y)&=f_{\sssig Y}^{*}(y)+f_{\sssig Y}^{**}(y)\\[0.3em]
-&=2\,\phi(\sqrt{y})\,\frac{1}{\,2\sqrt{y}\,}\\[0.3em]
-&=\frac{\,y^{\frac{1}{2}-1}e^{-\frac{y}{2}}\,}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\ y\geqslant0
+&=2\,\phi(\sqrt{y})\,\frac{1}{2\sqrt{y}}\\[0.3em]
+&=\frac{y^{\frac{1}{2}-1}e^{-\frac{y}{2}}}{2^{\frac{1}{2}}\Gamma\bigl(\frac{1}{2}\bigr)},\ y\geqslant0
 \end{aligned}
 $$
 
@@ -592,7 +592,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-Y=Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\Bigr)
+Y=Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{2},\ \beta=2\Bigr)
 $$
 
 此即
@@ -607,17 +607,17 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-$\mathrm{Gamma}\bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\bigr)$ 即為自由度 $1$ 的卡方分配 <span class="text-nowrap">$\chi^{2}(\nu=1)$，</span>後文介紹卡方分配時將正式建立此一關係。此外，標準常態變數的平方服從 $\chi^{2}(\nu=1)$ 分配；本題中的 $Z$ 雖非標準常態分配，但因 $\Phi(-z)=1-\Phi(z)$ 使正負半軸上的偏斜因子在平方轉換下相互抵消，故 $Z^{2}$ 仍服從同一 $\chi^{2}(\nu=1)$ 分配。
+$\mathrm{Gamma}\bigl(\alpha=\frac{1}{2},\ \beta=2\bigr)$ 即為自由度 $1$ 的卡方分配 <span class="text-nowrap">$\chi^{2}(\nu=1)$，</span>後文介紹卡方分配時將正式建立此一關係。此外，標準常態變數的平方服從 $\chi^{2}(\nu=1)$ 分配；本題中的 $Z$ 雖非標準常態分配，但因 $\Phi(-z)=1-\Phi(z)$ 使正負半軸上的偏斜因子在平方轉換下相互抵消，故 $Z^{2}$ 仍服從同一 $\chi^{2}(\nu=1)$ 分配。
 
 </div>
 
 ## 本篇小結
 
-[Example 4.44](#ex-normal-prob-1) 到 [Example 4.46](#ex-normal-prob-3) 三題的作法一致。把常態變數減去期望值再除以標準差，化為標準常態變數 <span class="text-nowrap">$Z$，</span>所求的機率便可以由標準常態的機率表達。[Example 4.44](#ex-normal-prob-1) 的第一小題把「不合格」寫成 $X>605$ 或 $X<595$ 這兩個互斥事件，標準化之後兩側各得 <span class="text-nowrap">$0.0062$，</span>合計為 <span class="text-nowrap">$0.0124$；</span>第二小題反過來，把不合格的機率固定為 <span class="text-nowrap">$1\%$，</span>由對稱性得到單側機率為 <span class="text-nowrap">$0.005$，</span>再由 $\frac{5}{\,\sigma\,}=2.575$ 解出所需的標準差。
+[Example 4.44](#ex-normal-prob-1) 到 [Example 4.46](#ex-normal-prob-3) 三題的作法一致。把常態變數減去期望值再除以標準差，化為標準常態變數 <span class="text-nowrap">$Z$，</span>所求的機率便可以由標準常態的機率表達。[Example 4.44](#ex-normal-prob-1) 的第一小題把「不合格」寫成 $X>605$ 或 $X<595$ 這兩個互斥事件，標準化之後兩側各得 <span class="text-nowrap">$0.0062$，</span>合計為 <span class="text-nowrap">$0.0124$；</span>第二小題反過來，把不合格的機率固定為 <span class="text-nowrap">$1\%$，</span>由對稱性得到單側機率為 <span class="text-nowrap">$0.005$，</span>再由 $\frac{5}{\sigma}=2.575$ 解出所需的標準差。
 
 [Example 4.45](#ex-normal-prob-2) 的第一小題只是單一常態變數的機率計算。第二小題要比較兩支股票的年報酬，作法是把 $\mathbb{P}(Y>X)$ 改寫成 $\mathbb{P}(Y-X>0)$ 這個形式，再由[上一篇](/lecture-notes/normal-distribution/)的線性組合可加性得知 $Y-X$ 仍為常態分配，其期望值為兩者的期望值之差、變異數為兩者的變異數之和。第三小題則先以條件機率的定義展開，再由獨立性把分子拆成兩個機率相乘，與分母約去之後只剩下 B 公司的那一項。[Example 4.46](#ex-normal-prob-3) 要求以 $\Phi(\cdot)$ 表達答案，因此標準化之後把結果留在 $\Phi(1)-\Phi(-0.5)$ 這個差，不再換算為數值。
 
-[Example 4.47](#ex-normal-prob-4) 換一個方向。第一小題驗證 $2\,\phi(z)\Phi(\lambda z)$ 是一個合法的 pdf。非負性由 $\phi$ 與 $\Phi$ 的非負性直接得到，積分為 $1$ 則是把積分範圍拆成負半線與正半線兩段，在負半線上代換 <span class="text-nowrap">$z=-t$，</span>再利用 $\phi$ 為偶函數以及 $\Phi(-\lambda t)=1-\Phi(\lambda t)$ 這條關係，使兩段的被積分函數合併為 <span class="text-nowrap">$2\,\phi(z)$，</span>其在正半線上的積分正好是 <span class="text-nowrap">$1$。</span>第二小題給了兩種作法。cdf 法先把 $F_{\sssig Y}(y)$ 化為 $2\int_{0}^{\sqrt{y}}\phi(z)\,dz$ 這個式子，再對 $y$ 微分；Jacobian 法則把 $Z\geqslant0$ 與 $Z<0$ 兩段各自轉換，兩個密度相加之後 $\Phi(\lambda\sqrt{y})$ 與 $1-\Phi(\lambda\sqrt{y})$ 恰好相消。兩種作法所得到的密度相同，都是 $\mathrm{Gamma}\bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\bigr)$ 這個分配，也就是 $\chi^{2}(\nu=1)$ 分配。
+[Example 4.47](#ex-normal-prob-4) 換一個方向。第一小題驗證 $2\,\phi(z)\Phi(\lambda z)$ 是一個合法的 pdf。非負性由 $\phi$ 與 $\Phi$ 的非負性直接得到，積分為 $1$ 則是把積分範圍拆成負半線與正半線兩段，在負半線上代換 <span class="text-nowrap">$z=-t$，</span>再利用 $\phi$ 為偶函數以及 $\Phi(-\lambda t)=1-\Phi(\lambda t)$ 這條關係，使兩段的被積分函數合併為 <span class="text-nowrap">$2\,\phi(z)$，</span>其在正半線上的積分正好是 <span class="text-nowrap">$1$。</span>第二小題給了兩種作法。cdf 法先把 $F_{\sssig Y}(y)$ 化為 $2\int_{0}^{\sqrt{y}}\phi(z)\,dz$ 這個式子，再對 $y$ 微分；Jacobian 法則把 $Z\geqslant0$ 與 $Z<0$ 兩段各自轉換，兩個密度相加之後 $\Phi(\lambda\sqrt{y})$ 與 $1-\Phi(\lambda\sqrt{y})$ 恰好相消。兩種作法所得到的密度相同，都是 $\mathrm{Gamma}\bigl(\alpha=\frac{1}{2},\ \beta=2\bigr)$ 這個分配，也就是 $\chi^{2}(\nu=1)$ 分配。
 
 值得留意的是，讓 $\lambda$ 完全消失的關鍵在於 $\Phi(-z)=1-\Phi(z)$ 這條關係。凡滿足 $h(x)+h(-x)=1$ 且 $0\leqslant h(x)\leqslant1$ 的函數都具有這項性質，這種函數稱作偏斜函數。也因為如此，[Example 4.47](#ex-normal-prob-4) 中的分配並不是標準常態分配，其平方卻同樣服從 $\chi^{2}(1)$ 分配。
 

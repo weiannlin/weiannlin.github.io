@@ -54,7 +54,7 @@ $$
 
 <ol class="topic-list-paren">
   <li>What is the distribution of <span class="text-nowrap">$U=3X+2Y$?</span></li>
-  <li>Find the mean and variance of <span class="text-nowrap">$V=\frac{2Y}{\,3X+2Y\,}$.</span></li>
+  <li>Find the mean and variance of <span class="text-nowrap">$V=\frac{2Y}{3X+2Y}$.</span></li>
 </ol>
 </div>
 
@@ -93,7 +93,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,2^{3}\Gamma(3)\,}x^{3-1}e^{\frac{-x}{2}},\ x>0\quad\text{及}\quad f_{\sssig Y}(y)=\frac{1}{\,3^{2}\Gamma(2)\,}y^{2-1}e^{\frac{-y}{3}},\ y>0
+f_{\sssig X}(x)=\frac{1}{2^{3}\Gamma(3)}\,x^{3-1}e^{\frac{-x}{2}},\ x>0\quad\text{及}\quad f_{\sssig Y}(y)=\frac{1}{3^{2}\Gamma(2)}\,y^{2-1}e^{\frac{-y}{3}},\ y>0
 $$
 
 </div>
@@ -101,8 +101,8 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig X}(x)=\frac{1}{\,2^{3}\Gamma(3)\,}x^{3-1}e^{\frac{-x}{2}},\ x>0\\[0.55em]
-\text{及}\quad f_{\sssig Y}(y)=\frac{1}{\,3^{2}\Gamma(2)\,}y^{2-1}e^{\frac{-y}{3}},\ y>0
+f_{\sssig X}(x)=\frac{1}{2^{3}\Gamma(3)}\,x^{3-1}e^{\frac{-x}{2}},\ x>0\\[0.55em]
+\text{及}\quad f_{\sssig Y}(y)=\frac{1}{3^{2}\Gamma(2)}\,y^{2-1}e^{\frac{-y}{3}},\ y>0
 \end{gathered}
 $$
 
@@ -115,8 +115,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=f_{\sssig X}(x)f_{\sssig Y}(y)=\frac{1}{\,2^{3}\Gamma(3)\,}x^{3-1}e^{\frac{-x}{2}}\times\frac{1}{\,3^{2}\Gamma(2)\,}y^{2-1}e^{\frac{-y}{3}}\\[0.45em]
-&=\frac{1}{\,2^{3}\Gamma(3)3^{2}\Gamma(2)\,}x^{3-1}y^{2-1}e^{\frac{-x}{2}+\frac{-y}{3}},\ \ x,y>0
+f_{\sssig XY}(x,y)&=f_{\sssig X}(x)f_{\sssig Y}(y)=\frac{1}{2^{3}\Gamma(3)}\,x^{3-1}e^{\frac{-x}{2}}\times\frac{1}{3^{2}\Gamma(2)}\,y^{2-1}e^{\frac{-y}{3}}\\[0.45em]
+&=\frac{1}{2^{3}\Gamma(3)3^{2}\Gamma(2)}\,x^{3-1}y^{2-1}e^{\frac{-x}{2}+\frac{-y}{3}},\ \ x,y>0
 \end{aligned}
 $$
 
@@ -126,15 +126,15 @@ $$
 $$
 \begin{aligned}
 f_{\sssig XY}(x,y)&=f_{\sssig X}(x)f_{\sssig Y}(y)\\[0.45em]
-&=\frac{1}{\,2^{3}\Gamma(3)\,}x^{3-1}e^{\frac{-x}{2}}\times\frac{1}{\,3^{2}\Gamma(2)\,}y^{2-1}e^{\frac{-y}{3}}\\[0.45em]
-&=\frac{1}{\,2^{3}\Gamma(3)3^{2}\Gamma(2)\,}x^{3-1}y^{2-1}e^{\frac{-x}{2}+\frac{-y}{3}},\\[0.25em]
+&=\frac{1}{2^{3}\Gamma(3)}\,x^{3-1}e^{\frac{-x}{2}}\times\frac{1}{3^{2}\Gamma(2)}\,y^{2-1}e^{\frac{-y}{3}}\\[0.45em]
+&=\frac{1}{2^{3}\Gamma(3)3^{2}\Gamma(2)}\,x^{3-1}y^{2-1}e^{\frac{-x}{2}+\frac{-y}{3}},\\[0.25em]
 &\quad x,y>0
 \end{aligned}
 $$
 
 </div>
 
-令 $U=3X+2Y$ 及 <span class="text-nowrap">$V=\frac{2Y}{\,3X+2Y\,}$，</span>則
+令 $U=3X+2Y$ 及 <span class="text-nowrap">$V=\frac{2Y}{3X+2Y}$，</span>則
 {: .topic-paren-cont}
 
 <div class="topic-math-follow-before" markdown="1">
@@ -143,7 +143,7 @@ $$
 \left\lbrace
 \begin{array}{l}
 U=3X+2Y\\[0.5em]
-V=\dfrac{2Y}{\,3X+2Y\,}
+V=\dfrac{2Y}{3X+2Y}
 \end{array}
 \right.
 $$
@@ -217,8 +217,8 @@ $$
 $$
 \begin{aligned}
 f_{\sssig UV}(u,v)&=f_{\sssig XY}\Bigl(\frac{u(1-v)}{3},\frac{uv}{2}\Bigr)\lvert\mathbf{J}\rvert\\[0.45em]
-&=\frac{1}{\,2^{3}\Gamma(3)3^{2}\Gamma(2)\,}\biggl[\frac{u(1-v)}{3}\biggr]^{3-1}\biggl[\frac{uv}{2}\biggr]^{2-1}e^{\frac{-\frac{u(1-v)}{3}}{2}+\frac{-\frac{uv}{2}}{3}}\biggl\lvert\frac{u}{6}\biggr\rvert\\[0.45em]
-&=\frac{1}{\,6^{5}\Gamma(2+3)\,}u^{5-1}e^{\frac{-u}{6}}\times\frac{\Gamma(2+3)}{\,\Gamma(2)\Gamma(3)\,}v^{2-1}(1-v)^{3-1},\ \ u>0,\ 0<v<1
+&=\frac{1}{2^{3}\Gamma(3)3^{2}\Gamma(2)}\biggl[\frac{u(1-v)}{3}\biggr]^{3-1}\biggl[\frac{uv}{2}\biggr]^{2-1}e^{\frac{-\frac{u(1-v)}{3}}{2}+\frac{-\frac{uv}{2}}{3}}\biggl\lvert\frac{u}{6}\biggr\rvert\\[0.45em]
+&=\frac{1}{6^{5}\Gamma(2+3)}\,u^{5-1}e^{\frac{-u}{6}}\times\frac{\Gamma(2+3)}{\Gamma(2)\Gamma(3)}\,v^{2-1}(1-v)^{3-1},\ \ u>0,\ 0<v<1
 \end{aligned}
 $$
 
@@ -228,10 +228,10 @@ $$
 $$
 \begin{aligned}
 f_{\sssig UV}(u,v)&=f_{\sssig XY}\Bigl(\frac{u(1-v)}{3},\frac{uv}{2}\Bigr)\lvert\mathbf{J}\rvert\\[0.45em]
-&=\frac{1}{\,2^{3}\Gamma(3)3^{2}\Gamma(2)\,}\biggl[\frac{u(1-v)}{3}\biggr]^{3-1}\\[0.25em]
+&=\frac{1}{2^{3}\Gamma(3)3^{2}\Gamma(2)}\biggl[\frac{u(1-v)}{3}\biggr]^{3-1}\\[0.25em]
 &\qquad\biggl[\frac{uv}{2}\biggr]^{2-1}e^{\frac{-\frac{u(1-v)}{3}}{2}+\frac{-\frac{uv}{2}}{3}}\biggl\lvert\frac{u}{6}\biggr\rvert\\[0.45em]
-&=\frac{1}{\,6^{5}\Gamma(2+3)\,}u^{5-1}e^{\frac{-u}{6}}\\[0.25em]
-&\qquad\times\frac{\Gamma(2+3)}{\,\Gamma(2)\Gamma(3)\,}v^{2-1}(1-v)^{3-1},\\[0.25em]
+&=\frac{1}{6^{5}\Gamma(2+3)}\,u^{5-1}e^{\frac{-u}{6}}\\[0.25em]
+&\qquad\times\frac{\Gamma(2+3)}{\Gamma(2)\Gamma(3)}\,v^{2-1}(1-v)^{3-1},\\[0.25em]
 &\quad u>0,\ 0<v<1
 \end{aligned}
 $$
@@ -265,7 +265,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(V)=\frac{2}{\,2+3\,}=\frac{2}{\,5\,},\ \ \ \mathrm{Var}(V)=\frac{2\times3}{\,(2+3+1)(2+3)^{2}\,}=\frac{1}{\,25\,}
+\mathbb{E}(V)=\frac{2}{2+3}=\frac{2}{5},\ \ \ \mathrm{Var}(V)=\frac{2\times3}{(2+3+1)(2+3)^{2}}=\frac{1}{25}
 $$
 
 </div>
@@ -273,8 +273,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(V)=\frac{2}{\,2+3\,}=\frac{2}{\,5\,},\\[0.55em]
-\mathrm{Var}(V)=\frac{2\times3}{\,(2+3+1)(2+3)^{2}\,}=\frac{1}{\,25\,}
+\mathbb{E}(V)=\frac{2}{2+3}=\frac{2}{5},\\[0.55em]
+\mathrm{Var}(V)=\frac{2\times3}{(2+3+1)(2+3)^{2}}=\frac{1}{25}
 \end{gathered}
 $$
 
@@ -289,10 +289,10 @@ $$
 Let $X_1, \ldots, X_n$ be a random sample from a distribution with mgf
 
 $$
-M_{\sssig X}(t)=e^{\mu t+\sigma^{2}\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+M_{\sssig X}(t)=e^{\mu t+\sigma^{2}\frac{t^{2}}{2}},\ t\in\mathbb{R}
 $$
 
-Find the distribution of the sample mean, <span class="text-nowrap">$\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i$.</span>
+Find the distribution of the sample mean, <span class="text-nowrap">$\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$.</span>
 </div>
 
 由於 $X_1, \ldots, X_n$ 為隨機樣本，故知道
@@ -300,7 +300,7 @@ Find the distribution of the sample mean, <span class="text-nowrap">$\overline{X
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig \overline{X}}(t)=\prod_{i=1}^{n}M_{\sssig X_i}\Bigl(\frac{1}{n}\,t\Bigr)=\prod_{i=1}^{n}e^{\mu\frac{t}{n}+\sigma^{2}\frac{\,\left(\frac{t}{n}\right)^{2}\,}{2}}=e^{\mu t+\frac{\sigma^{2}}{n}\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+M_{\sssig \overline{X}}(t)=\prod_{i=1}^{n}M_{\sssig X_i}\Bigl(\frac{1}{n}\,t\Bigr)=\prod_{i=1}^{n}e^{\mu\frac{t}{n}+\sigma^{2}\frac{\left(\frac{t}{n}\right)^{2}}{2}}=e^{\mu t+\frac{\sigma^{2}}{n}\frac{t^{2}}{2}},\ t\in\mathbb{R}
 $$
 
 </div>
@@ -309,8 +309,8 @@ $$
 $$
 \begin{aligned}
 M_{\sssig \overline{X}}(t)&=\prod_{i=1}^{n}M_{\sssig X_i}\Bigl(\frac{1}{n}\,t\Bigr)\\[0.45em]
-&=\prod_{i=1}^{n}e^{\mu\frac{t}{n}+\sigma^{2}\frac{\,\left(\frac{t}{n}\right)^{2}\,}{2}}\\[0.45em]
-&=e^{\mu t+\frac{\sigma^{2}}{n}\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+&=\prod_{i=1}^{n}e^{\mu\frac{t}{n}+\sigma^{2}\frac{\left(\frac{t}{n}\right)^{2}}{2}}\\[0.45em]
+&=e^{\mu t+\frac{\sigma^{2}}{n}\frac{t^{2}}{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -319,7 +319,7 @@ $$
 依 mgf 的唯一性可知
 
 $$
-\overline{X}\sim\mathcal{N}\Bigl(\mu,\frac{\,\sigma^{2}\,}{n}\Bigr)
+\overline{X}\sim\mathcal{N}\Bigl(\mu,\frac{\sigma^{2}}{n}\Bigr)
 $$
 
 </div>
@@ -632,7 +632,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-f_{\sssig U}(u)=\frac{d\,F_{\sssig U}(u)}{d\,u}=\left\lbrace
+f_{\sssig U}(u)=\frac{dF_{\sssig U}(u)}{du}=\left\lbrace
 \begin{array}{cl}
 u, &\ 0<u<1\\[0.4em]
 2-u, &\ 1\leqslant u<2
@@ -644,7 +644,7 @@ $$
 {: .topic-paren-item}
 
 $$
-X_i=e^{\frac{-W_i}{2}}\qquad\therefore\, \mathbf{J}=\frac{d\,x_i}{d\,w_i}=-\frac{1}{2}e^{-\frac{\,w_i\,}{2}}
+X_i=e^{\frac{-W_i}{2}}\qquad\therefore\, \mathbf{J}=\frac{dx_i}{dw_i}=-\frac{1}{2}\,e^{-\frac{w_i}{2}}
 $$
 
 又由於 $X_i\overset{\mathrm{iid}}{\sim}$ [$\mathcal{U}(0,1)$](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution) 成立，由 Jacobian 法可知
@@ -653,7 +653,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig W_i}(w_i)=f_{\sssig X_i}\bigl(e^{\frac{\,-w_i\,}{2}}\bigr)\lvert\mathbf{J}\rvert=1\times\biggl\lvert-\frac{1}{2}e^{-\frac{\,w_i\,}{2}}\biggr\rvert=\frac{1}{2}e^{-\frac{\,w_i\,}{2}},\ \ w_i>0
+f_{\sssig W_i}(w_i)=f_{\sssig X_i}\bigl(e^{\frac{-w_i}{2}}\bigr)\lvert\mathbf{J}\rvert=1\times\biggl\lvert-\frac{1}{2}\,e^{-\frac{w_i}{2}}\biggr\rvert=\frac{1}{2}\,e^{-\frac{w_i}{2}},\ \ w_i>0
 $$
 
 </div>
@@ -661,9 +661,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig W_i}(w_i)&=f_{\sssig X_i}\bigl(e^{\frac{\,-w_i\,}{2}}\bigr)\lvert\mathbf{J}\rvert\\[0.45em]
-&=1\times\biggl\lvert-\frac{1}{2}e^{-\frac{\,w_i\,}{2}}\biggr\rvert\\[0.45em]
-&=\frac{1}{2}e^{-\frac{\,w_i\,}{2}},\ \ w_i>0
+f_{\sssig W_i}(w_i)&=f_{\sssig X_i}\bigl(e^{\frac{-w_i}{2}}\bigr)\lvert\mathbf{J}\rvert\\[0.45em]
+&=1\times\biggl\lvert-\frac{1}{2}\,e^{-\frac{w_i}{2}}\biggr\rvert\\[0.45em]
+&=\frac{1}{2}\,e^{-\frac{w_i}{2}},\ \ w_i>0
 \end{aligned}
 $$
 
@@ -682,7 +682,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Y}(y)=\frac{1}{\,2^{n}\Gamma(n)\,}y^{n-1}e^{\frac{-y}{2}},\ \ y>0,\ \ \ \ \mathbb{E}(Y)=n\times2=2n,\ \ \ \mathrm{Var}(Y)=n\times2^{2}=4n
+f_{\sssig Y}(y)=\frac{1}{2^{n}\Gamma(n)}\,y^{n-1}e^{\frac{-y}{2}},\ \ y>0,\ \ \ \ \mathbb{E}(Y)=n\times2=2n,\ \ \ \mathrm{Var}(Y)=n\times2^{2}=4n
 $$
 
 </div>
@@ -690,7 +690,7 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig Y}(y)=\frac{1}{\,2^{n}\Gamma(n)\,}y^{n-1}e^{\frac{-y}{2}},\ \ y>0,\\[0.55em]
+f_{\sssig Y}(y)=\frac{1}{2^{n}\Gamma(n)}\,y^{n-1}e^{\frac{-y}{2}},\ \ y>0,\\[0.55em]
 \mathbb{E}(Y)=n\times2=2n,\\[0.55em]
 \mathrm{Var}(Y)=n\times2^{2}=4n
 \end{gathered}
@@ -748,7 +748,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X_{\sssig (n)}}(x)=\frac{d\,F_{\sssig X_{\sssig (n)}}(x)}{d\,x}=nx^{n-1},\ 0<x<1
+f_{\sssig X_{\sssig (n)}}(x)=\frac{dF_{\sssig X_{\sssig (n)}}(x)}{dx}=nx^{n-1},\ 0<x<1
 $$
 
 </div>
@@ -756,7 +756,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X_{\sssig (n)}}(x)&=\frac{d\,F_{\sssig X_{\sssig (n)}}(x)}{d\,x}\\[0.45em]
+f_{\sssig X_{\sssig (n)}}(x)&=\frac{dF_{\sssig X_{\sssig (n)}}(x)}{dx}\\[0.45em]
 &=nx^{n-1},\ 0<x<1
 \end{aligned}
 $$
@@ -776,20 +776,20 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X_{\sssig (n)})=\frac{n}{\,n+1\,},\ \ \mathrm{Var}(X_{\sssig (n)})=\frac{n\times1}{\,(n+1+1)(n+1)^{2}\,}=\frac{n}{\,(n+2)(n+1)^{2}\,}
+\mathbb{E}(X_{\sssig (n)})=\frac{n}{n+1},\ \ \mathrm{Var}(X_{\sssig (n)})=\frac{n\times1}{(n+1+1)(n+1)^{2}}=\frac{n}{(n+2)(n+1)^{2}}
 $$
 
 </div>
 <div class="topic-math-layout topic-math-layout--mobile" markdown="1">
 
 $$
-\mathbb{E}(X_{\sssig (n)})=\frac{n}{\,n+1\,}
+\mathbb{E}(X_{\sssig (n)})=\frac{n}{n+1}
 $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(X_{\sssig (n)})&=\frac{n\times1}{\,(n+1+1)(n+1)^{2}\,}\\[0.35em]
-&=\frac{n}{\,(n+2)(n+1)^{2}\,}
+\mathrm{Var}(X_{\sssig (n)})&=\frac{n\times1}{(n+1+1)(n+1)^{2}}\\[0.35em]
+&=\frac{n}{(n+2)(n+1)^{2}}
 \end{aligned}
 $$
 

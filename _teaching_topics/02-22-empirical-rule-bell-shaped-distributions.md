@@ -57,7 +57,7 @@ excerpt: "鐘形分配經驗法則指出，服從常態分配或可合理以常�
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-為什麼會說這個經驗法則是從常態分配而來呢？當 $X$ 服從常態分配時，我們可將其標準化為 $Z=\frac{\,X-\mu_{\sssig X}\,}{\sigma_{\sssig X}}$ 的形式，此時 $Z$ 服從**標準常態分配 <span lang="en">(standard normal distribution)</span>**。若以 $\Phi(\cdot)$ 表示 $Z$ 的 [cdf](/lecture-notes/cumulative-distribution-functions/#def-cdf)，並利用標準常態分配對原點 $0$ 的對稱性 $\Phi(-k)=1-\Phi(k)$ 及連續型單點機率為零的性質，則對任意正數 $k>0$ 皆有
+為什麼會說這個經驗法則是從常態分配而來呢？當 $X$ 服從常態分配時，我們可將其標準化為 $Z=\frac{X-\mu_{\sssig X}}{\sigma_{\sssig X}}$ 的形式，此時 $Z$ 服從**標準常態分配 <span lang="en">(standard normal distribution)</span>**。若以 $\Phi(\cdot)$ 表示 $Z$ 的 [cdf](/lecture-notes/cumulative-distribution-functions/#def-cdf)，並利用標準常態分配對原點 $0$ 的對稱性 $\Phi(-k)=1-\Phi(k)$ 及連續型單點機率為零的性質，則對任意正數 $k>0$ 皆有
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 

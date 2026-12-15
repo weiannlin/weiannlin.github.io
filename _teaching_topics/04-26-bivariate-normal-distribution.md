@@ -47,7 +47,7 @@ $\mu_1,\mu_2\in\mathbb{R}$ 分別為 $X$ 與 $Y$ 的期望值、$\sigma^{2}_1,\s
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig XY}(x,y)=\frac{1}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}e^{-\frac{\,Q(x,y)\,}{2}},\ -\infty<x,y<\infty
+f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\,e^{-\frac{Q(x,y)}{2}},\ -\infty<x,y<\infty
 $$
 
 </div>
@@ -55,7 +55,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=\frac{1}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}e^{-\frac{\,Q(x,y)\,}{2}},\\[0.25em]
+f_{\sssig XY}(x,y)&=\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\,e^{-\frac{Q(x,y)}{2}},\\[0.25em]
 &\qquad-\infty<x,y<\infty
 \end{aligned}
 $$
@@ -68,7 +68,7 @@ $$
 
 $$
 \begin{aligned}
-Q(x,y)&=\frac{1}{\,1-\rho^{2}\,}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}-2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)\\[0.25em]
+Q(x,y)&=\frac{1}{1-\rho^{2}}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}-2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)\\[0.25em]
 &\qquad+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\Biggr]
 \end{aligned}
 $$
@@ -78,7 +78,7 @@ $$
 
 $$
 \begin{aligned}
-Q(x,y)&=\frac{1}{\,1-\rho^{2}\,}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\\[0.25em]
+Q(x,y)&=\frac{1}{1-\rho^{2}}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\\[0.25em]
 &\qquad-2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)\\[0.25em]
 &\qquad+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\Biggr]
 \end{aligned}
@@ -140,10 +140,10 @@ $$
 
 $$
 \begin{aligned}
-Q(x,y)&=\frac{1}{\,1-\rho^{2}\,}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}-2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)\\[0.25em]
+Q(x,y)&=\frac{1}{1-\rho^{2}}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}-2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)\\[0.25em]
 &\qquad+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\Biggr]\\[0.45em]
-&=\frac{1}{\,1-\rho^{2}\,}\left[\left(\frac{y-\mu_2}{\sigma_2}-\rho\frac{x-\mu_1}{\sigma_1}\right)^{2}+(1-\rho^{2})\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\right]\\[0.45em]
-&=\frac{1}{\,1-\rho^{2}\,}\left[\left(\frac{y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]}{\sigma_2}\right)^{2}+(1-\rho^{2})\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\right]
+&=\frac{1}{1-\rho^{2}}\left[\left(\frac{y-\mu_2}{\sigma_2}-\rho\frac{x-\mu_1}{\sigma_1}\right)^{2}+(1-\rho^{2})\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\right]\\[0.45em]
+&=\frac{1}{1-\rho^{2}}\left[\left(\frac{y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]}{\sigma_2}\right)^{2}+(1-\rho^{2})\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\right]
 \end{aligned}
 $$
 
@@ -153,12 +153,12 @@ $$
 $$
 \begin{aligned}
 &Q(x,y)\\[0.25em]
-&=\frac{1}{\,1-\rho^{2}\,}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\\[0.25em]
+&=\frac{1}{1-\rho^{2}}\Biggl[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\\[0.25em]
 &\qquad-2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)\\[0.25em]
 &\qquad+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\Biggr]\\[0.45em]
-&=\frac{1}{\,1-\rho^{2}\,}\Biggl[\left(\frac{y-\mu_2}{\sigma_2}-\rho\frac{x-\mu_1}{\sigma_1}\right)^{2}\\[0.25em]
+&=\frac{1}{1-\rho^{2}}\Biggl[\left(\frac{y-\mu_2}{\sigma_2}-\rho\frac{x-\mu_1}{\sigma_1}\right)^{2}\\[0.25em]
 &\qquad+(1-\rho^{2})\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\Biggr]\\[0.45em]
-&=\frac{1}{\,1-\rho^{2}\,}\Biggl[\left(\frac{y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]}{\sigma_2}\right)^{2}\\[0.25em]
+&=\frac{1}{1-\rho^{2}}\Biggl[\left(\frac{y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]}{\sigma_2}\right)^{2}\\[0.25em]
 &\qquad+(1-\rho^{2})\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}\Biggr]
 \end{aligned}
 $$
@@ -171,9 +171,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dy=\int_{-\infty}^{\infty}\frac{1}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}e^{-\frac{\,Q(x,y)\,}{2}}\,dy\\[0.45em]
-&=\frac{\,e^{-\frac{\,(x-\mu_1)^{2}\,}{2\sigma_1^{2}}}\,}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}\int_{-\infty}^{\infty}e^{-\frac{\bigl(y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]\bigr)^{2}}{2\sigma_2^{2}(1-\rho^{2})}}\,dy\\[0.45em]
-&=\frac{\,e^{-\frac{\,(x-\mu_1)^{2}\,}{2\sigma_1^{2}}}\,}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}\sqrt{2\pi\sigma_2^{2}(1-\rho^{2})}=\frac{1}{\,\sqrt{2\pi\sigma^{2}_1}\,}e^{-\frac{\,(x-\mu_1)^{2}\,}{2\sigma_1^{2}}},\ -\infty<x<\infty
+f_{\sssig X}(x)&=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dy=\int_{-\infty}^{\infty}\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\,e^{-\frac{Q(x,y)}{2}}\,dy\\[0.45em]
+&=\frac{e^{-\frac{(x-\mu_1)^{2}}{2\sigma_1^{2}}}}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\int_{-\infty}^{\infty}e^{-\frac{\bigl(y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]\bigr)^{2}}{2\sigma_2^{2}(1-\rho^{2})}}\,dy\\[0.45em]
+&=\frac{e^{-\frac{(x-\mu_1)^{2}}{2\sigma_1^{2}}}}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\sqrt{2\pi\sigma_2^{2}(1-\rho^{2})}=\frac{1}{\sqrt{2\pi\sigma^{2}_1}}\,e^{-\frac{(x-\mu_1)^{2}}{2\sigma_1^{2}}},\ -\infty<x<\infty
 \end{aligned}
 $$
 
@@ -183,11 +183,11 @@ $$
 $$
 \begin{aligned}
 f_{\sssig X}(x)&=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dy\\[0.45em]
-&=\int_{-\infty}^{\infty}\frac{1}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}e^{-\frac{\,Q(x,y)\,}{2}}\,dy\\[0.45em]
-&=\frac{\,e^{-\frac{\,(x-\mu_1)^{2}\,}{2\sigma_1^{2}}}\,}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}\\[0.25em]
+&=\int_{-\infty}^{\infty}\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\,e^{-\frac{Q(x,y)}{2}}\,dy\\[0.45em]
+&=\frac{e^{-\frac{(x-\mu_1)^{2}}{2\sigma_1^{2}}}}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\\[0.25em]
 &\qquad\int_{-\infty}^{\infty}e^{-\frac{\bigl(y-\bigl[\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1)\bigr]\bigr)^{2}}{2\sigma_2^{2}(1-\rho^{2})}}\,dy\\[0.45em]
-&=\frac{\,e^{-\frac{\,(x-\mu_1)^{2}\,}{2\sigma_1^{2}}}\,}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}\sqrt{2\pi\sigma_2^{2}(1-\rho^{2})}\\[0.45em]
-&=\frac{1}{\,\sqrt{2\pi\sigma^{2}_1}\,}e^{-\frac{\,(x-\mu_1)^{2}\,}{2\sigma_1^{2}}},\\[0.25em]
+&=\frac{e^{-\frac{(x-\mu_1)^{2}}{2\sigma_1^{2}}}}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\sqrt{2\pi\sigma_2^{2}(1-\rho^{2})}\\[0.45em]
+&=\frac{1}{\sqrt{2\pi\sigma^{2}_1}}\,e^{-\frac{(x-\mu_1)^{2}}{2\sigma_1^{2}}},\\[0.25em]
 &\qquad-\infty<x<\infty
 \end{aligned}
 $$
@@ -250,8 +250,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X\mid Y}(x\mid y)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}=\frac{\,\frac{\,e^{-\frac{\,(y-\mu_2)^{2}\,}{2\sigma_2^{2}}}\,}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}}\,}{\frac{1}{\,\sqrt{2\pi\sigma^{2}_2}\,}e^{-\frac{\,(y-\mu_2)^{2}\,}{2\sigma_2^{2}}}}\\[0.45em]
-&=\frac{1}{\,\sqrt{2\pi\sigma_1^{2}(1-\rho^{2})}\,}e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}},\ -\infty<x<\infty
+f_{\sssig X\mid Y}(x\mid y)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}=\frac{\frac{e^{-\frac{(y-\mu_2)^{2}}{2\sigma_2^{2}}}}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}}}{\frac{1}{\sqrt{2\pi\sigma^{2}_2}}e^{-\frac{(y-\mu_2)^{2}}{2\sigma_2^{2}}}}\\[0.45em]
+&=\frac{1}{\sqrt{2\pi\sigma_1^{2}(1-\rho^{2})}}\,e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}},\ -\infty<x<\infty
 \end{aligned}
 $$
 
@@ -260,9 +260,9 @@ $$
 
 $$
 \begin{aligned}
-&f_{\sssig X\mid Y}(x\mid y)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}\\[0.45em]
-&=\frac{\,\frac{\,e^{-\frac{\,(y-\mu_2)^{2}\,}{2\sigma_2^{2}}}\,}{\,2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}\,}e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}}\,}{\frac{1}{\,\sqrt{2\pi\sigma^{2}_2}\,}e^{-\frac{\,(y-\mu_2)^{2}\,}{2\sigma_2^{2}}}}\\[0.45em]
-&=\frac{1}{\,\sqrt{2\pi\sigma_1^{2}(1-\rho^{2})}\,}e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}},\\[0.25em]
+&f_{\sssig X\mid Y}(x\mid y)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}\\[0.45em]
+&=\frac{\frac{e^{-\frac{(y-\mu_2)^{2}}{2\sigma_2^{2}}}}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}}}{\frac{1}{\sqrt{2\pi\sigma^{2}_2}}e^{-\frac{(y-\mu_2)^{2}}{2\sigma_2^{2}}}}\\[0.45em]
+&=\frac{1}{\sqrt{2\pi\sigma_1^{2}(1-\rho^{2})}}\,e^{-\frac{\bigl(x-\bigl[\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2)\bigr]\bigr)^{2}}{2\sigma_1^{2}(1-\rho^{2})}},\\[0.25em]
 &\qquad-\infty<x<\infty
 \end{aligned}
 $$
@@ -371,8 +371,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=\frac{1}{\,2\pi\sigma_1\sigma_2\,}e^{\frac{-1}{2}\left[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\right]}\\[0.45em]
-&=\left[\frac{1}{\,\sqrt{2\pi\sigma_1^{2}}\,}\,e^{\frac{-1}{2}\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}}\right]\left[\frac{1}{\,\sqrt{2\pi\sigma_2^{2}}\,}\,e^{\frac{-1}{2}\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}}\right]=f_{\sssig X}(x)f_{\sssig Y}(y)
+f_{\sssig XY}(x,y)&=\frac{1}{2\pi\sigma_1\sigma_2}\,e^{\frac{-1}{2}\left[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\right]}\\[0.45em]
+&=\left[\frac{1}{\sqrt{2\pi\sigma_1^{2}}}\,e^{\frac{-1}{2}\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}}\right]\left[\frac{1}{\sqrt{2\pi\sigma_2^{2}}}\,e^{\frac{-1}{2}\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}}\right]=f_{\sssig X}(x)f_{\sssig Y}(y)
 \end{aligned}
 $$
 
@@ -381,9 +381,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=\frac{1}{\,2\pi\sigma_1\sigma_2\,}e^{\frac{-1}{2}\left[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\right]}\\[0.45em]
-&=\left[\frac{1}{\,\sqrt{2\pi\sigma_1^{2}}\,}\,e^{\frac{-1}{2}\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}}\right]\\[0.25em]
-&\qquad\left[\frac{1}{\,\sqrt{2\pi\sigma_2^{2}}\,}\,e^{\frac{-1}{2}\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}}\right]\\[0.45em]
+f_{\sssig XY}(x,y)&=\frac{1}{2\pi\sigma_1\sigma_2}\,e^{\frac{-1}{2}\left[\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}+\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}\right]}\\[0.45em]
+&=\left[\frac{1}{\sqrt{2\pi\sigma_1^{2}}}\,e^{\frac{-1}{2}\left(\frac{x-\mu_1}{\sigma_1}\right)^{2}}\right]\\[0.25em]
+&\qquad\left[\frac{1}{\sqrt{2\pi\sigma_2^{2}}}\,e^{\frac{-1}{2}\left(\frac{y-\mu_2}{\sigma_2}\right)^{2}}\right]\\[0.45em]
 &=f_{\sssig X}(x)f_{\sssig Y}(y)
 \end{aligned}
 $$
@@ -484,7 +484,7 @@ $$
 
 ## 本篇小結
 
-[Definition 4.25](#def-bivariate-normal) 的二元常態分配以五個參數界定，其中 $\mu_1$ 與 $\mu_2$ 是兩個期望值、$\sigma_1^{2}$ 與 $\sigma_2^{2}$ 是兩個變異數、$\rho$ (<span class="text-nowrap">$-1<\rho<1$</span>) 是兩者之間的相關係數，值域為整個平面。它的機率密度函數是 $\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}e^{-\frac{Q(x,y)}{2}}$ 這個式子，其中 $Q(x,y)$ 是一個把 $\frac{x-\mu_1}{\sigma_1}$ 與 $\frac{y-\mu_2}{\sigma_2}$ 兩項標準化變數配起來的二次形式，[聯合動差母函數](/lecture-notes/cross-moments-joint-mgf/#def-joint-mgf)則是 $e^{\mu_1t_1+\mu_2t_2+\frac{1}{2}(\sigma^{2}_1t_1^{2}+2\rho\sigma_1\sigma_2t_1t_2+\sigma^{2}_2t_2^{2})}$ 這個函數。
+[Definition 4.25](#def-bivariate-normal) 的二元常態分配以五個參數界定，其中 $\mu_1$ 與 $\mu_2$ 是兩個期望值、$\sigma_1^{2}$ 與 $\sigma_2^{2}$ 是兩個變異數、$\rho$ (<span class="text-nowrap">$-1<\rho<1$</span>) 是兩者之間的相關係數，值域為整個平面。它的機率密度函數是 $\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\,e^{-\frac{Q(x,y)}{2}}$ 這個式子，其中 $Q(x,y)$ 是一個把 $\frac{x-\mu_1}{\sigma_1}$ 與 $\frac{y-\mu_2}{\sigma_2}$ 兩項標準化變數配起來的二次形式，[聯合動差母函數](/lecture-notes/cross-moments-joint-mgf/#def-joint-mgf)則是 $e^{\mu_1t_1+\mu_2t_2+\frac{1}{2}(\sigma^{2}_1t_1^{2}+2\rho\sigma_1\sigma_2t_1t_2+\sigma^{2}_2t_2^{2})}$ 這個函數。
 
 定義之後的六點說明，前五點各給一項性質。第一點是邊際分配。把 $Q(x,y)$ 對 $y$ 配成完全平方，剩下的一項恰好只含 <span class="text-nowrap">$x$，</span>對 $y$ 積分之後那個常態核心給出積分值 $\sqrt{2\pi\sigma_2^{2}(1-\rho^{2})}$ 這一因子，與前面的常數相約之後正好剩下 $\mathcal{N}(\mu_1,\sigma_1^{2})$ 的機率密度函數。要留意的是反過來並不成立。兩個常態分配未必能組成一個二元常態分配，不獨立的時候尤其如此。
 

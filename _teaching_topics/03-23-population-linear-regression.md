@@ -28,8 +28,8 @@ excerpt: "當條件期望值 $\\mathbb{E}(Y\\mid X=x)$ 為 $x$ 的線性函數�
 
 $$
 \begin{gathered}
-\mathbb{E}(Y\mid X=x)=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}(x-\mu_{\sssig X})\\[0.55em]
-\text{或是}\quad\mathbb{E}(X\mid Y=y)=\mu_{\sssig X}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}(y-\mu_{\sssig Y})
+\mathbb{E}(Y\mid X=x)=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}(x-\mu_{\sssig X})\\[0.55em]
+\text{或是}\quad\mathbb{E}(X\mid Y=y)=\mu_{\sssig X}+\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}(y-\mu_{\sssig Y})
 \end{gathered}
 $$
 
@@ -38,8 +38,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(Y\mid X=x)=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}(x-\mu_{\sssig X})\\[0.45em]
-\text{或是}\quad\mathbb{E}(X\mid Y=y)=\mu_{\sssig X}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}(y-\mu_{\sssig Y})
+\mathbb{E}(Y\mid X=x)=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}(x-\mu_{\sssig X})\\[0.45em]
+\text{或是}\quad\mathbb{E}(X\mid Y=y)=\mu_{\sssig X}+\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}(y-\mu_{\sssig Y})
 \end{gathered}
 $$
 
@@ -129,8 +129,8 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \mathbb{E}(Y\mid X=x)&=\mu_{\sssig Y}-\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\,\sigma_{\sssig X}\,}\mu_{\sssig X}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}x\\[0.45em]
-&=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}(x-\mu_{\sssig X})
+\Longrightarrow\ \mathbb{E}(Y\mid X=x)&=\mu_{\sssig Y}-\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}\mu_{\sssig X}+\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}x\\[0.45em]
+&=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}(x-\mu_{\sssig X})
 \end{aligned}
 $$
 
@@ -139,8 +139,8 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \mathbb{E}(Y\mid X=x)&=\mu_{\sssig Y}-\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\,\sigma_{\sssig X}\,}\mu_{\sssig X}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}x\\[0.45em]
-&=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}(x-\mu_{\sssig X})
+\Longrightarrow\ \mathbb{E}(Y\mid X=x)&=\mu_{\sssig Y}-\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}\mu_{\sssig X}+\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}x\\[0.45em]
+&=\mu_{\sssig Y}+\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}(x-\mu_{\sssig X})
 \end{aligned}
 $$
 
@@ -169,7 +169,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\alpha_0=\mu_{\sssig X}-\frac{\,\sigma_{\sssig XY}\,}{\sigma^{2}_{\sssig Y}}\mu_{\sssig Y}=\mu_{\sssig X}-\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}\mu_{\sssig Y}\quad\text{與}\quad\alpha_1=\frac{\,\sigma_{\sssig XY}\,}{\sigma^{2}_{\sssig Y}}=\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}
+\alpha_0=\mu_{\sssig X}-\frac{\sigma_{\sssig XY}}{\sigma^{2}_{\sssig Y}}\mu_{\sssig Y}=\mu_{\sssig X}-\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}\mu_{\sssig Y}\quad\text{與}\quad\alpha_1=\frac{\sigma_{\sssig XY}}{\sigma^{2}_{\sssig Y}}=\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}
 $$
 
 </div>
@@ -177,8 +177,8 @@ $$
 
 $$
 \begin{gathered}
-\alpha_0=\mu_{\sssig X}-\frac{\,\sigma_{\sssig XY}\,}{\sigma^{2}_{\sssig Y}}\mu_{\sssig Y}=\mu_{\sssig X}-\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}\mu_{\sssig Y}\\[0.55em]
-\text{與}\quad\alpha_1=\frac{\,\sigma_{\sssig XY}\,}{\sigma^{2}_{\sssig Y}}=\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}
+\alpha_0=\mu_{\sssig X}-\frac{\sigma_{\sssig XY}}{\sigma^{2}_{\sssig Y}}\mu_{\sssig Y}=\mu_{\sssig X}-\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}\mu_{\sssig Y}\\[0.55em]
+\text{與}\quad\alpha_1=\frac{\sigma_{\sssig XY}}{\sigma^{2}_{\sssig Y}}=\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}
 \end{gathered}
 $$
 
@@ -190,7 +190,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow-before" markdown="1">
 
 $$
-\beta_1\cdot\alpha_1=\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}\cdot\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}=\rho^{2}_{\sssig XY}
+\beta_1\cdot\alpha_1=\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}\cdot\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}=\rho^{2}_{\sssig XY}
 $$
 
 </div>
@@ -198,7 +198,7 @@ $$
 
 $$
 \begin{aligned}
-\beta_1\cdot\alpha_1&=\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}\cdot\rho_{\sssig XY}\frac{\,\sigma_{\sssig X}\,}{\sigma_{\sssig Y}}=\rho^{2}_{\sssig XY}
+\beta_1\cdot\alpha_1&=\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}\cdot\rho_{\sssig XY}\frac{\sigma_{\sssig X}}{\sigma_{\sssig Y}}=\rho^{2}_{\sssig XY}
 \end{aligned}
 $$
 
@@ -273,7 +273,7 @@ $$
 $$
 
 <ol class="topic-list-paren">
-  <li>Find <span class="text-nowrap">$\frac{\,\mathrm{Var}(Y)\,}{\mathrm{Var}(X)}$.</span></li>
+  <li>Find <span class="text-nowrap">$\frac{\mathrm{Var}(Y)}{\mathrm{Var}(X)}$.</span></li>
   <li>Given that <span class="text-nowrap">$\mathbb{E}(X)=170$,</span> find <span class="text-nowrap">$\mathbb{E}(Y)$.</span></li>
 </ol>
 </div>
@@ -284,20 +284,20 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow-before" markdown="1">
 
 $$
-0.25=\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}\quad\text{故}\quad\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}=\frac{0.25}{\,0.65\,}=\frac{5}{\,13\,}\qquad\therefore\, \frac{\,\mathrm{Var}(Y)\,}{\mathrm{Var}(X)}=\frac{5^{2}}{\,13^{2}\,}=\frac{25}{\,169\,}
+0.25=\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}\quad\text{故}\quad\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}=\frac{0.25}{0.65}=\frac{5}{13}\qquad\therefore\, \frac{\mathrm{Var}(Y)}{\mathrm{Var}(X)}=\frac{5^{2}}{13^{2}}=\frac{25}{169}
 $$
 
 </div>
 <div class="topic-math-layout topic-math-layout--mobile topic-math-follow-before" markdown="1">
 
 $$
-0.25=\rho_{\sssig XY}\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}
+0.25=\rho_{\sssig XY}\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}
 $$
 
 $$
 \begin{aligned}
-\text{故}\quad\frac{\,\sigma_{\sssig Y}\,}{\sigma_{\sssig X}}&=\frac{0.25}{\,0.65\,}=\frac{5}{\,13\,}\\[0.4em]
-&\qquad\therefore\, \frac{\,\mathrm{Var}(Y)\,}{\mathrm{Var}(X)}=\frac{5^{2}}{\,13^{2}\,}=\frac{25}{\,169\,}
+\text{故}\quad\frac{\sigma_{\sssig Y}}{\sigma_{\sssig X}}&=\frac{0.25}{0.65}=\frac{5}{13}\\[0.4em]
+&\qquad\therefore\, \frac{\mathrm{Var}(Y)}{\mathrm{Var}(X)}=\frac{5^{2}}{13^{2}}=\frac{25}{169}
 \end{aligned}
 $$
 
@@ -339,7 +339,7 @@ Let $(X,Y)$ have joint pmf
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig XY}(x,y)=\frac{2}{\,n(n+1)\,},\quad \text{where}\ \ y=1,2,\ldots,x,\ \ x=1,2,\ldots,n
+p_{\sssig XY}(x,y)=\frac{2}{n(n+1)},\quad \text{where}\ \ y=1,2,\ldots,x,\ \ x=1,2,\ldots,n
 $$
 
 </div>
@@ -347,7 +347,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig XY}(x,y)&=\frac{2}{\,n(n+1)\,},\\[0.55em]
+p_{\sssig XY}(x,y)&=\frac{2}{n(n+1)},\\[0.55em]
 &\quad \text{where}\ \ y=1,2,\ldots,x,\\[0.2em]
 &\qquad\ \ x=1,2,\ldots,n
 \end{aligned}
@@ -368,7 +368,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig Y}(y)=\sum_{x=y}^{n}\frac{2}{\,n(n+1)\,}=\frac{2}{\,n(n+1)\,}(n-y+1),\ y=1,2,\ldots,n
+p_{\sssig Y}(y)=\sum_{x=y}^{n}\frac{2}{n(n+1)}=\frac{2}{n(n+1)}(n-y+1),\ y=1,2,\ldots,n
 $$
 
 </div>
@@ -376,8 +376,8 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig Y}(y)&=\sum_{x=y}^{n}\frac{2}{\,n(n+1)\,}\\[0.45em]
-&=\frac{2}{\,n(n+1)\,}(n-y+1),\\[0.2em]
+p_{\sssig Y}(y)&=\sum_{x=y}^{n}\frac{2}{n(n+1)}\\[0.45em]
+&=\frac{2}{n(n+1)}(n-y+1),\\[0.2em]
 &\quad y=1,2,\ldots,n
 \end{aligned}
 $$
@@ -387,7 +387,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig X\mid Y}(x\mid y)=\frac{\,p_{\sssig XY}(x,y)\,}{p_{\sssig Y}(y)}=\frac{1}{\,n-y+1\,},\ 1\leqslant y\leqslant x\leqslant n,\ x,y\in\mathbb{N}
+p_{\sssig X\mid Y}(x\mid y)=\frac{p_{\sssig XY}(x,y)}{p_{\sssig Y}(y)}=\frac{1}{n-y+1},\ 1\leqslant y\leqslant x\leqslant n,\ x,y\in\mathbb{N}
 $$
 
 </div>
@@ -395,7 +395,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X\mid Y}(x\mid y)&=\frac{\,p_{\sssig XY}(x,y)\,}{p_{\sssig Y}(y)}=\frac{1}{\,n-y+1\,},\\[0.2em]
+p_{\sssig X\mid Y}(x\mid y)&=\frac{p_{\sssig XY}(x,y)}{p_{\sssig Y}(y)}=\frac{1}{n-y+1},\\[0.2em]
 &\quad 1\leqslant y\leqslant x\leqslant n,\ x,y\in\mathbb{N}
 \end{aligned}
 $$
@@ -409,8 +409,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X\mid Y=y)&=\sum_{x=y}^{n}x\,p_{\sssig X\mid Y}(x\mid y)=\frac{1}{\,n-y+1\,}\frac{\,(y+n)(n-y+1)\,}{2}\\[0.45em]
-&=\frac{\,y\,}{2}+\frac{\,n\,}{\,2\,},\ y=1,\ldots,n
+\mathbb{E}(X\mid Y=y)&=\sum_{x=y}^{n}x\,p_{\sssig X\mid Y}(x\mid y)=\frac{1}{n-y+1}\frac{(y+n)(n-y+1)}{2}\\[0.45em]
+&=\frac{y}{2}+\frac{n}{2},\ y=1,\ldots,n
 \end{aligned}
 $$
 
@@ -420,8 +420,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X\mid Y=y)&=\sum_{x=y}^{n}x\,p_{\sssig X\mid Y}(x\mid y)\\[0.45em]
-&=\frac{1}{\,n-y+1\,}\frac{\,(y+n)(n-y+1)\,}{2}\\[0.45em]
-&=\frac{\,y\,}{2}+\frac{\,n\,}{\,2\,},\ y=1,\ldots,n
+&=\frac{1}{n-y+1}\frac{(y+n)(n-y+1)}{2}\\[0.45em]
+&=\frac{y}{2}+\frac{n}{2},\ y=1,\ldots,n
 \end{aligned}
 $$
 
@@ -433,7 +433,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig X}(x)=\sum_{y=1}^{x}\frac{2}{\,n(n+1)\,}=\frac{2x}{\,n(n+1)\,},\ x=1,2,\ldots,n
+p_{\sssig X}(x)=\sum_{y=1}^{x}\frac{2}{n(n+1)}=\frac{2x}{n(n+1)},\ x=1,2,\ldots,n
 $$
 
 </div>
@@ -441,7 +441,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X}(x)&=\sum_{y=1}^{x}\frac{2}{\,n(n+1)\,}=\frac{2x}{\,n(n+1)\,},\\[0.2em]
+p_{\sssig X}(x)&=\sum_{y=1}^{x}\frac{2}{n(n+1)}=\frac{2x}{n(n+1)},\\[0.2em]
 &\quad x=1,2,\ldots,n
 \end{aligned}
 $$
@@ -451,7 +451,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig Y\mid X}(y\mid x)=\frac{\,p_{\sssig XY}(x,y)\,}{p_{\sssig X}(x)}=\frac{1}{\,x\,},\ 1\leqslant y\leqslant x\leqslant n,\ x,y\in\mathbb{N}
+p_{\sssig Y\mid X}(y\mid x)=\frac{p_{\sssig XY}(x,y)}{p_{\sssig X}(x)}=\frac{1}{x},\ 1\leqslant y\leqslant x\leqslant n,\ x,y\in\mathbb{N}
 $$
 
 </div>
@@ -459,7 +459,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig Y\mid X}(y\mid x)&=\frac{\,p_{\sssig XY}(x,y)\,}{p_{\sssig X}(x)}=\frac{1}{\,x\,},\\[0.2em]
+p_{\sssig Y\mid X}(y\mid x)&=\frac{p_{\sssig XY}(x,y)}{p_{\sssig X}(x)}=\frac{1}{x},\\[0.2em]
 &\quad 1\leqslant y\leqslant x\leqslant n,\ x,y\in\mathbb{N}
 \end{aligned}
 $$
@@ -473,8 +473,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(Y\mid X=x)&=\sum_{y=1}^{x}y\,p_{\sssig Y\mid X}(y\mid x)=\frac{1}{\,x\,}\frac{\,x(x+1)\,}{2}\\[0.45em]
-&=\frac{\,x\,}{2}+\frac{1}{\,2\,},\ x=1,\ldots,n
+\mathbb{E}(Y\mid X=x)&=\sum_{y=1}^{x}y\,p_{\sssig Y\mid X}(y\mid x)=\frac{1}{x}\frac{x(x+1)}{2}\\[0.45em]
+&=\frac{x}{2}+\frac{1}{2},\ x=1,\ldots,n
 \end{aligned}
 $$
 
@@ -484,18 +484,18 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y\mid X=x)&=\sum_{y=1}^{x}y\,p_{\sssig Y\mid X}(y\mid x)\\[0.45em]
-&=\frac{1}{\,x\,}\frac{\,x(x+1)\,}{2}\\[0.45em]
-&=\frac{\,x\,}{2}+\frac{1}{\,2\,},\ x=1,\ldots,n
+&=\frac{1}{x}\frac{x(x+1)}{2}\\[0.45em]
+&=\frac{x}{2}+\frac{1}{2},\ x=1,\ldots,n
 \end{aligned}
 $$
 
 </div>
 
-(3) 兩條迴歸式的斜率都是 <span class="text-nowrap">$\frac{1}{\,2\,}$，</span>故
+(3) 兩條迴歸式的斜率都是 <span class="text-nowrap">$\frac{1}{2}$，</span>故
 {: .topic-paren-item}
 
 $$
-\rho_{\sssig XY}=+\sqrt{\frac{1}{\,2\,}\times\frac{1}{\,2\,}}=\frac{1}{\,2\,}
+\rho_{\sssig XY}=+\sqrt{\frac{1}{2}\times\frac{1}{2}}=\frac{1}{2}
 $$
 
 </div>

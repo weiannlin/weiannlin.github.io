@@ -148,7 +148,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-e^{\lambda}=e^{0}\frac{\lambda^{0}}{\,0!\,}+e^{0}\frac{\lambda^{1}}{\,1!\,}+e^{0}\frac{\lambda^{2}}{\,2!\,}+\cdots=\sum_{x=0}^{\infty}\frac{\lambda^{x}}{\,x!\,}
+e^{\lambda}=e^{0}\frac{\lambda^{0}}{0!}+e^{0}\frac{\lambda^{1}}{1!}+e^{0}\frac{\lambda^{2}}{2!}+\cdots=\sum_{x=0}^{\infty}\frac{\lambda^{x}}{x!}
 $$
 
 </div>
@@ -156,8 +156,8 @@ $$
 
 $$
 \begin{aligned}
-e^{\lambda}&=e^{0}\frac{\lambda^{0}}{\,0!\,}+e^{0}\frac{\lambda^{1}}{\,1!\,}+e^{0}\frac{\lambda^{2}}{\,2!\,}+\cdots\\[0.35em]
-&=\sum_{x=0}^{\infty}\frac{\lambda^{x}}{\,x!\,}
+e^{\lambda}&=e^{0}\frac{\lambda^{0}}{0!}+e^{0}\frac{\lambda^{1}}{1!}+e^{0}\frac{\lambda^{2}}{2!}+\cdots\\[0.35em]
+&=\sum_{x=0}^{\infty}\frac{\lambda^{x}}{x!}
 \end{aligned}
 $$
 
@@ -195,7 +195,7 @@ $\lambda>0$ 表示單位時間內，偶發事件的平均發生率，也表示�
 **機率函數**:
 
 $$
-p_{\sssig X}(x)=\frac{e^{-\lambda}\lambda^{x}}{\,x!\,},\ x=0,1,\ldots,\infty
+p_{\sssig X}(x)=\frac{e^{-\lambda}\lambda^{x}}{x!},\ x=0,1,\ldots,\infty
 $$
 
 **期望值、變異數、動差母函數**:
@@ -237,7 +237,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\lambda^{x}}{\,x!\,}=e^{-\lambda}e^{\lambda}=1
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{x!}=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\lambda^{x}}{x!}=e^{-\lambda}e^{\lambda}=1
 $$
 
 </div>
@@ -245,8 +245,8 @@ $$
 
 $$
 \begin{aligned}
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}\\[0.4em]
-&=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\lambda^{x}}{\,x!\,}\\[0.4em]
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{x!}\\[0.4em]
+&=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\lambda^{x}}{x!}\\[0.4em]
 &=e^{-\lambda}e^{\lambda}=1
 \end{aligned}
 $$
@@ -259,8 +259,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=0}^{\infty}x\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}=\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{\,(x-1)!\,}=\lambda\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x-1}}{\,(x-1)!\,}\\[0.45em]
-&=\lambda e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{\,y!\,}=\lambda e^{-\lambda}e^{\lambda}=\lambda
+\mathbb{E}(X)&=\sum_{x=0}^{\infty}x\frac{e^{-\lambda}\lambda^{x}}{x!}=\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{(x-1)!}=\lambda\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x-1}}{(x-1)!}\\[0.45em]
+&=\lambda\,e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{y!}=\lambda\,e^{-\lambda}e^{\lambda}=\lambda
 \end{aligned}
 $$
 
@@ -269,11 +269,11 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=0}^{\infty}x\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}\\[0.4em]
-&=\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{\,(x-1)!\,}\\[0.4em]
-&=\lambda\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x-1}}{\,(x-1)!\,}\\[0.4em]
-&=\lambda e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{\,y!\,}\\[0.4em]
-&=\lambda e^{-\lambda}e^{\lambda}=\lambda
+\mathbb{E}(X)&=\sum_{x=0}^{\infty}x\frac{e^{-\lambda}\lambda^{x}}{x!}\\[0.4em]
+&=\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{(x-1)!}\\[0.4em]
+&=\lambda\sum_{x=1}^{\infty}\frac{e^{-\lambda}\lambda^{x-1}}{(x-1)!}\\[0.4em]
+&=\lambda\,e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{y!}\\[0.4em]
+&=\lambda\,e^{-\lambda}e^{\lambda}=\lambda
 \end{aligned}
 $$
 
@@ -285,8 +285,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=0}^{\infty}x(x-1)\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}=\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{\,(x-2)!\,}\\[0.45em]
-&=\lambda^{2}\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x-2}}{\,(x-2)!\,}=\lambda^{2}e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{\,y!\,}=\lambda^{2}e^{-\lambda}e^{\lambda}=\lambda^{2}
+\mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=0}^{\infty}x(x-1)\frac{e^{-\lambda}\lambda^{x}}{x!}=\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{(x-2)!}\\[0.45em]
+&=\lambda^{2}\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x-2}}{(x-2)!}=\lambda^{2}e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{y!}=\lambda^{2}e^{-\lambda}e^{\lambda}=\lambda^{2}
 \end{aligned}
 $$
 
@@ -295,10 +295,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=0}^{\infty}x(x-1)\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}\\[0.4em]
-&=\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{\,(x-2)!\,}\\[0.4em]
-&=\lambda^{2}\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x-2}}{\,(x-2)!\,}\\[0.4em]
-&=\lambda^{2}e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{\,y!\,}\\[0.4em]
+\mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=0}^{\infty}x(x-1)\frac{e^{-\lambda}\lambda^{x}}{x!}\\[0.4em]
+&=\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x}}{(x-2)!}\\[0.4em]
+&=\lambda^{2}\sum_{x=2}^{\infty}\frac{e^{-\lambda}\lambda^{x-2}}{(x-2)!}\\[0.4em]
+&=\lambda^{2}e^{-\lambda}\sum_{y=0}^{\infty}\frac{\lambda^{y}}{y!}\\[0.4em]
 &=\lambda^{2}e^{-\lambda}e^{\lambda}=\lambda^{2}
 \end{aligned}
 $$
@@ -351,7 +351,7 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=0}^{\infty}e^{tx}\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\bigl(\lambda e^{t}\bigr)^{x}}{\,x!\,}=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\bigl(\lambda e^{t}\bigr)^{x}}{\,x!\,}\\[0.45em]
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=0}^{\infty}e^{tx}\frac{e^{-\lambda}\lambda^{x}}{x!}=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\bigl(\lambda e^{t}\bigr)^{x}}{x!}=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\bigl(\lambda e^{t}\bigr)^{x}}{x!}\\[0.45em]
 &=e^{-\lambda}e^{\lambda e^{t}}=e^{\lambda(e^{t}-1)},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -362,9 +362,9 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.4em]
-&=\sum_{x=0}^{\infty}e^{tx}\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}\\[0.4em]
-&=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\bigl(\lambda e^{t}\bigr)^{x}}{\,x!\,}\\[0.4em]
-&=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\bigl(\lambda e^{t}\bigr)^{x}}{\,x!\,}\\[0.4em]
+&=\sum_{x=0}^{\infty}e^{tx}\frac{e^{-\lambda}\lambda^{x}}{x!}\\[0.4em]
+&=\sum_{x=0}^{\infty}\frac{e^{-\lambda}\bigl(\lambda e^{t}\bigr)^{x}}{x!}\\[0.4em]
+&=e^{-\lambda}\sum_{x=0}^{\infty}\frac{\bigl(\lambda e^{t}\bigr)^{x}}{x!}\\[0.4em]
 &=e^{-\lambda}e^{\lambda e^{t}}=e^{\lambda(e^{t}-1)},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -450,7 +450,7 @@ $$
 令 <span class="text-nowrap">$X\sim\mathrm{Bin}(n,\ p)$，</span>若 $n\to\infty,\ p\to0$ 且 <span class="text-nowrap">$np=\lambda$，</span>則有
 
 $$
-p=\frac{\lambda}{\,n\,}
+p=\frac{\lambda}{n}
 $$
 
 則由二項分配的 pmf，我們有
@@ -459,12 +459,12 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}p_{\sssig X}(x)&=\lim_{n\to\infty}\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.45em]
-&=\lim_{n\to\infty}\frac{n!}{\,x!(n-x)!\,}\biggl(\frac{\lambda}{\,n\,}\biggr)^{x}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n-x}\\[0.45em]
-&=\frac{\lambda^{x}}{\,x!\,}\times\lim_{n\to\infty}\frac{n!}{\,(n-x)!\,}\biggl(\frac{1}{\,n\,}\biggr)^{x}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n-x}\\[0.45em]
-&=\frac{\lambda^{x}}{\,x!\,}\times\lim_{n\to\infty}\frac{n!}{\,n^{x}(n-x)!\,}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{-x}\\[0.45em]
-&=\frac{\lambda^{x}}{\,x!\,}\times\lim_{n\to\infty}\frac{n\times\cdots\times(n-x+1)}{\,n\times\cdots\times n\,}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{-x}\\[0.45em]
-&=\frac{\lambda^{x}}{\,x!\,}\times1\times e^{-\lambda}\times1=\frac{e^{-\lambda}\lambda^{x}}{\,x!\,},\ x=0,1,\ldots,\infty
+\lim_{n\to\infty}p_{\sssig X}(x)&=\lim_{n\to\infty}\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.45em]
+&=\lim_{n\to\infty}\frac{n!}{x!(n-x)!}\biggl(\frac{\lambda}{n}\biggr)^{x}\biggl(1-\frac{\lambda}{n}\biggr)^{n-x}\\[0.45em]
+&=\frac{\lambda^{x}}{x!}\times\lim_{n\to\infty}\frac{n!}{(n-x)!}\biggl(\frac{1}{n}\biggr)^{x}\biggl(1-\frac{\lambda}{n}\biggr)^{n-x}\\[0.45em]
+&=\frac{\lambda^{x}}{x!}\times\lim_{n\to\infty}\frac{n!}{n^{x}(n-x)!}\biggl(1-\frac{\lambda}{n}\biggr)^{n}\biggl(1-\frac{\lambda}{n}\biggr)^{-x}\\[0.45em]
+&=\frac{\lambda^{x}}{x!}\times\lim_{n\to\infty}\frac{n\times\cdots\times(n-x+1)}{n\times\cdots\times n}\biggl(1-\frac{\lambda}{n}\biggr)^{n}\biggl(1-\frac{\lambda}{n}\biggr)^{-x}\\[0.45em]
+&=\frac{\lambda^{x}}{x!}\times1\times e^{-\lambda}\times1=\frac{e^{-\lambda}\lambda^{x}}{x!},\ x=0,1,\ldots,\infty
 \end{aligned}
 $$
 
@@ -473,17 +473,17 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}p_{\sssig X}(x)&=\lim_{n\to\infty}\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.4em]
-&=\lim_{n\to\infty}\frac{n!}{\,x!(n-x)!\,}\biggl(\frac{\lambda}{\,n\,}\biggr)^{x}\\[0.25em]
-&\qquad\qquad \biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n-x}\\[0.4em]
-&=\frac{\lambda^{x}}{\,x!\,}\times\lim_{n\to\infty}\frac{n!}{\,(n-x)!\,}\biggl(\frac{1}{\,n\,}\biggr)^{x}\\[0.25em]
-&\qquad\qquad \biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n-x}\\[0.4em]
-&=\frac{\lambda^{x}}{\,x!\,}\times\lim_{n\to\infty}\frac{n!}{\,n^{x}(n-x)!\,}\\[0.25em]
-&\qquad\qquad \biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{-x}\\[0.4em]
-&=\frac{\lambda^{x}}{\,x!\,}\times\lim_{n\to\infty}\frac{n\times\cdots\times(n-x+1)}{\,n\times\cdots\times n\,}\\[0.25em]
-&\qquad\qquad \biggl(1-\frac{\lambda}{\,n\,}\biggr)^{n}\biggl(1-\frac{\lambda}{\,n\,}\biggr)^{-x}\\[0.4em]
-&=\frac{\lambda^{x}}{\,x!\,}\times1\times e^{-\lambda}\times1\\[0.25em]
-&=\frac{e^{-\lambda}\lambda^{x}}{\,x!\,},\ x=0,1,\ldots,\infty
+\lim_{n\to\infty}p_{\sssig X}(x)&=\lim_{n\to\infty}\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.4em]
+&=\lim_{n\to\infty}\frac{n!}{x!(n-x)!}\biggl(\frac{\lambda}{n}\biggr)^{x}\\[0.25em]
+&\qquad\qquad \biggl(1-\frac{\lambda}{n}\biggr)^{n-x}\\[0.4em]
+&=\frac{\lambda^{x}}{x!}\times\lim_{n\to\infty}\frac{n!}{(n-x)!}\biggl(\frac{1}{n}\biggr)^{x}\\[0.25em]
+&\qquad\qquad \biggl(1-\frac{\lambda}{n}\biggr)^{n-x}\\[0.4em]
+&=\frac{\lambda^{x}}{x!}\times\lim_{n\to\infty}\frac{n!}{n^{x}(n-x)!}\\[0.25em]
+&\qquad\qquad \biggl(1-\frac{\lambda}{n}\biggr)^{n}\biggl(1-\frac{\lambda}{n}\biggr)^{-x}\\[0.4em]
+&=\frac{\lambda^{x}}{x!}\times\lim_{n\to\infty}\frac{n\times\cdots\times(n-x+1)}{n\times\cdots\times n}\\[0.25em]
+&\qquad\qquad \biggl(1-\frac{\lambda}{n}\biggr)^{n}\biggl(1-\frac{\lambda}{n}\biggr)^{-x}\\[0.4em]
+&=\frac{\lambda^{x}}{x!}\times1\times e^{-\lambda}\times1\\[0.25em]
+&=\frac{e^{-\lambda}\lambda^{x}}{x!},\ x=0,1,\ldots,\infty
 \end{aligned}
 $$
 
@@ -524,9 +524,9 @@ $$
 
 [Definition 4.10](#def-poisson-process) 以五個條件界定卜瓦松過程，分別是時間起點 $0$ 時累積次數為 <span class="text-nowrap">$0$、</span>發生機率只與區間長度有關而與起點無關、不重疊區間內的發生次數彼此獨立、極短區間內發生兩次以上的機率趨近於 <span class="text-nowrap">$0$，</span>以及發生一次的機率與區間長度成正比，比例常數 $\lambda$ 即為平均發生率。後兩條在嚴謹的寫法中要用小 o 符號表述，本系列取極限的寫法即可。卜瓦松過程雖然定義在時間區段上，其範圍可以推廣到任意的正實數區間，甚至是任意的有限維度正實數區間，它下轄的分配包含卜瓦松分配、指數分配、伽瑪分配與韋伯分配。
 
-[Theorem 4.9](#thm-maclaurin-series) 給出指數函數的馬克勞林級數，也就是把 $e^{\lambda}$ 寫成 $\sum_{x=0}^{\infty}\frac{\lambda^{x}}{\,x!\,}$ 這個級數；它是泰勒級數在 $0$ 展開的特例，而 [Definition 4.11](#def-poisson-distribution) 之後的推導多次靠它把無窮級數化成一個指數函數。卜瓦松分配記錄的是單位時間內偶發事件的發生次數，值域為全體非負整數 $\lbrace\,0,1,2,\ldots,\infty\,\rbrace$ 這一集合，機率函數為 $\frac{e^{-\lambda}\lambda^{x}}{\,x!\,}$ 這個式子，參數只有平均發生率 $\lambda$ 一個。證明依序驗證機率函數的加總為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=\lambda$、</span>再以階乘動差 $\mathbb{E}\bigl[X(X-1)\bigr]=\lambda^{2}$ 得到 $\mathbb{E}\bigl(X^{2}\bigr)=\lambda^{2}+\lambda$ 進而算出 $\mathrm{Var}(X)=\lambda$ 這個結果，最後直接由定義求得動差母函數 $M_{\sssig X}(t)=e^{\lambda(e^{t}-1)}$ 這一式。期望值與變異數同為 $\lambda$ 是這個分配最好記的特徵。
+[Theorem 4.9](#thm-maclaurin-series) 給出指數函數的馬克勞林級數，也就是把 $e^{\lambda}$ 寫成 $\sum_{x=0}^{\infty}\frac{\lambda^{x}}{x!}$ 這個級數；它是泰勒級數在 $0$ 展開的特例，而 [Definition 4.11](#def-poisson-distribution) 之後的推導多次靠它把無窮級數化成一個指數函數。卜瓦松分配記錄的是單位時間內偶發事件的發生次數，值域為全體非負整數 $\lbrace\,0,1,2,\ldots,\infty\,\rbrace$ 這一集合，機率函數為 $\frac{e^{-\lambda}\lambda^{x}}{x!}$ 這個式子，參數只有平均發生率 $\lambda$ 一個。證明依序驗證機率函數的加總為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=\lambda$、</span>再以階乘動差 $\mathbb{E}\bigl[X(X-1)\bigr]=\lambda^{2}$ 得到 $\mathbb{E}\bigl(X^{2}\bigr)=\lambda^{2}+\lambda$ 進而算出 $\mathrm{Var}(X)=\lambda$ 這個結果，最後直接由定義求得動差母函數 $M_{\sssig X}(t)=e^{\lambda(e^{t}-1)}$ 這一式。期望值與變異數同為 $\lambda$ 是這個分配最好記的特徵。
 
-定義之後的四點說明，前兩點是延伸性質。可加性只需把兩個 mgf 相乘，指數上的 $\lambda_1$ 與 $\lambda_2$ 因而相加，再由動差母函數的唯一性辨識出參數相加的 <span class="text-nowrap">$\mathrm{Poi}(\lambda_1+\lambda_2)$；</span>它的限制只有 $X$ 與 $Y$ 必須獨立。二項分配的極限則把 $p$ 代換成 $\frac{\lambda}{\,n\,}$ 之後取 $n$ 趨近於無限大，三個因子分別趨近於 <span class="text-nowrap">$1$、</span>$e^{-\lambda}$ 與 <span class="text-nowrap">$1$，</span>剩下的正是卜瓦松分配的機率函數；其直觀是把過程中的每一個瞬間都看成一次伯努利實驗，實務上因而可以在 $n$ 很大、$p$ 很小而 $np$ 為定值時，以卜瓦松機率近似二項機率。後兩點回到卜瓦松過程。卜瓦松分配的 $X$ 就是過程中的 <span class="text-nowrap">$N(1)$，</span>而所謂的單位時間可由使用者自行定義；由比例伸縮性質，$t$ 個單位時長內的發生次數則服從 $\mathrm{Poi}(\lambda t)$ 這個分配。
+定義之後的四點說明，前兩點是延伸性質。可加性只需把兩個 mgf 相乘，指數上的 $\lambda_1$ 與 $\lambda_2$ 因而相加，再由動差母函數的唯一性辨識出參數相加的 <span class="text-nowrap">$\mathrm{Poi}(\lambda_1+\lambda_2)$；</span>它的限制只有 $X$ 與 $Y$ 必須獨立。二項分配的極限則把 $p$ 代換成 $\frac{\lambda}{n}$ 之後取 $n$ 趨近於無限大，三個因子分別趨近於 <span class="text-nowrap">$1$、</span>$e^{-\lambda}$ 與 <span class="text-nowrap">$1$，</span>剩下的正是卜瓦松分配的機率函數；其直觀是把過程中的每一個瞬間都看成一次伯努利實驗，實務上因而可以在 $n$ 很大、$p$ 很小而 $np$ 為定值時，以卜瓦松機率近似二項機率。後兩點回到卜瓦松過程。卜瓦松分配的 $X$ 就是過程中的 <span class="text-nowrap">$N(1)$，</span>而所謂的單位時間可由使用者自行定義；由比例伸縮性質，$t$ 個單位時長內的發生次數則服從 $\mathrm{Poi}(\lambda t)$ 這個分配。
 
 [下一篇](/lecture-notes/poisson-additivity-and-thinning/)以例題演練卜瓦松分配的計算，並進一步給出兩個結果，其一是兩個獨立卜瓦松變數相加之後，其中一個在總和給定之下的條件分配為二項分配，其二是把卜瓦松過程的偶發事件依固定機率分成兩類之後，兩類的個數各自仍服從卜瓦松分配而且彼此獨立。
 

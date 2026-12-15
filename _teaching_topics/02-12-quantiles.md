@@ -47,7 +47,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\leqslant q_{\sssig k})\geqslant\frac{k}{\,q\,}\quad\text{且}\quad\mathbb{P}(X\geqslant q_{\sssig k})\geqslant1-\frac{k}{\,q\,}
+\mathbb{P}(X\leqslant q_{\sssig k})\geqslant\frac{k}{q}\quad\text{且}\quad\mathbb{P}(X\geqslant q_{\sssig k})\geqslant1-\frac{k}{q}
 $$
 
 </div>
@@ -55,8 +55,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}(X\leqslant q_{\sssig k})\geqslant\frac{k}{\,q\,}\ \text{且}\\[0.45em]
-\mathbb{P}(X\geqslant q_{\sssig k})\geqslant1-\frac{k}{\,q\,}
+\mathbb{P}(X\leqslant q_{\sssig k})\geqslant\frac{k}{q}\ \text{且}\\[0.45em]
+\mathbb{P}(X\geqslant q_{\sssig k})\geqslant1-\frac{k}{q}
 \end{gathered}
 $$
 
@@ -84,7 +84,7 @@ $$
 $$
 \begin{gathered}
 x_{\sssig p}=\inf\lbrace x\in\mathbb{R}\mid F_{\sssig X}(x)\geqslant p\rbrace\\[0.7em]
-q_{\sssig k}=\inf\left\lbrace x\in\mathbb{R}\;\middle|\;F_{\sssig X}(x)\geqslant\frac{k}{\,q\,}\right\rbrace
+q_{\sssig k}=\inf\left\lbrace x\in\mathbb{R}\;\middle|\;F_{\sssig X}(x)\geqslant\frac{k}{q}\right\rbrace
 \end{gathered}
 $$
 
@@ -96,7 +96,7 @@ $$
 $$
 \begin{gathered}
 x_{\sssig p}=F^{-1}_{\sssig X}(p)\\[0.7em]
-q_{\sssig k}=F^{-1}_{\sssig X}\!\left(\frac{k}{\,q\,}\right)
+q_{\sssig k}=F^{-1}_{\sssig X}\!\left(\frac{k}{q}\right)
 \end{gathered}
 $$
 
@@ -385,7 +385,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\leqslant a)=F_{\sssig X}(a)=F_{\sssig X}(2)=\int_{0}^{2}\frac{1}{\,4\,}\,dx=\frac{1}{\,2\,}
+\mathbb{P}(X\leqslant a)=F_{\sssig X}(a)=F_{\sssig X}(2)=\int_{0}^{2}\frac{1}{4}\,dx=\frac{1}{2}
 $$
 
 </div>
@@ -394,7 +394,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\leqslant a)&=F_{\sssig X}(a)=F_{\sssig X}(2)\\[0.45em]
-&=\int_{0}^{2}\frac{1}{\,4\,}\,dx=\frac{1}{\,2\,}
+&=\int_{0}^{2}\frac{1}{4}\,dx=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -407,7 +407,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant a)&=\mathbb{P}(X>a)=1-F_{\sssig X}(a)\\[0.45em]
-&=1-F_{\sssig X}(2)=\int_{4}^{6}\frac{1}{\,4\,}\,dx=\frac{1}{\,2\,}
+&=1-F_{\sssig X}(2)=\int_{4}^{6}\frac{1}{4}\,dx=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -418,7 +418,7 @@ $$
 \begin{aligned}
 \mathbb{P}(X\geqslant a)&=\mathbb{P}(X>a)\\[0.45em]
 &=1-F_{\sssig X}(a)=1-F_{\sssig X}(2)\\[0.45em]
-&=\int_{4}^{6}\frac{1}{\,4\,}\,dx=\frac{1}{\,2\,}
+&=\int_{4}^{6}\frac{1}{4}\,dx=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -457,7 +457,7 @@ F_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & y<0\\[0.5em]
-1-\dfrac{3}{4}e^{-y}, & y\geqslant0
+1-\dfrac{3}{4}\,e^{-y}, & y\geqslant0
 \end{array}
 \right.
 $$
@@ -466,7 +466,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-F_{\sssig Y}(Q_1)=1-\frac{3}{4}e^{-Q_1}=\frac{1}{4}
+F_{\sssig Y}(Q_1)=1-\frac{3}{4}\,e^{-Q_1}=\frac{1}{4}
 $$
 
 故所求為

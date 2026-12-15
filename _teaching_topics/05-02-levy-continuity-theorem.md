@@ -66,8 +66,8 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ M_{\sssig Y_n}(t)&=\bigl[pe^{t}+(1-p)\bigr]^{n}=\biggl(\frac{\,\lambda e^{t}\,}{n}+1-\frac{\,\lambda\,}{n}\biggr)^{n}\\[0.45em]
-&=\biggl[1+\frac{\,\lambda(e^{t}-1)\,}{n}\biggr]^{n}
+\Longrightarrow\ M_{\sssig Y_n}(t)&=\bigl[pe^{t}+(1-p)\bigr]^{n}=\biggl(\frac{\lambda e^{t}}{n}+1-\frac{\lambda}{n}\biggr)^{n}\\[0.45em]
+&=\biggl[1+\frac{\lambda(e^{t}-1)}{n}\biggr]^{n}
 \end{aligned}
 $$
 
@@ -78,7 +78,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\lim_{n\to\infty}M_{\sssig Y_n}(t)=\lim_{n\to\infty}\biggl[1+\frac{\,\lambda(e^{t}-1)\,}{n}\biggr]^{n}=e^{\lambda(e^{t}-1)},\ t\in\mathbb{R}
+\lim_{n\to\infty}M_{\sssig Y_n}(t)=\lim_{n\to\infty}\biggl[1+\frac{\lambda(e^{t}-1)}{n}\biggr]^{n}=e^{\lambda(e^{t}-1)},\ t\in\mathbb{R}
 $$
 
 </div>
@@ -86,7 +86,7 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}M_{\sssig Y_n}(t)&=\lim_{n\to\infty}\biggl[1+\frac{\,\lambda(e^{t}-1)\,}{n}\biggr]^{n}\\[0.3em]
+\lim_{n\to\infty}M_{\sssig Y_n}(t)&=\lim_{n\to\infty}\biggl[1+\frac{\lambda(e^{t}-1)}{n}\biggr]^{n}\\[0.3em]
 &=e^{\lambda(e^{t}-1)},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -123,7 +123,7 @@ $$
 Let $X_1,X_2,\ldots,X_n$ be a random sample from <span class="text-nowrap">$\mathrm{Bin}(1,p)$.</span> Use the moment generating function to show that
 
 $$
-\frac{\,\sum_{i=1}^{n}X_i-np\,}{\,\sqrt{np(1-p)}\,}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\sum_{i=1}^{n}X_i-np}{\sqrt{np(1-p)}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 without invoking the central limit theorem.
@@ -132,7 +132,7 @@ without invoking the central limit theorem.
 令
 
 $$
-Z_n=\frac{\,\sum_{i=1}^{n}X_i-np\,}{\,\sqrt{np(1-p)}\,}
+Z_n=\frac{\sum_{i=1}^{n}X_i-np}{\sqrt{np(1-p)}}
 $$
 
 則我們有
@@ -141,9 +141,9 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig Z_n}(t)&=\mathbb{E}\bigl(e^{tZ_n}\bigr)=\mathbb{E}\Bigl[e^{t\frac{\,\sum_{i=1}^{n}X_i-np\,}{\,\sqrt{np(1-p)}\,}}\Bigr]=e^{\frac{-npt}{\,\sqrt{np(1-p)}\,}}\,\mathbb{E}\Bigl[e^{\sum_{i=1}^{n}\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]\\[0.45em]
-&=e^{\frac{-npt}{\,\sqrt{np(1-p)}\,}}\prod_{i=1}^{n}\mathbb{E}\Bigl[e^{\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]=e^{\frac{-npt}{\,\sqrt{np(1-p)}\,}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]^{n}\\[0.45em]
-&=\Bigl(e^{\frac{-pt}{\,\sqrt{np(1-p)}\,}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]\Bigr)^{n}\\[0.45em]
+M_{\sssig Z_n}(t)&=\mathbb{E}\bigl(e^{tZ_n}\bigr)=\mathbb{E}\Bigl[e^{t\frac{\sum_{i=1}^{n}X_i-np}{\sqrt{np(1-p)}}}\Bigr]=e^{\frac{-npt}{\sqrt{np(1-p)}}}\,\mathbb{E}\Bigl[e^{\sum_{i=1}^{n}\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]\\[0.45em]
+&=e^{\frac{-npt}{\sqrt{np(1-p)}}}\prod_{i=1}^{n}\mathbb{E}\Bigl[e^{\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]=e^{\frac{-npt}{\sqrt{np(1-p)}}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]^{n}\\[0.45em]
+&=\Bigl(e^{\frac{-pt}{\sqrt{np(1-p)}}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]\Bigr)^{n}\\[0.45em]
 &=\Bigl[p\,e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}+(1-p)\,e^{\frac{-pt}{\sqrt{np(1-p)}}}\Bigr]^{n}
 \end{aligned}
 $$
@@ -154,11 +154,11 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Z_n}(t)&=\mathbb{E}\bigl(e^{tZ_n}\bigr)\\[0.3em]
-&=\mathbb{E}\Bigl[e^{t\frac{\,\sum_{i=1}^{n}X_i-np\,}{\,\sqrt{np(1-p)}\,}}\Bigr]\\[0.3em]
-&=e^{\frac{-npt}{\,\sqrt{np(1-p)}\,}}\,\mathbb{E}\Bigl[e^{\sum_{i=1}^{n}\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]\\[0.3em]
-&=e^{\frac{-npt}{\,\sqrt{np(1-p)}\,}}\prod_{i=1}^{n}\mathbb{E}\Bigl[e^{\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]\\[0.3em]
-&=e^{\frac{-npt}{\,\sqrt{np(1-p)}\,}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]^{n}\\[0.3em]
-&=\Bigl(e^{\frac{-pt}{\,\sqrt{np(1-p)}\,}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]\Bigr)^{n}\\[0.3em]
+&=\mathbb{E}\Bigl[e^{t\frac{\sum_{i=1}^{n}X_i-np}{\sqrt{np(1-p)}}}\Bigr]\\[0.3em]
+&=e^{\frac{-npt}{\sqrt{np(1-p)}}}\,\mathbb{E}\Bigl[e^{\sum_{i=1}^{n}\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]\\[0.3em]
+&=e^{\frac{-npt}{\sqrt{np(1-p)}}}\prod_{i=1}^{n}\mathbb{E}\Bigl[e^{\frac{t}{\sqrt{np(1-p)}}X_i}\Bigr]\\[0.3em]
+&=e^{\frac{-npt}{\sqrt{np(1-p)}}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]^{n}\\[0.3em]
+&=\Bigl(e^{\frac{-pt}{\sqrt{np(1-p)}}}\Bigl[p\,e^{\frac{t}{\sqrt{np(1-p)}}}+(1-p)\Bigr]\Bigr)^{n}\\[0.3em]
 &=\Bigl[p\,e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}+(1-p)\,e^{\frac{-pt}{\sqrt{np(1-p)}}}\Bigr]^{n}
 \end{aligned}
 $$
@@ -169,8 +169,8 @@ $$
 
 $$
 \begin{gathered}
-e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}=1+\frac{(1-p)t}{\sqrt{np(1-p)}}+\frac{(1-p)^{2}t^{2}}{2np(1-p)}+o\Bigl(\frac{1}{\,n\,}\Bigr)\\[0.45em]
-e^{\frac{-pt}{\sqrt{np(1-p)}}}=1-\frac{pt}{\sqrt{np(1-p)}}+\frac{p^{2}t^{2}}{2np(1-p)}+o\Bigl(\frac{1}{\,n\,}\Bigr)
+e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}=1+\frac{(1-p)t}{\sqrt{np(1-p)}}+\frac{(1-p)^{2}t^{2}}{2np(1-p)}+o\Bigl(\frac{1}{n}\Bigr)\\[0.45em]
+e^{\frac{-pt}{\sqrt{np(1-p)}}}=1-\frac{pt}{\sqrt{np(1-p)}}+\frac{p^{2}t^{2}}{2np(1-p)}+o\Bigl(\frac{1}{n}\Bigr)
 \end{gathered}
 $$
 
@@ -181,7 +181,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Z_n}(t)&=\Bigl[p\,e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}+(1-p)\,e^{\frac{-pt}{\sqrt{np(1-p)}}}\Bigr]^{n}\\[0.45em]
-&=\biggl[1+\frac{t^{2}}{\,2n\,}+o\Bigl(\frac{1}{\,n\,}\Bigr)\biggr]^{n}
+&=\biggl[1+\frac{t^{2}}{2n}+o\Bigl(\frac{1}{n}\Bigr)\biggr]^{n}
 \end{aligned}
 $$
 
@@ -191,7 +191,7 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \lim_{n\to\infty}M_{\sssig Z_n}(t)&=\lim_{n\to\infty}\biggl[1+\frac{t^{2}}{\,2n\,}+o\Bigl(\frac{1}{\,n\,}\Bigr)\biggr]^{n}=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+\Longrightarrow\ \lim_{n\to\infty}M_{\sssig Z_n}(t)&=\lim_{n\to\infty}\biggl[1+\frac{t^{2}}{2n}+o\Bigl(\frac{1}{n}\Bigr)\biggr]^{n}=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -200,15 +200,15 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \lim_{n\to\infty}M_{\sssig Z_n}(t)&=\lim_{n\to\infty}\biggl[1+\frac{t^{2}}{\,2n\,}+o\Bigl(\frac{1}{\,n\,}\Bigr)\biggr]^{n}\\[0.3em]
-&=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+\Longrightarrow\ \lim_{n\to\infty}M_{\sssig Z_n}(t)&=\lim_{n\to\infty}\biggl[1+\frac{t^{2}}{2n}+o\Bigl(\frac{1}{n}\Bigr)\biggr]^{n}\\[0.3em]
+&=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
 </div>
 </div>
 
-可令 $Z\sim\mathcal{N}(0,1)$ 服從標準常態分配，其 mgf 為 $M_{\sssig Z}(t)=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}$ 這個函數，對照上式即得
+可令 $Z\sim\mathcal{N}(0,1)$ 服從標準常態分配，其 mgf 為 $M_{\sssig Z}(t)=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}$ 這個函數，對照上式即得
 
 $$
 \lim_{n\to\infty}M_{\sssig Z_n}(t)=M_{\sssig Z}(t),\ \forall\,t\in\mathbb{R}
@@ -217,7 +217,7 @@ $$
 由列維連續性定理知
 
 $$
-Z_n=\frac{\,\sum_{i=1}^{n}X_i-np\,}{\,\sqrt{np(1-p)}\,}\dconv Z\sim\mathcal{N}(0,1)
+Z_n=\frac{\sum_{i=1}^{n}X_i-np}{\sqrt{np(1-p)}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 </div>
@@ -225,10 +225,10 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-上述推導將 $e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}$ 與 $e^{\frac{-pt}{\sqrt{np(1-p)}}}$ 分別在 $0$ 處作泰勒展開，並將三次以上的高階項合併記為小 o 符號 <span class="text-nowrap">$o\bigl(\frac{1}{\,n\,}\bigr)$，</span>表示該餘項與 $1/n$ 的比值在 $n\to\infty$ 時趨近於 <span class="text-nowrap">$0$。</span>由於 $o\bigl(\frac{1}{\,n\,}\bigr)$ 收斂至 $0$ 的速率快於 <span class="text-nowrap">$\frac{\,a\,}{n}$，</span>故加入該餘項並不影響指數極限值，此即
+上述推導將 $e^{\frac{(1-p)t}{\sqrt{np(1-p)}}}$ 與 $e^{\frac{-pt}{\sqrt{np(1-p)}}}$ 分別在 $0$ 處作泰勒展開，並將三次以上的高階項合併記為小 o 符號 <span class="text-nowrap">$o\bigl(\frac{1}{n}\bigr)$，</span>表示該餘項與 $1/n$ 的比值在 $n\to\infty$ 時趨近於 <span class="text-nowrap">$0$。</span>由於 $o\bigl(\frac{1}{n}\bigr)$ 收斂至 $0$ 的速率快於 <span class="text-nowrap">$\frac{a}{n}$，</span>故加入該餘項並不影響指數極限值，此即
 
 $$
-\lim_{n\to\infty}\biggl[1+\frac{\,a\,}{n}+o\Bigl(\frac{1}{\,n\,}\Bigr)\biggr]^{n}=e^{a}
+\lim_{n\to\infty}\biggl[1+\frac{a}{n}+o\Bigl(\frac{1}{n}\Bigr)\biggr]^{n}=e^{a}
 $$
 
 此外，本題亦可視為後文中央極限定理 <span lang="en">(central limit theorem)</span> 在伯努利母體下的特例，屆時可直接引用該定理求得同一極限分配。
@@ -244,14 +244,14 @@ Let <span class="text-nowrap">$X\sim\mathcal{NB}(r,p)$,</span> <span class="text
 
 若 <span class="text-nowrap">$r\to\infty$、</span>$p\to1$ 且 $r(1-p)=\lambda>0$ 為一定值，則 $X$ 可分配收斂至 $W\sim\mathrm{Poi}(\lambda)$ 這個分配，證明如下。
 
-由於 $r(1-p)=\lambda\Longleftrightarrow(1-p)=\frac{\,\lambda\,}{r}$ 成立，也就是 $p=1-\frac{\,\lambda\,}{r}$ 這層關係，則 $X$ 之 mgf 可改寫為
+由於 $r(1-p)=\lambda\Longleftrightarrow(1-p)=\frac{\lambda}{r}$ 成立，也就是 $p=1-\frac{\lambda}{r}$ 這層關係，則 $X$ 之 mgf 可改寫為
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\biggl[\frac{p}{\,1-(1-p)e^{t}\,}\biggr]^{r}=\Biggl[\frac{\,1-\frac{\,\lambda\,}{r}\,}{\,1-\frac{\,\lambda\,}{r}e^{t}\,}\Biggr]^{r}\\[0.45em]
-&=\biggl[1-\frac{\,\lambda\,}{r}\biggr]^{r}\biggl[1-\frac{\,\lambda e^{t}\,}{r}\biggr]^{-r},\ t<-\ln(1-p)
+M_{\sssig X}(t)&=\biggl[\frac{p}{1-(1-p)e^{t}}\biggr]^{r}=\Biggl[\frac{1-\frac{\lambda}{r}}{1-\frac{\lambda}{r}e^{t}}\Biggr]^{r}\\[0.45em]
+&=\biggl[1-\frac{\lambda}{r}\biggr]^{r}\biggl[1-\frac{\lambda e^{t}}{r}\biggr]^{-r},\ t<-\ln(1-p)
 \end{aligned}
 $$
 
@@ -260,9 +260,9 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\biggl[\frac{p}{\,1-(1-p)e^{t}\,}\biggr]^{r}\\[0.3em]
-&=\Biggl[\frac{\,1-\frac{\,\lambda\,}{r}\,}{\,1-\frac{\,\lambda\,}{r}e^{t}\,}\Biggr]^{r}\\[0.3em]
-&=\biggl[1-\frac{\,\lambda\,}{r}\biggr]^{r}\biggl[1-\frac{\,\lambda e^{t}\,}{r}\biggr]^{-r},\ t<-\ln(1-p)
+M_{\sssig X}(t)&=\biggl[\frac{p}{1-(1-p)e^{t}}\biggr]^{r}\\[0.3em]
+&=\Biggl[\frac{1-\frac{\lambda}{r}}{1-\frac{\lambda}{r}e^{t}}\Biggr]^{r}\\[0.3em]
+&=\biggl[1-\frac{\lambda}{r}\biggr]^{r}\biggl[1-\frac{\lambda e^{t}}{r}\biggr]^{-r},\ t<-\ln(1-p)
 \end{aligned}
 $$
 
@@ -272,8 +272,8 @@ $$
 
 $$
 \begin{gathered}
-\lim_{r\to\infty}\biggl[1-\frac{\,\lambda\,}{r}\biggr]^{r}=e^{-\lambda}\\[0.45em]
-\lim_{r\to\infty}\biggl[1-\frac{\,\lambda e^{t}\,}{r}\biggr]^{-r}=e^{\lambda e^{t}},\ t<-\ln(1-p)
+\lim_{r\to\infty}\biggl[1-\frac{\lambda}{r}\biggr]^{r}=e^{-\lambda}\\[0.45em]
+\lim_{r\to\infty}\biggl[1-\frac{\lambda e^{t}}{r}\biggr]^{-r}=e^{\lambda e^{t}},\ t<-\ln(1-p)
 \end{gathered}
 $$
 
@@ -281,7 +281,7 @@ $$
 
 $$
 \begin{aligned}
-\lim_{r\to\infty}M_{\sssig X}(t)&=\lim_{r\to\infty}\biggl[1-\frac{\,\lambda\,}{r}\biggr]^{r}\lim_{r\to\infty}\biggl[1-\frac{\,\lambda e^{t}\,}{r}\biggr]^{-r}\\[0.45em]
+\lim_{r\to\infty}M_{\sssig X}(t)&=\lim_{r\to\infty}\biggl[1-\frac{\lambda}{r}\biggr]^{r}\lim_{r\to\infty}\biggl[1-\frac{\lambda e^{t}}{r}\biggr]^{-r}\\[0.45em]
 &=e^{-\lambda}e^{\lambda e^{t}}=e^{\lambda(e^{t}-1)},\ t<-\ln(1-p)
 \end{aligned}
 $$
@@ -323,7 +323,7 @@ $$
 <div class="topic-box__label">Example 5.9 ($\overline{X}$ 的一致性)</div>
 
 <div lang="en" markdown="1">
-Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i$ be the sample mean. Find the limiting distribution of <span class="text-nowrap">$\overline{X}$.</span>
+Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$ be the sample mean. Find the limiting distribution of <span class="text-nowrap">$\overline{X}$.</span>
 </div>
 
 由 $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$ 可知其 mgf 為 $M_{\sssig X_i}(t)=e^{\mu t+\frac{\sigma^{2}}{2}t^{2}},\ t\in\mathbb{R}$ 這個函數，再由獨立性可得
@@ -368,7 +368,7 @@ $$
 由列維連續性定理知
 
 $$
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i\dconv W\equiv\mu
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i\dconv W\equiv\mu
 $$
 
 </div>
@@ -386,13 +386,13 @@ $$
 <div class="topic-box__label">Example 5.10 ($S^{2}$ 的一致性)</div>
 
 <div lang="en" markdown="1">
-Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ be the sample variance. Find the limiting distribution of <span class="text-nowrap">$S^{2}$.</span>
+Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ be the sample variance. Find the limiting distribution of <span class="text-nowrap">$S^{2}$.</span>
 </div>
 
 由 $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$ 可知
 
 $$
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(n-1)
+\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)
 $$
 
 則我們有
@@ -400,7 +400,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-S^{2}=\frac{\sigma^{2}}{\,n-1\,}\times\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\sim\mathrm{Gamma}\biggl(\alpha=\frac{n-1}{2},\ \beta=\frac{2\sigma^{2}}{\,n-1\,}\biggr)
+S^{2}=\frac{\sigma^{2}}{n-1}\times\frac{(n-1)S^{2}}{\sigma^{2}}\sim\mathrm{Gamma}\biggl(\alpha=\frac{n-1}{2},\ \beta=\frac{2\sigma^{2}}{n-1}\biggr)
 $$
 
 </div>
@@ -408,8 +408,8 @@ $$
 
 $$
 \begin{aligned}
-S^{2}&=\frac{\sigma^{2}}{\,n-1\,}\times\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\\[0.3em]
-&\sim\mathrm{Gamma}\biggl(\alpha=\frac{n-1}{2},\ \beta=\frac{2\sigma^{2}}{\,n-1\,}\biggr)
+S^{2}&=\frac{\sigma^{2}}{n-1}\times\frac{(n-1)S^{2}}{\sigma^{2}}\\[0.3em]
+&\sim\mathrm{Gamma}\biggl(\alpha=\frac{n-1}{2},\ \beta=\frac{2\sigma^{2}}{n-1}\biggr)
 \end{aligned}
 $$
 
@@ -420,7 +420,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-M_{\sssig S^{2}}(t)=\biggl[1-\biggl(\frac{2\sigma^{2}}{\,n-1\,}\biggr)t\biggr]^{-\frac{n-1}{2}},\ t<\frac{\,n-1\,}{2\sigma^{2}}
+M_{\sssig S^{2}}(t)=\biggl[1-\biggl(\frac{2\sigma^{2}}{n-1}\biggr)t\biggr]^{-\frac{n-1}{2}},\ t<\frac{n-1}{2\sigma^{2}}
 $$
 
 </div>
@@ -429,10 +429,10 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \lim_{n\to\infty}M_{\sssig S^{2}}(t)&=\lim_{n\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{\,n-1\,}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.45em]
-&=\lim_{n-1\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{\,n-1\,}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.45em]
-&=\lim_{m\to\infty}\biggl[1+\frac{\,-2\sigma^{2}t\,}{\,m\,}\biggr]^{-\frac{m}{2}}\qquad(\,\text{令}\ m=n-1\,)\\[0.45em]
-&=\bigl(e^{-2\sigma^{2}t}\bigr)^{-\frac{1}{2}}=e^{\sigma^{2}t},\ t\in\mathbb{R}\qquad\Bigl(\,\because\ \lim_{n\to\infty}\frac{\,n-1\,}{2\sigma^{2}}=\infty\,\Bigr)
+\Longrightarrow\ \lim_{n\to\infty}M_{\sssig S^{2}}(t)&=\lim_{n\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{n-1}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.45em]
+&=\lim_{n-1\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{n-1}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.45em]
+&=\lim_{m\to\infty}\biggl[1+\frac{-2\sigma^{2}t}{m}\biggr]^{-\frac{m}{2}}\qquad(\,\text{令}\ m=n-1\,)\\[0.45em]
+&=\bigl(e^{-2\sigma^{2}t}\bigr)^{-\frac{1}{2}}=e^{\sigma^{2}t},\ t\in\mathbb{R}\qquad\Bigl(\,\because\ \lim_{n\to\infty}\frac{n-1}{2\sigma^{2}}=\infty\,\Bigr)
 \end{aligned}
 $$
 
@@ -441,12 +441,12 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \lim_{n\to\infty}M_{\sssig S^{2}}(t)&=\lim_{n\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{\,n-1\,}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.3em]
-&=\lim_{n-1\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{\,n-1\,}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.3em]
-&=\lim_{m\to\infty}\biggl[1+\frac{\,-2\sigma^{2}t\,}{\,m\,}\biggr]^{-\frac{m}{2}}\\[0.2em]
+\Longrightarrow\ \lim_{n\to\infty}M_{\sssig S^{2}}(t)&=\lim_{n\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{n-1}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.3em]
+&=\lim_{n-1\to\infty}\biggl[1-\biggl(\frac{2\sigma^{2}}{n-1}\biggr)t\biggr]^{-\frac{n-1}{2}}\\[0.3em]
+&=\lim_{m\to\infty}\biggl[1+\frac{-2\sigma^{2}t}{m}\biggr]^{-\frac{m}{2}}\\[0.2em]
 &\qquad\qquad(\,\text{令}\ m=n-1\,)\\[0.3em]
 &=\bigl(e^{-2\sigma^{2}t}\bigr)^{-\frac{1}{2}}=e^{\sigma^{2}t},\ t\in\mathbb{R}\\[0.2em]
-&\qquad\Bigl(\,\because\ \lim_{n\to\infty}\frac{\,n-1\,}{2\sigma^{2}}=\infty\,\Bigr)
+&\qquad\Bigl(\,\because\ \lim_{n\to\infty}\frac{n-1}{2\sigma^{2}}=\infty\,\Bigr)
 \end{aligned}
 $$
 
@@ -462,7 +462,7 @@ $$
 由列維連續性定理知
 
 $$
-S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}\dconv W\equiv\sigma^{2}
+S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}\dconv W\equiv\sigma^{2}
 $$
 
 </div>
@@ -471,9 +471,9 @@ $$
 
 [Theorem 5.1](#thm-levys-continuity-thm) 把求極限分配的工具由 cdf 換成 mgf。若 $\lbrace X_n\rbrace_{n=1}^{\infty}$ 的 mgf 在 $-h<t<h$ 這一段區間上逐點收斂至某個隨機變數 $X$ 的 mgf，則在 $F_{\sssig X}$ 的每一個連續點上 $F_n$ 都收斂至 <span class="text-nowrap">$F_{\sssig X}$，</span>也就是 <span class="text-nowrap">$X_n\dconv X$，</span>而這個極限的 mgf 稱為極限動差母函數。之所以能這樣做，靠的是 mgf 與分配之間的一一對應。
 
-前三道例題示範的是常見分配之間的極限關係。[Example 5.6](#ex-binomial-to-poisson) 由伯努利分配的可加性得到 $Y_n\sim\mathrm{Bin}(n,p)$ 這個結果，再把 $p$ 代換為 $\frac{\lambda}{\,n\,}$ 而湊出 $\bigl[1+\frac{\lambda(e^{t}-1)}{n}\bigr]^{n}$ 這個形式，取極限即得卜瓦松分配的 mgf。[Example 5.8](#ex-negative-binomial-to-poisson) 的結構相同，只是把條件由 $p\to0$ 與 $np=\lambda$ 換成 $p\to1$ 與 <span class="text-nowrap">$r(1-p)=\lambda$，</span>因為負二項分配在這裡記錄的是失敗次數而非成功次數。[Example 5.7](#ex-standardized-bernoulli-sum-to-normal) 則是把伯努利樣本和標準化，先由[線性組合的動差母函數](/lecture-notes/mgf-method-transformations/#thm-mgf-two-to-one)把期望值拆成連乘，再對兩個指數項各作一次泰勒展開，三次方以後的項一律併入 $o\bigl(\frac{1}{\,n\,}\bigr)$ 這一項，整條式子因而收成 $\bigl[1+\frac{t^{2}}{2n}+o\bigl(\frac{1}{\,n\,}\bigr)\bigr]^{n}$ 這個形式，極限為 $e^{\frac{t^{2}}{2}}$ 而得標準常態分配。這一題不用中央極限定理，靠的全是 mgf 的計算。
+前三道例題示範的是常見分配之間的極限關係。[Example 5.6](#ex-binomial-to-poisson) 由伯努利分配的可加性得到 $Y_n\sim\mathrm{Bin}(n,p)$ 這個結果，再把 $p$ 代換為 $\frac{\lambda}{n}$ 而湊出 $\bigl[1+\frac{\lambda(e^{t}-1)}{n}\bigr]^{n}$ 這個形式，取極限即得卜瓦松分配的 mgf。[Example 5.8](#ex-negative-binomial-to-poisson) 的結構相同，只是把條件由 $p\to0$ 與 $np=\lambda$ 換成 $p\to1$ 與 <span class="text-nowrap">$r(1-p)=\lambda$，</span>因為負二項分配在這裡記錄的是失敗次數而非成功次數。[Example 5.7](#ex-standardized-bernoulli-sum-to-normal) 則是把伯努利樣本和標準化，先由[線性組合的動差母函數](/lecture-notes/mgf-method-transformations/#thm-mgf-two-to-one)把期望值拆成連乘，再對兩個指數項各作一次泰勒展開，三次方以後的項一律併入 $o\bigl(\frac{1}{n}\bigr)$ 這一項，整條式子因而收成 $\bigl[1+\frac{t^{2}}{2n}+o\bigl(\frac{1}{n}\bigr)\bigr]^{n}$ 這個形式，極限為 $e^{\frac{t^{2}}{2}}$ 而得標準常態分配。這一題不用中央極限定理，靠的全是 mgf 的計算。
 
-後兩道例題的極限不是一個分配，而是一個常數。[Example 5.9](#ex-xbar-consistency-mgf) 由常態分配的 mgf 求得 $M_{\sssig \overline{X}}(t)=e^{\mu t+\frac{\sigma^{2}}{2}\frac{t^{2}}{n}}$ 這個式子，其中的 $\frac{t^{2}}{\,n\,}$ 這一項隨 $n$ 消去，極限 $e^{\mu t}$ 正是退化在 $\mu$ 這一點上的隨機變數的 mgf。[Example 5.10](#ex-s-squared-consistency-mgf) 的作法一樣，先由[科克蘭定理](/lecture-notes/chi-squared-distribution/#thm-cochran-theorem)得到 $\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)$ 這個結果，改寫為[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)之後取其 mgf，以 $m=n-1$ 代換再取極限，得到 $e^{\sigma^{2}t}$ 這個結果。兩者分別對應 $\overline{X}$ 與 $S^{2}$ 的一致性，當樣本大到無窮時，這兩個統計量的隨機性完全消失，各自退化為它們所要推論的母體參數。
+後兩道例題的極限不是一個分配，而是一個常數。[Example 5.9](#ex-xbar-consistency-mgf) 由常態分配的 mgf 求得 $M_{\sssig \overline{X}}(t)=e^{\mu t+\frac{\sigma^{2}}{2}\frac{t^{2}}{n}}$ 這個式子，其中的 $\frac{t^{2}}{n}$ 這一項隨 $n$ 消去，極限 $e^{\mu t}$ 正是退化在 $\mu$ 這一點上的隨機變數的 mgf。[Example 5.10](#ex-s-squared-consistency-mgf) 的作法一樣，先由[科克蘭定理](/lecture-notes/chi-squared-distribution/#thm-cochran-theorem)得到 $\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)$ 這個結果，改寫為[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)之後取其 mgf，以 $m=n-1$ 代換再取極限，得到 $e^{\sigma^{2}t}$ 這個結果。兩者分別對應 $\overline{X}$ 與 $S^{2}$ 的一致性，當樣本大到無窮時，這兩個統計量的隨機性完全消失，各自退化為它們所要推論的母體參數。
 
 [下一篇](/lecture-notes/convergence-in-probability/)轉入機率收斂，那是一種比分配收斂更強的收斂型態，並會說明兩者之間的蘊含關係，以及極限為常數時兩者何以等價。
 

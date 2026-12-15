@@ -50,8 +50,8 @@ $\nu_1,\nu_2>0$ 分別為斯內德克 $\mathcal{F}$ 分配的分子自由度與�
 
 $$
 \begin{aligned}
-f_{\sssig F}(f)&=\frac{\Gamma\bigl(\frac{\nu_1+\nu_2}{2}\bigr)}{\,\Gamma\bigl(\frac{\nu_1}{2}\bigr)\Gamma\bigl(\frac{\nu_2}{2}\bigr)\,}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}f^{(\nu_1/2)-1}\biggl(1+\frac{\nu_1}{\nu_2}f\biggr)^{-(\nu_1+\nu_2)/2},\ f>0\\[0.45em]
-&=\frac{1}{\,\mathcal{B}\bigl(\frac{\nu_1}{2},\frac{\nu_2}{2}\bigr)\,}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}f^{(\nu_1/2)-1}\biggl(1+\frac{\nu_1}{\nu_2}f\biggr)^{-(\nu_1+\nu_2)/2},\ f>0
+f_{\sssig F}(f)&=\frac{\Gamma\bigl(\frac{\nu_1+\nu_2}{2}\bigr)}{\Gamma\bigl(\frac{\nu_1}{2}\bigr)\Gamma\bigl(\frac{\nu_2}{2}\bigr)}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}f^{(\nu_1/2)-1}\biggl(1+\frac{\nu_1}{\nu_2}f\biggr)^{-(\nu_1+\nu_2)/2},\ f>0\\[0.45em]
+&=\frac{1}{\mathcal{B}\bigl(\frac{\nu_1}{2},\frac{\nu_2}{2}\bigr)}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}f^{(\nu_1/2)-1}\biggl(1+\frac{\nu_1}{\nu_2}f\biggr)^{-(\nu_1+\nu_2)/2},\ f>0
 \end{aligned}
 $$
 
@@ -60,11 +60,11 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig F}(f)&=\frac{\Gamma\bigl(\frac{\nu_1+\nu_2}{2}\bigr)}{\,\Gamma\bigl(\frac{\nu_1}{2}\bigr)\Gamma\bigl(\frac{\nu_2}{2}\bigr)\,}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}\\[0.25em]
+f_{\sssig F}(f)&=\frac{\Gamma\bigl(\frac{\nu_1+\nu_2}{2}\bigr)}{\Gamma\bigl(\frac{\nu_1}{2}\bigr)\Gamma\bigl(\frac{\nu_2}{2}\bigr)}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}\\[0.25em]
 &\qquad f^{(\nu_1/2)-1}\\[0.25em]
 &\qquad\biggl(1+\frac{\nu_1}{\nu_2}f\biggr)^{-(\nu_1+\nu_2)/2},\\[0.25em]
 &\qquad\qquad f>0\\[0.5em]
-&=\frac{1}{\,\mathcal{B}\bigl(\frac{\nu_1}{2},\frac{\nu_2}{2}\bigr)\,}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}\\[0.25em]
+&=\frac{1}{\mathcal{B}\bigl(\frac{\nu_1}{2},\frac{\nu_2}{2}\bigr)}\biggl(\frac{\nu_1}{\nu_2}\biggr)^{\frac{\nu_1}{2}}\\[0.25em]
 &\qquad f^{(\nu_1/2)-1}\\[0.25em]
 &\qquad\biggl(1+\frac{\nu_1}{\nu_2}f\biggr)^{-(\nu_1+\nu_2)/2},\\[0.25em]
 &\qquad\qquad f>0
@@ -79,8 +79,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(F)=\frac{\nu_2}{\,\nu_2-2\,}\quad(\,\nu_2\leqslant2\ \text{時期望值發散}\,)\\[0.45em]
-\mathrm{Var}(F)=\frac{\,2\nu_2^{2}(\nu_1+\nu_2-2)\,}{\nu_1(\nu_2-2)^{2}(\nu_2-4)}\quad(\,\nu_2\leqslant4\ \text{時變異數發散}\,)
+\mathbb{E}(F)=\frac{\nu_2}{\nu_2-2}\quad(\,\nu_2\leqslant2\ \text{時期望值發散}\,)\\[0.45em]
+\mathrm{Var}(F)=\frac{2\nu_2^{2}(\nu_1+\nu_2-2)}{\nu_1(\nu_2-2)^{2}(\nu_2-4)}\quad(\,\nu_2\leqslant4\ \text{時變異數發散}\,)
 \end{gathered}
 $$
 
@@ -89,14 +89,14 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(F)&=\frac{\nu_2}{\,\nu_2-2\,}\\[0.25em]
+\mathbb{E}(F)&=\frac{\nu_2}{\nu_2-2}\\[0.25em]
 &\qquad(\,\nu_2\leqslant2\ \text{時期望值發散}\,)
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(F)&=\frac{\,2\nu_2^{2}(\nu_1+\nu_2-2)\,}{\nu_1(\nu_2-2)^{2}(\nu_2-4)}\\[0.25em]
+\mathrm{Var}(F)&=\frac{2\nu_2^{2}(\nu_1+\nu_2-2)}{\nu_1(\nu_2-2)^{2}(\nu_2-4)}\\[0.25em]
 &\qquad(\,\nu_2\leqslant4\ \text{時變異數發散}\,)
 \end{aligned}
 $$
@@ -115,7 +115,7 @@ $$
 $$
 \boxed{
 \begin{gathered}
-\text{令}\ X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2)\text{，定義}\ F=\frac{\,X_1/\nu_1\,}{\,X_2/\nu_2\,}\\[0.45em]
+\text{令}\ X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2)\text{，定義}\ F=\frac{X_1/\nu_1}{X_2/\nu_2}\\[0.45em]
 \text{則}\ F\sim\mathcal{F}(\nu_1,\nu_2)
 \end{gathered}
 }
@@ -128,7 +128,7 @@ $$
 \boxed{
 \begin{gathered}
 \text{令}\ X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2)\text{，}\\[0.45em]
-\text{定義}\ F=\frac{\,X_1/\nu_1\,}{\,X_2/\nu_2\,}\\[0.45em]
+\text{定義}\ F=\frac{X_1/\nu_1}{X_2/\nu_2}\\[0.45em]
 \text{則}\ F\sim\mathcal{F}(\nu_1,\nu_2)
 \end{gathered}
 }
@@ -158,8 +158,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(F)&=\mathbb{E}\biggl(\frac{\,X_1/\nu_1\,}{\,X_2/\nu_2\,}\biggr)=\frac{\,\nu_2\,}{\,\nu_1\,}\mathbb{E}(X_1)\mathbb{E}\biggl(\frac{1}{\,X_2\,}\biggr)\\[0.45em]
-&=\frac{\,\nu_2\,}{\,\nu_1\,}\times\nu_1\times\frac{1}{\,\nu_2-2\,}=\frac{\nu_2}{\,\nu_2-2\,}
+\mathbb{E}(F)&=\mathbb{E}\biggl(\frac{X_1/\nu_1}{X_2/\nu_2}\biggr)=\frac{\nu_2}{\nu_1}\mathbb{E}(X_1)\mathbb{E}\biggl(\frac{1}{X_2}\biggr)\\[0.45em]
+&=\frac{\nu_2}{\nu_1}\times\nu_1\times\frac{1}{\nu_2-2}=\frac{\nu_2}{\nu_2-2}
 \end{aligned}
 $$
 
@@ -168,16 +168,16 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(F)&=\mathbb{E}\biggl(\frac{\,X_1/\nu_1\,}{\,X_2/\nu_2\,}\biggr)\\[0.45em]
-&=\frac{\,\nu_2\,}{\,\nu_1\,}\mathbb{E}(X_1)\mathbb{E}\biggl(\frac{1}{\,X_2\,}\biggr)\\[0.45em]
-&=\frac{\,\nu_2\,}{\,\nu_1\,}\times\nu_1\times\frac{1}{\,\nu_2-2\,}\\[0.45em]
-&=\frac{\nu_2}{\,\nu_2-2\,}
+\mathbb{E}(F)&=\mathbb{E}\biggl(\frac{X_1/\nu_1}{X_2/\nu_2}\biggr)\\[0.45em]
+&=\frac{\nu_2}{\nu_1}\mathbb{E}(X_1)\mathbb{E}\biggl(\frac{1}{X_2}\biggr)\\[0.45em]
+&=\frac{\nu_2}{\nu_1}\times\nu_1\times\frac{1}{\nu_2-2}\\[0.45em]
+&=\frac{\nu_2}{\nu_2-2}
 \end{aligned}
 $$
 
 </div>
 
-其中，$\mathbb{E}\bigl(\frac{1}{\,X_2\,}\bigr)$ 在 $\nu_2\leqslant2$ 時不存在，故此時 $\mathbb{E}(F)$ 不存在。原式得證。 <span class="topic-qed">$\square$</span>
+其中，$\mathbb{E}\bigl(\frac{1}{X_2}\bigr)$ 在 $\nu_2\leqslant2$ 時不存在，故此時 $\mathbb{E}(F)$ 不存在。原式得證。 <span class="topic-qed">$\square$</span>
 </div>
 
 (3) 斯內德克 $\mathcal{F}$ 分配在不同自由度的組合時，圖形差異頗大。下面便將幾個不同參數的 $\mathcal{F}$ 分配的機率密度函數繪製在下方:
@@ -220,7 +220,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F=\frac{\,S_1^{2}/S_2^{2}\,}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}}{n_1-1}}{\,\dfrac{\frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}}{n_2-1}\,}\sim\mathcal{F}(n_1-1,\ n_2-1)
+F=\frac{S_1^{2}/S_2^{2}}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}}{n_1-1}}{\dfrac{\frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}}{n_2-1}}\sim\mathcal{F}(n_1-1,\ n_2-1)
 $$
 
 </div>
@@ -228,8 +228,8 @@ $$
 
 $$
 \begin{aligned}
-F&=\frac{\,S_1^{2}/S_2^{2}\,}{\sigma_1^{2}/\sigma_2^{2}}\\[0.45em]
-&=\frac{\dfrac{\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}}{n_1-1}}{\,\dfrac{\frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}}{n_2-1}\,}\\[0.45em]
+F&=\frac{S_1^{2}/S_2^{2}}{\sigma_1^{2}/\sigma_2^{2}}\\[0.45em]
+&=\frac{\dfrac{\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}}{n_1-1}}{\dfrac{\frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}}{n_2-1}}\\[0.45em]
 &\sim\mathcal{F}(n_1-1,\ n_2-1)
 \end{aligned}
 $$
@@ -241,7 +241,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-S_1^{2}=\frac{1}{\,n_1-1\,}\sum_{i=1}^{n_1}(X_i-\overline{X})^{2},\quad S_2^{2}=\frac{1}{\,n_2-1\,}\sum_{i=1}^{n_2}(Y_i-\overline{Y})^{2}
+S_1^{2}=\frac{1}{n_1-1}\sum_{i=1}^{n_1}(X_i-\overline{X})^{2},\quad S_2^{2}=\frac{1}{n_2-1}\sum_{i=1}^{n_2}(Y_i-\overline{Y})^{2}
 $$
 
 </div>
@@ -249,8 +249,8 @@ $$
 
 $$
 \begin{gathered}
-S_1^{2}=\frac{1}{\,n_1-1\,}\sum_{i=1}^{n_1}(X_i-\overline{X})^{2},\\[0.45em]
-S_2^{2}=\frac{1}{\,n_2-1\,}\sum_{i=1}^{n_2}(Y_i-\overline{Y})^{2}
+S_1^{2}=\frac{1}{n_1-1}\sum_{i=1}^{n_1}(X_i-\overline{X})^{2},\\[0.45em]
+S_2^{2}=\frac{1}{n_2-1}\sum_{i=1}^{n_2}(Y_i-\overline{Y})^{2}
 \end{gathered}
 $$
 
@@ -286,7 +286,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}\sim\chi^{2}(n_1-1)\indep\frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}\sim\chi^{2}(n_2-1)
+\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}\sim\chi^{2}(n_1-1)\indep\frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}\sim\chi^{2}(n_2-1)
 $$
 
 </div>
@@ -294,8 +294,8 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}\sim\chi^{2}(n_1-1)\\[0.45em]
-\indep\ \frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}\sim\chi^{2}(n_2-1)
+\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}\sim\chi^{2}(n_1-1)\\[0.45em]
+\indep\ \frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}\sim\chi^{2}(n_2-1)
 \end{gathered}
 $$
 
@@ -304,7 +304,7 @@ $$
 若令
 
 $$
-F=\frac{\dfrac{\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}}{n_1-1}}{\,\dfrac{\frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}}{n_2-1}\,}
+F=\frac{\dfrac{\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}}{n_1-1}}{\dfrac{\frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}}{n_2-1}}
 $$
 
 則有
@@ -312,7 +312,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F=\frac{S_1^{2}/S_2^{2}}{\,\sigma_1^{2}/\sigma_2^{2}\,}=\frac{\dfrac{\,S_1^{2}\,}{\sigma_1^{2}}}{\,\dfrac{\,S_2^{2}\,}{\sigma_2^{2}}\,}=\frac{\dfrac{\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}}{n_1-1}}{\,\dfrac{\frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}}{n_2-1}\,}\sim\mathcal{F}(n_1-1,\ n_2-1)
+F=\frac{S_1^{2}/S_2^{2}}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{S_1^{2}}{\sigma_1^{2}}}{\dfrac{S_2^{2}}{\sigma_2^{2}}}=\frac{\dfrac{\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}}{n_1-1}}{\dfrac{\frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}}{n_2-1}}\sim\mathcal{F}(n_1-1,\ n_2-1)
 $$
 
 </div>
@@ -320,8 +320,8 @@ $$
 
 $$
 \begin{aligned}
-F&=\frac{S_1^{2}/S_2^{2}}{\,\sigma_1^{2}/\sigma_2^{2}\,}=\frac{\dfrac{\,S_1^{2}\,}{\sigma_1^{2}}}{\,\dfrac{\,S_2^{2}\,}{\sigma_2^{2}}\,}\\[0.45em]
-&=\frac{\dfrac{\frac{\,(n_1-1)S_1^{2}\,}{\sigma_1^{2}}}{n_1-1}}{\,\dfrac{\frac{\,(n_2-1)S_2^{2}\,}{\sigma_2^{2}}}{n_2-1}\,}\\[0.45em]
+F&=\frac{S_1^{2}/S_2^{2}}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{S_1^{2}}{\sigma_1^{2}}}{\dfrac{S_2^{2}}{\sigma_2^{2}}}\\[0.45em]
+&=\frac{\dfrac{\frac{(n_1-1)S_1^{2}}{\sigma_1^{2}}}{n_1-1}}{\dfrac{\frac{(n_2-1)S_2^{2}}{\sigma_2^{2}}}{n_2-1}}\\[0.45em]
 &\sim\mathcal{F}(n_1-1,\ n_2-1)
 \end{aligned}
 $$
@@ -363,7 +363,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F=\frac{\,S_1^{\prime2}/S_2^{\prime2}\,}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}}{n_1}}{\,\dfrac{\frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}}{n_2}\,}\sim\mathcal{F}(n_1,\ n_2)
+F=\frac{S_1^{\prime2}/S_2^{\prime2}}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}}{n_1}}{\dfrac{\frac{n_2S_2^{\prime2}}{\sigma_2^{2}}}{n_2}}\sim\mathcal{F}(n_1,\ n_2)
 $$
 
 </div>
@@ -371,8 +371,8 @@ $$
 
 $$
 \begin{aligned}
-F&=\frac{\,S_1^{\prime2}/S_2^{\prime2}\,}{\sigma_1^{2}/\sigma_2^{2}}\\[0.45em]
-&=\frac{\dfrac{\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}}{n_1}}{\,\dfrac{\frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}}{n_2}\,}\\[0.45em]
+F&=\frac{S_1^{\prime2}/S_2^{\prime2}}{\sigma_1^{2}/\sigma_2^{2}}\\[0.45em]
+&=\frac{\dfrac{\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}}{n_1}}{\dfrac{\frac{n_2S_2^{\prime2}}{\sigma_2^{2}}}{n_2}}\\[0.45em]
 &\sim\mathcal{F}(n_1,\ n_2)
 \end{aligned}
 $$
@@ -384,7 +384,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-S_1^{\prime2}=\frac{1}{\,n_1\,}\sum_{i=1}^{n_1}(X_i-\mu_1)^{2},\quad S_2^{\prime2}=\frac{1}{\,n_2\,}\sum_{i=1}^{n_2}(Y_i-\mu_2)^{2}
+S_1^{\prime2}=\frac{1}{n_1}\sum_{i=1}^{n_1}(X_i-\mu_1)^{2},\quad S_2^{\prime2}=\frac{1}{n_2}\sum_{i=1}^{n_2}(Y_i-\mu_2)^{2}
 $$
 
 </div>
@@ -392,8 +392,8 @@ $$
 
 $$
 \begin{gathered}
-S_1^{\prime2}=\frac{1}{\,n_1\,}\sum_{i=1}^{n_1}(X_i-\mu_1)^{2},\\[0.45em]
-S_2^{\prime2}=\frac{1}{\,n_2\,}\sum_{i=1}^{n_2}(Y_i-\mu_2)^{2}
+S_1^{\prime2}=\frac{1}{n_1}\sum_{i=1}^{n_1}(X_i-\mu_1)^{2},\\[0.45em]
+S_2^{\prime2}=\frac{1}{n_2}\sum_{i=1}^{n_2}(Y_i-\mu_2)^{2}
 \end{gathered}
 $$
 
@@ -427,7 +427,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}\sim\chi^{2}(n_1)\indep\frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}\sim\chi^{2}(n_2)
+\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}\sim\chi^{2}(n_1)\indep\frac{n_2S_2^{\prime2}}{\sigma_2^{2}}\sim\chi^{2}(n_2)
 $$
 
 </div>
@@ -435,8 +435,8 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}\sim\chi^{2}(n_1)\\[0.45em]
-\indep\ \frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}\sim\chi^{2}(n_2)
+\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}\sim\chi^{2}(n_1)\\[0.45em]
+\indep\ \frac{n_2S_2^{\prime2}}{\sigma_2^{2}}\sim\chi^{2}(n_2)
 \end{gathered}
 $$
 
@@ -445,7 +445,7 @@ $$
 若令
 
 $$
-F=\frac{\dfrac{\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}}{n_1}}{\,\dfrac{\frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}}{n_2}\,}
+F=\frac{\dfrac{\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}}{n_1}}{\dfrac{\frac{n_2S_2^{\prime2}}{\sigma_2^{2}}}{n_2}}
 $$
 
 則有
@@ -453,7 +453,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F=\frac{S_1^{\prime2}/S_2^{\prime2}}{\,\sigma_1^{2}/\sigma_2^{2}\,}=\frac{\dfrac{\,S_1^{\prime2}\,}{\sigma_1^{2}}}{\,\dfrac{\,S_2^{\prime2}\,}{\sigma_2^{2}}\,}=\frac{\dfrac{\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}}{n_1}}{\,\dfrac{\frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}}{n_2}\,}\sim\mathcal{F}(n_1,\ n_2)
+F=\frac{S_1^{\prime2}/S_2^{\prime2}}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{S_1^{\prime2}}{\sigma_1^{2}}}{\dfrac{S_2^{\prime2}}{\sigma_2^{2}}}=\frac{\dfrac{\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}}{n_1}}{\dfrac{\frac{n_2S_2^{\prime2}}{\sigma_2^{2}}}{n_2}}\sim\mathcal{F}(n_1,\ n_2)
 $$
 
 </div>
@@ -461,8 +461,8 @@ $$
 
 $$
 \begin{aligned}
-F&=\frac{S_1^{\prime2}/S_2^{\prime2}}{\,\sigma_1^{2}/\sigma_2^{2}\,}=\frac{\dfrac{\,S_1^{\prime2}\,}{\sigma_1^{2}}}{\,\dfrac{\,S_2^{\prime2}\,}{\sigma_2^{2}}\,}\\[0.45em]
-&=\frac{\dfrac{\frac{\,n_1S_1^{\prime2}\,}{\sigma_1^{2}}}{n_1}}{\,\dfrac{\frac{\,n_2S_2^{\prime2}\,}{\sigma_2^{2}}}{n_2}\,}\\[0.45em]
+F&=\frac{S_1^{\prime2}/S_2^{\prime2}}{\sigma_1^{2}/\sigma_2^{2}}=\frac{\dfrac{S_1^{\prime2}}{\sigma_1^{2}}}{\dfrac{S_2^{\prime2}}{\sigma_2^{2}}}\\[0.45em]
+&=\frac{\dfrac{\frac{n_1S_1^{\prime2}}{\sigma_1^{2}}}{n_1}}{\dfrac{\frac{n_2S_2^{\prime2}}{\sigma_2^{2}}}{n_2}}\\[0.45em]
 &\sim\mathcal{F}(n_1,\ n_2)
 \end{aligned}
 $$
@@ -534,7 +534,7 @@ $$
 <div class="topic-box__label">Example 4.56</div>
 
 <div lang="en" markdown="1">
-Let $X_1,\ldots,X_5$ be a random sample of size $5$ from <span class="text-nowrap">$\mathcal{N}(\mu,\sigma^{2})$.</span> Let $\overline{X}=\frac{1}{\,5\,}\sum_{i=1}^{5}X_i$ and $S^{2}=\frac{1}{\,4\,}\sum_{i=1}^{5}(X_i-\overline{X})^{2}$ denote, respectively, the sample mean and the sample variance. Which of the following statements are true?
+Let $X_1,\ldots,X_5$ be a random sample of size $5$ from <span class="text-nowrap">$\mathcal{N}(\mu,\sigma^{2})$.</span> Let $\overline{X}=\frac{1}{5}\sum_{i=1}^{5}X_i$ and $S^{2}=\frac{1}{4}\sum_{i=1}^{5}(X_i-\overline{X})^{2}$ denote, respectively, the sample mean and the sample variance. Which of the following statements are true?
 
 (A) $\sqrt{5}(\overline{X}-\mu)/S$ has a standard normal distribution.
 {: .topic-paren-item}
@@ -557,7 +557,7 @@ Let $X_1,\ldots,X_5$ be a random sample of size $5$ from <span class="text-nowra
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\sqrt{5}(\overline{X}-\mu)}{S}=\frac{\,\overline{X}-\mu\,}{\dfrac{S}{\sqrt{5}}}\sim t(4)
+\frac{\sqrt{5}(\overline{X}-\mu)}{S}=\frac{\overline{X}-\mu}{\dfrac{S}{\sqrt{5}}}\sim t(4)
 $$
 
 </div>
@@ -565,7 +565,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{\sqrt{5}(\overline{X}-\mu)}{S}&=\frac{\,\overline{X}-\mu\,}{\dfrac{S}{\sqrt{5}}}\\[0.45em]
+\frac{\sqrt{5}(\overline{X}-\mu)}{S}&=\frac{\overline{X}-\mu}{\dfrac{S}{\sqrt{5}}}\\[0.45em]
 &\sim t(4)
 \end{aligned}
 $$
@@ -577,7 +577,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow-before" markdown="1">
 
 $$
-\frac{\,5(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\sim\chi^{2}(1)\indep\frac{\,(5-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(4)
+\frac{5(\overline{X}-\mu)^{2}}{\sigma^{2}}\sim\chi^{2}(1)\indep\frac{(5-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(4)
 $$
 
 </div>
@@ -585,8 +585,8 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,5(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\sim\chi^{2}(1)\\[0.45em]
-\indep\ \frac{\,(5-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(4)
+\frac{5(\overline{X}-\mu)^{2}}{\sigma^{2}}\sim\chi^{2}(1)\\[0.45em]
+\indep\ \frac{(5-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(4)
 \end{gathered}
 $$
 
@@ -595,7 +595,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ \frac{\,5(\overline{X}-\mu)^{2}\,}{S^{2}}=\frac{\,\dfrac{\,5(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\big/1\,}{\dfrac{\,(5-1)S^{2}\,}{\sigma^{2}}\big/(5-1)}\sim\mathcal{F}(1,4)
+\Longrightarrow\ \frac{5(\overline{X}-\mu)^{2}}{S^{2}}=\frac{\dfrac{5(\overline{X}-\mu)^{2}}{\sigma^{2}}\big/1}{\dfrac{(5-1)S^{2}}{\sigma^{2}}\big/(5-1)}\sim\mathcal{F}(1,4)
 $$
 
 </div>
@@ -603,7 +603,7 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \frac{\,5(\overline{X}-\mu)^{2}\,}{S^{2}}&=\frac{\,\dfrac{\,5(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\big/1\,}{\dfrac{\,(5-1)S^{2}\,}{\sigma^{2}}\big/(5-1)}\\[0.45em]
+\Longrightarrow\ \frac{5(\overline{X}-\mu)^{2}}{S^{2}}&=\frac{\dfrac{5(\overline{X}-\mu)^{2}}{\sigma^{2}}\big/1}{\dfrac{(5-1)S^{2}}{\sigma^{2}}\big/(5-1)}\\[0.45em]
 &\sim\mathcal{F}(1,4)
 \end{aligned}
 $$
@@ -625,14 +625,14 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{1}{\,1+\frac{\nu_1}{\nu_2}F\,}\sim\mathrm{Beta}\left(\frac{\,\nu_2\,}{2},\frac{\,\nu_1\,}{2}\right)
+\frac{1}{1+\frac{\nu_1}{\nu_2}F}\sim\mathrm{Beta}\left(\frac{\nu_2}{2},\frac{\nu_1}{2}\right)
 $$
 
 (2)
 {: .topic-paren-item}
 
 $$
-\frac{\frac{\nu_1}{\nu_2}F}{\,1+\frac{\nu_1}{\nu_2}F\,}\sim\mathrm{Beta}\left(\frac{\,\nu_1\,}{2},\frac{\,\nu_2\,}{2}\right)
+\frac{\frac{\nu_1}{\nu_2}F}{1+\frac{\nu_1}{\nu_2}F}\sim\mathrm{Beta}\left(\frac{\nu_1}{2},\frac{\nu_2}{2}\right)
 $$
 
 </div>
@@ -645,7 +645,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2),\ \text{且}\ F=\frac{\,X_1/\nu_1\,}{\,X_2/\nu_2\,}
+X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2),\ \text{且}\ F=\frac{X_1/\nu_1}{X_2/\nu_2}
 $$
 
 </div>
@@ -654,7 +654,7 @@ $$
 $$
 \begin{gathered}
 X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2),\\[0.45em]
-\text{且}\ F=\frac{\,X_1/\nu_1\,}{\,X_2/\nu_2\,}
+\text{且}\ F=\frac{X_1/\nu_1}{X_2/\nu_2}
 \end{gathered}
 $$
 
@@ -663,7 +663,7 @@ $$
 則
 
 $$
-\frac{1}{\,1+\frac{\nu_1}{\nu_2}F\,}=\frac{X_2}{\,X_1+X_2\,}
+\frac{1}{1+\frac{\nu_1}{\nu_2}F}=\frac{X_2}{X_1+X_2}
 $$
 
 又
@@ -691,7 +691,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{1}{\,1+\frac{\nu_1}{\nu_2}F\,}=\frac{X_2}{\,X_1+X_2\,}\sim\mathrm{Beta}\left(\frac{\,\nu_2\,}{2},\frac{\,\nu_1\,}{2}\right)
+\frac{1}{1+\frac{\nu_1}{\nu_2}F}=\frac{X_2}{X_1+X_2}\sim\mathrm{Beta}\left(\frac{\nu_2}{2},\frac{\nu_1}{2}\right)
 $$
 
 </div>
@@ -699,8 +699,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{1}{\,1+\frac{\nu_1}{\nu_2}F\,}&=\frac{X_2}{\,X_1+X_2\,}\\[0.45em]
-&\sim\mathrm{Beta}\left(\frac{\,\nu_2\,}{2},\frac{\,\nu_1\,}{2}\right)
+\frac{1}{1+\frac{\nu_1}{\nu_2}F}&=\frac{X_2}{X_1+X_2}\\[0.45em]
+&\sim\mathrm{Beta}\left(\frac{\nu_2}{2},\frac{\nu_1}{2}\right)
 \end{aligned}
 $$
 
@@ -711,7 +711,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\frac{\nu_1}{\nu_2}F}{\,1+\frac{\nu_1}{\nu_2}F\,}=1-\frac{1}{\,1+\frac{\nu_1}{\nu_2}F\,}=\frac{X_1}{\,X_1+X_2\,}
+\frac{\frac{\nu_1}{\nu_2}F}{1+\frac{\nu_1}{\nu_2}F}=1-\frac{1}{1+\frac{\nu_1}{\nu_2}F}=\frac{X_1}{X_1+X_2}
 $$
 
 </div>
@@ -719,8 +719,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\frac{\nu_1}{\nu_2}F}{\,1+\frac{\nu_1}{\nu_2}F\,}&=1-\frac{1}{\,1+\frac{\nu_1}{\nu_2}F\,}\\[0.45em]
-&=\frac{X_1}{\,X_1+X_2\,}
+\frac{\frac{\nu_1}{\nu_2}F}{1+\frac{\nu_1}{\nu_2}F}&=1-\frac{1}{1+\frac{\nu_1}{\nu_2}F}\\[0.45em]
+&=\frac{X_1}{X_1+X_2}
 \end{aligned}
 $$
 
@@ -729,7 +729,7 @@ $$
 故知道
 
 $$
-\frac{\frac{\nu_1}{\nu_2}F}{\,1+\frac{\nu_1}{\nu_2}F\,}\sim\mathrm{Beta}\left(\frac{\,\nu_1\,}{2},\frac{\,\nu_2\,}{2}\right)
+\frac{\frac{\nu_1}{\nu_2}F}{1+\frac{\nu_1}{\nu_2}F}\sim\mathrm{Beta}\left(\frac{\nu_1}{2},\frac{\nu_2}{2}\right)
 $$
 
 原式得證。 <span class="topic-qed">$\square$</span>
@@ -774,8 +774,8 @@ $$
 
 $$
 \begin{gathered}
-X_1^{2}+X_2^{2}\sim\chi^{2}(2)\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{\,2\,},\ \beta=2\Bigr)\\[0.45em]
-\indep\ X_3^{2}+X_4^{2}\sim\chi^{2}(2)\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{\,2\,},\ \beta=2\Bigr)
+X_1^{2}+X_2^{2}\sim\chi^{2}(2)\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{2},\ \beta=2\Bigr)\\[0.45em]
+\indep\ X_3^{2}+X_4^{2}\sim\chi^{2}(2)\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{2},\ \beta=2\Bigr)
 \end{gathered}
 $$
 
@@ -785,14 +785,14 @@ $$
 $$
 \begin{aligned}
 X_1^{2}+X_2^{2}&\sim\chi^{2}(2)\\[0.45em]
-&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{\,2\,},\ \beta=2\Bigr)
+&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{2},\ \beta=2\Bigr)
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
 \indep\ X_3^{2}+X_4^{2}&\sim\chi^{2}(2)\\[0.45em]
-&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{\,2\,},\ \beta=2\Bigr)
+&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{2},\ \beta=2\Bigr)
 \end{aligned}
 $$
 
@@ -801,7 +801,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ \frac{\,X_1^{2}+X_2^{2}\,}{\,X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}\,}\sim\mathrm{Beta}\Bigl(\frac{2}{\,2\,},\ \frac{2}{\,2\,}\Bigr)\sim\mathcal{U}(0,\ 1)
+\Longrightarrow\ \frac{X_1^{2}+X_2^{2}}{X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}}\sim\mathrm{Beta}\Bigl(\frac{2}{2},\ \frac{2}{2}\Bigr)\sim\mathcal{U}(0,\ 1)
 $$
 
 </div>
@@ -809,7 +809,7 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \frac{\,X_1^{2}+X_2^{2}\,}{\,X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}\,}&\sim\mathrm{Beta}\Bigl(\frac{2}{\,2\,},\ \frac{2}{\,2\,}\Bigr)\\[0.45em]
+\Longrightarrow\ \frac{X_1^{2}+X_2^{2}}{X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}}&\sim\mathrm{Beta}\Bigl(\frac{2}{2},\ \frac{2}{2}\Bigr)\\[0.45em]
 &\sim\mathcal{U}(0,\ 1)
 \end{aligned}
 $$
@@ -822,8 +822,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y_1>Y_2)&=\mathbb{P}\left(\frac{\,X_1^{2}+X_2^{2}\,}{X_3^{2}+X_4^{2}}>4\right)=\mathbb{P}\left(\frac{\,X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}\,}{X_3^{2}+X_4^{2}}>5\right)\\[0.45em]
-&=\mathbb{P}\left(\frac{X_3^{2}+X_4^{2}}{\,X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}\,}<\frac{1}{\,5\,}\right)=\frac{1}{\,5\,}
+\mathbb{P}(Y_1>Y_2)&=\mathbb{P}\left(\frac{X_1^{2}+X_2^{2}}{X_3^{2}+X_4^{2}}>4\right)=\mathbb{P}\left(\frac{X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}}{X_3^{2}+X_4^{2}}>5\right)\\[0.45em]
+&=\mathbb{P}\left(\frac{X_3^{2}+X_4^{2}}{X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}}<\frac{1}{5}\right)=\frac{1}{5}
 \end{aligned}
 $$
 
@@ -832,10 +832,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y_1>Y_2)&=\mathbb{P}\left(\frac{\,X_1^{2}+X_2^{2}\,}{X_3^{2}+X_4^{2}}>4\right)\\[0.45em]
-&=\mathbb{P}\left(\frac{\,X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}\,}{X_3^{2}+X_4^{2}}>5\right)\\[0.45em]
-&=\mathbb{P}\left(\frac{X_3^{2}+X_4^{2}}{\,X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}\,}<\frac{1}{\,5\,}\right)\\[0.45em]
-&=\frac{1}{\,5\,}
+\mathbb{P}(Y_1>Y_2)&=\mathbb{P}\left(\frac{X_1^{2}+X_2^{2}}{X_3^{2}+X_4^{2}}>4\right)\\[0.45em]
+&=\mathbb{P}\left(\frac{X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}}{X_3^{2}+X_4^{2}}>5\right)\\[0.45em]
+&=\mathbb{P}\left(\frac{X_3^{2}+X_4^{2}}{X_1^{2}+X_2^{2}+X_3^{2}+X_4^{2}}<\frac{1}{5}\right)\\[0.45em]
+&=\frac{1}{5}
 \end{aligned}
 $$
 
@@ -847,7 +847,7 @@ $$
 
 ## 本篇小結
 
-[Definition 4.24](#def-f-distribution) 的斯內德克 $\mathcal{F}$ 分配以分子自由度 $\nu_1$ 與分母自由度 $\nu_2$ 兩個自由度界定，值域為正實數線，機率函數可以寫成伽瑪函數的形式，也可以寫成[貝塔函數](/lecture-notes/beta-function-and-distribution/#def-beta-function)的形式。它的期望值為 <span class="text-nowrap">$\frac{\nu_2}{\,\nu_2-2\,}$，</span>在 $\nu_2\leqslant2$ 時發散；變異數為 $\frac{\,2\nu_2^{2}(\nu_1+\nu_2-2)\,}{\nu_1(\nu_2-2)^{2}(\nu_2-4)}$ 這個式子，在 $\nu_2\leqslant4$ 時發散。與貝塔分配、司徒頓 $t$ 分配相同，這個定義沒有列出動差母函數。
+[Definition 4.24](#def-f-distribution) 的斯內德克 $\mathcal{F}$ 分配以分子自由度 $\nu_1$ 與分母自由度 $\nu_2$ 兩個自由度界定，值域為正實數線，機率函數可以寫成伽瑪函數的形式，也可以寫成[貝塔函數](/lecture-notes/beta-function-and-distribution/#def-beta-function)的形式。它的期望值為 <span class="text-nowrap">$\frac{\nu_2}{\nu_2-2}$，</span>在 $\nu_2\leqslant2$ 時發散；變異數為 $\frac{2\nu_2^{2}(\nu_1+\nu_2-2)}{\nu_1(\nu_2-2)^{2}(\nu_2-4)}$ 這個式子，在 $\nu_2\leqslant4$ 時發散。與貝塔分配、司徒頓 $t$ 分配相同，這個定義沒有列出動差母函數。
 
 定義之後的三點說明，第一點交代建構方式。取兩個獨立的卡方變數，各自除以自身的自由度之後再相除，得到的即為 $\mathcal{F}$ 分配，分子與分母的自由度分別承襲兩個卡方變數的自由度。這個建構方式對應到兩個獨立常態母體的推論需求，因為分散程度是非負的量，比較時用的是比值而不是差。第二點只證明期望值，作法是先由獨立性把 $\mathbb{E}\bigl(\frac{X_1}{X_2}\bigr)$ 拆成 $\mathbb{E}(X_1)$ 與 $\mathbb{E}\bigl(\frac{1}{X_2}\bigr)$ 的乘積，再代入卡方分配的期望值與其倒數的期望值，同時看出 $\nu_2\leqslant2$ 時後者不存在。第三點則以密度曲線圖說明不同自由度組合之下圖形的差異。
 
@@ -855,7 +855,7 @@ $$
 
 [Theorem 4.26](#thm-f-to-beta) 給出 $\mathcal{F}$ 分配與貝塔分配的關係。把 $F$ 寫回兩獨立卡方變數的比值後，$\frac{1}{1+\frac{\nu_1}{\nu_2}F}$ 即為 $\frac{X_2}{X_1+X_2}$ 之比，而 $X_1$ 與 $X_2$ 分別是形狀參數為 $\frac{\nu_1}{2}$ 與 <span class="text-nowrap">$\frac{\nu_2}{2}$、</span>比例參數同為 $2$ 的獨立伽瑪變數，因此由 [Theorem 4.19](/lecture-notes/gamma-beta-relationship/#thm-gamma-to-beta) 可知該比例服從 $\mathrm{Beta}\bigl(\frac{\nu_2}{2},\frac{\nu_1}{2}\bigr)$ 分配。另一項以 $1$ 減去該比例，即得參數互換的 $\mathrm{Beta}\bigl(\frac{\nu_1}{2},\frac{\nu_2}{2}\bigr)$ 分配。
 
-三道例題各自演練一個方向。[Example 4.55](#ex-snedecor-f-1) 檢查的是 $\mathcal{F}$ 分配定義中「各除以自身自由度」這件事有沒有被漏掉，因為 $\frac{X_1^{2}}{W_2}$ 與 $\frac{X_1^{2}/1}{W_2/10}$ 差了一個 $10$ 倍，前者並不服從 $\mathcal{F}(1,10)$ 分配。[Example 4.56](#ex-snedecor-f-2) 同時用到 $t$ 與 $\mathcal{F}$ 兩條抽樣分配。樣本平均數標準化之後除以樣本標準差得到的是 $t(4)$ 而不是 <span class="text-nowrap">$t(5)$，</span>其平方則為 $\mathcal{F}(1,4)$ 分配。[Example 4.57](#ex-snedecor-f-3) 表面上是兩段長度的比較，實際上把兩邊平方之後就是兩個獨立卡方變數的比較，再由上述的貝塔關係化為[標準均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)的機率，答案為 <span class="text-nowrap">$\frac{1}{\,5\,}$。</span>
+三道例題各自演練一個方向。[Example 4.55](#ex-snedecor-f-1) 檢查的是 $\mathcal{F}$ 分配定義中「各除以自身自由度」這件事有沒有被漏掉，因為 $\frac{X_1^{2}}{W_2}$ 與 $\frac{X_1^{2}/1}{W_2/10}$ 差了一個 $10$ 倍，前者並不服從 $\mathcal{F}(1,10)$ 分配。[Example 4.56](#ex-snedecor-f-2) 同時用到 $t$ 與 $\mathcal{F}$ 兩條抽樣分配。樣本平均數標準化之後除以樣本標準差得到的是 $t(4)$ 而不是 <span class="text-nowrap">$t(5)$，</span>其平方則為 $\mathcal{F}(1,4)$ 分配。[Example 4.57](#ex-snedecor-f-3) 表面上是兩段長度的比較，實際上把兩邊平方之後就是兩個獨立卡方變數的比較，再由上述的貝塔關係化為[標準均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)的機率，答案為 <span class="text-nowrap">$\frac{1}{5}$。</span>
 
 至此，標準常態分配、卡方分配、司徒頓 $t$ 分配與斯內德克 $\mathcal{F}$ 分配這四大常用抽樣分配都已經介紹完畢。[下一篇](/lecture-notes/sampling-distribution-relationships/)把這四個分配之間的關係集中整理成一條定理，並定出各分配右尾點的寫法。
 

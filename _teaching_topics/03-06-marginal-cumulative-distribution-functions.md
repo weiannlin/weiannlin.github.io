@@ -30,7 +30,7 @@ Let $U_1,U_2,\ldots$ be a sequence of iid $\mathcal{U}(0,1)$ random variables, a
 <ol class="topic-list-paren">
   <li>Show that
 $$
-\mathbb{P}(U_1\leqslant u,N=n)=\frac{\,u^{n-1}\,}{\,(n-1)!\,}-\frac{\,u^{n}\,}{\,n!\,},\quad n\geqslant 2
+\mathbb{P}(U_1\leqslant u,N=n)=\frac{u^{n-1}}{(n-1)!}-\frac{u^{n}}{n!},\quad n\geqslant 2
 $$
   </li>
   <li>Find $\mathbb{P}(U_1\leqslant u,\ N\ \text{is even})$.</li>
@@ -95,7 +95,7 @@ $$
 \mathbb{P}(&U_{n}<U_{n-1}<U_{n-2}<\cdots<U_{1}\leqslant u)\\[0.45em]
 &=\int_{0}^{u}\int_{0}^{u_1}\int_{0}^{u_2}\cdots\int_{0}^{u_{n-1}}1\,du_{n}\,du_{n-1}\cdots\,du_{1}\\[0.45em]
 &=\int_{0}^{u}\int_{0}^{u_1}\int_{0}^{u_2}\cdots\int_{0}^{u_{n-2}}u_{n-1}\,du_{n-1}\,du_{n-2}\cdots\,du_{1}\\[0.45em]
-&=\cdots=\int_{0}^{u}\frac{1}{\,(n-1)!\,}u_1^{n-1}\,du_{1}=\frac{\,u^n\,}{\,n!\,},\quad 0<u\leqslant 1
+&=\cdots=\int_{0}^{u}\frac{1}{(n-1)!}u_1^{n-1}\,du_{1}=\frac{u^n}{n!},\quad 0<u\leqslant 1
 \end{aligned}
 $$
 
@@ -109,8 +109,8 @@ $$
 &\qquad\qquad 1\,du_{n}\,du_{n-1}\cdots\,du_{1}\\[0.45em]
 &=\int_{0}^{u}\int_{0}^{u_1}\int_{0}^{u_2}\cdots\int_{0}^{u_{n-2}}\\[0.2em]
 &\qquad\qquad u_{n-1}\,du_{n-1}\,du_{n-2}\cdots\,du_{1}\\[0.45em]
-&=\cdots=\int_{0}^{u}\frac{1}{\,(n-1)!\,}u_1^{n-1}\,du_{1}\\[0.45em]
-&=\frac{\,u^n\,}{\,n!\,},\quad 0<u\leqslant 1
+&=\cdots=\int_{0}^{u}\frac{1}{(n-1)!}u_1^{n-1}\,du_{1}\\[0.45em]
+&=\frac{u^n}{n!},\quad 0<u\leqslant 1
 \end{aligned}
 $$
 
@@ -122,7 +122,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(U_{n-1}<U_{n-2}<\cdots<U_{1}\leqslant u)=\frac{\,u^{n-1}\,}{\,(n-1)!\,},\quad 0<u\leqslant 1
+\mathbb{P}(U_{n-1}<U_{n-2}<\cdots<U_{1}\leqslant u)=\frac{u^{n-1}}{(n-1)!},\quad 0<u\leqslant 1
 $$
 
 </div>
@@ -130,7 +130,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(U_{n-1}<U_{n-2}<\cdots<U_{1}\leqslant u)&=\frac{\,u^{n-1}\,}{\,(n-1)!\,},\\[0.35em]
+\mathbb{P}(U_{n-1}<U_{n-2}<\cdots<U_{1}\leqslant u)&=\frac{u^{n-1}}{(n-1)!},\\[0.35em]
 &\qquad 0<u\leqslant 1
 \end{aligned}
 $$
@@ -143,7 +143,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(U_1\leqslant u,N=n)=\frac{\,u^{n-1}\,}{\,(n-1)!\,}-\frac{\,u^{n}\,}{\,n!\,},\quad n\geqslant 2
+\mathbb{P}(U_1\leqslant u,N=n)=\frac{u^{n-1}}{(n-1)!}-\frac{u^{n}}{n!},\quad n\geqslant 2
 $$
 
 </div>
@@ -151,7 +151,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(U_1\leqslant u,N=n)&=\frac{\,u^{n-1}\,}{\,(n-1)!\,}-\frac{\,u^{n}\,}{\,n!\,},\quad n\geqslant 2
+\mathbb{P}(U_1\leqslant u,N=n)&=\frac{u^{n-1}}{(n-1)!}-\frac{u^{n}}{n!},\quad n\geqslant 2
 \end{aligned}
 $$
 
@@ -163,7 +163,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(U_1\leqslant u,N=n)=\frac{\,u^{n-1}\,}{\,(n-1)!\,}-\frac{\,u^{n}\,}{\,n!\,},\quad n\geqslant 2
+\mathbb{P}(U_1\leqslant u,N=n)=\frac{u^{n-1}}{(n-1)!}-\frac{u^{n}}{n!},\quad n\geqslant 2
 $$
 
 </div>
@@ -171,7 +171,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(U_1\leqslant u,N=n)&=\frac{\,u^{n-1}\,}{\,(n-1)!\,}-\frac{\,u^{n}\,}{\,n!\,},\quad n\geqslant 2
+\mathbb{P}(U_1\leqslant u,N=n)&=\frac{u^{n-1}}{(n-1)!}-\frac{u^{n}}{n!},\quad n\geqslant 2
 \end{aligned}
 $$
 
@@ -184,9 +184,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(U_1\leqslant u,\ N\ \text{is even})&=\sum_{k=1}^{\infty}\mathbb{P}(U_1\leqslant u,N=2k)=\sum_{k=1}^{\infty}\left[\frac{\,u^{2k-1}\,}{\,(2k-1)!\,}-\frac{\,u^{2k}\,}{\,(2k)!\,}\right]\\[0.45em]
-&=\frac{\,u\,}{1!}-\frac{\,u^2\,}{2!}+\frac{\,u^3\,}{3!}-\frac{\,u^4\,}{4!}+\cdots\\[0.45em]
-&=1-\left(1-\frac{\,u\,}{1!}+\frac{\,u^2\,}{2!}-\frac{\,u^3\,}{3!}+\frac{\,u^4\,}{4!}-\cdots\right)\\[0.45em]
+\mathbb{P}(U_1\leqslant u,\ N\ \text{is even})&=\sum_{k=1}^{\infty}\mathbb{P}(U_1\leqslant u,N=2k)=\sum_{k=1}^{\infty}\left[\frac{u^{2k-1}}{(2k-1)!}-\frac{u^{2k}}{(2k)!}\right]\\[0.45em]
+&=\frac{u}{1!}-\frac{u^2}{2!}+\frac{u^3}{3!}-\frac{u^4}{4!}+\cdots\\[0.45em]
+&=1-\left(1-\frac{u}{1!}+\frac{u^2}{2!}-\frac{u^3}{3!}+\frac{u^4}{4!}-\cdots\right)\\[0.45em]
 &=1-e^{-u},\quad 0<u\leqslant 1
 \end{aligned}
 $$
@@ -197,10 +197,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(U_1\leqslant u,\ N\ \text{is even})&=\sum_{k=1}^{\infty}\mathbb{P}(U_1\leqslant u,N=2k)\\[0.45em]
-&=\sum_{k=1}^{\infty}\left[\frac{\,u^{2k-1}\,}{\,(2k-1)!\,}-\frac{\,u^{2k}\,}{\,(2k)!\,}\right]\\[0.45em]
-&=\frac{\,u\,}{1!}-\frac{\,u^2\,}{2!}+\frac{\,u^3\,}{3!}-\frac{\,u^4\,}{4!}+\cdots\\[0.45em]
-&=1-\biggl(1-\frac{\,u\,}{1!}+\frac{\,u^2\,}{2!}\\[0.2em]
-&\qquad\qquad -\frac{\,u^3\,}{3!}+\frac{\,u^4\,}{4!}-\cdots\biggr)\\[0.45em]
+&=\sum_{k=1}^{\infty}\left[\frac{u^{2k-1}}{(2k-1)!}-\frac{u^{2k}}{(2k)!}\right]\\[0.45em]
+&=\frac{u}{1!}-\frac{u^2}{2!}+\frac{u^3}{3!}-\frac{u^4}{4!}+\cdots\\[0.45em]
+&=1-\biggl(1-\frac{u}{1!}+\frac{u^2}{2!}\\[0.2em]
+&\qquad\qquad -\frac{u^3}{3!}+\frac{u^4}{4!}-\cdots\biggr)\\[0.45em]
 &=1-e^{-u},\quad 0<u\leqslant 1
 \end{aligned}
 $$
@@ -227,7 +227,7 @@ N=\min\Bigl\lbrace\,n\,\Bigm|\,\sum_{i=1}^{n}U_i>1\,\Bigr\rbrace
 $$
 
 <ol class="topic-list-paren">
-  <li>Show that $\mathbb{P}(N>n)=\frac{1}{\,n!\,}$.</li>
+  <li>Show that $\mathbb{P}(N>n)=\frac{1}{n!}$.</li>
   <li>Evaluate <span class="text-nowrap">$\mathbb{E}(N)$.</span></li>
 </ol>
 </div>
@@ -290,7 +290,7 @@ $$
 &=\int_{0}^{1}\int_{0}^{1-u_1}\int_{0}^{1-u_1-u_{2}}\cdots\int_{0}^{1-u_1-\cdots-u_{n-1}}1\,du_{n}\,du_{n-1}\cdots\,du_{1}\\[0.45em]
 &=\int_{0}^{1}\int_{0}^{1-u_1}\int_{0}^{1-u_1-u_{2}}\cdots\int_{0}^{1-u_1-\cdots-u_{n-2}}(1-u_1-\cdots-u_{n-1})\\[0.2em]
 &\qquad\qquad du_{n-1}\,du_{n-2}\cdots\,du_{1}\\[0.45em]
-&=\cdots=\int_{0}^{1}\frac{1}{\,(n-1)!\,}(1-u_1)^{n-1}\,du_{1}=\frac{\,1\,}{\,n!\,}
+&=\cdots=\int_{0}^{1}\frac{1}{(n-1)!}(1-u_1)^{n-1}\,du_{1}=\frac{1}{n!}
 \end{aligned}
 $$
 
@@ -304,8 +304,8 @@ $$
 &=\int_{0}^{1}\int_{0}^{1-u_1}\int_{0}^{1-u_1-u_{2}}\cdots\\[0.2em]
 &\qquad\quad \int_{0}^{1-u_1-\cdots-u_{n-2}}(1-u_1-\cdots-u_{n-1})\\[0.2em]
 &\qquad\qquad du_{n-1}\,du_{n-2}\cdots\,du_{1}\\[0.45em]
-&=\cdots=\int_{0}^{1}\frac{1}{\,(n-1)!\,}(1-u_1)^{n-1}\,du_{1}\\[0.45em]
-&=\frac{\,1\,}{\,n!\,}
+&=\cdots=\int_{0}^{1}\frac{1}{(n-1)!}(1-u_1)^{n-1}\,du_{1}\\[0.45em]
+&=\frac{1}{n!}
 \end{aligned}
 $$
 
@@ -315,14 +315,14 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(U_1+\cdots+U_{n-1}\leqslant 1)=\frac{\,1\,}{\,(n-1)!\,}
+\mathbb{P}(U_1+\cdots+U_{n-1}\leqslant 1)=\frac{1}{(n-1)!}
 $$
 
 故可知道
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(N=n)=\frac{\,1\,}{\,(n-1)!\,}-\frac{\,1\,}{\,n!\,}
+\mathbb{P}(N=n)=\frac{1}{(n-1)!}-\frac{1}{n!}
 $$
 
 所求為
@@ -331,7 +331,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(N>n)=\sum_{k=n+1}^{\infty}\mathbb{P}(N=k)=\sum_{k=n+1}^{\infty}\left[\frac{\,1\,}{\,(k-1)!\,}-\frac{\,1\,}{\,k!\,}\right]=\frac{\,1\,}{\,n!\,}
+\mathbb{P}(N>n)=\sum_{k=n+1}^{\infty}\mathbb{P}(N=k)=\sum_{k=n+1}^{\infty}\left[\frac{1}{(k-1)!}-\frac{1}{k!}\right]=\frac{1}{n!}
 $$
 
 </div>
@@ -340,20 +340,20 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(N>n)&=\sum_{k=n+1}^{\infty}\mathbb{P}(N=k)\\[0.45em]
-&=\sum_{k=n+1}^{\infty}\left[\frac{\,1\,}{\,(k-1)!\,}-\frac{\,1\,}{\,k!\,}\right]\\[0.45em]
-&=\frac{\,1\,}{\,n!\,}
+&=\sum_{k=n+1}^{\infty}\left[\frac{1}{(k-1)!}-\frac{1}{k!}\right]\\[0.45em]
+&=\frac{1}{n!}
 \end{aligned}
 $$
 
 </div>
 
-(2) 由於 $\mathbb{P}(N>n)=\frac{1}{\,n!\,}$ 成立，故由 [Theorem 2.8](/lecture-notes/expectation/#thm-expectation-tail-sum) 可知
+(2) 由於 $\mathbb{P}(N>n)=\frac{1}{n!}$ 成立，故由 [Theorem 2.8](/lecture-notes/expectation/#thm-expectation-tail-sum) 可知
 {: .topic-paren-item}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(N)=\sum_{n=0}^{\infty}\mathbb{P}(N>n)=\sum_{n=0}^{\infty}\frac{1}{\,n!\,}=e
+\mathbb{E}(N)=\sum_{n=0}^{\infty}\mathbb{P}(N>n)=\sum_{n=0}^{\infty}\frac{1}{n!}=e
 $$
 
 </div>
@@ -362,7 +362,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(N)&=\sum_{n=0}^{\infty}\mathbb{P}(N>n)\\[0.45em]
-&=\sum_{n=0}^{\infty}\frac{1}{\,n!\,}=e
+&=\sum_{n=0}^{\infty}\frac{1}{n!}=e
 \end{aligned}
 $$
 
@@ -523,7 +523,7 @@ $$
 
 ## 本篇小結
 
-[Example 3.7](#ex-uniform-sequence-first-rise) 與 [Example 3.8](#ex-uniform-sequence-sum-exceeds-one) 的作法完全相同。先依 $N$ 的定義，把 $\lbrace N=n\rbrace$ 這個事件改寫成一組不等式所界定的範圍，再以兩個範圍的機率相減求得。由於 $U_1,U_2,\ldots$ 為 iid 標準均勻分配，$n$ 個變數的聯合 pdf 在 $0<u_1,\ldots,u_n<1$ 之上恆為 <span class="text-nowrap">$1$，</span>所求機率因而就是那個範圍的體積，而體積由層層相套的定積分算出，前者得到的是 $\frac{\,u^{n-1}\,}{\,(n-1)!\,}-\frac{\,u^{n}\,}{\,n!\,}$ 這個式子，後者得到的是 $\frac{\,1\,}{\,(n-1)!\,}-\frac{\,1\,}{\,n!\,}$ 這個式子。兩題最後都回到級數。前者的交錯級數收斂到 <span class="text-nowrap">$1-e^{-u}$，</span>後者的裂項和給出 $\mathbb{P}(N>n)=\frac{1}{\,n!\,}$ 這條等式，再由非負整數隨機變數的尾機率表示得到 <span class="text-nowrap">$\mathbb{E}(N)=e$。</span>
+[Example 3.7](#ex-uniform-sequence-first-rise) 與 [Example 3.8](#ex-uniform-sequence-sum-exceeds-one) 的作法完全相同。先依 $N$ 的定義，把 $\lbrace N=n\rbrace$ 這個事件改寫成一組不等式所界定的範圍，再以兩個範圍的機率相減求得。由於 $U_1,U_2,\ldots$ 為 iid 標準均勻分配，$n$ 個變數的聯合 pdf 在 $0<u_1,\ldots,u_n<1$ 之上恆為 <span class="text-nowrap">$1$，</span>所求機率因而就是那個範圍的體積，而體積由層層相套的定積分算出，前者得到的是 $\frac{u^{n-1}}{(n-1)!}-\frac{u^{n}}{n!}$ 這個式子，後者得到的是 $\frac{1}{(n-1)!}-\frac{1}{n!}$ 這個式子。兩題最後都回到級數。前者的交錯級數收斂到 <span class="text-nowrap">$1-e^{-u}$，</span>後者的裂項和給出 $\mathbb{P}(N>n)=\frac{1}{n!}$ 這條等式，再由非負整數隨機變數的尾機率表示得到 <span class="text-nowrap">$\mathbb{E}(N)=e$。</span>
 
 [Definition 3.7](#def-marginal-cdf) 把累積分配函數推廣到邊際的情形。離散型是邊際 pmf 由左端累加到 <span class="text-nowrap">$x$，</span>連續型是邊際 pdf 由 $-\infty$ 積分到 <span class="text-nowrap">$x$，</span>兩者都與單變數的 cdf 是同一件事。[Theorem 3.2](#thm-joint-cdf-prob) 則把它接回聯合的分配，邊際 cdf 就是把聯合 cdf 的另一個變數放到 <span class="text-nowrap">$\infty$，</span>也就是不對另一個變數作任何限制。證明只需把邊際 pdf 的定義代入，再交換積分的順序。
 

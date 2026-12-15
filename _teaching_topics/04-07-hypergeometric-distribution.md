@@ -380,7 +380,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-對有限母體採取後不放回抽樣時，每次抽取都會改變剩餘母體的組成，進而影響整體的變異程度，故須乘上**有限母體校正**項。此外，$\frac{N-n}{\,N-1\,}$ 接近抽樣後剩餘元素佔母體的比例 <span class="text-nowrap">$\frac{N-n}{\,N\,}$，</span>因此在抽樣調查領域中，常透過改寫將有限母體校正因子表為 $\frac{N-n}{\,N\,}$ 的形式以簡化推導。
+對有限母體採取後不放回抽樣時，每次抽取都會改變剩餘母體的組成，進而影響整體的變異程度，故須乘上**有限母體校正**項。此外，$\frac{N-n}{N-1}$ 接近抽樣後剩餘元素佔母體的比例 <span class="text-nowrap">$\frac{N-n}{N}$，</span>因此在抽樣調查領域中，常透過改寫將有限母體校正因子表為 $\frac{N-n}{N}$ 的形式以簡化推導。
 
 </div>
 
@@ -588,7 +588,7 @@ $$
 {: .topic-paren-item}
 
 $$
-W\sim\mathrm{Bin}\Bigl(n=5,\ p=\frac{5}{\,12\,}\Bigr)
+W\sim\mathrm{Bin}\Bigl(n=5,\ p=\frac{5}{12}\Bigr)
 $$
 
 且所求為
@@ -597,7 +597,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(W=2)=\binom{5}{2}\Bigl(\frac{5}{\,12\,}\Bigr)^{2}\Bigl(\frac{7}{\,12\,}\Bigr)^{3}\fallingdotseq0.3446
+\mathbb{P}(W=2)=\binom{5}{2}\,\Bigl(\frac{5}{12}\Bigr)^{2}\Bigl(\frac{7}{12}\Bigr)^{3}\fallingdotseq0.3446
 $$
 
 </div>
@@ -605,7 +605,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(W=2)&=\binom{5}{2}\Bigl(\frac{5}{\,12\,}\Bigr)^{2}\Bigl(\frac{7}{\,12\,}\Bigr)^{3}\\[0.3em]
+\mathbb{P}(W=2)&=\binom{5}{2}\,\Bigl(\frac{5}{12}\Bigr)^{2}\Bigl(\frac{7}{12}\Bigr)^{3}\\[0.3em]
 &\fallingdotseq0.3446
 \end{aligned}
 $$

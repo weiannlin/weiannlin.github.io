@@ -15,7 +15,7 @@ excerpt: "卡方分配 $\\chi^{2}(\\nu)$ 是比例參數為 $2$ 且形狀參數�
 
 [上一篇](/lecture-notes/standard-normal-moments-stein-lemma/)由標準常態分配的各階原動差談到斯泰因引理，處理的都是[常態分配](/lecture-notes/normal-distribution/#def-normal)本身的動差。本篇轉入由常態分配衍生出來的抽樣分配，其中的第一個就是卡方分配。
 
-卡方分配是[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)把比例參數固定為 <span class="text-nowrap">$2$、</span>形狀參數寫成 $\frac{\,\nu\,}{2}$ 之後的特例，因此它的性質幾乎都可以由伽瑪分配推得，而能夠變動的參數只剩下一個，我們稱之為自由度。本篇先給出定義與四點說明，其中三點各附一個以[動差母函數](/lecture-notes/moment-generating-functions/#def-mgf)進行的證明，分別驗證任意伽瑪分配乘上 $\frac{2}{\,\beta\,}$ 之後即為卡方分配、彼此獨立的卡方分配相加之後自由度亦相加，以及標準常態分配的平方服從自由度為 $1$ 的卡方分配。
+卡方分配是[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)把比例參數固定為 <span class="text-nowrap">$2$、</span>形狀參數寫成 $\frac{\nu}{2}$ 之後的特例，因此它的性質幾乎都可以由伽瑪分配推得，而能夠變動的參數只剩下一個，我們稱之為自由度。本篇先給出定義與四點說明，其中三點各附一個以[動差母函數](/lecture-notes/moment-generating-functions/#def-mgf)進行的證明，分別驗證任意伽瑪分配乘上 $\frac{2}{\beta}$ 之後即為卡方分配、彼此獨立的卡方分配相加之後自由度亦相加，以及標準常態分配的平方服從自由度為 $1$ 的卡方分配。
 
 其後的兩道例題比較[指數分配](/lecture-notes/gamma-function-exponential-distribution/#def-exponential-distribution)、卡方分配與伽瑪分配三者的機率函數與其間的關係。最後給出[科克蘭定理](#thm-cochran-theorem)，並以它說明常態母體之下樣本變異數的抽樣分配，以及樣本平均數與樣本變異數彼此獨立這兩件事。
 
@@ -47,13 +47,13 @@ $\nu>0$ 為卡方分配的自由度，通常設為正整數，但不限於此。
 對應至伽瑪分配之參數，我們有
 
 $$
-\alpha=\frac{\,\nu\,}{2},\ \beta=2\ \Bigl(\lambda=\frac{1}{\,2\,}\Bigr)
+\alpha=\frac{\nu}{2},\ \beta=2\ \Bigl(\lambda=\frac{1}{2}\Bigr)
 $$
 
 **機率函數**:
 
 $$
-f_{\sssig X}(x)=\frac{\,x^{\frac{\nu}{2}-1}e^{-\frac{x}{2}}\,}{2^{\frac{\nu}{2}}\Gamma\bigl(\frac{\nu}{2}\bigr)},\ x>0
+f_{\sssig X}(x)=\frac{x^{\frac{\nu}{2}-1}e^{-\frac{x}{2}}}{2^{\frac{\nu}{2}}\Gamma\bigl(\frac{\nu}{2}\bigr)},\ x>0
 $$
 
 **期望值、變異數、動差母函數**:
@@ -61,7 +61,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\nu,\quad \mathrm{Var}(X)=2\nu,\quad M_{\sssig X}(t)=(1-2t)^{-\frac{\nu}{2}},\ t<\frac{1}{\,2\,}
+\mathbb{E}(X)=\nu,\quad \mathrm{Var}(X)=2\nu,\quad M_{\sssig X}(t)=(1-2t)^{-\frac{\nu}{2}},\ t<\frac{1}{2}
 $$
 
 </div>
@@ -70,7 +70,7 @@ $$
 $$
 \begin{gathered}
 \mathbb{E}(X)=\nu,\quad \mathrm{Var}(X)=2\nu,\\[0.45em]
-M_{\sssig X}(t)=(1-2t)^{-\frac{\nu}{2}},\ t<\frac{1}{\,2\,}
+M_{\sssig X}(t)=(1-2t)^{-\frac{\nu}{2}},\ t<\frac{1}{2}
 \end{gathered}
 $$
 
@@ -80,11 +80,11 @@ $$
 
 卡方分配有一些地方需要注意:
 
-(1) 卡方分配是伽瑪分配的一種，其比例參數 $\beta$ 固定為 $2$ (或頻率參數 $\lambda$ 固定為 <span class="text-nowrap">$\frac{1}{\,2\,}$)；</span>形狀參數 $\alpha$ 則固定為 $\frac{\,\nu\,}{2}$ 的形式，也就是
+(1) 卡方分配是伽瑪分配的一種，其比例參數 $\beta$ 固定為 $2$ (或頻率參數 $\lambda$ 固定為 <span class="text-nowrap">$\frac{1}{2}$)；</span>形狀參數 $\alpha$ 則固定為 $\frac{\nu}{2}$ 的形式，也就是
 {: .topic-paren-item}
 
 $$
-\chi^{2}(\nu)\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\,\nu\,}{2},\ \beta=2\Bigr)
+\chi^{2}(\nu)\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\nu}{2},\ \beta=2\Bigr)
 $$
 
 因此，能夠影響卡方分配的參數只剩下 <span class="text-nowrap">$\nu$，</span>我們稱之為**自由度**。
@@ -93,9 +93,9 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-如前文 [Example 4.47](/lecture-notes/normal-probability-computation/#ex-normal-prob-4) 所述，$\mathrm{Gamma}\bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\bigr)$ 即為 $\chi^{2}(\nu=1)$ 分配。進一步而言，任意伽瑪分配皆可經由比例伸縮轉為卡方分配，此一轉換常用於建構樞紐量與檢定統計量，敘述如下:
+如前文 [Example 4.47](/lecture-notes/normal-probability-computation/#ex-normal-prob-4) 所述，$\mathrm{Gamma}\bigl(\alpha=\frac{1}{2},\ \beta=2\bigr)$ 即為 $\chi^{2}(\nu=1)$ 分配。進一步而言，任意伽瑪分配皆可經由比例伸縮轉為卡方分配，此一轉換常用於建構樞紐量與檢定統計量，敘述如下:
 
-若 $X\sim\mathrm{Gamma}(\alpha,\ \beta)$ 成立，令 <span class="text-nowrap">$Y=\frac{2}{\,\beta\,}X$，</span>則
+若 $X\sim\mathrm{Gamma}(\alpha,\ \beta)$ 成立，令 <span class="text-nowrap">$Y=\frac{2}{\beta}X$，</span>則
 
 $$
 Y\sim\chi^{2}(2\alpha)
@@ -110,8 +110,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{t\frac{2}{\beta}X}\bigr)=M_{\sssig X}\Bigl(\frac{\,2t\,}{\beta}\Bigr)\\[0.45em]
-&=\Bigl(1-\beta\frac{2t}{\beta}\Bigr)^{-\frac{2\alpha}{2}},\ \frac{2t}{\beta}<\frac{1}{\,\beta\,}
+M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{t\frac{2}{\beta}X}\bigr)=M_{\sssig X}\Bigl(\frac{2t}{\beta}\Bigr)\\[0.45em]
+&=\Bigl(1-\beta\frac{2t}{\beta}\Bigr)^{-\frac{2\alpha}{2}},\ \frac{2t}{\beta}<\frac{1}{\beta}
 \end{aligned}
 $$
 
@@ -121,8 +121,8 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{t\frac{2}{\beta}X}\bigr)\\[0.45em]
-&=M_{\sssig X}\Bigl(\frac{\,2t\,}{\beta}\Bigr)\\[0.45em]
-&=\Bigl(1-\beta\frac{2t}{\beta}\Bigr)^{-\frac{2\alpha}{2}},\ \frac{2t}{\beta}<\frac{1}{\,\beta\,}
+&=M_{\sssig X}\Bigl(\frac{2t}{\beta}\Bigr)\\[0.45em]
+&=\Bigl(1-\beta\frac{2t}{\beta}\Bigr)^{-\frac{2\alpha}{2}},\ \frac{2t}{\beta}<\frac{1}{\beta}
 \end{aligned}
 $$
 
@@ -131,7 +131,7 @@ $$
 此即
 
 $$
-M_{\sssig Y}(t)=(1-2t)^{-\frac{2\alpha}{2}},\ t<\frac{1}{\,2\,}
+M_{\sssig Y}(t)=(1-2t)^{-\frac{2\alpha}{2}},\ t<\frac{1}{2}
 $$
 
 由 [mgf 的唯一性](/lecture-notes/uniqueness-of-the-mgf/#thm-mgf-uniqueness)可知
@@ -162,7 +162,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{t\sum_{i=1}^{n}X_i}\bigr)=\prod_{i=1}^{n}\mathbb{E}\bigl(e^{tX_i}\bigr)\qquad(\,\because X_i\ \text{間彼此獨立}\,)\\[0.45em]
-&=\prod_{i=1}^{n}M_{\sssig X_i}(t)=\prod_{i=1}^{n}(1-2t)^{-\frac{\nu_i}{2}}=(1-2t)^{-\frac{\sum_{i=1}^{n}\nu_i}{2}},\ t<\frac{1}{\,2\,}
+&=\prod_{i=1}^{n}M_{\sssig X_i}(t)=\prod_{i=1}^{n}(1-2t)^{-\frac{\nu_i}{2}}=(1-2t)^{-\frac{\sum_{i=1}^{n}\nu_i}{2}},\ t<\frac{1}{2}
 \end{aligned}
 $$
 
@@ -175,7 +175,7 @@ M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{t\sum_{i=1}^{n}
 &=\prod_{i=1}^{n}\mathbb{E}\bigl(e^{tX_i}\bigr)\\[0.25em]
 &\qquad(\,\because X_i\ \text{間彼此獨立}\,)\\[0.45em]
 &=\prod_{i=1}^{n}M_{\sssig X_i}(t)=\prod_{i=1}^{n}(1-2t)^{-\frac{\nu_i}{2}}\\[0.45em]
-&=(1-2t)^{-\frac{\sum_{i=1}^{n}\nu_i}{2}},\ t<\frac{1}{\,2\,}
+&=(1-2t)^{-\frac{\sum_{i=1}^{n}\nu_i}{2}},\ t<\frac{1}{2}
 \end{aligned}
 $$
 
@@ -206,9 +206,9 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{tZ^{2}}\bigr)=\int_{-\infty}^{\infty}e^{tz^{2}}\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{1}{2}z^{2}}\,dz\\[0.45em]
-&=\frac{1}{\,\sqrt{2\pi}\,}\int_{-\infty}^{\infty}e^{-\frac{1-2t}{2}z^{2}}\,dz=\frac{1}{\,\sqrt{2\pi}\,}\times\frac{\sqrt{2\pi}}{\,\sqrt{1-2t}\,}\\[0.45em]
-&=(1-2t)^{-\frac{1}{2}},\ t<\frac{1}{\,2\,}
+M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{tZ^{2}}\bigr)=\int_{-\infty}^{\infty}e^{tz^{2}}\frac{1}{\sqrt{2\pi}}\,e^{-\frac{1}{2}z^{2}}\,dz\\[0.45em]
+&=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}e^{-\frac{1-2t}{2}z^{2}}\,dz=\frac{1}{\sqrt{2\pi}}\times\frac{\sqrt{2\pi}}{\sqrt{1-2t}}\\[0.45em]
+&=(1-2t)^{-\frac{1}{2}},\ t<\frac{1}{2}
 \end{aligned}
 $$
 
@@ -218,10 +218,10 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{tZ^{2}}\bigr)\\[0.45em]
-&=\int_{-\infty}^{\infty}e^{tz^{2}}\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{1}{2}z^{2}}\,dz\\[0.45em]
-&=\frac{1}{\,\sqrt{2\pi}\,}\int_{-\infty}^{\infty}e^{-\frac{1-2t}{2}z^{2}}\,dz\\[0.45em]
-&=\frac{1}{\,\sqrt{2\pi}\,}\times\frac{\sqrt{2\pi}}{\,\sqrt{1-2t}\,}\\[0.45em]
-&=(1-2t)^{-\frac{1}{2}},\ t<\frac{1}{\,2\,}
+&=\int_{-\infty}^{\infty}e^{tz^{2}}\frac{1}{\sqrt{2\pi}}\,e^{-\frac{1}{2}z^{2}}\,dz\\[0.45em]
+&=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}e^{-\frac{1-2t}{2}z^{2}}\,dz\\[0.45em]
+&=\frac{1}{\sqrt{2\pi}}\times\frac{\sqrt{2\pi}}{\sqrt{1-2t}}\\[0.45em]
+&=(1-2t)^{-\frac{1}{2}},\ t<\frac{1}{2}
 \end{aligned}
 $$
 
@@ -271,21 +271,21 @@ $$
 {: .topic-paren-item}
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}},\ x\geqslant0
+f_{\sssig X}(x)=\frac{1}{\beta}\,e^{-\frac{x}{\beta}},\ x\geqslant0
 $$
 
 卡方分配: 令 <span class="text-nowrap">$X\sim\chi^{2}(\nu)$，</span>則
 {: .topic-paren-cont}
 
 $$
-f_{\sssig X}(x)=\frac{\,x^{\frac{\nu}{2}-1}e^{-\frac{x}{2}}\,}{2^{\frac{\nu}{2}}\Gamma\bigl(\frac{\nu}{2}\bigr)},\ x>0
+f_{\sssig X}(x)=\frac{x^{\frac{\nu}{2}-1}e^{-\frac{x}{2}}}{2^{\frac{\nu}{2}}\Gamma\bigl(\frac{\nu}{2}\bigr)},\ x>0
 $$
 
 伽瑪分配: 令 $X\sim\mathrm{Gamma}(\alpha,\ \beta)$ 成立，則
 {: .topic-paren-cont}
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\beta}},\ x>0
+f_{\sssig X}(x)=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}},\ x>0
 $$
 
 (2) 若 <span class="text-nowrap">$X\sim\mathrm{Exp}(\beta)$，</span>則
@@ -299,7 +299,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-X\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\,\nu\,}{2},\ \beta=2\Bigr)
+X\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\nu}{2},\ \beta=2\Bigr)
 $$
 
 若 <span class="text-nowrap">$X\sim\chi^{2}(\nu=2)$，</span>則
@@ -308,7 +308,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\,2\,}{2}=1,\ \beta=2\Bigr)\ \text{且}\ X\sim\mathrm{Exp}(\beta=2)
+X\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{2}=1,\ \beta=2\Bigr)\ \text{且}\ X\sim\mathrm{Exp}(\beta=2)
 $$
 
 </div>
@@ -316,7 +316,7 @@ $$
 
 $$
 \begin{gathered}
-X\sim\mathrm{Gamma}\Bigl(\alpha=\frac{\,2\,}{2}=1,\ \beta=2\Bigr)\\[0.45em]
+X\sim\mathrm{Gamma}\Bigl(\alpha=\frac{2}{2}=1,\ \beta=2\Bigr)\\[0.45em]
 \text{且}\ X\sim\mathrm{Exp}(\beta=2)
 \end{gathered}
 $$
@@ -332,7 +332,7 @@ $$
 Let $Y$ be a normal random variable with mean $\mu=0$ and variance <span class="text-nowrap">$\sigma^{2}=10$.</span> Find the variance of <span class="text-nowrap">$Y^{2}$.</span>
 </div>
 
-由 <span class="text-nowrap">$Y\sim\mathcal{N}(0,10)$，</span>令 <span class="text-nowrap">$Z=\frac{Y}{\,\sqrt{10}\,}$，</span>則
+由 <span class="text-nowrap">$Y\sim\mathcal{N}(0,10)$，</span>令 <span class="text-nowrap">$Z=\frac{Y}{\sqrt{10}}$，</span>則
 
 $$
 Z\sim\mathcal{N}(0,1)
@@ -343,7 +343,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Z^{2}\sim\chi^{2}(1),\ \text{且}\ Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\Bigr)
+Z^{2}\sim\chi^{2}(1),\ \text{且}\ Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{2},\ \beta=2\Bigr)
 $$
 
 </div>
@@ -352,7 +352,7 @@ $$
 $$
 \begin{gathered}
 Z^{2}\sim\chi^{2}(1),\\[0.45em]
-\text{且}\ Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{\,2\,},\ \beta=2\Bigr)
+\text{且}\ Z^{2}\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{2},\ \beta=2\Bigr)
 \end{gathered}
 $$
 
@@ -370,7 +370,7 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ Y^{2}&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{\,2\,},\ \beta=20\Bigr)\\[0.25em]
+\Longrightarrow\ Y^{2}&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{2},\ \beta=20\Bigr)\\[0.25em]
 &\quad(\,\text{由伽瑪分配比例伸縮性可知}\,)
 \end{aligned}
 $$
@@ -388,7 +388,7 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ Y^{2}&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{\,2\,},\ \beta=20\Bigr)\\[0.25em]
+\Longrightarrow\ Y^{2}&\sim\mathrm{Gamma}\Bigl(\alpha=\frac{1}{2},\ \beta=20\Bigr)\\[0.25em]
 &\quad(\,\text{由伽瑪分配比例伸縮性可知}\,)
 \end{aligned}
 $$
@@ -400,7 +400,7 @@ $$
 因此
 
 $$
-\mathrm{Var}\bigl(Y^{2}\bigr)=\frac{1}{\,2\,}\times(20)^{2}=200
+\mathrm{Var}\bigl(Y^{2}\bigr)=\frac{1}{2}\times(20)^{2}=200
 $$
 
 </div>
@@ -458,7 +458,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2}),\ \overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\ S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2}),\ \overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\ S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 $$
 
 </div>
@@ -467,17 +467,17 @@ $$
 $$
 \begin{gathered}
 X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2}),\\[0.45em]
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\\[0.45em]
-S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\\[0.45em]
+S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 \end{gathered}
 $$
 
 </div>
 
-由於樣本平均數滿足 $\overline{X}\sim\mathcal{N}\bigl(\mu,\frac{\,\sigma^{2}\,}{n}\bigr)$ 這一分配，故可知
+由於樣本平均數滿足 $\overline{X}\sim\mathcal{N}\bigl(\mu,\frac{\sigma^{2}}{n}\bigr)$ 這一分配，故可知
 
 $$
-\frac{\,\overline{X}-\mu\,}{\sqrt{\sigma^{2}/n}}\sim\mathcal{N}(0,1)
+\frac{\overline{X}-\mu}{\sqrt{\sigma^{2}/n}}\sim\mathcal{N}(0,1)
 $$
 
 且
@@ -485,7 +485,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\left(\frac{\,\overline{X}-\mu\,}{\sqrt{\sigma^{2}/n}}\right)^{2}=\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\sim\chi^{2}(1)
+\left(\frac{\overline{X}-\mu}{\sqrt{\sigma^{2}/n}}\right)^{2}=\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}\sim\chi^{2}(1)
 $$
 
 </div>
@@ -493,7 +493,7 @@ $$
 
 $$
 \begin{aligned}
-\left(\frac{\,\overline{X}-\mu\,}{\sqrt{\sigma^{2}/n}}\right)^{2}&=\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\\[0.45em]
+\left(\frac{\overline{X}-\mu}{\sqrt{\sigma^{2}/n}}\right)^{2}&=\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}\\[0.45em]
 &\sim\chi^{2}(1)
 \end{aligned}
 $$
@@ -503,13 +503,13 @@ $$
 又由常態分配標準化可知
 
 $$
-\frac{\,X_i-\mu\,}{\sigma}\overset{\mathrm{iid}}{\sim}\mathcal{N}(0,1)
+\frac{X_i-\mu}{\sigma}\overset{\mathrm{iid}}{\sim}\mathcal{N}(0,1)
 $$
 
 我們有
 
 $$
-\sum_{i=1}^{n}\left(\frac{\,X_i-\mu\,}{\sigma}\right)^{2}\sim\chi^{2}(n)
+\sum_{i=1}^{n}\left(\frac{X_i-\mu}{\sigma}\right)^{2}\sim\chi^{2}(n)
 $$
 
 經簡單計算可得
@@ -518,8 +518,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,\sum_{i=1}^{n}(X_i-\mu)^{2}\,}{\sigma^{2}}&=\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}+\frac{\,\sum_{i=1}^{n}(X_i-\overline{X})^{2}\,}{\sigma^{2}}\\[0.45em]
-&=\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}+\frac{\,(n-1)S^{2}\,}{\sigma^{2}}
+\frac{\sum_{i=1}^{n}(X_i-\mu)^{2}}{\sigma^{2}}&=\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}+\frac{\sum_{i=1}^{n}(X_i-\overline{X})^{2}}{\sigma^{2}}\\[0.45em]
+&=\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}+\frac{(n-1)S^{2}}{\sigma^{2}}
 \end{aligned}
 $$
 
@@ -528,15 +528,15 @@ $$
 
 $$
 \begin{aligned}
-&\frac{\,\sum_{i=1}^{n}(X_i-\mu)^{2}\,}{\sigma^{2}}\\[0.45em]
-&=\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}+\frac{\,\sum_{i=1}^{n}(X_i-\overline{X})^{2}\,}{\sigma^{2}}\\[0.45em]
-&=\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}+\frac{\,(n-1)S^{2}\,}{\sigma^{2}}
+&\frac{\sum_{i=1}^{n}(X_i-\mu)^{2}}{\sigma^{2}}\\[0.45em]
+&=\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}+\frac{\sum_{i=1}^{n}(X_i-\overline{X})^{2}}{\sigma^{2}}\\[0.45em]
+&=\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}+\frac{(n-1)S^{2}}{\sigma^{2}}
 \end{aligned}
 $$
 
 </div>
 
-令標準化變數為 <span class="text-nowrap">$Z_i=\frac{\,X_i-\mu\,}{\sigma}$，</span>上式恰為標準常態隨機向量平方和的兩個對稱二次型分解，且 $\sum_{i=1}^{n}(X_i-\overline{X})^{2}\geqslant0$ 恆為非負，故由[科克蘭定理](#thm-cochran-theorem)可知
+令標準化變數為 <span class="text-nowrap">$Z_i=\frac{X_i-\mu}{\sigma}$，</span>上式恰為標準常態隨機向量平方和的兩個對稱二次型分解，且 $\sum_{i=1}^{n}(X_i-\overline{X})^{2}\geqslant0$ 恆為非負，故由[科克蘭定理](#thm-cochran-theorem)可知
 
 (1)
 {: .topic-paren-item}
@@ -544,7 +544,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}=\frac{\,\sum_{i=1}^{n}(X_i-\overline{X})^{2}\,}{\sigma^{2}}\sim\chi^{2}(n-1)
+\frac{(n-1)S^{2}}{\sigma^{2}}=\frac{\sum_{i=1}^{n}(X_i-\overline{X})^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)
 $$
 
 </div>
@@ -552,7 +552,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}&=\frac{\,\sum_{i=1}^{n}(X_i-\overline{X})^{2}\,}{\sigma^{2}}\\[0.45em]
+\frac{(n-1)S^{2}}{\sigma^{2}}&=\frac{\sum_{i=1}^{n}(X_i-\overline{X})^{2}}{\sigma^{2}}\\[0.45em]
 &\sim\chi^{2}(n-1)
 \end{aligned}
 $$
@@ -565,7 +565,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}\indep\frac{(n-1)S^{2}}{\sigma^{2}}=\frac{\,\sum_{i=1}^{n}(X_i-\overline{X})^{2}\,}{\sigma^{2}}
+\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}\indep\frac{(n-1)S^{2}}{\sigma^{2}}=\frac{\sum_{i=1}^{n}(X_i-\overline{X})^{2}}{\sigma^{2}}
 $$
 
 </div>
@@ -573,8 +573,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,n(\overline{X}-\mu)^{2}\,}{\sigma^{2}}&\indep\frac{(n-1)S^{2}}{\sigma^{2}}\\[0.45em]
-&=\frac{\,\sum_{i=1}^{n}(X_i-\overline{X})^{2}\,}{\sigma^{2}}
+\frac{n(\overline{X}-\mu)^{2}}{\sigma^{2}}&\indep\frac{(n-1)S^{2}}{\sigma^{2}}\\[0.45em]
+&=\frac{\sum_{i=1}^{n}(X_i-\overline{X})^{2}}{\sigma^{2}}
 \end{aligned}
 $$
 
@@ -615,7 +615,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig Y}(t)=(1-2t)^{-\frac{r}{2}},\ t<\frac{1}{\,2\,},\quad M_{\sssig X_1}(t)=(1-2t)^{-\frac{r_1}{2}},\ t<\frac{1}{\,2\,}
+M_{\sssig Y}(t)=(1-2t)^{-\frac{r}{2}},\ t<\frac{1}{2},\quad M_{\sssig X_1}(t)=(1-2t)^{-\frac{r_1}{2}},\ t<\frac{1}{2}
 $$
 
 </div>
@@ -623,8 +623,8 @@ $$
 
 $$
 \begin{gathered}
-M_{\sssig Y}(t)=(1-2t)^{-\frac{r}{2}},\ t<\frac{1}{\,2\,},\\[0.45em]
-M_{\sssig X_1}(t)=(1-2t)^{-\frac{r_1}{2}},\ t<\frac{1}{\,2\,}
+M_{\sssig Y}(t)=(1-2t)^{-\frac{r}{2}},\ t<\frac{1}{2},\\[0.45em]
+M_{\sssig X_1}(t)=(1-2t)^{-\frac{r_1}{2}},\ t<\frac{1}{2}
 \end{gathered}
 $$
 
@@ -641,7 +641,7 @@ $$
 <div class="topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ M_{\sssig X_2}(t)=\frac{(1-2t)^{-\frac{r}{2}}}{\,(1-2t)^{-\frac{r_1}{2}}\,}=(1-2t)^{-\frac{r-r_1}{2}},\ t<\frac{1}{\,2\,}
+\Longrightarrow\ M_{\sssig X_2}(t)=\frac{(1-2t)^{-\frac{r}{2}}}{(1-2t)^{-\frac{r_1}{2}}}=(1-2t)^{-\frac{r-r_1}{2}},\ t<\frac{1}{2}
 $$
 
 </div>
@@ -657,8 +657,8 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ M_{\sssig X_2}(t)&=\frac{(1-2t)^{-\frac{r}{2}}}{\,(1-2t)^{-\frac{r_1}{2}}\,}\\[0.45em]
-&=(1-2t)^{-\frac{r-r_1}{2}},\ t<\frac{1}{\,2\,}
+\Longrightarrow\ M_{\sssig X_2}(t)&=\frac{(1-2t)^{-\frac{r}{2}}}{(1-2t)^{-\frac{r_1}{2}}}\\[0.45em]
+&=(1-2t)^{-\frac{r-r_1}{2}},\ t<\frac{1}{2}
 \end{aligned}
 $$
 

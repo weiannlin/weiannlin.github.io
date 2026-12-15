@@ -71,7 +71,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X\mid Y}(x\mid y)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}=\frac{\,12(x-x^{2})y\,}{2y}\\[0.45em]
+f_{\sssig X\mid Y}(x\mid y)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}=\frac{12(x-x^{2})y}{2y}\\[0.45em]
 &=6(x-x^{2}),\ 0<x<1,\ 0<y<1
 \end{aligned}
 $$
@@ -81,8 +81,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X\mid Y}(x\mid y)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}\\[0.45em]
-&=\frac{\,12(x-x^{2})y\,}{2y}=6(x-x^{2}),\\[0.25em]
+f_{\sssig X\mid Y}(x\mid y)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}\\[0.45em]
+&=\frac{12(x-x^{2})y}{2y}=6(x-x^{2}),\\[0.25em]
 &\qquad 0<x<1,\ 0<y<1
 \end{aligned}
 $$
@@ -199,7 +199,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X\mid Y}(x\mid y)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}=\frac{2(x+y)}{3y^{2}},\ 0\leqslant x\leqslant y\leqslant 1
+f_{\sssig X\mid Y}(x\mid y)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}=\frac{2(x+y)}{3y^{2}},\ 0\leqslant x\leqslant y\leqslant 1
 $$
 
 </div>
@@ -207,7 +207,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X\mid Y}(x\mid y)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}=\frac{2(x+y)}{3y^{2}},\\[0.45em]
+f_{\sssig X\mid Y}(x\mid y)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}=\frac{2(x+y)}{3y^{2}},\\[0.45em]
 &\quad\ 0\leqslant x\leqslant y\leqslant 1
 \end{aligned}
 $$
@@ -223,7 +223,7 @@ $$
 f_{\sssig X\mid Y}(x\mid y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,2(x+y)\,}{3y^{2}}, & 0\leqslant x\leqslant y\leqslant 1\\[0.8em]
+\dfrac{2(x+y)}{3y^{2}}, & 0\leqslant x\leqslant y\leqslant 1\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -242,7 +242,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dfrac{\,2(x+y)\,}{3y^{2}},$</div>
+    <div class="topic-cases__val">$\dfrac{2(x+y)}{3y^{2}},$</div>
     <div class="topic-cases__cond">$0\leqslant x\leqslant y\leqslant 1$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -260,7 +260,7 @@ $$
 f_{\sssig X\mid Y}(x\mid 0.6)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,2(x+0.6)\,}{3\times(0.6)^{2}}, & 0\leqslant x\leqslant 0.6\\[0.8em]
+\dfrac{2(x+0.6)}{3\times(0.6)^{2}}, & 0\leqslant x\leqslant 0.6\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -279,7 +279,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dfrac{\,2(x+0.6)\,}{3\times(0.6)^{2}},$</div>
+    <div class="topic-cases__val">$\dfrac{2(x+0.6)}{3\times(0.6)^{2}},$</div>
     <div class="topic-cases__cond">$0\leqslant x\leqslant 0.6$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -300,7 +300,7 @@ $$
 理解單點條件的意涵後，可進一步放寬 conditional pdf <span lang="en">(conditional pmf)</span> 所指涉的條件事件，未必須限制在 $Y=y$ 單一薄切片上。實務上常遇到形如 $\mathbb{P}(a<X<b\mid c<Y<d)$ 的區間條件機率，此時事件 $\lbrace c<Y<d\rbrace$ 構成條件空間，依條件機率定義可直接寫為
 
 $$
-\frac{\,\mathbb{P}(a<X<b,\ c<Y<d)\,}{\mathbb{P}(c<Y<d)}
+\frac{\mathbb{P}(a<X<b,\ c<Y<d)}{\mathbb{P}(c<Y<d)}
 $$
 
 代表在滿足 $c<Y<d$ 的空間中，事件 $a<X<b$ 所佔的機率比例。
@@ -333,7 +333,7 @@ Let $(X_1,X_2)$ be a two-dimensional discrete random vector whose joint pmf and 
 $$
 \begin{aligned}
 \mathbb{P}(X_1>1\mid X_2\leqslant 1)&=\frac{\mathbb{P}(X_1>1,\ X_2\leqslant 1)}{\mathbb{P}(X_2\leqslant 1)}\\[0.45em]
-&=\frac{\,p_{\sssig X_1X_2}(2,0)+p_{\sssig X_1X_2}(2,1)\,}{p_{\sssig X_2}(0)+p_{\sssig X_2}(1)}=\frac{0.1+0.1}{\,0.4+0.4\,}=0.25
+&=\frac{p_{\sssig X_1X_2}(2,0)+p_{\sssig X_1X_2}(2,1)}{p_{\sssig X_2}(0)+p_{\sssig X_2}(1)}=\frac{0.1+0.1}{0.4+0.4}=0.25
 \end{aligned}
 $$
 
@@ -343,8 +343,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X_1>1\mid X_2\leqslant 1)&=\frac{\mathbb{P}(X_1>1,\ X_2\leqslant 1)}{\mathbb{P}(X_2\leqslant 1)}\\[0.45em]
-&=\frac{\,p_{\sssig X_1X_2}(2,0)+p_{\sssig X_1X_2}(2,1)\,}{p_{\sssig X_2}(0)+p_{\sssig X_2}(1)}\\[0.45em]
-&=\frac{0.1+0.1}{\,0.4+0.4\,}=0.25
+&=\frac{p_{\sssig X_1X_2}(2,0)+p_{\sssig X_1X_2}(2,1)}{p_{\sssig X_2}(0)+p_{\sssig X_2}(1)}\\[0.45em]
+&=\frac{0.1+0.1}{0.4+0.4}=0.25
 \end{aligned}
 $$
 
@@ -357,8 +357,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X_1<1.5\mid X_1\geqslant 1)&=\frac{\,\mathbb{P}(X_1\leqslant 1,\ X_1\geqslant 1)\,}{\mathbb{P}(X_1\geqslant 1)}\\[0.45em]
-&=\frac{p_{\sssig X_1}(1)}{p_{\sssig X_1}(1)+p_{\sssig X_1}(2)}=\frac{0.4}{\,0.4+0.2\,}=\frac{2}{\,3\,}
+\mathbb{P}(X_1<1.5\mid X_1\geqslant 1)&=\frac{\mathbb{P}(X_1\leqslant 1,\ X_1\geqslant 1)}{\mathbb{P}(X_1\geqslant 1)}\\[0.45em]
+&=\frac{p_{\sssig X_1}(1)}{p_{\sssig X_1}(1)+p_{\sssig X_1}(2)}=\frac{0.4}{0.4+0.2}=\frac{2}{3}
 \end{aligned}
 $$
 
@@ -367,9 +367,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X_1<1.5\mid X_1\geqslant 1)&=\frac{\,\mathbb{P}(X_1\leqslant 1,\ X_1\geqslant 1)\,}{\mathbb{P}(X_1\geqslant 1)}\\[0.45em]
+\mathbb{P}(X_1<1.5\mid X_1\geqslant 1)&=\frac{\mathbb{P}(X_1\leqslant 1,\ X_1\geqslant 1)}{\mathbb{P}(X_1\geqslant 1)}\\[0.45em]
 &=\frac{p_{\sssig X_1}(1)}{p_{\sssig X_1}(1)+p_{\sssig X_1}(2)}\\[0.45em]
-&=\frac{0.4}{\,0.4+0.2\,}=\frac{2}{\,3\,}
+&=\frac{0.4}{0.4+0.2}=\frac{2}{3}
 \end{aligned}
 $$
 
@@ -388,7 +388,7 @@ $$
 p_{\sssig X}(x\mid a<X<b)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{p_{\sssig X}(x)}{\,\mathbb{P}(a<X<b)\,}, & x\in(a,b)\cap\mathcal{R}_{\sssig X}\\[0.8em]
+\dfrac{p_{\sssig X}(x)}{\mathbb{P}(a<X<b)}, & x\in(a,b)\cap\mathcal{R}_{\sssig X}\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -407,7 +407,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dfrac{p_{\sssig X}(x)}{\,\mathbb{P}(a<X<b)\,},$</div>
+    <div class="topic-cases__val">$\dfrac{p_{\sssig X}(x)}{\mathbb{P}(a<X<b)},$</div>
     <div class="topic-cases__cond">$x\in(a,b)\cap\mathcal{R}_{\sssig X}$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -424,7 +424,7 @@ $$
 f_{\sssig X}(x\mid a<X<b)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{f_{\sssig X}(x)}{\,\mathbb{P}(a<X<b)\,}, & x\in(a,b)\cap\mathcal{R}_{\sssig X}\\[0.8em]
+\dfrac{f_{\sssig X}(x)}{\mathbb{P}(a<X<b)}, & x\in(a,b)\cap\mathcal{R}_{\sssig X}\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -443,7 +443,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dfrac{f_{\sssig X}(x)}{\,\mathbb{P}(a<X<b)\,},$</div>
+    <div class="topic-cases__val">$\dfrac{f_{\sssig X}(x)}{\mathbb{P}(a<X<b)},$</div>
     <div class="topic-cases__cond">$x\in(a,b)\cap\mathcal{R}_{\sssig X}$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -488,7 +488,7 @@ $$
 且由截尾分配的定義可知
 
 $$
-f_{\sssig X}\Bigl(x\Bigm\vert X<\frac{1}{4}\Bigr)=\frac{f_{\sssig X}(x)}{\,\mathbb{P}\bigl(X<\frac{1}{4}\bigr)\,},\ 0<x<\frac{1}{4}
+f_{\sssig X}\Bigl(x\Bigm\vert X<\frac{1}{4}\Bigr)=\frac{f_{\sssig X}(x)}{\mathbb{P}\bigl(X<\frac{1}{4}\bigr)},\ 0<x<\frac{1}{4}
 $$
 
 又可求得
@@ -519,7 +519,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\Bigl(X<\frac{1}{8}\Bigm\vert X<\frac{1}{4}\Bigr)&=\int_{0}^{\frac{1}{8}}f_{\sssig X}\Bigl(x\Bigm\vert X<\frac{1}{4}\Bigr)\,dx\\[0.45em]
-&=\int_{0}^{\frac{1}{8}}4\,dx=\bigl[4x\bigr]_{0}^{\frac{1}{8}}=\frac{1}{\,2\,}
+&=\int_{0}^{\frac{1}{8}}4\,dx=\bigl[4x\bigr]_{0}^{\frac{1}{8}}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -529,7 +529,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\Bigl(X<\frac{1}{8}\Bigm\vert X<\frac{1}{4}\Bigr)&=\int_{0}^{\frac{1}{8}}f_{\sssig X}\Bigl(x\Bigm\vert X<\frac{1}{4}\Bigr)\,dx\\[0.45em]
-&=\int_{0}^{\frac{1}{8}}4\,dx=\bigl[4x\bigr]_{0}^{\frac{1}{8}}=\frac{1}{\,2\,}
+&=\int_{0}^{\frac{1}{8}}4\,dx=\bigl[4x\bigr]_{0}^{\frac{1}{8}}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -544,7 +544,7 @@ $$
 Let $X$ be a random variable with pdf
 
 $$
-f_{\sssig X}(x)=\frac{1}{20}e^{-\frac{x}{20}},\ 0<x<\infty
+f_{\sssig X}(x)=\frac{1}{20}\,e^{-\frac{x}{20}},\ 0<x<\infty
 $$
 
 Find <span class="text-nowrap">$\mathbb{P}\bigl(X>40\bigm\vert X>10\bigr)$.</span>
@@ -553,7 +553,7 @@ Find <span class="text-nowrap">$\mathbb{P}\bigl(X>40\bigm\vert X>10\bigr)$.</spa
 由截尾分配的定義可知
 
 $$
-f_{\sssig X}\bigl(x\bigm\vert X>10\bigr)=\frac{f_{\sssig X}(x)}{\,\mathbb{P}(X>10)\,},\ x>10
+f_{\sssig X}\bigl(x\bigm\vert X>10\bigr)=\frac{f_{\sssig X}(x)}{\mathbb{P}(X>10)},\ x>10
 $$
 
 又可求得
@@ -561,7 +561,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X>10)=\int_{10}^{\infty}\frac{1}{20}e^{-\frac{x}{20}}\,dx=\left[-e^{-\frac{x}{20}}\right]_{10}^{\infty}=e^{-\frac{1}{2}}
+\mathbb{P}(X>10)=\int_{10}^{\infty}\frac{1}{20}\,e^{-\frac{x}{20}}\,dx=\left[-e^{-\frac{x}{20}}\right]_{10}^{\infty}=e^{-\frac{1}{2}}
 $$
 
 </div>
@@ -569,7 +569,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>10)&=\int_{10}^{\infty}\frac{1}{20}e^{-\frac{x}{20}}\,dx\\[0.45em]
+\mathbb{P}(X>10)&=\int_{10}^{\infty}\frac{1}{20}\,e^{-\frac{x}{20}}\,dx\\[0.45em]
 &=\left[-e^{-\frac{x}{20}}\right]_{10}^{\infty}=e^{-\frac{1}{2}}
 \end{aligned}
 $$
@@ -581,7 +581,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}\bigl(x\bigm\vert X>10\bigr)=\frac{\,f_{\sssig X}(x)\,}{e^{-\frac{1}{2}}}=e^{\frac{1}{2}}\times\frac{1}{20}e^{-\frac{x}{20}},\ x>10
+f_{\sssig X}\bigl(x\bigm\vert X>10\bigr)=\frac{f_{\sssig X}(x)}{e^{-\frac{1}{2}}}=e^{\frac{1}{2}}\times\frac{1}{20}\,e^{-\frac{x}{20}},\ x>10
 $$
 
 </div>
@@ -589,8 +589,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}\bigl(x\bigm\vert X>10\bigr)&=\frac{\,f_{\sssig X}(x)\,}{e^{-\frac{1}{2}}}\\[0.45em]
-&=e^{\frac{1}{2}}\times\frac{1}{20}e^{-\frac{x}{20}},\ x>10
+f_{\sssig X}\bigl(x\bigm\vert X>10\bigr)&=\frac{f_{\sssig X}(x)}{e^{-\frac{1}{2}}}\\[0.45em]
+&=e^{\frac{1}{2}}\times\frac{1}{20}\,e^{-\frac{x}{20}},\ x>10
 \end{aligned}
 $$
 
@@ -602,7 +602,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\bigl(X>40\bigm\vert X>10\bigr)&=\int_{40}^{\infty}e^{\frac{1}{2}}\times\frac{1}{20}e^{-\frac{x}{20}}\,dx=e^{\frac{1}{2}}\int_{40}^{\infty}\frac{1}{20}e^{-\frac{x}{20}}\,dx\\[0.45em]
+\mathbb{P}\bigl(X>40\bigm\vert X>10\bigr)&=\int_{40}^{\infty}e^{\frac{1}{2}}\times\frac{1}{20}\,e^{-\frac{x}{20}}\,dx=e^{\frac{1}{2}}\int_{40}^{\infty}\frac{1}{20}\,e^{-\frac{x}{20}}\,dx\\[0.45em]
 &=e^{\frac{1}{2}}\times\left[-e^{-\frac{x}{20}}\right]_{40}^{\infty}=e^{-\frac{3}{2}}
 \end{aligned}
 $$
@@ -612,8 +612,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\bigl(X>40\bigm\vert X>10\bigr)&=\int_{40}^{\infty}e^{\frac{1}{2}}\times\frac{1}{20}e^{-\frac{x}{20}}\,dx\\[0.45em]
-&=e^{\frac{1}{2}}\int_{40}^{\infty}\frac{1}{20}e^{-\frac{x}{20}}\,dx\\[0.45em]
+\mathbb{P}\bigl(X>40\bigm\vert X>10\bigr)&=\int_{40}^{\infty}e^{\frac{1}{2}}\times\frac{1}{20}\,e^{-\frac{x}{20}}\,dx\\[0.45em]
+&=e^{\frac{1}{2}}\int_{40}^{\infty}\frac{1}{20}\,e^{-\frac{x}{20}}\,dx\\[0.45em]
 &=e^{\frac{1}{2}}\times\left[-e^{-\frac{x}{20}}\right]_{40}^{\infty}=e^{-\frac{3}{2}}
 \end{aligned}
 $$
@@ -635,7 +635,7 @@ $$
 
 接著我們把「條件」由 $Y=y$ 這個薄薄的切片放寬為 $c<Y<d$ 這樣的範圍，此時的條件機率就是 $a<X<b$ 與 $c<Y<d$ 同時發生的機率除以 $c<Y<d$ 的機率，其意義即為在條件空間之中，所求事件所佔的比例。[Example 3.9](#ex-discrete-conditional-table) 的兩個小題便是這件事在離散型的演練，其中第二小題的條件只牽涉 $X_1$ 自己，屬於自我限制的條件，所得的分配即為截尾分配。離散型是 $p_{\sssig X}(x)$ 除以 <span class="text-nowrap">$\mathbb{P}(a<X<b)$，</span>連續型是 $f_{\sssig X}(x)$ 除以同一個機率，並把值域重新限制在 $(a,b)\cap\mathcal{R}_{\sssig X}$ 之中。
 
-[Example 3.10](#ex-uniform-conditional-interval) 與 [Example 3.11](#ex-conditional-pdf-from-pdf) 即為截尾分配的計算。前者的 $X$ 服從 $(0,1)$ 上的[均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)，截在 $X<\frac{1}{4}$ 之後密度由 $1$ 提高為 <span class="text-nowrap">$4$，</span>所求機率為 <span class="text-nowrap">$\frac{1}{2}$；</span>後者的密度為 $\frac{1}{20}e^{-\frac{x}{20}}$ 這個式子，截在 $X>10$ 之後所求機率為 <span class="text-nowrap">$e^{-\frac{3}{2}}$，</span>而這個值恰好等於 <span class="text-nowrap">$\mathbb{P}(X>30)$，</span>此即指數分配的無記憶性。
+[Example 3.10](#ex-uniform-conditional-interval) 與 [Example 3.11](#ex-conditional-pdf-from-pdf) 即為截尾分配的計算。前者的 $X$ 服從 $(0,1)$ 上的[均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)，截在 $X<\frac{1}{4}$ 之後密度由 $1$ 提高為 <span class="text-nowrap">$4$，</span>所求機率為 <span class="text-nowrap">$\frac{1}{2}$；</span>後者的密度為 $\frac{1}{20}\,e^{-\frac{x}{20}}$ 這個式子，截在 $X>10$ 之後所求機率為 <span class="text-nowrap">$e^{-\frac{3}{2}}$，</span>而這個值恰好等於 <span class="text-nowrap">$\mathbb{P}(X>30)$，</span>此即指數分配的無記憶性。
 
 [下一篇](/lecture-notes/independent-random-variables/)接著處理本篇兩度提到的獨立。該篇說明兩個[隨機變數](/lecture-notes/random-variables-and-pmf/#def-random-variable)要滿足什麼條件才算獨立，以及獨立時聯合分配、邊際分配與條件分配之間有何關係。
 

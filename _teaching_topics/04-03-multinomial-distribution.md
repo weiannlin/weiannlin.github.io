@@ -23,7 +23,7 @@ excerpt: "多項分配將二項分配推廣至每次實驗具有 $k$ 個互斥�
 <div class="topic-box__label">Theorem 4.1 (三項式定理, trinomial theorem)</div>
 
 $$
-(a+b+c)^{n}=\mathop{\sum\sum}\limits_{\substack{x+y+z=n\\ x,y,z\in\mathbb{Z}^{+}}}\frac{n!}{\,x!y!z!\,}\,a^{x}\,b^{y}\,c^{z}
+(a+b+c)^{n}=\mathop{\sum\sum}\limits_{\substack{x+y+z=n\\ x,y,z\in\mathbb{Z}^{+}}}\frac{n!}{x!y!z!}\,a^{x}\,b^{y}\,c^{z}
 $$
 
 其中 $a,b,c\in\mathbb{R}$ 且 <span class="text-nowrap">$n\in\mathbb{N}$。</span>
@@ -107,7 +107,7 @@ $0<p_i<1,\ i=1,\ldots,k-1$ 為多項實驗中，前 $k-1$ 個出象的發生機�
 
 $$
 \begin{aligned}
-p_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\frac{n!}{\,x_1!x_2!\cdots x_{k-1}!\bigl(n-\sum_{i=1}^{k-1}x_i\bigr)!\,}\,p_1^{x_1}p_2^{x_2}\cdots p_{k-1}^{x_{k-1}}\\[0.45em]
+p_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\frac{n!}{x_1!x_2!\cdots x_{k-1}!\bigl(n-\sum_{i=1}^{k-1}x_i\bigr)!}\,p_1^{x_1}p_2^{x_2}\cdots p_{k-1}^{x_{k-1}}\\[0.45em]
 &\qquad \cdot\biggl(1-\sum_{i=1}^{k-1}p_i\biggr)^{n-\sum_{i=1}^{k-1}x_i},\\[0.45em]
 &\qquad 0\leqslant x_i\leqslant n,\ i=1,\ldots,k-1,\ 0\leqslant\sum_{i=1}^{k-1}x_i\leqslant n
 \end{aligned}
@@ -118,7 +118,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\frac{n!}{\,x_1!x_2!\cdots x_{k-1}!\bigl(n-\sum_{i=1}^{k-1}x_i\bigr)!\,}\\[0.3em]
+p_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\frac{n!}{x_1!x_2!\cdots x_{k-1}!\bigl(n-\sum_{i=1}^{k-1}x_i\bigr)!}\\[0.3em]
 &\qquad \,p_1^{x_1}p_2^{x_2}\cdots p_{k-1}^{x_{k-1}}\\[0.3em]
 &\qquad \cdot\biggl(1-\sum_{i=1}^{k-1}p_i\biggr)^{n-\sum_{i=1}^{k-1}x_i},\\[0.3em]
 &\quad 0\leqslant x_i\leqslant n,\ i=1,\ldots,k-1,\\[0.3em]
@@ -192,7 +192,7 @@ $$
 
 $$
 \begin{aligned}
-\mathop{\sum\sum}\limits_{\boldsymbol{x}\in\mathcal{R}_{\sssig \boldsymbol{X}}}p_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\mathop{\sum\sum}\limits_{\substack{0\leqslant x_1,x_2\leqslant n\\ 0\leqslant x_1+x_2\leqslant n}}\frac{n!}{\,x_1!x_2!(n-x_1-x_2)!\,}\,p_1^{x_1}\,p_2^{x_2}\\[0.45em]
+\mathop{\sum\sum}\limits_{\boldsymbol{x}\in\mathcal{R}_{\sssig \boldsymbol{X}}}p_{\sssig \boldsymbol{X}}(\boldsymbol{x})&=\mathop{\sum\sum}\limits_{\substack{0\leqslant x_1,x_2\leqslant n\\ 0\leqslant x_1+x_2\leqslant n}}\frac{n!}{x_1!x_2!(n-x_1-x_2)!}\,p_1^{x_1}p_2^{x_2}\\[0.45em]
 &\qquad \cdot\,(1-p_1-p_2)^{n-x_1-x_2}\\[0.45em]
 &=\bigl[p_1+p_2+(1-p_1-p_2)\bigr]^{n}=1
 \end{aligned}
@@ -204,8 +204,8 @@ $$
 $$
 \begin{aligned}
 &\mathop{\sum\sum}\limits_{\boldsymbol{x}\in\mathcal{R}_{\sssig \boldsymbol{X}}}p_{\sssig \boldsymbol{X}}(\boldsymbol{x})\\[0.35em]
-&=\mathop{\sum\sum}\limits_{\substack{0\leqslant x_1,x_2\leqslant n\\ 0\leqslant x_1+x_2\leqslant n}}\frac{n!}{\,x_1!x_2!(n-x_1-x_2)!\,}\\[0.3em]
-&\qquad\cdot\,p_1^{x_1}\,p_2^{x_2}\cdot\,(1-p_1-p_2)^{n-x_1-x_2}\\[0.3em]
+&=\mathop{\sum\sum}\limits_{\substack{0\leqslant x_1,x_2\leqslant n\\ 0\leqslant x_1+x_2\leqslant n}}\frac{n!}{x_1!x_2!(n-x_1-x_2)!}\\[0.3em]
+&\qquad\cdot\,p_1^{x_1}p_2^{x_2}\cdot\,(1-p_1-p_2)^{n-x_1-x_2}\\[0.3em]
 &=\bigl[p_1+p_2+(1-p_1-p_2)\bigr]^{n}=1
 \end{aligned}
 $$
@@ -274,8 +274,8 @@ $$
 
 $$
 \begin{gathered}
-(X_1\mid X_2=x_2)\sim\mathrm{Bin}\biggl(n-x_2,\ \frac{p_1}{\,1-p_2\,}\biggr)\\[0.6em]
-\text{與}\ (X_2\mid X_1=x_1)\sim\mathrm{Bin}\biggl(n-x_1,\ \frac{p_2}{\,1-p_1\,}\biggr)
+(X_1\mid X_2=x_2)\sim\mathrm{Bin}\biggl(n-x_2,\ \frac{p_1}{1-p_2}\biggr)\\[0.6em]
+\text{與}\ (X_2\mid X_1=x_1)\sim\mathrm{Bin}\biggl(n-x_1,\ \frac{p_2}{1-p_1}\biggr)
 \end{gathered}
 $$
 
@@ -284,8 +284,8 @@ $$
 
 $$
 \begin{gathered}
-(X_1\mid X_2=x_2)\sim\mathrm{Bin}\biggl(n-x_2,\ \frac{p_1}{\,1-p_2\,}\biggr)\\[0.55em]
-\text{與}\ (X_2\mid X_1=x_1)\sim\mathrm{Bin}\biggl(n-x_1,\ \frac{p_2}{\,1-p_1\,}\biggr)
+(X_1\mid X_2=x_2)\sim\mathrm{Bin}\biggl(n-x_2,\ \frac{p_1}{1-p_2}\biggr)\\[0.55em]
+\text{與}\ (X_2\mid X_1=x_1)\sim\mathrm{Bin}\biggl(n-x_1,\ \frac{p_2}{1-p_1}\biggr)
 \end{gathered}
 $$
 
@@ -295,7 +295,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\mathrm{Corr}(X_1,X_2)=-\sqrt{\frac{p_1\,p_2}{\,(1-p_1)\,(1-p_2)\,}}
+\mathrm{Corr}(X_1,X_2)=-\sqrt{\frac{p_1\,p_2}{(1-p_1)\,(1-p_2)}}
 $$
 
 </div>
@@ -455,7 +455,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Cov}(X_1,X_2)=\frac{1}{\,2\,}\,\bigl[\mathrm{Var}(X_1+X_2)-\mathrm{Var}(X_1)-\mathrm{Var}(X_2)\bigr]=-n\,p_1\,p_2
+\mathrm{Cov}(X_1,X_2)=\frac{1}{2}\,\bigl[\mathrm{Var}(X_1+X_2)-\mathrm{Var}(X_1)-\mathrm{Var}(X_2)\bigr]=-n\,p_1\,p_2
 $$
 
 </div>
@@ -463,7 +463,7 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Cov}(X_1,X_2)&=\frac{1}{\,2\,}\,\bigl[\mathrm{Var}(X_1+X_2)\\[0.3em]
+\mathrm{Cov}(X_1,X_2)&=\frac{1}{2}\,\bigl[\mathrm{Var}(X_1+X_2)\\[0.3em]
 &\qquad -\mathrm{Var}(X_1)-\mathrm{Var}(X_2)\bigr]\\[0.3em]
 &=-n\,p_1\,p_2
 \end{aligned}
@@ -478,10 +478,10 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X_1\mid X_2}(x_1\mid x_2)&=\frac{\,p_{\sssig X_1X_2}(x_1,x_2)\,}{p_{\sssig X_2}(x_2)}\\[0.45em]
-&=\frac{\,\frac{n!}{\,x_1!x_2!(n-x_1-x_2)!\,}\,p_1^{x_1}\,p_2^{x_2}\,(1-p_1-p_2)^{n-x_1-x_2}\,}{\frac{n!}{\,x_2!(n-x_2)!\,}\,p_2^{x_2}\,(1-p_2)^{n-x_2}}\\[0.45em]
-&=\frac{\,(n-x_2)!\,}{\,x_1!(n-x_1-x_2)!\,}\biggl(\frac{p_1}{\,1-p_2\,}\biggr)^{x_1}\\[0.45em]
-&\qquad \cdot\biggl(\frac{\,1-p_1-p_2\,}{\,1-p_2\,}\biggr)^{n-x_1-x_2},\\[0.45em]
+p_{\sssig X_1\mid X_2}(x_1\mid x_2)&=\frac{p_{\sssig X_1X_2}(x_1,x_2)}{p_{\sssig X_2}(x_2)}\\[0.45em]
+&=\frac{\frac{n!}{x_1!x_2!(n-x_1-x_2)!}\,p_1^{x_1}p_2^{x_2}(1-p_1-p_2)^{n-x_1-x_2}}{\frac{n!}{x_2!(n-x_2)!}\,p_2^{x_2}(1-p_2)^{n-x_2}}\\[0.45em]
+&=\frac{(n-x_2)!}{x_1!(n-x_1-x_2)!}\biggl(\frac{p_1}{1-p_2}\biggr)^{x_1}\\[0.45em]
+&\qquad \cdot\biggl(\frac{1-p_1-p_2}{1-p_2}\biggr)^{n-x_1-x_2},\\[0.45em]
 &\qquad 0\leqslant x_1\leqslant n-x_2,\ x_1\in\mathbb{Z}^{+}
 \end{aligned}
 $$
@@ -492,12 +492,12 @@ $$
 $$
 \begin{aligned}
 &p_{\sssig X_1\mid X_2}(x_1\mid x_2)\\[0.3em]
-&=\frac{\,p_{\sssig X_1X_2}(x_1,x_2)\,}{p_{\sssig X_2}(x_2)}\\[0.3em]
-&=\biggl(\frac{n!}{\,x_1!x_2!(n-x_1-x_2)!\,}\,p_1^{x_1}\,p_2^{x_2}\\[0.3em]
+&=\frac{p_{\sssig X_1X_2}(x_1,x_2)}{p_{\sssig X_2}(x_2)}\\[0.3em]
+&=\biggl(\frac{n!}{x_1!x_2!(n-x_1-x_2)!}\,p_1^{x_1}p_2^{x_2}\\[0.3em]
 &\qquad \cdot\,(1-p_1-p_2)^{n-x_1-x_2}\biggr)\\[0.3em]
-&\qquad\Big/\biggl(\frac{n!}{\,x_2!(n-x_2)!\,}\,p_2^{x_2}\,(1-p_2)^{n-x_2}\biggr)\\[0.3em]
-&=\frac{\,(n-x_2)!\,}{\,x_1!(n-x_1-x_2)!\,}\biggl(\frac{p_1}{\,1-p_2\,}\biggr)^{x_1}\\[0.3em]
-&\qquad \cdot\biggl(\frac{\,1-p_1-p_2\,}{\,1-p_2\,}\biggr)^{n-x_1-x_2},\\[0.3em]
+&\qquad\Big/\biggl(\frac{n!}{x_2!(n-x_2)!}\,p_2^{x_2}(1-p_2)^{n-x_2}\biggr)\\[0.3em]
+&=\frac{(n-x_2)!}{x_1!(n-x_1-x_2)!}\biggl(\frac{p_1}{1-p_2}\biggr)^{x_1}\\[0.3em]
+&\qquad \cdot\biggl(\frac{1-p_1-p_2}{1-p_2}\biggr)^{n-x_1-x_2},\\[0.3em]
 &\quad\ 0\leqslant x_1\leqslant n-x_2,\ x_1\in\mathbb{Z}^{+}
 \end{aligned}
 $$
@@ -508,7 +508,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-(X_1\mid X_2=x_2)\sim\mathrm{Bin}\biggl(n-x_2,\ \frac{p_1}{\,1-p_2\,}\biggr)
+(X_1\mid X_2=x_2)\sim\mathrm{Bin}\biggl(n-x_2,\ \frac{p_1}{1-p_2}\biggr)
 $$
 
 同理可得
@@ -518,10 +518,10 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X_2\mid X_1}(x_2\mid x_1)&=\frac{\,p_{\sssig X_1X_2}(x_1,x_2)\,}{p_{\sssig X_1}(x_1)}\\[0.45em]
-&=\frac{\,\frac{n!}{\,x_1!x_2!(n-x_1-x_2)!\,}\,p_1^{x_1}\,p_2^{x_2}\,(1-p_1-p_2)^{n-x_1-x_2}\,}{\frac{n!}{\,x_1!(n-x_1)!\,}\,p_1^{x_1}\,(1-p_1)^{n-x_1}}\\[0.45em]
-&=\frac{\,(n-x_1)!\,}{\,x_2!(n-x_1-x_2)!\,}\biggl(\frac{p_2}{\,1-p_1\,}\biggr)^{x_2}\\[0.45em]
-&\qquad \cdot\biggl(\frac{\,1-p_1-p_2\,}{\,1-p_1\,}\biggr)^{n-x_1-x_2},\\[0.45em]
+p_{\sssig X_2\mid X_1}(x_2\mid x_1)&=\frac{p_{\sssig X_1X_2}(x_1,x_2)}{p_{\sssig X_1}(x_1)}\\[0.45em]
+&=\frac{\frac{n!}{x_1!x_2!(n-x_1-x_2)!}\,p_1^{x_1}p_2^{x_2}(1-p_1-p_2)^{n-x_1-x_2}}{\frac{n!}{x_1!(n-x_1)!}\,p_1^{x_1}(1-p_1)^{n-x_1}}\\[0.45em]
+&=\frac{(n-x_1)!}{x_2!(n-x_1-x_2)!}\biggl(\frac{p_2}{1-p_1}\biggr)^{x_2}\\[0.45em]
+&\qquad \cdot\biggl(\frac{1-p_1-p_2}{1-p_1}\biggr)^{n-x_1-x_2},\\[0.45em]
 &\qquad 0\leqslant x_2\leqslant n-x_1,\ x_2\in\mathbb{Z}^{+}
 \end{aligned}
 $$
@@ -532,12 +532,12 @@ $$
 $$
 \begin{aligned}
 &p_{\sssig X_2\mid X_1}(x_2\mid x_1)\\[0.3em]
-&=\frac{\,p_{\sssig X_1X_2}(x_1,x_2)\,}{p_{\sssig X_1}(x_1)}\\[0.3em]
-&=\biggl(\frac{n!}{\,x_1!x_2!(n-x_1-x_2)!\,}\,p_1^{x_1}\,p_2^{x_2}\\[0.3em]
+&=\frac{p_{\sssig X_1X_2}(x_1,x_2)}{p_{\sssig X_1}(x_1)}\\[0.3em]
+&=\biggl(\frac{n!}{x_1!x_2!(n-x_1-x_2)!}\,p_1^{x_1}p_2^{x_2}\\[0.3em]
 &\qquad \cdot\,(1-p_1-p_2)^{n-x_1-x_2}\biggr)\\[0.3em]
-&\qquad\Big/\biggl(\frac{n!}{\,x_1!(n-x_1)!\,}\,p_1^{x_1}\,(1-p_1)^{n-x_1}\biggr)\\[0.3em]
-&=\frac{\,(n-x_1)!\,}{\,x_2!(n-x_1-x_2)!\,}\biggl(\frac{p_2}{\,1-p_1\,}\biggr)^{x_2}\\[0.3em]
-&\qquad \cdot\biggl(\frac{\,1-p_1-p_2\,}{\,1-p_1\,}\biggr)^{n-x_1-x_2},\\[0.3em]
+&\qquad\Big/\biggl(\frac{n!}{x_1!(n-x_1)!}\,p_1^{x_1}(1-p_1)^{n-x_1}\biggr)\\[0.3em]
+&=\frac{(n-x_1)!}{x_2!(n-x_1-x_2)!}\biggl(\frac{p_2}{1-p_1}\biggr)^{x_2}\\[0.3em]
+&\qquad \cdot\biggl(\frac{1-p_1-p_2}{1-p_1}\biggr)^{n-x_1-x_2},\\[0.3em]
 &\quad\ 0\leqslant x_2\leqslant n-x_1,\ x_2\in\mathbb{Z}^{+}
 \end{aligned}
 $$
@@ -548,7 +548,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-(X_2\mid X_1=x_1)\sim\mathrm{Bin}\biggl(n-x_1,\ \frac{p_2}{\,1-p_1\,}\biggr)
+(X_2\mid X_1=x_1)\sim\mathrm{Bin}\biggl(n-x_1,\ \frac{p_2}{1-p_1}\biggr)
 $$
 
 (5) 由 (4) 知
@@ -558,14 +558,14 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X_1\mid X_2=x_2)&=(n-x_2)\biggl(\frac{p_1}{\,1-p_2\,}\biggr)=\frac{n\,p_1}{\,1-p_2\,}-\frac{p_1}{\,1-p_2\,}\,x_2,\\[0.35em]
+\mathbb{E}(X_1\mid X_2=x_2)&=(n-x_2)\biggl(\frac{p_1}{1-p_2}\biggr)=\frac{n\,p_1}{1-p_2}-\frac{p_1}{1-p_2}\,x_2,\\[0.35em]
 &\qquad x_2=0,\ldots,n
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X_2\mid X_1=x_1)&=(n-x_1)\biggl(\frac{p_2}{\,1-p_1\,}\biggr)=\frac{n\,p_2}{\,1-p_1\,}-\frac{p_2}{\,1-p_1\,}\,x_1,\\[0.35em]
+\mathbb{E}(X_2\mid X_1=x_1)&=(n-x_1)\biggl(\frac{p_2}{1-p_1}\biggr)=\frac{n\,p_2}{1-p_1}-\frac{p_2}{1-p_1}\,x_1,\\[0.35em]
 &\qquad x_1=0,\ldots,n
 \end{aligned}
 $$
@@ -575,15 +575,15 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X_1\mid X_2=x_2)&=(n-x_2)\biggl(\frac{p_1}{\,1-p_2\,}\biggr)\\[0.3em]
-&=\frac{n\,p_1}{\,1-p_2\,}-\frac{p_1}{\,1-p_2\,}\,x_2,\ x_2=0,\ldots,n
+\mathbb{E}(X_1\mid X_2=x_2)&=(n-x_2)\biggl(\frac{p_1}{1-p_2}\biggr)\\[0.3em]
+&=\frac{n\,p_1}{1-p_2}-\frac{p_1}{1-p_2}\,x_2,\ x_2=0,\ldots,n
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X_2\mid X_1=x_1)&=(n-x_1)\biggl(\frac{p_2}{\,1-p_1\,}\biggr)\\[0.3em]
-&=\frac{n\,p_2}{\,1-p_1\,}-\frac{p_2}{\,1-p_1\,}\,x_1,\ x_1=0,\ldots,n
+\mathbb{E}(X_2\mid X_1=x_1)&=(n-x_1)\biggl(\frac{p_2}{1-p_1}\biggr)\\[0.3em]
+&=\frac{n\,p_2}{1-p_1}-\frac{p_2}{1-p_1}\,x_1,\ x_1=0,\ldots,n
 \end{aligned}
 $$
 
@@ -596,8 +596,8 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Corr}(X_1,X_2)&=-\sqrt{\biggl(-\frac{p_1}{\,1-p_2\,}\biggr)\biggl(-\frac{p_2}{\,1-p_1\,}\biggr)}\\[0.45em]
-&=-\sqrt{\frac{p_1\,p_2}{\,(1-p_1)\,(1-p_2)\,}}
+\mathrm{Corr}(X_1,X_2)&=-\sqrt{\biggl(-\frac{p_1}{1-p_2}\biggr)\biggl(-\frac{p_2}{1-p_1}\biggr)}\\[0.45em]
+&=-\sqrt{\frac{p_1\,p_2}{(1-p_1)\,(1-p_2)}}
 \end{aligned}
 $$
 
@@ -606,8 +606,8 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Corr}(X_1,X_2)&=-\sqrt{\biggl(-\frac{p_1}{\,1-p_2\,}\biggr)\biggl(-\frac{p_2}{\,1-p_1\,}\biggr)}\\[0.3em]
-&=-\sqrt{\frac{p_1\,p_2}{\,(1-p_1)\,(1-p_2)\,}}
+\mathrm{Corr}(X_1,X_2)&=-\sqrt{\biggl(-\frac{p_1}{1-p_2}\biggr)\biggl(-\frac{p_2}{1-p_1}\biggr)}\\[0.3em]
+&=-\sqrt{\frac{p_1\,p_2}{(1-p_1)\,(1-p_2)}}
 \end{aligned}
 $$
 
@@ -621,7 +621,7 @@ $$
 
 [Theorem 4.2](#thm-trinomial-properties) 的各項性質皆有直接的實驗詮釋。將 $\boldsymbol{X}=\bigl[X_1,X_2\bigr]^{\mathrm{T}}$ 視為 $n$ 次獨立三項實驗中第一類與第二類的發生次數，若只關心第一類的次數，可將第一類視為「成功類」、第二類與第三類合併為「失敗類」，分配遂退化為[二項分配](/lecture-notes/binomial-distribution/#def-binomial)，此即性質 (1)；若關心前兩類的總次數，則相當於將第一類與第二類合併為「成功類」，成功機率為 <span class="text-nowrap">$p_1+p_2$，</span>此即性質 (2)。此外，因實驗總次數固定為 <span class="text-nowrap">$n$，</span>第一類與第二類的發生次數彼此排擠，故性質 (3) 與 (5) 中的共變異數與相關係數皆為負值。
 
-至於性質 (4) 的條件分配，在已知第二類發生次數為 $x_2$ 的條件下，僅須考慮其餘 $n-x_2$ 次「非第二類」的實驗。在此縮減樣本空間中，每次實驗僅剩第一類或第三類兩種可能，第一類的條件發生機率變為 <span class="text-nowrap">$\frac{p_1}{\,1-p_2\,}$，</span>其中分母 $1-p_2$ 為第一類與第三類的機率總和，故條件分配為 $\mathrm{Bin}\bigl(n-x_2,\ \frac{p_1}{\,1-p_2\,}\bigr)$ 這一二項分配。
+至於性質 (4) 的條件分配，在已知第二類發生次數為 $x_2$ 的條件下，僅須考慮其餘 $n-x_2$ 次「非第二類」的實驗。在此縮減樣本空間中，每次實驗僅剩第一類或第三類兩種可能，第一類的條件發生機率變為 <span class="text-nowrap">$\frac{p_1}{1-p_2}$，</span>其中分母 $1-p_2$ 為第一類與第三類的機率總和，故條件分配為 $\mathrm{Bin}\bigl(n-x_2,\ \frac{p_1}{1-p_2}\bigr)$ 這一二項分配。
 
 </div>
 
@@ -644,23 +644,23 @@ A fair die is rolled independently $n$ times. Let $X_j$ be the number of times t
 {: .topic-paren-item}
 
 $$
-\frac{20!}{\,6!5!4!3!2!\,}\biggl(\frac{1}{\,6\,}\biggr)^{18}\biggl(\frac{1}{\,3\,}\biggr)^{2}
+\frac{20!}{6!5!4!3!2!}\biggl(\frac{1}{6}\biggr)^{18}\biggl(\frac{1}{3}\biggr)^{2}
 $$
 
 (2) 依題意可知
 {: .topic-paren-item}
 
 $$
-\bigl[X_1,X_2\bigr]^{\mathrm{T}}\sim\mathrm{Tri}\left(n,\ \biggl[\frac{1}{\,6\,},\ \frac{1}{\,6\,}\biggr]^{\mathrm{T}}\right)
+\bigl[X_1,X_2\bigr]^{\mathrm{T}}\sim\mathrm{Tri}\left(n,\ \biggl[\frac{1}{6},\ \frac{1}{6}\biggr]^{\mathrm{T}}\right)
 $$
 
-故 $X_1+X_2\sim\mathrm{Bin}\bigl(n,\frac{1}{\,3\,}\bigr)$ 成立，由此可知
+故 $X_1+X_2\sim\mathrm{Bin}\bigl(n,\frac{1}{3}\bigr)$ 成立，由此可知
 {: .topic-paren-cont}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig X_1+X_2}(x)=\binom{n}{x}\biggl(\frac{1}{\,3\,}\biggr)^{x}\biggl(\frac{2}{\,3\,}\biggr)^{n-x},\ x=0,1,\ldots,n
+p_{\sssig X_1+X_2}(x)=\binom{n}{x}\,\biggl(\frac{1}{3}\biggr)^{x}\biggl(\frac{2}{3}\biggr)^{n-x},\ x=0,1,\ldots,n
 $$
 
 </div>
@@ -668,7 +668,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X_1+X_2}(x)&=\binom{n}{x}\biggl(\frac{1}{\,3\,}\biggr)^{x}\biggl(\frac{2}{\,3\,}\biggr)^{n-x},\\[0.3em]
+p_{\sssig X_1+X_2}(x)&=\binom{n}{x}\,\biggl(\frac{1}{3}\biggr)^{x}\biggl(\frac{2}{3}\biggr)^{n-x},\\[0.3em]
 &\quad\ x=0,1,\ldots,n
 \end{aligned}
 $$
@@ -681,7 +681,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Cov}(X_1,X_2)=-n\,\biggl(\frac{1}{\,6\,}\biggr)\,\biggl(\frac{1}{\,6\,}\biggr)=\frac{-n}{\,36\,}
+\mathrm{Cov}(X_1,X_2)=-n\,\biggl(\frac{1}{6}\biggr)\,\biggl(\frac{1}{6}\biggr)=\frac{-n}{36}
 $$
 
 </div>
@@ -689,8 +689,8 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Cov}(X_1,X_2)&=-n\,\biggl(\frac{1}{\,6\,}\biggr)\,\biggl(\frac{1}{\,6\,}\biggr)\\[0.3em]
-&=\frac{-n}{\,36\,}
+\mathrm{Cov}(X_1,X_2)&=-n\,\biggl(\frac{1}{6}\biggr)\,\biggl(\frac{1}{6}\biggr)\\[0.3em]
+&=\frac{-n}{36}
 \end{aligned}
 $$
 
@@ -717,7 +717,7 @@ Suppose $2r$ balls are distributed at random into $r$ boxes. Let $X_i$ denote th
 
 $$
 \begin{aligned}
-p_{\sssig X_1\cdots X_r}(x_1,\ldots,x_r)&=\frac{(2r)!}{\,x_1!\cdots x_r!\,}\biggl(\frac{1}{\,r\,}\biggr)^{2r},\\[0.45em]
+p_{\sssig X_1\cdots X_r}(x_1,\ldots,x_r)&=\frac{(2r)!}{x_1!\cdots x_r!}\biggl(\frac{1}{r}\biggr)^{2r},\\[0.45em]
 &\qquad x_1,\ldots,x_r=0,1,\ldots,2r,\ \sum_{i=1}^{r}x_i=2r
 \end{aligned}
 $$
@@ -727,7 +727,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X_1\cdots X_r}(x_1,\ldots,x_r)&=\frac{(2r)!}{\,x_1!\cdots x_r!\,}\biggl(\frac{1}{\,r\,}\biggr)^{2r},\\[0.3em]
+p_{\sssig X_1\cdots X_r}(x_1,\ldots,x_r)&=\frac{(2r)!}{x_1!\cdots x_r!}\biggl(\frac{1}{r}\biggr)^{2r},\\[0.3em]
 &\quad\ x_1,\ldots,x_r=0,1,\ldots,2r,\\[0.3em]
 &\quad\ \sum_{i=1}^{r}x_i=2r
 \end{aligned}
@@ -741,7 +741,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig X_1\cdots X_r}(2,\ldots,2)=\frac{(2r)!}{\,2!\cdots 2!\,}\biggl(\frac{1}{\,r\,}\biggr)^{2r}=\frac{(2r)!}{\,2^r\,}\biggl(\frac{1}{\,r\,}\biggr)^{2r}
+p_{\sssig X_1\cdots X_r}(2,\ldots,2)=\frac{(2r)!}{2!\cdots 2!}\biggl(\frac{1}{r}\biggr)^{2r}=\frac{(2r)!}{2^r}\biggl(\frac{1}{r}\biggr)^{2r}
 $$
 
 </div>
@@ -749,8 +749,8 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X_1\cdots X_r}(2,\ldots,2)&=\frac{(2r)!}{\,2!\cdots 2!\,}\biggl(\frac{1}{\,r\,}\biggr)^{2r}\\[0.3em]
-&=\frac{(2r)!}{\,2^r\,}\biggl(\frac{1}{\,r\,}\biggr)^{2r}
+p_{\sssig X_1\cdots X_r}(2,\ldots,2)&=\frac{(2r)!}{2!\cdots 2!}\biggl(\frac{1}{r}\biggr)^{2r}\\[0.3em]
+&=\frac{(2r)!}{2^r}\biggl(\frac{1}{r}\biggr)^{2r}
 \end{aligned}
 $$
 
@@ -760,15 +760,15 @@ $$
 
 ## 本篇小結
 
-[Theorem 4.1](#thm-trinomial-thm) 的三項式定理把 [Theorem 2.18](/lecture-notes/moment-system/#thm-binomial) 的兩項推廣到三項，係數由 $\binom{n}{x}$ 換成 $\frac{n!}{\,x!y!z!\,}$ 這個式子，加總的範圍則是所有滿足 $x+y+z=n$ 的非負整數三元組。同樣的作法可以繼續推到多項式定理。
+[Theorem 4.1](#thm-trinomial-thm) 的三項式定理把 [Theorem 2.18](/lecture-notes/moment-system/#thm-binomial) 的兩項推廣到三項，係數由 $\binom{n}{x}$ 換成 $\frac{n!}{x!y!z!}$ 這個式子，加總的範圍則是所有滿足 $x+y+z=n$ 的非負整數三元組。同樣的作法可以繼續推到多項式定理。
 
 [Definition 4.4](#def-multinomial-trial) 的多項實驗由三個條件界定，要求出象被分成 $k$ 個互斥事件、各事件的發生機率固定且總和為 <span class="text-nowrap">$1$，</span>以及實驗與實驗之間彼此獨立。由於各類次數的總和必定是 <span class="text-nowrap">$n$，</span>[Definition 4.5](#def-multinomial) 只記錄前 $k-1$ 類的次數，最後一類的次數隨即可以得到；機率函數的分母因而多出 $\bigl(n-\sum_{i=1}^{k-1}x_i\bigr)!$ 這一項，而末尾的機率是 $1-\sum_{i=1}^{k-1}p_i$ 這個數。當 $k=3$ 時稱為三項分配，其機率質量函數的合法性正好可由[三項式定理](#thm-trinomial-thm)一步得出。
 
-[Theorem 4.2](#thm-trinomial-properties) 一次給出三項分配的五款性質，證明的關鍵是三項分配的 mgf。把 $t_2$ 取為 $0$ 即得 $X_1$ 的邊際 mgf，兩個變數的 mgf 都是二項分配的形式，這是 (1)；把兩個變數的引數都取為 $t$ 即得 $X_1+X_2$ 的 mgf，兩類合併之後仍是二項分配，這是 (2)；(3) 由三個變異數與變異數的加法關係反解出[共變異數](/lecture-notes/covariance/#def-covariance)，結果為負值 <span class="text-nowrap">$-n\,p_1\,p_2$；</span>(4) 直接由條件 pmf 的定義相除，約掉之後仍是二項分配，成功機率換成比值 <span class="text-nowrap">$\frac{p_1}{\,1-p_2\,}$；</span>(5) 則由條件期望值為 $x_2$ 的一次式，依母體線性迴歸方程式的特性得到[相關係數](/lecture-notes/correlation-coefficient/#def-corr)。
+[Theorem 4.2](#thm-trinomial-properties) 一次給出三項分配的五款性質，證明的關鍵是三項分配的 mgf。把 $t_2$ 取為 $0$ 即得 $X_1$ 的邊際 mgf，兩個變數的 mgf 都是二項分配的形式，這是 (1)；把兩個變數的引數都取為 $t$ 即得 $X_1+X_2$ 的 mgf，兩類合併之後仍是二項分配，這是 (2)；(3) 由三個變異數與變異數的加法關係反解出[共變異數](/lecture-notes/covariance/#def-covariance)，結果為負值 <span class="text-nowrap">$-n\,p_1\,p_2$；</span>(4) 直接由條件 pmf 的定義相除，約掉之後仍是二項分配，成功機率換成比值 <span class="text-nowrap">$\frac{p_1}{1-p_2}$；</span>(5) 則由條件期望值為 $x_2$ 的一次式，依母體線性迴歸方程式的特性得到[相關係數](/lecture-notes/correlation-coefficient/#def-corr)。
 
-這五款性質都可以在直觀上得到解釋。只關切第一類時，第二類與第三類合併成「失敗類」，於是回到二項分配；實驗總次數固定，兩類的成功次數彼此排擠，因而呈現負相關；已知第二類的次數之後，剩下的 $n-x_2$ 次實驗只可能落在第一類或第三類，樣本空間縮小，第一類的成功機率隨之變為 <span class="text-nowrap">$\frac{p_1}{\,1-p_2\,}$。</span>
+這五款性質都可以在直觀上得到解釋。只關切第一類時，第二類與第三類合併成「失敗類」，於是回到二項分配；實驗總次數固定，兩類的成功次數彼此排擠，因而呈現負相關；已知第二類的次數之後，剩下的 $n-x_2$ 次實驗只可能落在第一類或第三類，樣本空間縮小，第一類的成功機率隨之變為 <span class="text-nowrap">$\frac{p_1}{1-p_2}$。</span>
 
-[Example 4.8](#ex-multinomial-1) 把公正骰子擲 $n$ 次的結果視為六類的多項實驗。第一小題把未指定的兩次併成一類，多項係數為 <span class="text-nowrap">$\frac{20!}{\,6!5!4!3!2!\,}$；</span>第二、三小題則只看點數 $1$ 與點數 $2$ 兩類，直接套用 [Theorem 4.2](#thm-trinomial-properties) 的合併性質與共變異數公式。[Example 4.9](#ex-multinomial-2) 把 $2r$ 顆球隨機放入 $r$ 個盒子，各盒的球數服從各類機率皆為 $\frac{1}{\,r\,}$ 的多項分配，每盒恰好兩顆的機率即為機率函數在 $x_1=\cdots=x_r=2$ 的值。
+[Example 4.8](#ex-multinomial-1) 把公正骰子擲 $n$ 次的結果視為六類的多項實驗。第一小題把未指定的兩次併成一類，多項係數為 <span class="text-nowrap">$\frac{20!}{6!5!4!3!2!}$；</span>第二、三小題則只看點數 $1$ 與點數 $2$ 兩類，直接套用 [Theorem 4.2](#thm-trinomial-properties) 的合併性質與共變異數公式。[Example 4.9](#ex-multinomial-2) 把 $2r$ 顆球隨機放入 $r$ 個盒子，各盒的球數服從各類機率皆為 $\frac{1}{r}$ 的多項分配，每盒恰好兩顆的機率即為機率函數在 $x_1=\cdots=x_r=2$ 的值。
 
 [下一篇](/lecture-notes/geometric-distribution-memoryless/)回到只有成功與失敗兩類的伯努利實驗，但改為一直做到第一次成功為止，所需要的實驗次數即服從幾何分配；該篇並會介紹幾何分配最具代表性的無記憶性。
 

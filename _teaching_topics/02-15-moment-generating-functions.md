@@ -70,7 +70,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M^{(r)}_{\sssig X}(0)=\left.\frac{d^{r}M_{\sssig X}(t)}{d\,t^{r}}\right|_{t=0}=\mathbb{E}\bigl(X^{r}\bigr)=\mu_{\sssig r}^{\prime}
+M^{(r)}_{\sssig X}(0)=\left.\frac{d^{r}M_{\sssig X}(t)}{dt^{r}}\right|_{t=0}=\mathbb{E}\bigl(X^{r}\bigr)=\mu_{\sssig r}^{\prime}
 $$
 
 </div>
@@ -78,7 +78,7 @@ $$
 
 $$
 \begin{aligned}
-M^{(r)}_{\sssig X}(0)&=\left.\frac{d^{r}M_{\sssig X}(t)}{d\,t^{r}}\right|_{t=0}\\[0.45em]
+M^{(r)}_{\sssig X}(0)&=\left.\frac{d^{r}M_{\sssig X}(t)}{dt^{r}}\right|_{t=0}\\[0.45em]
 &=\mathbb{E}\bigl(X^{r}\bigr)=\mu_{\sssig r}^{\prime}
 \end{aligned}
 $$
@@ -96,8 +96,8 @@ $$
 
 $$
 \begin{aligned}
-\left.\frac{d^{r}M_{\sssig X}(t)}{d\,t^{r}}\right|_{t=0}&=\left.\frac{d^{r}}{d\,t^{r}}\int_{-\infty}^{\infty}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
-&=\left.\int_{-\infty}^{\infty}\frac{d^{r}}{d\,t^{r}}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
+\left.\frac{d^{r}M_{\sssig X}(t)}{dt^{r}}\right|_{t=0}&=\left.\frac{d^{r}}{dt^{r}}\int_{-\infty}^{\infty}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
+&=\left.\int_{-\infty}^{\infty}\frac{d^{r}}{dt^{r}}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
 &=\left.\int_{-\infty}^{\infty}x^{r}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
 &=\int_{-\infty}^{\infty}x^{r}e^{0}\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=\int_{-\infty}^{\infty}x^{r}\,f_{\sssig X}(x)\,dx=\mathbb{E}\bigl(X^{r}\bigr)
@@ -109,9 +109,9 @@ $$
 
 $$
 \begin{aligned}
-&\left.\frac{d^{r}M_{\sssig X}(t)}{d\,t^{r}}\right|_{t=0}\\[0.45em]
-&=\left.\frac{d^{r}}{d\,t^{r}}\int_{-\infty}^{\infty}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
-&=\left.\int_{-\infty}^{\infty}\frac{d^{r}}{d\,t^{r}}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
+&\left.\frac{d^{r}M_{\sssig X}(t)}{dt^{r}}\right|_{t=0}\\[0.45em]
+&=\left.\frac{d^{r}}{dt^{r}}\int_{-\infty}^{\infty}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
+&=\left.\int_{-\infty}^{\infty}\frac{d^{r}}{dt^{r}}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
 &=\left.\int_{-\infty}^{\infty}x^{r}e^{tx}\,f_{\sssig X}(x)\,dx\right|_{t=0}\\[0.45em]
 &=\int_{-\infty}^{\infty}x^{r}e^{0}\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=\int_{-\infty}^{\infty}x^{r}\,f_{\sssig X}(x)\,dx=\mathbb{E}\bigl(X^{r}\bigr)
@@ -155,8 +155,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{\,t^{r}\,}{r!}\\[0.45em]
-&=\mathbb{E}\bigl(X^{0}\bigr)\frac{\,t^{0}\,}{0!}+\mathbb{E}\bigl(X^{1}\bigr)\frac{\,t^{1}\,}{1!}+\mathbb{E}\bigl(X^{2}\bigr)\frac{\,t^{2}\,}{2!}+\cdots
+M_{\sssig X}(t)&=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{t^{r}}{r!}\\[0.45em]
+&=\mathbb{E}\bigl(X^{0}\bigr)\frac{t^{0}}{0!}+\mathbb{E}\bigl(X^{1}\bigr)\frac{t^{1}}{1!}+\mathbb{E}\bigl(X^{2}\bigr)\frac{t^{2}}{2!}+\cdots
 \end{aligned}
 $$
 
@@ -165,9 +165,9 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{\,t^{r}\,}{r!}\\[0.45em]
-&=\mathbb{E}\bigl(X^{0}\bigr)\frac{\,t^{0}\,}{0!}+\mathbb{E}\bigl(X^{1}\bigr)\frac{\,t^{1}\,}{1!}\\[0.45em]
-&\qquad+\mathbb{E}\bigl(X^{2}\bigr)\frac{\,t^{2}\,}{2!}+\cdots
+M_{\sssig X}(t)&=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{t^{r}}{r!}\\[0.45em]
+&=\mathbb{E}\bigl(X^{0}\bigr)\frac{t^{0}}{0!}+\mathbb{E}\bigl(X^{1}\bigr)\frac{t^{1}}{1!}\\[0.45em]
+&\qquad+\mathbb{E}\bigl(X^{2}\bigr)\frac{t^{2}}{2!}+\cdots
 \end{aligned}
 $$
 
@@ -183,7 +183,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig X}(t)=\sum_{r=0}^{\infty}M^{(r)}_{\sssig X}(0)\frac{\,t^{r}\,}{r!}=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{\,t^{r}\,}{r!}
+M_{\sssig X}(t)=\sum_{r=0}^{\infty}M^{(r)}_{\sssig X}(0)\frac{t^{r}}{r!}=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{t^{r}}{r!}
 $$
 
 </div>
@@ -191,8 +191,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\sum_{r=0}^{\infty}M^{(r)}_{\sssig X}(0)\frac{\,t^{r}\,}{r!}\\[0.45em]
-&=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{\,t^{r}\,}{r!}
+M_{\sssig X}(t)&=\sum_{r=0}^{\infty}M^{(r)}_{\sssig X}(0)\frac{t^{r}}{r!}\\[0.45em]
+&=\sum_{r=0}^{\infty}\mathbb{E}\bigl(X^{r}\bigr)\frac{t^{r}}{r!}
 \end{aligned}
 $$
 
@@ -215,7 +215,7 @@ $$
 Let $Y$ be a discrete random variable with pmf
 
 $$
-p_{\sssig Y}(y)=\left(\frac{1}{\,2\,}\right)^{y},\quad y=1, 2, 3, \ldots
+p_{\sssig Y}(y)=\left(\frac{1}{2}\right)^{y},\quad y=1, 2, 3, \ldots
 $$
 
 <ol class="topic-list-paren">
@@ -231,8 +231,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig Y}(t)&=\sum_{y=1}^{\infty}e^{ty}\left(\frac{1}{\,2\,}\right)^{y}=\sum_{y=1}^{\infty}\left(\frac{1}{\,2\,}e^{t}\right)^{y}\\[0.45em]
-&=\frac{\frac{1}{\,2\,}e^{t}}{\,1-\frac{1}{\,2\,}e^{t}\,}=\frac{e^{t}}{\,2-e^{t}\,}
+M_{\sssig Y}(t)&=\sum_{y=1}^{\infty}e^{ty}\left(\frac{1}{2}\right)^{y}=\sum_{y=1}^{\infty}\left(\frac{1}{2}\,e^{t}\right)^{y}\\[0.45em]
+&=\frac{\frac{1}{2}e^{t}}{1-\frac{1}{2}e^{t}}=\frac{e^{t}}{2-e^{t}}
 \end{aligned}
 $$
 
@@ -241,30 +241,30 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig Y}(t)&=\sum_{y=1}^{\infty}e^{ty}\left(\frac{1}{\,2\,}\right)^{y}\\[0.45em]
-&=\sum_{y=1}^{\infty}\left(\frac{1}{\,2\,}e^{t}\right)^{y}\\[0.45em]
-&=\frac{\frac{1}{\,2\,}e^{t}}{\,1-\frac{1}{\,2\,}e^{t}\,}\\[0.45em]
-&=\frac{e^{t}}{\,2-e^{t}\,}
+M_{\sssig Y}(t)&=\sum_{y=1}^{\infty}e^{ty}\left(\frac{1}{2}\right)^{y}\\[0.45em]
+&=\sum_{y=1}^{\infty}\left(\frac{1}{2}\,e^{t}\right)^{y}\\[0.45em]
+&=\frac{\frac{1}{2}e^{t}}{1-\frac{1}{2}e^{t}}\\[0.45em]
+&=\frac{e^{t}}{2-e^{t}}
 \end{aligned}
 $$
 
 </div>
 
-其中幾何級數收斂的條件為 <span class="text-nowrap">$\frac{1}{\,2\,}e^{t}<1$，</span>即
+其中幾何級數收斂的條件為 <span class="text-nowrap">$\frac{1}{2}\,e^{t}<1$，</span>即
 {: .topic-paren-cont}
 
 $$
 t<\ln2
 $$
 
-(2) 由第 (1) 小題已得 $M\_{\sssig Y}(t)=\frac{e^{t}}{\,2-e^{t}\,}$ (其中 $t<\ln2$)，先求出一階導數
+(2) 由第 (1) 小題已得 $M\_{\sssig Y}(t)=\frac{e^{t}}{2-e^{t}}$ (其中 $t<\ln2$)，先求出一階導數
 {: .topic-paren-item}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-M^{\prime}_{\sssig Y}(t)&=\frac{d}{d\,t}\frac{e^{t}}{\,2-e^{t}\,}=\frac{e^{t}(2-e^{t})-e^{t}(-e^{t})}{(2-e^{t})^{2}}\\[0.45em]
+M^{\prime}_{\sssig Y}(t)&=\frac{d}{dt}\frac{e^{t}}{2-e^{t}}=\frac{e^{t}(2-e^{t})-e^{t}(-e^{t})}{(2-e^{t})^{2}}\\[0.45em]
 &=\frac{2e^{t}}{(2-e^{t})^{2}}
 \end{aligned}
 $$
@@ -274,7 +274,7 @@ $$
 
 $$
 \begin{aligned}
-M^{\prime}_{\sssig Y}(t)&=\frac{d}{d\,t}\frac{e^{t}}{\,2-e^{t}\,}\\[0.45em]
+M^{\prime}_{\sssig Y}(t)&=\frac{d}{dt}\frac{e^{t}}{2-e^{t}}\\[0.45em]
 &=\frac{e^{t}(2-e^{t})-e^{t}(-e^{t})}{(2-e^{t})^{2}}\\[0.45em]
 &=\frac{2e^{t}}{(2-e^{t})^{2}}
 \end{aligned}
@@ -296,7 +296,7 @@ $$
 
 $$
 \begin{aligned}
-M^{\prime\prime}_{\sssig Y}(t)&=\frac{d}{d\,t}\frac{2e^{t}}{(2-e^{t})^{2}}\\[0.45em]
+M^{\prime\prime}_{\sssig Y}(t)&=\frac{d}{dt}\frac{2e^{t}}{(2-e^{t})^{2}}\\[0.45em]
 &=\frac{2e^{t}(2-e^{t})^{2}-2e^{t}\cdot2(2-e^{t})(-e^{t})}{(2-e^{t})^{4}}
 \end{aligned}
 $$
@@ -307,7 +307,7 @@ $$
 $$
 \begin{aligned}
 &M^{\prime\prime}_{\sssig Y}(t)\\[0.45em]
-&=\frac{d}{d\,t}\frac{2e^{t}}{(2-e^{t})^{2}}\\[0.45em]
+&=\frac{d}{dt}\frac{2e^{t}}{(2-e^{t})^{2}}\\[0.45em]
 &=\frac{2e^{t}(2-e^{t})^{2}-2e^{t}\cdot2(2-e^{t})(-e^{t})}{(2-e^{t})^{4}}
 \end{aligned}
 $$
@@ -353,7 +353,7 @@ Suppose that the mgf of a random variable $X$ is given by
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig X}(t)=\frac{\,e^{t}\,}{5}+\frac{\,2e^{4t}\,}{5}+\frac{\,2e^{8t}\,}{5},\quad -\infty<t<\infty
+M_{\sssig X}(t)=\frac{e^{t}}{5}+\frac{2e^{4t}}{5}+\frac{2e^{8t}}{5},\quad -\infty<t<\infty
 $$
 
 </div>
@@ -361,7 +361,7 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\frac{\,e^{t}\,}{5}+\frac{\,2e^{4t}\,}{5}+\frac{\,2e^{8t}\,}{5},\\[0.45em]
+M_{\sssig X}(t)&=\frac{e^{t}}{5}+\frac{2e^{4t}}{5}+\frac{2e^{8t}}{5},\\[0.45em]
 &\qquad\qquad-\infty<t<\infty
 \end{aligned}
 $$
@@ -376,7 +376,7 @@ Determine the variance of $X$.
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=M^{\prime}_{\sssig X}(0)=\left.\frac{\,e^{t}\,}{5}+\frac{\,8e^{4t}\,}{5}+\frac{\,16e^{8t}\,}{5}\right|_{t=0}=5
+\mathbb{E}(X)=M^{\prime}_{\sssig X}(0)=\left.\frac{e^{t}}{5}+\frac{8e^{4t}}{5}+\frac{16e^{8t}}{5}\right|_{t=0}=5
 $$
 
 </div>
@@ -385,7 +385,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=M^{\prime}_{\sssig X}(0)\\[0.45em]
-&=\left.\frac{\,e^{t}\,}{5}+\frac{\,8e^{4t}\,}{5}+\frac{\,16e^{8t}\,}{5}\right|_{t=0}\\[.45em]
+&=\left.\frac{e^{t}}{5}+\frac{8e^{4t}}{5}+\frac{16e^{8t}}{5}\right|_{t=0}\\[.45em]
 &=5
 \end{aligned}
 $$
@@ -397,7 +397,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(X^{2}\bigr)=M^{\prime\prime}_{\sssig X}(0)=\left.\frac{\,e^{t}\,}{5}+\frac{\,32e^{4t}\,}{5}+\frac{\,128e^{8t}\,}{5}\right|_{t=0}=\frac{\,161\,}{5}
+\mathbb{E}\bigl(X^{2}\bigr)=M^{\prime\prime}_{\sssig X}(0)=\left.\frac{e^{t}}{5}+\frac{32e^{4t}}{5}+\frac{128e^{8t}}{5}\right|_{t=0}=\frac{161}{5}
 $$
 
 </div>
@@ -406,8 +406,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=M^{\prime\prime}_{\sssig X}(0)\\[0.45em]
-&=\left.\frac{\,e^{t}\,}{5}+\frac{\,32e^{4t}\,}{5}+\frac{\,128e^{8t}\,}{5}\right|_{t=0}\\[0.45em]
-&=\frac{\,161\,}{5}
+&=\left.\frac{e^{t}}{5}+\frac{32e^{4t}}{5}+\frac{128e^{8t}}{5}\right|_{t=0}\\[0.45em]
+&=\frac{161}{5}
 \end{aligned}
 $$
 
@@ -418,7 +418,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{\,161\,}{5}-5^{2}=\frac{\,36\,}{5}
+\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{161}{5}-5^{2}=\frac{36}{5}
 $$
 
 </div>
@@ -427,7 +427,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(X)&=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
-&=\frac{\,161\,}{5}-5^{2}=\frac{\,36\,}{5}
+&=\frac{161}{5}-5^{2}=\frac{36}{5}
 \end{aligned}
 $$
 
@@ -442,7 +442,7 @@ $$
 Let $X$ have the logistic pdf
 
 $$
-f_{\sssig X}(x)=\frac{e^{-x}}{\,(1+e^{-x})^{2}\,},\quad -\infty<x<\infty
+f_{\sssig X}(x)=\frac{e^{-x}}{(1+e^{-x})^{2}},\quad -\infty<x<\infty
 $$
 
 <ol class="topic-list-paren">
@@ -459,9 +459,9 @@ $$
 
 $$
 \begin{aligned}
-F_{\sssig X}(x)&=\int_{-\infty}^{x}\frac{e^{-s}}{\,(1+e^{-s})^{2}\,}\,ds=-\int_{-\infty}^{x}\frac{d\,e^{-s}}{\,(1+e^{-s})^{2}\,}\\[0.45em]
-&=-\int_{-\infty}^{x}\frac{d\,(1+e^{-s})}{\,(1+e^{-s})^{2}\,}=\left[\frac{1}{\,1+e^{-s}\,}\right]_{-\infty}^{x}\\[0.45em]
-&=\frac{1}{\,1+e^{-x}\,},\quad x\in\mathbb{R}
+F_{\sssig X}(x)&=\int_{-\infty}^{x}\frac{e^{-s}}{(1+e^{-s})^{2}}\,ds=-\int_{-\infty}^{x}\frac{de^{-s}}{(1+e^{-s})^{2}}\\[0.45em]
+&=-\int_{-\infty}^{x}\frac{d\,(1+e^{-s})}{(1+e^{-s})^{2}}=\left[\frac{1}{1+e^{-s}}\right]_{-\infty}^{x}\\[0.45em]
+&=\frac{1}{1+e^{-x}},\quad x\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -470,11 +470,11 @@ $$
 
 $$
 \begin{aligned}
-F_{\sssig X}(x)&=\int_{-\infty}^{x}\frac{e^{-s}}{\,(1+e^{-s})^{2}\,}\,ds\\[0.45em]
-&=-\int_{-\infty}^{x}\frac{d\,e^{-s}}{\,(1+e^{-s})^{2}\,}\\[0.45em]
-&=-\int_{-\infty}^{x}\frac{d\,(1+e^{-s})}{\,(1+e^{-s})^{2}\,}\\[0.45em]
-&=\left[\frac{1}{\,1+e^{-s}\,}\right]_{-\infty}^{x}\\[0.45em]
-&=\frac{1}{\,1+e^{-x}\,},\quad x\in\mathbb{R}
+F_{\sssig X}(x)&=\int_{-\infty}^{x}\frac{e^{-s}}{(1+e^{-s})^{2}}\,ds\\[0.45em]
+&=-\int_{-\infty}^{x}\frac{de^{-s}}{(1+e^{-s})^{2}}\\[0.45em]
+&=-\int_{-\infty}^{x}\frac{d\,(1+e^{-s})}{(1+e^{-s})^{2}}\\[0.45em]
+&=\left[\frac{1}{1+e^{-s}}\right]_{-\infty}^{x}\\[0.45em]
+&=\frac{1}{1+e^{-x}},\quad x\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -487,7 +487,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{e^{-x}}{\,(1+e^{-x})^{2}\,}=\frac{1}{\,1+e^{-x}\,}\left[1-\frac{1}{\,1+e^{-x}\,}\right]\\[0.45em]
+f_{\sssig X}(x)&=\frac{e^{-x}}{(1+e^{-x})^{2}}=\frac{1}{1+e^{-x}}\left[1-\frac{1}{1+e^{-x}}\right]\\[0.45em]
 &=F_{\sssig X}(x)\bigl[1-F_{\sssig X}(x)\bigr]
 \end{aligned}
 $$
@@ -497,8 +497,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{e^{-x}}{\,(1+e^{-x})^{2}\,}\\[0.45em]
-&=\frac{1}{\,1+e^{-x}\,}\left[1-\frac{1}{\,1+e^{-x}\,}\right]\\[0.45em]
+f_{\sssig X}(x)&=\frac{e^{-x}}{(1+e^{-x})^{2}}\\[0.45em]
+&=\frac{1}{1+e^{-x}}\left[1-\frac{1}{1+e^{-x}}\right]\\[0.45em]
 &=F_{\sssig X}(x)\bigl[1-F_{\sssig X}(x)\bigr]
 \end{aligned}
 $$
@@ -515,11 +515,11 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{-\infty}^{\infty}e^{tx}\,\frac{e^{-x}}{\,(1+e^{-x})^{2}\,}\,dx\\[0.45em]
-&=-\int_{\infty}^{0}u^{-t}\,\frac{1}{\,(1+u)^{2}\,}\,du\qquad\bigl(\text{令}\ u=e^{-x}\bigr)\\[0.45em]
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{-\infty}^{\infty}e^{tx}\,\frac{e^{-x}}{(1+e^{-x})^{2}}\,dx\\[0.45em]
+&=-\int_{\infty}^{0}u^{-t}\,\frac{1}{(1+u)^{2}}\,du\qquad\bigl(\text{令}\ u=e^{-x}\bigr)\\[0.45em]
 &=-\int_{0}^{1}(1-y)^{-t}y^{t}y^{2}(-y^{-2})\,dy\qquad\bigl(\text{令}\ y=(1+u)^{-1}\bigr)\\[0.45em]
-&=\int_{0}^{1}y^{(t+1)-1}(1-y)^{(1-t)-1}\,dy=\frac{\,\Gamma(t+1)\,\Gamma(1-t)\,}{\Gamma\bigl((t+1)+(1-t)\bigr)}\\[0.45em]
-&=\frac{\,\Gamma(t+1)\,\Gamma(1-t)\,}{1!}=\Gamma(t+1)\,\Gamma(1-t),\quad -1<t<1
+&=\int_{0}^{1}y^{(t+1)-1}(1-y)^{(1-t)-1}\,dy=\frac{\Gamma(t+1)\,\Gamma(1-t)}{\Gamma\bigl((t+1)+(1-t)\bigr)}\\[0.45em]
+&=\frac{\Gamma(t+1)\,\Gamma(1-t)}{1!}=\Gamma(t+1)\,\Gamma(1-t),\quad -1<t<1
 \end{aligned}
 $$
 
@@ -529,14 +529,14 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.45em]
-&=\int_{-\infty}^{\infty}e^{tx}\,\frac{e^{-x}}{\,(1+e^{-x})^{2}\,}\,dx\\[0.45em]
-&=-\int_{\infty}^{0}u^{-t}\,\frac{1}{\,(1+u)^{2}\,}\,du\\[0.2em]
+&=\int_{-\infty}^{\infty}e^{tx}\,\frac{e^{-x}}{(1+e^{-x})^{2}}\,dx\\[0.45em]
+&=-\int_{\infty}^{0}u^{-t}\,\frac{1}{(1+u)^{2}}\,du\\[0.2em]
 &\qquad\quad \bigl(\text{令}\ u=e^{-x}\bigr)\\[0.45em]
 &=-\int_{0}^{1}(1-y)^{-t}y^{t}y^{2}(-y^{-2})\,dy\\[0.2em]
 &\qquad\quad \bigl(\text{令}\ y=(1+u)^{-1}\bigr)\\[0.45em]
 &=\int_{0}^{1}y^{(t+1)-1}(1-y)^{(1-t)-1}\,dy\\[0.45em]
-&=\frac{\,\Gamma(t+1)\,\Gamma(1-t)\,}{\Gamma\bigl((t+1)+(1-t)\bigr)}\\[0.45em]
-&=\frac{\,\Gamma(t+1)\,\Gamma(1-t)\,}{1!}\\[0.45em]
+&=\frac{\Gamma(t+1)\,\Gamma(1-t)}{\Gamma\bigl((t+1)+(1-t)\bigr)}\\[0.45em]
+&=\frac{\Gamma(t+1)\,\Gamma(1-t)}{1!}\\[0.45em]
 &=\Gamma(t+1)\,\Gamma(1-t),\ -1<t<1
 \end{aligned}
 $$
@@ -553,7 +553,7 @@ $$
 
 本題的分配稱為**邏輯斯分配 <span lang="en">(logistic distribution)</span>**，在**邏輯斯迴歸 <span lang="en">(logistic regression)</span>** 中居核心地位。
 
-第 (3) 小題求算 mgf 時連續進行了兩次變數代換。第一步令 <span class="text-nowrap">$u=e^{-x}$，</span>由 $\frac{\,du\,}{dx}=-e^{-x}$ 得微分關係 <span class="text-nowrap">$du=-e^{-x}\,dx$；</span>第二步再令 <span class="text-nowrap">$y=(1+u)^{-1}$，</span>亦即 $u=\frac{\,1-y\,}{y}$ 與 <span class="text-nowrap">$du=\frac{\,-1\,}{y^{2}}\,dy$，</span>將積分區間化為 $(0,1)$ 後即可套用**貝塔積分 <span lang="en">(beta integral)</span>** 求得結果。連續代換時須同步轉換積分的上下界，以免正負號出錯。
+第 (3) 小題求算 mgf 時連續進行了兩次變數代換。第一步令 <span class="text-nowrap">$u=e^{-x}$，</span>由 $\frac{du}{dx}=-e^{-x}$ 得微分關係 <span class="text-nowrap">$du=-e^{-x}\,dx$；</span>第二步再令 <span class="text-nowrap">$y=(1+u)^{-1}$，</span>亦即 $u=\frac{1-y}{y}$ 與 <span class="text-nowrap">$du=\frac{-1}{y^{2}}\,dy$，</span>將積分區間化為 $(0,1)$ 後即可套用**貝塔積分 <span lang="en">(beta integral)</span>** 求得結果。連續代換時須同步轉換積分的上下界，以免正負號出錯。
 
 </div>
 
@@ -561,9 +561,9 @@ $$
 
 [Definition 2.16](#def-mgf) 把 $\mathbb{E}(e^{tX})$ 定義為 $X$ 的動差母函數 $M\_{\sssig X}(t)$，前提是存在某個 $h>0$，使這個期望值在 $-h<t<h$ 內皆存在。定義已把 $X$ 加總 (積分) 完畢，所得的結果是 $t$ 的函數而不再殘存 $X$；它至少必須在 $t=0$ 有定義，這一點在下一個定理便派上用場。
 
-動差母函數的初始角色是工具函數。[Theorem 2.21](#thm-mgf-generates-moments) 說明它如何生成原動差。對 $t$ 微分 $r$ 次後在 $t=0$ 取值，所得的 $M^{(r)}\_{\sssig X}(0)$ 正是 $r$ 階原動差 $\mathbb{E}(X^{r})$，證明的關鍵在於微分與積分可以交換順序。由於 $e^{tX}$ 對 $t$ 無限可微，動差母函數一旦存在就保證各階動差都存在；反過來說，各階動差不全存在的隨機變數沒有動差母函數，可見動差母函數不是任何時候都存在。[Theorem 2.22](#thm-mgf-moment-series) 則走另一個方向。動差母函數存在時，將其在 $t=0$ 處泰勒展開，$\frac{\,t^{r}\,}{r!}$ 的係數正是 $\mathbb{E}(X^{r})$ 這一原動差。
+動差母函數的初始角色是工具函數。[Theorem 2.21](#thm-mgf-generates-moments) 說明它如何生成原動差。對 $t$ 微分 $r$ 次後在 $t=0$ 取值，所得的 $M^{(r)}\_{\sssig X}(0)$ 正是 $r$ 階原動差 $\mathbb{E}(X^{r})$，證明的關鍵在於微分與積分可以交換順序。由於 $e^{tX}$ 對 $t$ 無限可微，動差母函數一旦存在就保證各階動差都存在；反過來說，各階動差不全存在的隨機變數沒有動差母函數，可見動差母函數不是任何時候都存在。[Theorem 2.22](#thm-mgf-moment-series) 則走另一個方向。動差母函數存在時，將其在 $t=0$ 處泰勒展開，$\frac{t^{r}}{r!}$ 的係數正是 $\mathbb{E}(X^{r})$ 這一原動差。
 
-本篇三道例題示範了三種出發點。[Example 2.29](#ex-geometric-mgf) 由 pmf 出發，以幾何級數求和得到 $M\_{\sssig Y}(t)=\frac{e^{t}}{\,2-e^{t}\,}$ 並附上收斂條件 $t<\ln2$，再由前兩階導數求得變異數；[Example 2.30](#ex-discrete-mgf-variance) 直接由已知的動差母函數逐階微分求變異數；[Example 2.31](#ex-logistic-cdf) 由邏輯斯 pdf 出發，先求 cdf 與 $f\_{\sssig X}=F\_{\sssig X}(1-F\_{\sssig X})$ 的關係，再連續兩次代換並套用貝塔積分求出動差母函數。到這裡動差母函數都還只是生成動差的工具，[下一篇](/lecture-notes/uniqueness-of-the-mgf/)要介紹的唯一性，才是它真正被大量使用的原因。兩個隨機變數的動差母函數若都存在且相等，它們的分配也就相等，於是我們可以反過來由動差母函數認出一個分配。
+本篇三道例題示範了三種出發點。[Example 2.29](#ex-geometric-mgf) 由 pmf 出發，以幾何級數求和得到 $M\_{\sssig Y}(t)=\frac{e^{t}}{2-e^{t}}$ 並附上收斂條件 $t<\ln2$，再由前兩階導數求得變異數；[Example 2.30](#ex-discrete-mgf-variance) 直接由已知的動差母函數逐階微分求變異數；[Example 2.31](#ex-logistic-cdf) 由邏輯斯 pdf 出發，先求 cdf 與 $f\_{\sssig X}=F\_{\sssig X}(1-F\_{\sssig X})$ 的關係，再連續兩次代換並套用貝塔積分求出動差母函數。到這裡動差母函數都還只是生成動差的工具，[下一篇](/lecture-notes/uniqueness-of-the-mgf/)要介紹的唯一性，才是它真正被大量使用的原因。兩個隨機變數的動差母函數若都存在且相等，它們的分配也就相等，於是我們可以反過來由動差母函數認出一個分配。
 
 ## 參考文獻與延伸閱讀
 

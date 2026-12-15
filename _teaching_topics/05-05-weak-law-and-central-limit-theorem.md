@@ -22,7 +22,7 @@ excerpt: "在期望值 $\\mu$ 與正且有限的變異數 $\\sigma^{2}$ 存在�
 <div id="thm-weak-law-of-large-numbers" class="topic-box topic-box--theorem" markdown="1">
 <div class="topic-box__label">Theorem 5.7 (弱大數法則, Weak Law of Large Numbers, WLLN)</div>
 
-令 $\lbrace X_n\rbrace_{n=1}^{\infty}$ 為一定義在機率空間上之 iid 隨機變數序列，且期望值 $\mu$ 與[變異數](/lecture-notes/variance/#def-variance) $\sigma^{2}$ 皆存在，則當 $n$ 趨近於無窮大，對於樣本平均數 $\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i$ 而言，我們有
+令 $\lbrace X_n\rbrace_{n=1}^{\infty}$ 為一定義在機率空間上之 iid 隨機變數序列，且期望值 $\mu$ 與[變異數](/lecture-notes/variance/#def-variance) $\sigma^{2}$ 皆存在，則當 $n$ 趨近於無窮大，對於樣本平均數 $\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$ 而言，我們有
 
 $$
 \lim_{n\to\infty}\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert<\varepsilon\bigr)=1,\ \forall\,\varepsilon>0
@@ -42,7 +42,7 @@ $$
 由於 $X_1,X_2,\ldots,X_n\iidto(\mu,\sigma^{2})$ 為獨立同分配的隨機變數，我們有
 
 $$
-\mathbb{E}\bigl(\overline{X}\bigr)=\mu,\ \ \mathrm{Var}\bigl(\overline{X}\bigr)=\frac{\sigma^{2}}{\,n\,}
+\mathbb{E}\bigl(\overline{X}\bigr)=\mu,\ \ \mathrm{Var}\bigl(\overline{X}\bigr)=\frac{\sigma^{2}}{n}
 $$
 
 故由[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)可知
@@ -50,7 +50,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert<\varepsilon\bigr)\geqslant1-\frac{\bigl(\frac{\sigma^{2}}{n}\bigr)}{\varepsilon^{2}}=1-\frac{\sigma^{2}}{\,n\varepsilon^{2}\,},\ \forall\,\varepsilon>0
+\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert<\varepsilon\bigr)\geqslant1-\frac{\bigl(\frac{\sigma^{2}}{n}\bigr)}{\varepsilon^{2}}=1-\frac{\sigma^{2}}{n\varepsilon^{2}},\ \forall\,\varepsilon>0
 $$
 
 </div>
@@ -79,7 +79,7 @@ $$
 
 弱大數法則 <span lang="en">(Weak Law of Large Numbers, WLLN)</span> 有一些地方需要注意:
 
-(1) 由樣本平均數 $\overline{X}$ 的期望值恆為 <span class="text-nowrap">$\mu$、</span>變異數為 $\frac{\sigma^{2}}{\,n\,}$ 可見，隨著樣本大小 $n$ 增大，$\mathrm{Var}\bigl(\overline{X}\bigr)$ 逐漸縮小並在 $n\to\infty$ 時趨近於 <span class="text-nowrap">$0$，</span>使 $\overline{X}$ 的抽樣分配退化集中於常數 <span class="text-nowrap">$\mu$。</span>
+(1) 由樣本平均數 $\overline{X}$ 的期望值恆為 <span class="text-nowrap">$\mu$、</span>變異數為 $\frac{\sigma^{2}}{n}$ 可見，隨著樣本大小 $n$ 增大，$\mathrm{Var}\bigl(\overline{X}\bigr)$ 逐漸縮小並在 $n\to\infty$ 時趨近於 <span class="text-nowrap">$0$，</span>使 $\overline{X}$ 的抽樣分配退化集中於常數 <span class="text-nowrap">$\mu$。</span>
 {: .topic-paren-item}
 
 (2) 上述證明倚賴柴比雪夫不等式，故須同時假設 $\mu$ 與有限變異數 $\sigma^{2}$ 存在；實質上，即使母體變異數 $\sigma^{2}$ 不存在，只要一階動差 $\mu$ 有限，在高等機率論中仍可改以**[特徵函數](/lecture-notes/characteristic-functions/#def-characteristic-function) <span lang="en">(characteristic function, cf)</span>** 證明此定理成立 (相關理論與極限定理可參閱 Athreya and Lahiri, 2006, *Measure Theory and Probability Theory*, 1st ed.)。不過在絕大多數應用情境中，皆可直接假設序列為 iid 且期望值與變異數均存在。
@@ -92,10 +92,10 @@ $$
 Let $X_1,\ldots,X_n$ be iid random variables with common pdf
 
 $$
-f(x)=\frac{\,x^{\mu-1}e^{-x}\,}{\Gamma(\mu)},\ x>0,\ \mu>0
+f(x)=\frac{x^{\mu-1}e^{-x}}{\Gamma(\mu)},\ x>0,\ \mu>0
 $$
 
-Find the constant $c$ such that $\frac{1}{\,n\,}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})\pconv c$.
+Find the constant $c$ such that $\frac{1}{n}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})\pconv c$.
 </div>
 
 經題意敘述可知
@@ -123,7 +123,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{1}{\,n\,}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})\pconv\mathbb{E}(X_i^{2})=\mathrm{Var}(X_i)+\bigl[\mathbb{E}(X_i)\bigr]^{2}=\mu+\mu^{2}
+\frac{1}{n}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})\pconv\mathbb{E}(X_i^{2})=\mathrm{Var}(X_i)+\bigl[\mathbb{E}(X_i)\bigr]^{2}=\mu+\mu^{2}
 $$
 
 </div>
@@ -131,7 +131,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{1}{\,n\,}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})&\pconv\mathbb{E}(X_i^{2})\\[0.45em]
+\frac{1}{n}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})&\pconv\mathbb{E}(X_i^{2})\\[0.45em]
 &=\mathrm{Var}(X_i)+\bigl[\mathbb{E}(X_i)\bigr]^{2}\\[0.45em]
 &=\mu+\mu^{2}
 \end{aligned}
@@ -153,7 +153,7 @@ $$
 本題將弱大數法則套用於轉換後的隨機變數序列。令 <span class="text-nowrap">$Y_i=X_i^{2}$，</span>則 $Y_1,\ldots,Y_n$ 仍為獨立同分配序列，且所求平均數即為
 
 $$
-\frac{1}{\,n\,}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})=\overline{Y}
+\frac{1}{n}(X_1^{2}+X_2^{2}+\cdots+X_n^{2})=\overline{Y}
 $$
 
 故可直接套用 WLLN 得
@@ -173,7 +173,7 @@ $$
 Let $X_1,\ldots,X_n,Y_1,\ldots,Y_n$ be $2n$ independent and identically distributed random variables with mean $\mathbb{E}(X_i)=\mathbb{E}(Y_i)=\mu$ and variance <span class="text-nowrap">$\mathrm{Var}(X_i)=\mathrm{Var}(Y_i)=\sigma^{2}$.</span> Define
 
 $$
-T=\frac{k}{\,n\,}\sum_{i=1}^{n}(X_i-Y_i)^{2}
+T=\frac{k}{n}\sum_{i=1}^{n}(X_i-Y_i)^{2}
 $$
 
 Find the constant $k$ such that $T$ is a consistent estimator of $\sigma^{2}$ (i.e., <span class="text-nowrap">$T\pconv\sigma^{2}$),</span> and explain your answer.
@@ -184,7 +184,7 @@ Find the constant $k$ such that $T$ is a consistent estimator of $\sigma^{2}$ (i
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-T=\frac{k}{\,n\,}\sum_{i=1}^{n}(X_i-Y_i)^{2}=\frac{1}{\,n\,}\sum_{i=1}^{n}k(X_i-Y_i)^{2}\pconv\mathbb{E}\bigl[k(X_i-Y_i)^{2}\bigr]
+T=\frac{k}{n}\sum_{i=1}^{n}(X_i-Y_i)^{2}=\frac{1}{n}\sum_{i=1}^{n}k(X_i-Y_i)^{2}\pconv\mathbb{E}\bigl[k(X_i-Y_i)^{2}\bigr]
 $$
 
 </div>
@@ -192,8 +192,8 @@ $$
 
 $$
 \begin{aligned}
-T&=\frac{k}{\,n\,}\sum_{i=1}^{n}(X_i-Y_i)^{2}\\[0.45em]
-&=\frac{1}{\,n\,}\sum_{i=1}^{n}k(X_i-Y_i)^{2}\\[0.45em]
+T&=\frac{k}{n}\sum_{i=1}^{n}(X_i-Y_i)^{2}\\[0.45em]
+&=\frac{1}{n}\sum_{i=1}^{n}k(X_i-Y_i)^{2}\\[0.45em]
 &\pconv\mathbb{E}\bigl[k(X_i-Y_i)^{2}\bigr]
 \end{aligned}
 $$
@@ -224,7 +224,7 @@ $$
 故可知
 
 $$
-k=\frac{1}{\,2\,}
+k=\frac{1}{2}
 $$
 
 </div>
@@ -239,13 +239,13 @@ $$
 令 $\lbrace X_n\rbrace_{n=1}^{\infty}$ 為一定義在機率空間上之 iid 隨機變數序列，且期望值 $\mu$ 與變異數 $\sigma^{2}$ 皆存在，則當 $n$ 趨近於無窮大，我們有
 
 $$
-\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}=\frac{\,\sqrt{n}(\overline{X}-\mu)\,}{\sigma}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}=\frac{\sqrt{n}(\overline{X}-\mu)}{\sigma}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 或
 
 $$
-\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\sigma}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\sigma}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 </div>
@@ -291,7 +291,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-m(t)=m(0)+m^{\prime}(0)\,t+\frac{\,m^{\prime\prime}(\xi)\,}{2}\,t^{2}=1+\frac{\,m^{\prime\prime}(\xi)\,}{2}\,t^{2}
+m(t)=m(0)+m^{\prime}(0)\,t+\frac{m^{\prime\prime}(\xi)}{2}\,t^{2}=1+\frac{m^{\prime\prime}(\xi)}{2}\,t^{2}
 $$
 
 </div>
@@ -299,19 +299,19 @@ $$
 
 $$
 \begin{aligned}
-m(t)&=m(0)+m^{\prime}(0)\,t+\frac{\,m^{\prime\prime}(\xi)\,}{2}\,t^{2}\\[0.45em]
-&=1+\frac{\,m^{\prime\prime}(\xi)\,}{2}\,t^{2}
+m(t)&=m(0)+m^{\prime}(0)\,t+\frac{m^{\prime\prime}(\xi)}{2}\,t^{2}\\[0.45em]
+&=1+\frac{m^{\prime\prime}(\xi)}{2}\,t^{2}
 \end{aligned}
 $$
 
 </div>
 
-再把 $\frac{\,\sigma^{2}t^{2}\,}{2}$ 加一次又減一次，可得
+再把 $\frac{\sigma^{2}t^{2}}{2}$ 加一次又減一次，可得
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-m(t)=1+\frac{\,\sigma^{2}t^{2}\,}{2}+\frac{\,\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}\,}{2}
+m(t)=1+\frac{\sigma^{2}t^{2}}{2}+\frac{\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}}{2}
 $$
 
 </div>
@@ -319,8 +319,8 @@ $$
 
 $$
 \begin{aligned}
-m(t)&=1+\frac{\,\sigma^{2}t^{2}\,}{2}\\[0.45em]
-&\qquad+\frac{\,\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}\,}{2}
+m(t)&=1+\frac{\sigma^{2}t^{2}}{2}\\[0.45em]
+&\qquad+\frac{\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}}{2}
 \end{aligned}
 $$
 
@@ -329,7 +329,7 @@ $$
 接著計算
 
 $$
-W_n=\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\,\sigma}
+W_n=\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\,\sigma}
 $$
 
 的 mgf。把 $W_n$ 看成 $X_1,X_2,\ldots,X_n$ 的線性組合，由 [Theorem 3.23](/lecture-notes/mgf-method-transformations/#thm-mgf-two-to-one) 與 iid 的前提可得
@@ -357,7 +357,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-m\Bigl(\frac{t}{\sqrt{n}\,\sigma}\Bigr)=1+\frac{t^{2}}{\,2n\,}+\frac{\,\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}\,}{2n\sigma^{2}}
+m\Bigl(\frac{t}{\sqrt{n}\,\sigma}\Bigr)=1+\frac{t^{2}}{2n}+\frac{\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}}{2n\sigma^{2}}
 $$
 
 </div>
@@ -365,8 +365,8 @@ $$
 
 $$
 \begin{aligned}
-m\Bigl(\frac{t}{\sqrt{n}\,\sigma}\Bigr)&=1+\frac{t^{2}}{\,2n\,}\\[0.45em]
-&\qquad+\frac{\,\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}\,}{2n\sigma^{2}}
+m\Bigl(\frac{t}{\sqrt{n}\,\sigma}\Bigr)&=1+\frac{t^{2}}{2n}\\[0.45em]
+&\qquad+\frac{\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}}{2n\sigma^{2}}
 \end{aligned}
 $$
 
@@ -375,13 +375,13 @@ $$
 此處的 $\xi$ 隨 $n$ 而變，且介於 $0$ 與 $\frac{t}{\sqrt{n}\,\sigma}$ 之間。令
 
 $$
-\psi(n)=\frac{\,\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}\,}{2\sigma^{2}}
+\psi(n)=\frac{\bigl[m^{\prime\prime}(\xi)-\sigma^{2}\bigr]t^{2}}{2\sigma^{2}}
 $$
 
 則 $M_{\sssig W_n}(t)$ 可寫為
 
 $$
-M_{\sssig W_n}(t)=\Bigl[1+\frac{\,t^{2}/2\,}{n}+\frac{\,\psi(n)\,}{n}\Bigr]^{n}
+M_{\sssig W_n}(t)=\Bigl[1+\frac{t^{2}/2}{n}+\frac{\psi(n)}{n}\Bigr]^{n}
 $$
 
 由於 $m^{\prime\prime}(t)$ 在 $t=0$ 處連續，而 $n\to\infty$ 時 $\frac{t}{\sqrt{n}\,\sigma}\to0$ 成立，被夾在中間的 $\xi$ 也隨之趨於 <span class="text-nowrap">$0$，</span>由此可得
@@ -395,7 +395,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\lim_{n\to\infty}\Bigl(1+\frac{b}{\,n\,}+\frac{\,\psi(n)\,}{n}\Bigr)^{n}=e^{b},\quad\text{其中}\ b\ \text{為常數且}\ \lim_{n\to\infty}\psi(n)=0
+\lim_{n\to\infty}\Bigl(1+\frac{b}{n}+\frac{\psi(n)}{n}\Bigr)^{n}=e^{b},\quad\text{其中}\ b\ \text{為常數且}\ \lim_{n\to\infty}\psi(n)=0
 $$
 
 </div>
@@ -403,25 +403,25 @@ $$
 
 $$
 \begin{gathered}
-\lim_{n\to\infty}\Bigl(1+\frac{b}{\,n\,}+\frac{\,\psi(n)\,}{n}\Bigr)^{n}=e^{b},\\[0.45em]
+\lim_{n\to\infty}\Bigl(1+\frac{b}{n}+\frac{\psi(n)}{n}\Bigr)^{n}=e^{b},\\[0.45em]
 \text{其中}\ b\ \text{為常數且}\ \lim_{n\to\infty}\psi(n)=0
 \end{gathered}
 $$
 
 </div>
 
-取 $b=\frac{\,t^{2}\,}{2}$ 可得
+取 $b=\frac{t^{2}}{2}$ 可得
 
 $$
-\lim_{n\to\infty}M_{\sssig W_n}(t)=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+\lim_{n\to\infty}M_{\sssig W_n}(t)=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}
 $$
 
-而 $e^{\frac{\,t^{2}\,}{2}}$ 正是標準常態分配的 mgf，故由 [Theorem 5.1](/lecture-notes/levy-continuity-theorem/#thm-levys-continuity-thm) 可知
+而 $e^{\frac{t^{2}}{2}}$ 正是標準常態分配的 mgf，故由 [Theorem 5.1](/lecture-notes/levy-continuity-theorem/#thm-levys-continuity-thm) 可知
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-W_n=\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\,\sigma}=\frac{\,\sqrt{n}(\overline{X}-\mu)\,}{\sigma}\dconv Z\sim\mathcal{N}(0,1)
+W_n=\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\,\sigma}=\frac{\sqrt{n}(\overline{X}-\mu)}{\sigma}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 </div>
@@ -429,7 +429,7 @@ $$
 
 $$
 \begin{aligned}
-W_n&=\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\,\sigma}=\frac{\,\sqrt{n}(\overline{X}-\mu)\,}{\sigma}\\[0.45em]
+W_n&=\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\,\sigma}=\frac{\sqrt{n}(\overline{X}-\mu)}{\sigma}\\[0.45em]
 &\dconv Z\sim\mathcal{N}(0,1)
 \end{aligned}
 $$
@@ -452,7 +452,7 @@ Let $X_1,X_2,\ldots,X_n$ be a random sample from a population with mean $\mu=\ma
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Z_i=\frac{\,X_i-\mu\,}{\sigma},\quad\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\quad W_n=\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}=\frac{\,\sqrt{n}\,(\overline{X}-\mu)\,}{\sigma}
+Z_i=\frac{X_i-\mu}{\sigma},\quad\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\quad W_n=\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}=\frac{\sqrt{n}\,(\overline{X}-\mu)}{\sigma}
 $$
 
 </div>
@@ -460,8 +460,8 @@ $$
 
 $$
 \begin{gathered}
-Z_i=\frac{\,X_i-\mu\,}{\sigma},\quad\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\\[0.45em]
-W_n=\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}=\frac{\,\sqrt{n}\,(\overline{X}-\mu)\,}{\sigma}
+Z_i=\frac{X_i-\mu}{\sigma},\quad\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\\[0.45em]
+W_n=\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}=\frac{\sqrt{n}\,(\overline{X}-\mu)}{\sigma}
 \end{gathered}
 $$
 
@@ -483,7 +483,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Z}(t)&=\frac{M_{\sssig Z}(0)}{0!}t^{0}+\frac{M_{\sssig Z}^{\prime}(0)}{1!}t^{1}+\frac{M_{\sssig Z}^{\prime\prime}(0)}{2!}t^{2}+\frac{M_{\sssig Z}^{\prime\prime\prime}(0)}{3!}t^{3}+\cdots,\ t\in\mathbb{R}\\[0.45em]
-&=1+\frac{\,\mathbb{E}(Z)\,}{1!}t^{1}+\frac{\,\mathbb{E}(Z^{2})\,}{2!}t^{2}+\frac{\,\mathbb{E}(Z^{3})\,}{3!}t^{3}+\cdots,\ t\in\mathbb{R}
+&=1+\frac{\mathbb{E}(Z)}{1!}t^{1}+\frac{\mathbb{E}(Z^{2})}{2!}t^{2}+\frac{\mathbb{E}(Z^{3})}{3!}t^{3}+\cdots,\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -495,8 +495,8 @@ $$
 M_{\sssig Z}(t)&=\frac{M_{\sssig Z}(0)}{0!}t^{0}+\frac{M_{\sssig Z}^{\prime}(0)}{1!}t^{1}\\[0.2em]
 &\qquad+\frac{M_{\sssig Z}^{\prime\prime}(0)}{2!}t^{2}\\[0.2em]
 &\qquad+\frac{M_{\sssig Z}^{\prime\prime\prime}(0)}{3!}t^{3}+\cdots,\ t\in\mathbb{R}\\[0.45em]
-&=1+\frac{\,\mathbb{E}(Z)\,}{1!}t^{1}+\frac{\,\mathbb{E}(Z^{2})\,}{2!}t^{2}\\[0.2em]
-&\qquad+\frac{\,\mathbb{E}(Z^{3})\,}{3!}t^{3}+\cdots,\ t\in\mathbb{R}
+&=1+\frac{\mathbb{E}(Z)}{1!}t^{1}+\frac{\mathbb{E}(Z^{2})}{2!}t^{2}\\[0.2em]
+&\qquad+\frac{\mathbb{E}(Z^{3})}{3!}t^{3}+\cdots,\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -525,8 +525,8 @@ $$
 $$
 \begin{aligned}
 \Longrightarrow\ M_{\sssig Z}\biggl(\frac{t}{\sqrt{n}}\biggr)&=1+\frac{\left(\frac{t}{\sqrt{n}}\right)^{2}}{2}+\frac{\left(\frac{t}{\sqrt{n}}\right)^{3}}{6}\,\mathbb{E}(Z^{3})+\cdots\\[0.45em]
-&=1+\frac{t^{2}}{\,2n\,}+\frac{t^{3}}{\,6\sqrt{n^{3}}\,}\,\mathbb{E}(Z^{3})+\cdots\\[0.45em]
-&=1+\frac{t^{2}}{\,2n\,}+o\!\left(\frac{\,t^{2}\,}{n}\right),\ t\in\mathbb{R}
+&=1+\frac{t^{2}}{2n}+\frac{t^{3}}{6\sqrt{n^{3}}}\,\mathbb{E}(Z^{3})+\cdots\\[0.45em]
+&=1+\frac{t^{2}}{2n}+o\!\left(\frac{t^{2}}{n}\right),\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -537,9 +537,9 @@ $$
 \begin{aligned}
 \Longrightarrow\ M_{\sssig Z}\biggl(\frac{t}{\sqrt{n}}\biggr)&=1+\frac{\left(\frac{t}{\sqrt{n}}\right)^{2}}{2}\\[0.2em]
 &\qquad+\frac{\left(\frac{t}{\sqrt{n}}\right)^{3}}{6}\,\mathbb{E}(Z^{3})+\cdots\\[0.45em]
-&=1+\frac{t^{2}}{\,2n\,}\\[0.2em]
-&\qquad+\frac{t^{3}}{\,6\sqrt{n^{3}}\,}\,\mathbb{E}(Z^{3})+\cdots\\[0.45em]
-&=1+\frac{t^{2}}{\,2n\,}+o\!\left(\frac{\,t^{2}\,}{n}\right),\\[0.2em]
+&=1+\frac{t^{2}}{2n}\\[0.2em]
+&\qquad+\frac{t^{3}}{6\sqrt{n^{3}}}\,\mathbb{E}(Z^{3})+\cdots\\[0.45em]
+&=1+\frac{t^{2}}{2n}+o\!\left(\frac{t^{2}}{n}\right),\\[0.2em]
 &\qquad t\in\mathbb{R}
 \end{aligned}
 $$
@@ -576,8 +576,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig W_n}(t)&=\mathbb{E}\Bigl(e^{tW_n}\Bigr)=\mathbb{E}\biggl[e^{t\left(\frac{\sum_{i=1}^{n}Z_i}{\sqrt{n}}\right)}\biggr]=\mathbb{E}\biggl(e^{\sum_{i=1}^{n}\frac{\,t\,}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
-&=\mathbb{E}\biggl(\prod_{i=1}^{n}e^{\frac{\,t\,}{\sqrt{n}}Z_i}\biggr)=\prod_{i=1}^{n}\mathbb{E}\biggl(e^{\frac{\,t\,}{\sqrt{n}}Z_i}\biggr)=\prod_{i=1}^{n}M_{\sssig Z_i}\biggl(\frac{t}{\sqrt{n}}\biggr)\\[0.45em]
+M_{\sssig W_n}(t)&=\mathbb{E}\Bigl(e^{tW_n}\Bigr)=\mathbb{E}\biggl[e^{t\left(\frac{\sum_{i=1}^{n}Z_i}{\sqrt{n}}\right)}\biggr]=\mathbb{E}\biggl(e^{\sum_{i=1}^{n}\frac{t}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
+&=\mathbb{E}\biggl(\prod_{i=1}^{n}e^{\frac{t}{\sqrt{n}}Z_i}\biggr)=\prod_{i=1}^{n}\mathbb{E}\biggl(e^{\frac{t}{\sqrt{n}}Z_i}\biggr)=\prod_{i=1}^{n}M_{\sssig Z_i}\biggl(\frac{t}{\sqrt{n}}\biggr)\\[0.45em]
 &=\left[M_{\sssig Z}\biggl(\frac{t}{\sqrt{n}}\biggr)\right]^{n},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -589,9 +589,9 @@ $$
 \begin{aligned}
 M_{\sssig W_n}(t)&=\mathbb{E}\Bigl(e^{tW_n}\Bigr)\\[0.45em]
 &=\mathbb{E}\biggl[e^{t\left(\frac{\sum_{i=1}^{n}Z_i}{\sqrt{n}}\right)}\biggr]\\[0.45em]
-&=\mathbb{E}\biggl(e^{\sum_{i=1}^{n}\frac{\,t\,}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
-&=\mathbb{E}\biggl(\prod_{i=1}^{n}e^{\frac{\,t\,}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
-&=\prod_{i=1}^{n}\mathbb{E}\biggl(e^{\frac{\,t\,}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
+&=\mathbb{E}\biggl(e^{\sum_{i=1}^{n}\frac{t}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
+&=\mathbb{E}\biggl(\prod_{i=1}^{n}e^{\frac{t}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
+&=\prod_{i=1}^{n}\mathbb{E}\biggl(e^{\frac{t}{\sqrt{n}}Z_i}\biggr)\\[0.45em]
 &=\prod_{i=1}^{n}M_{\sssig Z_i}\biggl(\frac{t}{\sqrt{n}}\biggr)\\[0.45em]
 &=\left[M_{\sssig Z}\biggl(\frac{t}{\sqrt{n}}\biggr)\right]^{n},\ t\in\mathbb{R}
 \end{aligned}
@@ -606,8 +606,8 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}M_{\sssig W_n}(t)&=\lim_{n\to\infty}\left[M_{\sssig Z}\biggl(\frac{t}{\,\sqrt{n}\,}\biggr)\right]^{n}\\[0.45em]
-&=\lim_{n\to\infty}\left[1+\frac{t^{2}}{\,2n\,}+o\!\left(\frac{\,t^{2}\,}{n}\right)\right]^{n}=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+\lim_{n\to\infty}M_{\sssig W_n}(t)&=\lim_{n\to\infty}\left[M_{\sssig Z}\biggl(\frac{t}{\sqrt{n}}\biggr)\right]^{n}\\[0.45em]
+&=\lim_{n\to\infty}\left[1+\frac{t^{2}}{2n}+o\!\left(\frac{t^{2}}{n}\right)\right]^{n}=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -616,9 +616,9 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}M_{\sssig W_n}(t)&=\lim_{n\to\infty}\left[M_{\sssig Z}\biggl(\frac{t}{\,\sqrt{n}\,}\biggr)\right]^{n}\\[0.45em]
-&=\lim_{n\to\infty}\left[1+\frac{t^{2}}{\,2n\,}+o\!\left(\frac{\,t^{2}\,}{n}\right)\right]^{n}\\[0.45em]
-&=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+\lim_{n\to\infty}M_{\sssig W_n}(t)&=\lim_{n\to\infty}\left[M_{\sssig Z}\biggl(\frac{t}{\sqrt{n}}\biggr)\right]^{n}\\[0.45em]
+&=\lim_{n\to\infty}\left[1+\frac{t^{2}}{2n}+o\!\left(\frac{t^{2}}{n}\right)\right]^{n}\\[0.45em]
+&=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -628,21 +628,21 @@ $$
 {: .topic-paren-item}
 
 $$
-M_{\sssig Z}(t)=e^{\frac{\,t^{2}\,}{2}},\ t\in\mathbb{R}
+M_{\sssig Z}(t)=e^{\frac{t^{2}}{2}},\ t\in\mathbb{R}
 $$
 
 又由 (3) 的結論知
 {: .topic-paren-cont}
 
 $$
-\lim_{n\to\infty}M_{\sssig W_n}(t)=e^{\frac{\,t^{2}\,}{2}}=M_{\sssig Z}(t),\ t\in\mathbb{R}
+\lim_{n\to\infty}M_{\sssig W_n}(t)=e^{\frac{t^{2}}{2}}=M_{\sssig Z}(t),\ t\in\mathbb{R}
 $$
 
 由[列維連續性定理](/lecture-notes/levy-continuity-theorem/#thm-levys-continuity-thm)可知
 {: .topic-paren-cont}
 
 $$
-W_n=\frac{\,\sqrt{n}\,(\overline{X}-\mu)\,}{\sigma}\dconv Z\sim\mathcal{N}(0,1)
+W_n=\frac{\sqrt{n}\,(\overline{X}-\mu)}{\sigma}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 至此得證中央極限定理。
@@ -666,10 +666,10 @@ $$
 By the central limit theorem, for an iid sample $X_1,X_2,\ldots,X_n$ with <span class="text-nowrap">$\mathbb{E}(X_i^{2})<\infty$,</span> $\sqrt{n}\bigl[\overline{X}-\mathbb{E}(X_1)\bigr]$ converges in distribution to $\mathcal{N}\bigl(0,\mathrm{Var}(X_1)\bigr)$. Now suppose $X_1,X_2,\ldots,X_n$ are iid from $\mathrm{Cauchy}(0,1)$ with pdf
 
 $$
-f(x)=\frac{1}{\,\pi(1+x^{2})\,},\ x\in\mathbb{R}
+f(x)=\frac{1}{\pi(1+x^{2})},\ x\in\mathbb{R}
 $$
 
-and characteristic function $\phi(t)=\mathbb{E}(e^{itX})=e^{-\lvert t\rvert}$. Show that $\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i$ has the same distribution as <span class="text-nowrap">$X_1$,</span> and conclude that the central limit theorem does not apply to the Cauchy distribution.
+and characteristic function $\phi(t)=\mathbb{E}(e^{itX})=e^{-\lvert t\rvert}$. Show that $\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$ has the same distribution as <span class="text-nowrap">$X_1$,</span> and conclude that the central limit theorem does not apply to the Cauchy distribution.
 </div>
 
 依題意可證明 $\overline{X}$ 與 $X_1$ 之特徵函數相等，其推導如下
@@ -679,7 +679,7 @@ and characteristic function $\phi(t)=\mathbb{E}(e^{itX})=e^{-\lvert t\rvert}$. S
 $$
 \begin{aligned}
 \phi_{\sssig\overline{X}}(t)&=\mathbb{E}(e^{it\overline{X}})=\mathbb{E}\bigl(e^{\sum_{i=1}^{n}i\frac{t}{n}X_i}\bigr)=\mathbb{E}\!\left(\prod_{i=1}^{n}e^{i\frac{t}{n}X_i}\right)=\prod_{i=1}^{n}\mathbb{E}\!\left(e^{i\frac{t}{n}X_i}\right)\\[0.45em]
-&=\prod_{i=1}^{n}\phi_{\sssig X_i}\Bigl(\frac{t}{\,n\,}\Bigr)=\prod_{i=1}^{n}e^{-\left\lvert\frac{t}{n}\right\rvert}=\left(e^{-\left\lvert\frac{t}{n}\right\rvert}\right)^{n}=e^{-\lvert t\rvert}
+&=\prod_{i=1}^{n}\phi_{\sssig X_i}\Bigl(\frac{t}{n}\Bigr)=\prod_{i=1}^{n}e^{-\left\lvert\frac{t}{n}\right\rvert}=\left(e^{-\left\lvert\frac{t}{n}\right\rvert}\right)^{n}=e^{-\lvert t\rvert}
 \end{aligned}
 $$
 
@@ -692,7 +692,7 @@ $$
 &=\mathbb{E}\bigl(e^{\sum_{i=1}^{n}i\frac{t}{n}X_i}\bigr)\\[0.45em]
 &=\mathbb{E}\!\left(\prod_{i=1}^{n}e^{i\frac{t}{n}X_i}\right)\\[0.45em]
 &=\prod_{i=1}^{n}\mathbb{E}\!\left(e^{i\frac{t}{n}X_i}\right)\\[0.45em]
-&=\prod_{i=1}^{n}\phi_{\sssig X_i}\Bigl(\frac{t}{\,n\,}\Bigr)\\[0.45em]
+&=\prod_{i=1}^{n}\phi_{\sssig X_i}\Bigl(\frac{t}{n}\Bigr)\\[0.45em]
 &=\prod_{i=1}^{n}e^{-\left\lvert\frac{t}{n}\right\rvert}=\left(e^{-\left\lvert\frac{t}{n}\right\rvert}\right)^{n}\\[0.45em]
 &=e^{-\lvert t\rvert}
 \end{aligned}
@@ -718,7 +718,7 @@ $$
 (1) 中央極限定理指出，當樣本大小 $n$ 趨於無窮大時，樣本平均數 $\overline{X}$ **經標準化後**會分配收斂至標準常態分配。
 {: .topic-paren-item}
 
-(2) 弱大數法則與中央極限定理皆考慮 $n\to\infty$ 下樣本平均數 $\overline{X}$ 的漸近行為，但刻畫的層次截然不同；$\overline{X}$ 本身機率收斂至常數 <span class="text-nowrap">$\mu$，</span>標準化後的 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}$ 則分配收斂至服從標準常態分配的隨機變數。兩者對照如下:
+(2) 弱大數法則與中央極限定理皆考慮 $n\to\infty$ 下樣本平均數 $\overline{X}$ 的漸近行為，但刻畫的層次截然不同；$\overline{X}$ 本身機率收斂至常數 <span class="text-nowrap">$\mu$，</span>標準化後的 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$ 則分配收斂至服從標準常態分配的隨機變數。兩者對照如下:
 {: .topic-paren-item}
 
 **弱大數法則**:
@@ -732,7 +732,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 <div class="topic-box topic-box--note" markdown="1">
@@ -763,11 +763,11 @@ $$
 <div class="topic-box__label">Example 5.19</div>
 
 <div lang="en" markdown="1">
-Let $X_1,X_2,\ldots,X_n$ be a random sample from <span class="text-nowrap">$\mathcal{U}(0,1)$,</span> and let $\overline{X}\_{n}=\sum\_{i=1}^{n}\frac{\,X_i\,}{n}$.
+Let $X_1,X_2,\ldots,X_n$ be a random sample from <span class="text-nowrap">$\mathcal{U}(0,1)$,</span> and let $\overline{X}\_{n}=\sum\_{i=1}^{n}\frac{X_i}{n}$.
 
 <ol class="topic-list-paren">
   <li>Find the constant $c$ such that <span class="text-nowrap">$\overline{X}_n\pconv c$.</span></li>
-  <li>Use the central limit theorem to find the constant $d$ such that $\frac{\,2\sum_{i=1}^{n}X_i-n\,}{\sqrt{n}}\dconv\mathcal{N}(0,d)$.</li>
+  <li>Use the central limit theorem to find the constant $d$ such that $\frac{2\sum_{i=1}^{n}X_i-n}{\sqrt{n}}\dconv\mathcal{N}(0,d)$.</li>
 </ol>
 </div>
 
@@ -775,28 +775,28 @@ Let $X_1,X_2,\ldots,X_n$ be a random sample from <span class="text-nowrap">$\mat
 {: .topic-paren-item}
 
 $$
-\mathbb{E}(X_i)=\frac{1}{\,2\,},\ \mathrm{Var}(X_i)=\frac{1}{\,12\,}
+\mathbb{E}(X_i)=\frac{1}{2},\ \mathrm{Var}(X_i)=\frac{1}{12}
 $$
 
 則由 WLLN 可知
 {: .topic-paren-cont}
 
 $$
-\overline{X}_n\pconv\mathbb{E}(X_i)=\frac{1}{\,2\,}
+\overline{X}_n\pconv\mathbb{E}(X_i)=\frac{1}{2}
 $$
 
 故可知
 {: .topic-paren-cont}
 
 $$
-c=\frac{1}{\,2\,}
+c=\frac{1}{2}
 $$
 
 (2) 由中央極限定理可知
 {: .topic-paren-item}
 
 $$
-\frac{\,\sum_{i=1}^{n}X_i-\frac{n}{\,2\,}\,}{\sqrt{n}\sqrt{\frac{1}{\,12\,}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\sum_{i=1}^{n}X_i-\frac{n}{2}}{\sqrt{n}\sqrt{\frac{1}{12}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 故可知道
@@ -804,8 +804,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,2\sum_{i=1}^{n}X_i-n\,}{\sqrt{n}}&=2\sqrt{\frac{1}{12}}\times\frac{\,\sum_{i=1}^{n}X_i-\frac{n}{\,2\,}\,}{\sqrt{n}\sqrt{\frac{1}{\,12\,}}}\\[0.45em]
-&\dconv2\sqrt{\frac{1}{12}}\times Z\sim\mathcal{N}\left(0,\frac{1}{\,3\,}\right)
+\frac{2\sum_{i=1}^{n}X_i-n}{\sqrt{n}}&=2\sqrt{\frac{1}{12}}\times\frac{\sum_{i=1}^{n}X_i-\frac{n}{2}}{\sqrt{n}\sqrt{\frac{1}{12}}}\\[0.45em]
+&\dconv2\sqrt{\frac{1}{12}}\times Z\sim\mathcal{N}\left(0,\frac{1}{3}\right)
 \end{aligned}
 $$
 
@@ -813,7 +813,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-d=\frac{1}{\,3\,}
+d=\frac{1}{3}
 $$
 
 </div>
@@ -873,10 +873,10 @@ $$
 
 $$
 \begin{aligned}
-&\diamond\quad\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}=\frac{\,\sqrt{n}(\overline{X}-\mu)\,}{\sigma}\dconv Z\sim\mathcal{N}(0,1)\\[0.65em]
-&\diamond\quad\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\sigma}\dconv Z\sim\mathcal{N}(0,1)\\[0.65em]
+&\diamond\quad\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}=\frac{\sqrt{n}(\overline{X}-\mu)}{\sigma}\dconv Z\sim\mathcal{N}(0,1)\\[0.65em]
+&\diamond\quad\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\sigma}\dconv Z\sim\mathcal{N}(0,1)\\[0.65em]
 &\diamond\quad\sqrt{n}\,(\overline{X}-\mu)\dconv\sigma Z\sim\mathcal{N}(0,\sigma^{2})\\[0.65em]
-&\diamond\quad\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}}\dconv\sigma Z\sim\mathcal{N}(0,\sigma^{2})
+&\diamond\quad\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}}\dconv\sigma Z\sim\mathcal{N}(0,\sigma^{2})
 \end{aligned}
 $$
 
@@ -885,11 +885,11 @@ $$
 
 $$
 \begin{aligned}
-&\diamond\quad\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}=\frac{\,\sqrt{n}(\overline{X}-\mu)\,}{\sigma}\\[0.25em]
+&\diamond\quad\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}=\frac{\sqrt{n}(\overline{X}-\mu)}{\sigma}\\[0.25em]
 &\qquad\qquad\dconv Z\sim\mathcal{N}(0,1)\\[0.6em]
-&\diamond\quad\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\sigma}\dconv Z\sim\mathcal{N}(0,1)\\[0.6em]
+&\diamond\quad\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\sigma}\dconv Z\sim\mathcal{N}(0,1)\\[0.6em]
 &\diamond\quad\sqrt{n}\,(\overline{X}-\mu)\dconv\sigma Z\sim\mathcal{N}(0,\sigma^{2})\\[0.6em]
-&\diamond\quad\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}}\dconv\sigma Z\sim\mathcal{N}(0,\sigma^{2})
+&\diamond\quad\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}}\dconv\sigma Z\sim\mathcal{N}(0,\sigma^{2})
 \end{aligned}
 $$
 
@@ -899,15 +899,15 @@ $$
 
 ## 本篇小結
 
-[Theorem 5.7](#thm-weak-law-of-large-numbers) 的弱大數法則說，iid 序列在期望值 $\mu$ 與變異數 $\sigma^{2}$ 皆存在時，樣本平均數 $\overline{X}$ 機率收斂至常數 <span class="text-nowrap">$\mu$。</span>證明只用到 $\mathrm{Var}\bigl(\overline{X}\bigr)=\frac{\sigma^{2}}{\,n\,}$ 與柴比雪夫不等式，後者把 $\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert<\varepsilon\bigr)$ 由下界住於 $1-\frac{\sigma^{2}}{\,n\varepsilon^{2}\,}$ 這個值，而這個下界隨 $n$ 趨於 <span class="text-nowrap">$1$。</span>柴比雪夫不等式要求 $\mu$ 與 $\sigma^{2}$ 都存在，但這只是這一條證明路線的條件，變異數不存在時另有別的證明方法。
+[Theorem 5.7](#thm-weak-law-of-large-numbers) 的弱大數法則說，iid 序列在期望值 $\mu$ 與變異數 $\sigma^{2}$ 皆存在時，樣本平均數 $\overline{X}$ 機率收斂至常數 <span class="text-nowrap">$\mu$。</span>證明只用到 $\mathrm{Var}\bigl(\overline{X}\bigr)=\frac{\sigma^{2}}{n}$ 與柴比雪夫不等式，後者把 $\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert<\varepsilon\bigr)$ 由下界住於 $1-\frac{\sigma^{2}}{n\varepsilon^{2}}$ 這個值，而這個下界隨 $n$ 趨於 <span class="text-nowrap">$1$。</span>柴比雪夫不等式要求 $\mu$ 與 $\sigma^{2}$ 都存在，但這只是這一條證明路線的條件，變異數不存在時另有別的證明方法。
 
-[Example 5.15](#ex-wlln-second-moment) 與 [Example 5.16](#ex-wlln-paired-difference) 示範同一種延伸用法。弱大數法則講的是 $\overline{X}$ 收斂到期望值 <span class="text-nowrap">$\mathbb{E}(X_i)$，</span>只要把新的隨機變數取為原變數的函數，就能得到別的機率極限。前者取 <span class="text-nowrap">$Y_i=X_i^{2}$，</span>因而 $\frac{1}{\,n\,}\sum_{i=1}^{n}X_i^{2}$ 機率收斂至 $\mathbb{E}(X_i^{2})=\mu+\mu^{2}$ 這一常數；後者取 $k(X_i-Y_i)^{2}$ 這一組合，其期望值為 <span class="text-nowrap">$2k\sigma^{2}$，</span>要它等於 $\sigma^{2}$ 便得到 $k=\frac{1}{\,2\,}$ 這個答案。
+[Example 5.15](#ex-wlln-second-moment) 與 [Example 5.16](#ex-wlln-paired-difference) 示範同一種延伸用法。弱大數法則講的是 $\overline{X}$ 收斂到期望值 <span class="text-nowrap">$\mathbb{E}(X_i)$，</span>只要把新的隨機變數取為原變數的函數，就能得到別的機率極限。前者取 <span class="text-nowrap">$Y_i=X_i^{2}$，</span>因而 $\frac{1}{n}\sum_{i=1}^{n}X_i^{2}$ 機率收斂至 $\mathbb{E}(X_i^{2})=\mu+\mu^{2}$ 這一常數；後者取 $k(X_i-Y_i)^{2}$ 這一組合，其期望值為 <span class="text-nowrap">$2k\sigma^{2}$，</span>要它等於 $\sigma^{2}$ 便得到 $k=\frac{1}{2}$ 這個答案。
 
-[Theorem 5.8](#thm-central-limit-theorem) 的中央極限定理則說標準化之後的 $\frac{\,\sqrt{n}(\overline{X}-\mu)\,}{\sigma}$ 分配收斂至標準常態分配。[Example 5.17](#ex-clt-proof-by-mgf) 給出大學部教本常見的那一條證明路線，先把 $M_{\sssig Z}\bigl(\frac{t}{\sqrt{n}}\bigr)$ 在 $t=0$ 處展開成 $1+\frac{t^{2}}{\,2n\,}+o\bigl(\frac{\,t^{2}\,}{n}\bigr)$ 這個式子，再由獨立性得到 $M_{\sssig W_n}(t)=\bigl[M_{\sssig Z}\bigl(\frac{t}{\sqrt{n}}\bigr)\bigr]^{n}$ 這個關係，取極限即得標準常態的 mgf $e^{\frac{\,t^{2}\,}{2}}$ 這個函數，最後由列維連續性定理把 mgf 的收斂換成分配的收斂。這條路線多假設了 mgf 存在，而中央極限定理本身並不需要這個條件。
+[Theorem 5.8](#thm-central-limit-theorem) 的中央極限定理則說標準化之後的 $\frac{\sqrt{n}(\overline{X}-\mu)}{\sigma}$ 分配收斂至標準常態分配。[Example 5.17](#ex-clt-proof-by-mgf) 給出大學部教本常見的那一條證明路線，先把 $M_{\sssig Z}\bigl(\frac{t}{\sqrt{n}}\bigr)$ 在 $t=0$ 處展開成 $1+\frac{t^{2}}{2n}+o\bigl(\frac{t^{2}}{n}\bigr)$ 這個式子，再由獨立性得到 $M_{\sssig W_n}(t)=\bigl[M_{\sssig Z}\bigl(\frac{t}{\sqrt{n}}\bigr)\bigr]^{n}$ 這個關係，取極限即得標準常態的 mgf $e^{\frac{t^{2}}{2}}$ 這個函數，最後由列維連續性定理把 mgf 的收斂換成分配的收斂。這條路線多假設了 mgf 存在，而中央極限定理本身並不需要這個條件。
 
 [Example 5.18](#ex-cauchy-clt-fails) 則是前提不成立的反例。標準柯西分配沒有期望值也沒有變異數，其特徵函數 $e^{-\lvert t\rvert}$ 使 $\overline{X}$ 的特徵函數仍為 <span class="text-nowrap">$e^{-\lvert t\rvert}$，</span>因此不論樣本大小多大，$\overline{X}$ 與單一觀測值同分配，中央極限定理在此失效。
 
-其後的三點注意事項把兩條定理擺在一起比較，$\overline{X}$ 機率收斂到 $\mu$ 這個常數，而 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}$ 分配收斂到一個隨機變數，兩者的差別在於分母上那個逐漸縮小到 $0$ 的標準差恰好抵消了分子隨機性退化的過程。另一項對照是常態隨機樣本，這時 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}$ 對每一個樣本大小都恰為標準常態分配，不必取極限，與中央極限定理是兩回事。[Example 5.19](#ex-uniform-wlln-and-clt) 與 [Example 5.20](#ex-chi-square-sum-clt) 分別在均勻母體與卡方母體上把兩條定理用過一遍，兩題都在中央極限定理的結論之外再乘上一個常數，這個動作不影響收斂本身，只影響極限分配的變異數，中央極限定理的四種寫法正是由此而來。
+其後的三點注意事項把兩條定理擺在一起比較，$\overline{X}$ 機率收斂到 $\mu$ 這個常數，而 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$ 分配收斂到一個隨機變數，兩者的差別在於分母上那個逐漸縮小到 $0$ 的標準差恰好抵消了分子隨機性退化的過程。另一項對照是常態隨機樣本，這時 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$ 對每一個樣本大小都恰為標準常態分配，不必取極限，與中央極限定理是兩回事。[Example 5.19](#ex-uniform-wlln-and-clt) 與 [Example 5.20](#ex-chi-square-sum-clt) 分別在均勻母體與卡方母體上把兩條定理用過一遍，兩題都在中央極限定理的結論之外再乘上一個常數，這個動作不影響收斂本身，只影響極限分配的變異數，中央極限定理的四種寫法正是由此而來。
 
 [下一篇](/lecture-notes/normal-approximation-continuity-correction/)把中央極限定理用在近似計算上，處理以常態分配近似離散型分配時所需要的連續性校正。
 

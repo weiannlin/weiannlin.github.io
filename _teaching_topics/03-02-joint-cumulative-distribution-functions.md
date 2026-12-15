@@ -119,7 +119,7 @@ $$
 <div class="topic-box__label">Example 3.1 <span lang="en">(Continued)</span></div>
 
 <div lang="en" markdown="1">
-Let $(X,Y)$ be a discrete random vector with joint pmf $p_{\sssig XY}(x,y)=\frac{\,x+2y\,}{12}$ for $(x,y)\in\lbrace(0,1),(0,2),(1,0),(1,1),(2,0)\rbrace$.
+Let $(X,Y)$ be a discrete random vector with joint pmf $p_{\sssig XY}(x,y)=\frac{x+2y}{12}$ for $(x,y)\in\lbrace(0,1),(0,2),(1,0),(1,1),(2,0)\rbrace$.
 
 <ol class="topic-list-paren topic-list-paren--start-4">
   <li>Let $F_{\sssig XY}(x,y)$ be the joint cdf of <span class="text-nowrap">$(X,Y)$.</span> Find $F_{\sssig XY}(1,1)$ and <span class="text-nowrap">$F_{\sssig XY}(1.5,0.3)$.</span></li>
@@ -134,7 +134,7 @@ Let $(X,Y)$ be a discrete random vector with joint pmf $p_{\sssig XY}(x,y)=\frac
 $$
 \begin{aligned}
 F_{\sssig XY}(1,1)&=\mathbb{P}(X\leqslant 1,Y\leqslant 1)=p_{\sssig XY}(0,1)+p_{\sssig XY}(1,0)+p_{\sssig XY}(1,1)\\[0.45em]
-&=\frac{2}{\,12\,}+\frac{1}{\,12\,}+\frac{3}{\,12\,}=\frac{1}{2}
+&=\frac{2}{12}+\frac{1}{12}+\frac{3}{12}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -146,7 +146,7 @@ $$
 F_{\sssig XY}(1,1)&=\mathbb{P}(X\leqslant 1,Y\leqslant 1)\\[0.45em]
 &=p_{\sssig XY}(0,1)+p_{\sssig XY}(1,0)\\[0.2em]
 &\qquad +p_{\sssig XY}(1,1)\\[0.45em]
-&=\frac{2}{\,12\,}+\frac{1}{\,12\,}+\frac{3}{\,12\,}=\frac{1}{2}
+&=\frac{2}{12}+\frac{1}{12}+\frac{3}{12}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -158,7 +158,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F_{\sssig XY}(1.5,0.3)=\mathbb{P}(X\leqslant 1.5,Y\leqslant 0.3)=\mathbb{P}(X\leqslant 1,Y\leqslant 0)=p_{\sssig XY}(1,0)=\frac{1}{\,12\,}
+F_{\sssig XY}(1.5,0.3)=\mathbb{P}(X\leqslant 1.5,Y\leqslant 0.3)=\mathbb{P}(X\leqslant 1,Y\leqslant 0)=p_{\sssig XY}(1,0)=\frac{1}{12}
 $$
 
 </div>
@@ -168,7 +168,7 @@ $$
 \begin{aligned}
 F_{\sssig XY}(1.5,0.3)&=\mathbb{P}(X\leqslant 1.5,Y\leqslant 0.3)\\[0.45em]
 &=\mathbb{P}(X\leqslant 1,Y\leqslant 0)\\[0.45em]
-&=p_{\sssig XY}(1,0)=\frac{1}{\,12\,}
+&=p_{\sssig XY}(1,0)=\frac{1}{12}
 \end{aligned}
 $$
 

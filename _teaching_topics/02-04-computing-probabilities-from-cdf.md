@@ -297,7 +297,7 @@ $$
   f_{\sssig Y}(y)=
   \left\lbrace
   \begin{array}{c@{\quad}l}
-  \dfrac{d\,F_{\sssig Y}(y)}{dy}=\dfrac{d\,y^{3}}{dy}=3y^{2}, & 0<y<1\\[0.9em]
+  \dfrac{dF_{\sssig Y}(y)}{dy}=\dfrac{dy^{3}}{dy}=3y^{2}, & 0<y<1\\[0.9em]
   0, & \text{elsewhere}
   \end{array}
   \right.
@@ -308,7 +308,7 @@ $$
 
   $$
   \begin{gathered}
-  \frac{d\,F_{\sssig Y}(y)}{dy}=\frac{d\,y^{3}}{dy}=3y^{2}\quad(0<y<1)\\[0.65em]
+  \frac{dF_{\sssig Y}(y)}{dy}=\frac{dy^{3}}{dy}=3y^{2}\quad(0<y<1)\\[0.65em]
   f_{\sssig Y}(y)=
   \left\lbrace
   \begin{array}{c@{\quad}l}
@@ -513,7 +513,7 @@ $$
 p_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dbinom{4}{x}\left(\dfrac{1}{4}\right)^{x}\left(\dfrac{3}{4}\right)^{4-x}, & x=0,1,2,3,4\\[0.9em]
+\dbinom{4}{x}\,\left(\dfrac{1}{4}\right)^{x}\left(\dfrac{3}{4}\right)^{4-x}, & x=0,1,2,3,4\\[0.9em]
 0, & \text{otherwise}
 \end{array}
 \right.
@@ -532,7 +532,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dbinom{4}{x}\left(\dfrac{1}{4}\right)^{x}\left(\dfrac{3}{4}\right)^{4-x},$</div>
+    <div class="topic-cases__val">$\dbinom{4}{x}\,\left(\dfrac{1}{4}\right)^{x}\left(\dfrac{3}{4}\right)^{4-x},$</div>
     <div class="topic-cases__cond">$x=0,1,2,3,4$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{otherwise}$</div>
@@ -552,7 +552,7 @@ $$
   <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
   $$
-  \mathbb{P}(X=3)=p_{\sssig X}(3)=\binom{4}{3}\left(\frac{1}{4}\right)^{3}\left(\frac{3}{4}\right)^{4-3}=0.046875
+  \mathbb{P}(X=3)=p_{\sssig X}(3)=\binom{4}{3}\,\left(\frac{1}{4}\right)^{3}\left(\frac{3}{4}\right)^{4-3}=0.046875
   $$
 
   </div>
@@ -561,7 +561,7 @@ $$
   $$
   \begin{aligned}
   \mathbb{P}(X=3)&=p_{\sssig X}(3)\\[0.45em]
-  &=\binom{4}{3}\left(\frac{1}{4}\right)^{3}\left(\frac{3}{4}\right)^{4-3}\\[0.45em]
+  &=\binom{4}{3}\,\left(\frac{1}{4}\right)^{3}\left(\frac{3}{4}\right)^{4-3}\\[0.45em]
   &=0.046875
   \end{aligned}
   $$
@@ -578,9 +578,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X<3)&=\mathbb{P}(X\leqslant2)=p_{\sssig X}(0)+p_{\sssig X}(1)+p_{\sssig X}(2)\\[0.45em]
-&=\sum_{x=0}^{2}\binom{4}{x}\left(\frac{1}{4}\right)^{x}\left(\frac{3}{4}\right)^{4-x}\\[0.45em]
-&=\binom{4}{0}\left(\frac{1}{4}\right)^{0}\left(\frac{3}{4}\right)^{4-0}+\binom{4}{1}\left(\frac{1}{4}\right)^{1}\left(\frac{3}{4}\right)^{4-1}\\[0.45em]
-&\qquad+\binom{4}{2}\left(\frac{1}{4}\right)^{2}\left(\frac{3}{4}\right)^{4-2}=\frac{243}{256}\fallingdotseq0.9492
+&=\sum_{x=0}^{2}\binom{4}{x}\,\left(\frac{1}{4}\right)^{x}\left(\frac{3}{4}\right)^{4-x}\\[0.45em]
+&=\binom{4}{0}\,\left(\frac{1}{4}\right)^{0}\left(\frac{3}{4}\right)^{4-0}+\binom{4}{1}\,\left(\frac{1}{4}\right)^{1}\left(\frac{3}{4}\right)^{4-1}\\[0.45em]
+&\qquad+\binom{4}{2}\,\left(\frac{1}{4}\right)^{2}\left(\frac{3}{4}\right)^{4-2}=\frac{243}{256}\fallingdotseq0.9492
 \end{aligned}
 $$
 
@@ -591,10 +591,10 @@ $$
 \begin{aligned}
 \mathbb{P}(&X<3)=\mathbb{P}(X\leqslant2)\\[0.45em]
 &=p_{\sssig X}(0)+p_{\sssig X}(1)+p_{\sssig X}(2)\\[0.45em]
-&=\sum_{x=0}^{2}\binom{4}{x}\left(\frac{1}{4}\right)^{x}\left(\frac{3}{4}\right)^{4-x}\\[0.45em]
-&=\binom{4}{0}\left(\frac{1}{4}\right)^{0}\left(\frac{3}{4}\right)^{4-0}\\[0.45em]
-&\qquad+\binom{4}{1}\left(\frac{1}{4}\right)^{1}\left(\frac{3}{4}\right)^{4-1}\\[0.45em]
-&\qquad+\binom{4}{2}\left(\frac{1}{4}\right)^{2}\left(\frac{3}{4}\right)^{4-2}\\[0.45em]
+&=\sum_{x=0}^{2}\binom{4}{x}\,\left(\frac{1}{4}\right)^{x}\left(\frac{3}{4}\right)^{4-x}\\[0.45em]
+&=\binom{4}{0}\,\left(\frac{1}{4}\right)^{0}\left(\frac{3}{4}\right)^{4-0}\\[0.45em]
+&\qquad+\binom{4}{1}\,\left(\frac{1}{4}\right)^{1}\left(\frac{3}{4}\right)^{4-1}\\[0.45em]
+&\qquad+\binom{4}{2}\,\left(\frac{1}{4}\right)^{2}\left(\frac{3}{4}\right)^{4-2}\\[0.45em]
 &=\frac{243}{256}\fallingdotseq0.9492
 \end{aligned}
 $$

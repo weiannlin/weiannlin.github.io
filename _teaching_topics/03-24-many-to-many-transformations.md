@@ -303,20 +303,20 @@ $$
 \begin{gathered}
 p_{\sssig \overline{X}}(\overline{x})=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{3}{\,8\,}, & \overline{x}=\frac{1}{\,3\,},\frac{2}{\,3\,}\\[0.7em]
-\frac{1}{\,8\,}, & \overline{x}=0,1\\[0.7em]
+\frac{3}{8}, & \overline{x}=\frac{1}{3},\frac{2}{3}\\[0.7em]
+\frac{1}{8}, & \overline{x}=0,1\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.\\[1.1em]
 p_{\sssig m_e}(m_e)=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{1}{\,2\,}, & m_e=0,1\\[0.7em]
+\frac{1}{2}, & m_e=0,1\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.\\[1.1em]
 p_{\sssig m_o}(m_o)=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{1}{\,2\,}, & m_o=0,1\\[0.7em]
+\frac{1}{2}, & m_o=0,1\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -337,8 +337,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(\overline{X})=0\times\frac{1}{\,8\,}+\frac{1}{\,3\,}\times\frac{3}{\,8\,}+\frac{2}{\,3\,}\times\frac{3}{\,8\,}+1\times\frac{1}{\,8\,}=\frac{1}{\,2\,}\\[0.9em]
-\mathbb{E}\bigl(\overline{X}^{2}\bigr)=(0)^{2}\times\frac{1}{\,8\,}+\Bigl(\frac{1}{\,3\,}\Bigr)^{2}\times\frac{3}{\,8\,}+\Bigl(\frac{2}{\,3\,}\Bigr)^{2}\times\frac{3}{\,8\,}+(1)^{2}\times\frac{1}{\,8\,}=\frac{1}{\,3\,}
+\mathbb{E}(\overline{X})=0\times\frac{1}{8}+\frac{1}{3}\times\frac{3}{8}+\frac{2}{3}\times\frac{3}{8}+1\times\frac{1}{8}=\frac{1}{2}\\[0.9em]
+\mathbb{E}\bigl(\overline{X}^{2}\bigr)=(0)^{2}\times\frac{1}{8}+\Bigl(\frac{1}{3}\Bigr)^{2}\times\frac{3}{8}+\Bigl(\frac{2}{3}\Bigr)^{2}\times\frac{3}{8}+(1)^{2}\times\frac{1}{8}=\frac{1}{3}
 \end{gathered}
 $$
 
@@ -347,15 +347,15 @@ $$
 
 $$
 \begin{aligned}
-&\mathbb{E}(\overline{X})=0\times\frac{1}{\,8\,}+\frac{1}{\,3\,}\times\frac{3}{\,8\,}\\[0.2em]
-&\qquad +\frac{2}{\,3\,}\times\frac{3}{\,8\,}+1\times\frac{1}{\,8\,}=\frac{1}{\,2\,}
+&\mathbb{E}(\overline{X})=0\times\frac{1}{8}+\frac{1}{3}\times\frac{3}{8}\\[0.2em]
+&\qquad +\frac{2}{3}\times\frac{3}{8}+1\times\frac{1}{8}=\frac{1}{2}
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-&\mathbb{E}\bigl(\overline{X}^{2}\bigr)=(0)^{2}\times\frac{1}{\,8\,}+\Bigl(\frac{1}{\,3\,}\Bigr)^{2}\times\frac{3}{\,8\,}\\[0.2em]
-&\qquad +\Bigl(\frac{2}{\,3\,}\Bigr)^{2}\times\frac{3}{\,8\,}+(1)^{2}\times\frac{1}{\,8\,}=\frac{1}{\,3\,}
+&\mathbb{E}\bigl(\overline{X}^{2}\bigr)=(0)^{2}\times\frac{1}{8}+\Bigl(\frac{1}{3}\Bigr)^{2}\times\frac{3}{8}\\[0.2em]
+&\qquad +\Bigl(\frac{2}{3}\Bigr)^{2}\times\frac{3}{8}+(1)^{2}\times\frac{1}{8}=\frac{1}{3}
 \end{aligned}
 $$
 
@@ -364,7 +364,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ \mathrm{Var}(\overline{X})=\mathbb{E}\bigl(\overline{X}^{2}\bigr)-\bigl[\mathbb{E}(\overline{X})\bigr]^{2}=\frac{1}{\,12\,}
+\Longrightarrow\ \mathrm{Var}(\overline{X})=\mathbb{E}\bigl(\overline{X}^{2}\bigr)-\bigl[\mathbb{E}(\overline{X})\bigr]^{2}=\frac{1}{12}
 $$
 
 </div>
@@ -373,7 +373,7 @@ $$
 $$
 \begin{aligned}
 \Longrightarrow\ \mathrm{Var}(\overline{X})&=\mathbb{E}\bigl(\overline{X}^{2}\bigr)-\bigl[\mathbb{E}(\overline{X})\bigr]^{2}\\[0.35em]
-&=\frac{1}{\,12\,}
+&=\frac{1}{12}
 \end{aligned}
 $$
 
@@ -383,8 +383,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(m_e)=p=\frac{1}{\,2\,},\quad \mathrm{Var}(m_e)=p(1-p)=\frac{1}{\,4\,}\\[0.9em]
-\mathbb{E}(m_o)=p=\frac{1}{\,2\,},\quad \mathrm{Var}(m_o)=p(1-p)=\frac{1}{\,4\,}
+\mathbb{E}(m_e)=p=\frac{1}{2},\quad \mathrm{Var}(m_e)=p(1-p)=\frac{1}{4}\\[0.9em]
+\mathbb{E}(m_o)=p=\frac{1}{2},\quad \mathrm{Var}(m_o)=p(1-p)=\frac{1}{4}
 \end{gathered}
 $$
 
@@ -393,10 +393,10 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(m_e)=p=\frac{1}{\,2\,},\\[0.7em]
-\mathrm{Var}(m_e)=p(1-p)=\frac{1}{\,4\,}\\[0.7em]
-\mathbb{E}(m_o)=p=\frac{1}{\,2\,},\\[0.7em]
-\mathrm{Var}(m_o)=p(1-p)=\frac{1}{\,4\,}
+\mathbb{E}(m_e)=p=\frac{1}{2},\\[0.7em]
+\mathrm{Var}(m_e)=p(1-p)=\frac{1}{4}\\[0.7em]
+\mathbb{E}(m_o)=p=\frac{1}{2},\\[0.7em]
+\mathrm{Var}(m_o)=p(1-p)=\frac{1}{4}
 \end{gathered}
 $$
 
@@ -409,22 +409,22 @@ $$
 \begin{gathered}
 p_{\sssig X_{\sssig (1)}}(x_{\sssig (1)})=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{7}{\,8\,}, & x_{\sssig (1)}=0\\[0.7em]
-\frac{1}{\,8\,}, & x_{\sssig (1)}=1\\[0.7em]
+\frac{7}{8}, & x_{\sssig (1)}=0\\[0.7em]
+\frac{1}{8}, & x_{\sssig (1)}=1\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.\\[1.1em]
 p_{\sssig X_{\sssig (2)}}(x_{\sssig (2)})=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{1}{\,2\,}, & x_{\sssig (2)}=0\\[0.7em]
-\frac{1}{\,2\,}, & x_{\sssig (2)}=1\\[0.7em]
+\frac{1}{2}, & x_{\sssig (2)}=0\\[0.7em]
+\frac{1}{2}, & x_{\sssig (2)}=1\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.\\[1.1em]
 p_{\sssig X_{\sssig (3)}}(x_{\sssig (3)})=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{1}{\,8\,}, & x_{\sssig (3)}=0\\[0.7em]
-\frac{7}{\,8\,}, & x_{\sssig (3)}=1\\[0.7em]
+\frac{1}{8}, & x_{\sssig (3)}=0\\[0.7em]
+\frac{7}{8}, & x_{\sssig (3)}=1\\[0.7em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -437,7 +437,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X_{\sssig (1)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{\,8\,}\Bigr),\quad X_{\sssig (2)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{\,2\,}\Bigr),\quad X_{\sssig (3)}\sim\mathrm{Ber}\Bigl(p=\frac{7}{\,8\,}\Bigr)
+X_{\sssig (1)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{8}\Bigr),\quad X_{\sssig (2)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{2}\Bigr),\quad X_{\sssig (3)}\sim\mathrm{Ber}\Bigl(p=\frac{7}{8}\Bigr)
 $$
 
 </div>
@@ -445,9 +445,9 @@ $$
 
 $$
 \begin{gathered}
-X_{\sssig (1)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{\,8\,}\Bigr),\\[0.7em]
-X_{\sssig (2)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{\,2\,}\Bigr),\\[0.7em]
-X_{\sssig (3)}\sim\mathrm{Ber}\Bigl(p=\frac{7}{\,8\,}\Bigr)
+X_{\sssig (1)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{8}\Bigr),\\[0.7em]
+X_{\sssig (2)}\sim\mathrm{Ber}\Bigl(p=\frac{1}{2}\Bigr),\\[0.7em]
+X_{\sssig (3)}\sim\mathrm{Ber}\Bigl(p=\frac{7}{8}\Bigr)
 \end{gathered}
 $$
 
@@ -715,13 +715,13 @@ are independent $\mathcal{N}(0,1)$ random variables.
 由 $U\sim\mathcal{U}(0,2\pi)$ $\indep$ $V\sim\mathrm{Exp}(\beta=1)$ 之獨立性可知
 
 $$
-f_{\sssig UV}(u,v)=\frac{1}{\,2\pi\,}\times e^{-v},\quad 0<u<2\pi,\ v>0
+f_{\sssig UV}(u,v)=\frac{1}{2\pi}\times e^{-v},\quad 0<u<2\pi,\ v>0
 $$
 
 令 $X=\sqrt{2V}\cos(U),$ <span class="text-nowrap">$Y=\sqrt{2V}\sin(U)$，</span>則可知
 
 $$
-U=\tan^{-1}\Bigl(\frac{Y}{X}\Bigr),\quad V=\frac{1}{\,2\,}(X^{2}+Y^{2})
+U=\tan^{-1}\Bigl(\frac{Y}{X}\Bigr),\quad V=\frac{1}{2}(X^{2}+Y^{2})
 $$
 
 且
@@ -771,8 +771,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=f_{\sssig UV}\Bigl(\tan^{-1}\Bigl(\frac{y}{x}\Bigr),\frac{1}{\,2\,}(x^{2}+y^{2})\Bigr)\lvert-1\rvert\\[0.45em]
-&=\frac{1}{\,2\pi\,}e^{-\frac{\,x^{2}+y^{2}\,}{2}},\ -\infty<x,y<\infty
+f_{\sssig XY}(x,y)&=f_{\sssig UV}\Bigl(\tan^{-1}\Bigl(\frac{y}{x}\Bigr),\frac{1}{2}(x^{2}+y^{2})\Bigr)\lvert-1\rvert\\[0.45em]
+&=\frac{1}{2\pi}\,e^{-\frac{x^{2}+y^{2}}{2}},\ -\infty<x,y<\infty
 \end{aligned}
 $$
 
@@ -781,8 +781,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig XY}(x,y)&=f_{\sssig UV}\Bigl(\tan^{-1}\Bigl(\frac{y}{x}\Bigr),\frac{1}{\,2\,}(x^{2}+y^{2})\Bigr)\lvert-1\rvert\\[0.45em]
-&=\frac{1}{\,2\pi\,}e^{-\frac{\,x^{2}+y^{2}\,}{2}},\ -\infty<x,y<\infty
+f_{\sssig XY}(x,y)&=f_{\sssig UV}\Bigl(\tan^{-1}\Bigl(\frac{y}{x}\Bigr),\frac{1}{2}(x^{2}+y^{2})\Bigr)\lvert-1\rvert\\[0.45em]
+&=\frac{1}{2\pi}\,e^{-\frac{x^{2}+y^{2}}{2}},\ -\infty<x,y<\infty
 \end{aligned}
 $$
 
@@ -792,8 +792,8 @@ $$
 
 $$
 \begin{aligned}
-&\Longrightarrow\ f_{\sssig X}(x)=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dy=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,x^{2}\,}{2}},\ -\infty<x<\infty\\[0.65em]
-&\Longrightarrow\ f_{\sssig Y}(y)=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dx=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,y^{2}\,}{2}},\ -\infty<y<\infty
+&\Longrightarrow\ f_{\sssig X}(x)=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dy=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{x^{2}}{2}},\ -\infty<x<\infty\\[0.65em]
+&\Longrightarrow\ f_{\sssig Y}(y)=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dx=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{y^{2}}{2}},\ -\infty<y<\infty
 \end{aligned}
 $$
 
@@ -804,12 +804,12 @@ $$
 \begin{aligned}
 &\Longrightarrow\ \begin{aligned}[t]
 f_{\sssig X}(x)&=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dy\\[0.35em]
-&=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,x^{2}\,}{2}},\\[0.2em]
+&=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{x^{2}}{2}},\\[0.2em]
 &\quad -\infty<x<\infty
 \end{aligned}\\[0.65em]
 &\Longrightarrow\ \begin{aligned}[t]
 f_{\sssig Y}(y)&=\int_{-\infty}^{\infty}f_{\sssig XY}(x,y)\,dx\\[0.35em]
-&=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,y^{2}\,}{2}},\\[0.2em]
+&=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{y^{2}}{2}},\\[0.2em]
 &\quad -\infty<y<\infty
 \end{aligned}
 \end{aligned}
@@ -863,7 +863,7 @@ $$
 則可知
 
 $$
-U_1=e^{-\frac{1}{\,2\,}(Z_1^{2}+Z_2^{2})},\quad U_2=\frac{1}{\,2\pi\,}\tan^{-1}\Bigl(\frac{Z_2}{Z_1}\Bigr)
+U_1=e^{-\frac{1}{2}(Z_1^{2}+Z_2^{2})},\quad U_2=\frac{1}{2\pi}\tan^{-1}\Bigl(\frac{Z_2}{Z_1}\Bigr)
 $$
 
 且
@@ -879,10 +879,10 @@ $$
 \right\rvert
 =\left\lvert
 \begin{array}{cc}
--z_1e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})} & -z_2e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})}\\[1.4em]
+-z_1e^{-\frac{1}{2}(z_1^{2}+z_2^{2})} & -z_2e^{-\frac{1}{2}(z_1^{2}+z_2^{2})}\\[1.4em]
 \dfrac{-\frac{z_2}{z_1^{2}}}{2\pi\bigl[1+\bigl(\frac{z_2}{z_1}\bigr)^{2}\bigr]} & \dfrac{\frac{1}{z_1}}{2\pi\bigl[1+\bigl(\frac{z_2}{z_1}\bigr)^{2}\bigr]}
 \end{array}
-\right\rvert=-\frac{1}{\,2\pi\,}e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})}
+\right\rvert=-\frac{1}{2\pi}\,e^{-\frac{1}{2}(z_1^{2}+z_2^{2})}
 $$
 
 </div>
@@ -898,11 +898,11 @@ $$
 \right\rvert\\[0.7em]
 &=\left\lvert
 \begin{array}{cc}
--z_1e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})} & -z_2e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})}\\[1.4em]
+-z_1e^{-\frac{1}{2}(z_1^{2}+z_2^{2})} & -z_2e^{-\frac{1}{2}(z_1^{2}+z_2^{2})}\\[1.4em]
 \dfrac{-\frac{z_2}{z_1^{2}}}{2\pi\bigl[1+\bigl(\frac{z_2}{z_1}\bigr)^{2}\bigr]} & \dfrac{\frac{1}{z_1}}{2\pi\bigl[1+\bigl(\frac{z_2}{z_1}\bigr)^{2}\bigr]}
 \end{array}
 \right\rvert\\[0.7em]
-&=-\frac{1}{\,2\pi\,}e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})}
+&=-\frac{1}{2\pi}\,e^{-\frac{1}{2}(z_1^{2}+z_2^{2})}
 \end{aligned}
 $$
 
@@ -914,8 +914,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Z_1Z_2}(z_1,z_2)&=f_{\sssig U_1U_2}\Bigl(e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})},\frac{1}{\,2\pi\,}\tan^{-1}\Bigl(\frac{z_2}{z_1}\Bigr)\Bigr)\left\lvert-\frac{1}{\,2\pi\,}e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})}\right\rvert\\[0.45em]
-&=\frac{1}{\,2\pi\,}e^{-\frac{\,z_1^{2}+z_2^{2}\,}{2}},\ -\infty<z_1,z_2<\infty
+f_{\sssig Z_1Z_2}(z_1,z_2)&=f_{\sssig U_1U_2}\Bigl(e^{-\frac{1}{2}(z_1^{2}+z_2^{2})},\frac{1}{2\pi}\tan^{-1}\Bigl(\frac{z_2}{z_1}\Bigr)\Bigr)\left\lvert-\frac{1}{2\pi}\,e^{-\frac{1}{2}(z_1^{2}+z_2^{2})}\right\rvert\\[0.45em]
+&=\frac{1}{2\pi}\,e^{-\frac{z_1^{2}+z_2^{2}}{2}},\ -\infty<z_1,z_2<\infty
 \end{aligned}
 $$
 
@@ -924,10 +924,10 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Z_1Z_2}(z_1,z_2)&=f_{\sssig U_1U_2}\Bigl(e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})},\\[0.2em]
-&\qquad\qquad \frac{1}{\,2\pi\,}\tan^{-1}\Bigl(\frac{z_2}{z_1}\Bigr)\Bigr)\\[0.2em]
-&\qquad\qquad \times\left\lvert-\frac{1}{\,2\pi\,}e^{-\frac{1}{\,2\,}(z_1^{2}+z_2^{2})}\right\rvert\\[0.45em]
-&=\frac{1}{\,2\pi\,}e^{-\frac{\,z_1^{2}+z_2^{2}\,}{2}},\ -\infty<z_1,z_2<\infty
+f_{\sssig Z_1Z_2}(z_1,z_2)&=f_{\sssig U_1U_2}\Bigl(e^{-\frac{1}{2}(z_1^{2}+z_2^{2})},\\[0.2em]
+&\qquad\qquad \frac{1}{2\pi}\tan^{-1}\Bigl(\frac{z_2}{z_1}\Bigr)\Bigr)\\[0.2em]
+&\qquad\qquad \times\left\lvert-\frac{1}{2\pi}\,e^{-\frac{1}{2}(z_1^{2}+z_2^{2})}\right\rvert\\[0.45em]
+&=\frac{1}{2\pi}\,e^{-\frac{z_1^{2}+z_2^{2}}{2}},\ -\infty<z_1,z_2<\infty
 \end{aligned}
 $$
 
@@ -937,8 +937,8 @@ $$
 
 $$
 \begin{aligned}
-&\Longrightarrow\ f_{\sssig Z_1}(z_1)=\int_{-\infty}^{\infty}f_{\sssig Z_1Z_2}(z_1,z_2)\,dz_2=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,z_1^{2}\,}{2}},\ -\infty<z_1<\infty\\[0.65em]
-&\Longrightarrow\ f_{\sssig Z_2}(z_2)=\int_{-\infty}^{\infty}f_{\sssig Z_1Z_2}(z_1,z_2)\,dz_1=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,z_2^{2}\,}{2}},\ -\infty<z_2<\infty
+&\Longrightarrow\ f_{\sssig Z_1}(z_1)=\int_{-\infty}^{\infty}f_{\sssig Z_1Z_2}(z_1,z_2)\,dz_2=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{z_1^{2}}{2}},\ -\infty<z_1<\infty\\[0.65em]
+&\Longrightarrow\ f_{\sssig Z_2}(z_2)=\int_{-\infty}^{\infty}f_{\sssig Z_1Z_2}(z_1,z_2)\,dz_1=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{z_2^{2}}{2}},\ -\infty<z_2<\infty
 \end{aligned}
 $$
 
@@ -948,10 +948,10 @@ $$
 $$
 \begin{aligned}
 \Longrightarrow\ f_{\sssig Z_1}(z_1)&=\int_{-\infty}^{\infty}f_{\sssig Z_1Z_2}(z_1,z_2)\,dz_2\\[0.35em]
-&=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,z_1^{2}\,}{2}},\\[0.2em]
+&=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{z_1^{2}}{2}},\\[0.2em]
 &\quad -\infty<z_1<\infty\\[0.65em]
 \Longrightarrow\ f_{\sssig Z_2}(z_2)&=\int_{-\infty}^{\infty}f_{\sssig Z_1Z_2}(z_1,z_2)\,dz_1\\[0.35em]
-&=\frac{1}{\,\sqrt{2\pi}\,}e^{-\frac{\,z_2^{2}\,}{2}},\\[0.2em]
+&=\frac{1}{\sqrt{2\pi}}\,e^{-\frac{z_2^{2}}{2}},\\[0.2em]
 &\quad -\infty<z_2<\infty
 \end{aligned}
 $$

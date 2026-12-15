@@ -24,7 +24,7 @@ excerpt: "當樣本大小足夠大時，可依中央極限定理將標準常態�
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\bullet~}\mathcal{N}(0,1)
+\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\bullet~}\mathcal{N}(0,1)
 $$
 
 </div>
@@ -32,14 +32,14 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
-\text{或}\quad\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\bullet~}\mathcal{N}(0,1)
+\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
+\text{或}\quad\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\bullet~}\mathcal{N}(0,1)
 \end{gathered}
 $$
 
 </div>
 
-上述寫法表示標準常態分配為 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}$ 的**漸近分配 <span lang="en">(asymptotic distribution)</span>**。嚴格而言，此記法僅是部分教科書用以表達抽樣分配「相當接近常態」的簡記，並非嚴謹的數學收斂式；在正式論證中計算機率時，仍應從中央極限定理出發，依循下列步驟處理:
+上述寫法表示標準常態分配為 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$ 的**漸近分配 <span lang="en">(asymptotic distribution)</span>**。嚴格而言，此記法僅是部分教科書用以表達抽樣分配「相當接近常態」的簡記，並非嚴謹的數學收斂式；在正式論證中計算機率時，仍應從中央極限定理出發，依循下列步驟處理:
 
 (1) 欲求取 $\mathbb{P}(a<\overline{X}<b)$
 {: .topic-paren-item}
@@ -48,7 +48,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 (3) 在樣本大小 $n$ 有限但足夠大時，我們可以將所求轉化為
@@ -77,7 +77,7 @@ $$
 
 </div>
 
-這個流程可以簡便地被化約為上述 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)$ 的表示法，從而直接把所求的 $\mathbb{P}(a<\overline{X}<b)$ 近似為下式來處理
+這個流程可以簡便地被化約為上述 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)$ 的表示法，從而直接把所求的 $\mathbb{P}(a<\overline{X}<b)$ 近似為下式來處理
 
 $$
 \mathbb{P}\Biggl(\frac{a-\mu}{\frac{\sigma}{\sqrt{n}}}<Z<\frac{b-\mu}{\frac{\sigma}{\sqrt{n}}}\Biggr)
@@ -93,13 +93,13 @@ Let $X_1,X_2,\ldots,X_{48}$ be iid $\mathcal{U}(0,1)$ random variables. Find the
 令 $\lbrace X_i\rbrace_{i=1}^{\infty}\iidto\mathcal{U}(0,1)$ 為獨立同分配的序列，則由[均勻分配](/lecture-notes/uniform-distribution-integral-transform/#def-uniform-distribution)的期望值與變異數可知
 
 $$
-\mu=\frac{1}{\,2\,},\quad\sigma^{2}=\frac{1}{\,12\,}
+\mu=\frac{1}{2},\quad\sigma^{2}=\frac{1}{12}
 $$
 
 由中央極限定理可知
 
 $$
-\frac{\,\sum_{i=1}^{n}X_i-\frac{n}{\,2\,}\,}{\sqrt{\frac{n}{\,12\,}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\sum_{i=1}^{n}X_i-\frac{n}{2}}{\sqrt{\frac{n}{12}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 由此可得
@@ -108,7 +108,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\Biggl(\sum_{i=1}^{48}X_i\geqslant26\Biggr)&=\mathbb{P}\Biggl(\frac{\,\sum_{i=1}^{48}X_i-24\,}{\sqrt{4}}\geqslant\frac{\,26-24\,}{\sqrt{4}}\Biggr)\\[0.45em]
+\mathbb{P}\Biggl(\sum_{i=1}^{48}X_i\geqslant26\Biggr)&=\mathbb{P}\Biggl(\frac{\sum_{i=1}^{48}X_i-24}{\sqrt{4}}\geqslant\frac{26-24}{\sqrt{4}}\Biggr)\\[0.45em]
 &\fallingdotseq\mathbb{P}(Z\geqslant1)=0.1587
 \end{aligned}
 $$
@@ -119,7 +119,7 @@ $$
 $$
 \begin{aligned}
 &\mathbb{P}\Biggl(\sum_{i=1}^{48}X_i\geqslant26\Biggr)\\[0.3em]
-&=\mathbb{P}\Biggl(\frac{\,\sum_{i=1}^{48}X_i-24\,}{\sqrt{4}}\geqslant\frac{\,26-24\,}{\sqrt{4}}\Biggr)\\[0.3em]
+&=\mathbb{P}\Biggl(\frac{\sum_{i=1}^{48}X_i-24}{\sqrt{4}}\geqslant\frac{26-24}{\sqrt{4}}\Biggr)\\[0.3em]
 &\fallingdotseq\mathbb{P}(Z\geqslant1)=0.1587
 \end{aligned}
 $$
@@ -132,7 +132,7 @@ $$
 
 在中央極限定理的極限式中，當 $n\to\infty$ 時分子與分母原本會同時收斂至 $0$ (樣本平均數形式) 或同時發散 (樣本和形式)，**仰賴兩者斂散速率相同方能將退化或發散相互抵銷**；此一尺度結構不可任意更動，換言之，在 $n\to\infty$ 的極限式之下，我們**不可對標準化形式任意移項作反標準化**。
 
-相對地，前述由中央極限定理衍生的漸近分配，是在樣本大小 $n$ 有限但足夠大的條件下所得的近似關係；由於此時 $n$ 為有限常數，對 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)$ 作線性反標準化並不會引發 $n\to\infty$ 下的退化或發散，由此可得
+相對地，前述由中央極限定理衍生的漸近分配，是在樣本大小 $n$ 有限但足夠大的條件下所得的近似關係；由於此時 $n$ 為有限常數，對 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)$ 作線性反標準化並不會引發 $n\to\infty$ 下的退化或發散，由此可得
 
 $$
 \overline{X}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}\biggl(\mu,\frac{\sigma^{2}}{n}\biggr)
@@ -143,7 +143,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\,\sigma}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad\sum_{i=1}^{n}X_i\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(n\mu,n\sigma^{2})
+\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\,\sigma}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad\sum_{i=1}^{n}X_i\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(n\mu,n\sigma^{2})
 $$
 
 </div>
@@ -151,7 +151,7 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,\sum_{i=1}^{n}X_i-n\mu\,}{\sqrt{n}\,\sigma}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
+\frac{\sum_{i=1}^{n}X_i-n\mu}{\sqrt{n}\,\sigma}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
 \text{或}\quad\sum_{i=1}^{n}X_i\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}(n\mu,n\sigma^{2})
 \end{gathered}
 $$
@@ -173,7 +173,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,X-np\,}{\sqrt{np(1-p)}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{X-np}{\sqrt{np(1-p)}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 實務上，當 $np\geqslant5$ 與 $n(1-p)\geqslant5$ 同時成立時，我們有
@@ -201,7 +201,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,X-\lambda\,}{\sqrt{\lambda}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{X-\lambda}{\sqrt{\lambda}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 實務上，當 $\lambda\geqslant9$ 時，我們有
@@ -210,7 +210,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,X-\lambda\,}{\sqrt{\lambda}}\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(\lambda,\lambda)
+\frac{X-\lambda}{\sqrt{\lambda}}\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(\lambda,\lambda)
 $$
 
 </div>
@@ -218,7 +218,7 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,X-\lambda\,}{\sqrt{\lambda}}\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
+\frac{X-\lambda}{\sqrt{\lambda}}\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
 \text{或}\quad X\xrightarrow[~\lambda\geqslant9~]{~\mathrm{a}~}\mathcal{N}(\lambda,\lambda)
 \end{gathered}
 $$
@@ -229,7 +229,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,X-\frac{r}{\,p\,}\,}{\sqrt{\frac{\,r(1-p)\,}{p^{2}}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{X-\frac{r}{p}}{\sqrt{\frac{r(1-p)}{p^{2}}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 實務上，當 $r$ 足夠大時，我們有
@@ -238,7 +238,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,X-\frac{r}{\,p\,}\,}{\sqrt{\frac{\,r(1-p)\,}{p^{2}}}}\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}\biggl(\frac{\,r\,}{p},\frac{\,r(1-p)\,}{p^{2}}\biggr)
+\frac{X-\frac{r}{p}}{\sqrt{\frac{r(1-p)}{p^{2}}}}\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}\biggl(\frac{r}{p},\frac{r(1-p)}{p^{2}}\biggr)
 $$
 
 </div>
@@ -246,8 +246,8 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,X-\frac{r}{\,p\,}\,}{\sqrt{\frac{\,r(1-p)\,}{p^{2}}}}\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
-\text{或}\quad X\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}\biggl(\frac{\,r\,}{p},\frac{\,r(1-p)\,}{p^{2}}\biggr)
+\frac{X-\frac{r}{p}}{\sqrt{\frac{r(1-p)}{p^{2}}}}\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
+\text{或}\quad X\xrightarrow[~r~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}\biggl(\frac{r}{p},\frac{r(1-p)}{p^{2}}\biggr)
 \end{gathered}
 $$
 
@@ -257,7 +257,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,X-\nu\,}{\sqrt{2\nu}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{X-\nu}{\sqrt{2\nu}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 實務上，當 $\nu$ 足夠大時，我們有
@@ -266,7 +266,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,X-\nu\,}{\sqrt{2\nu}}\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(\nu,2\nu)
+\frac{X-\nu}{\sqrt{2\nu}}\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(\nu,2\nu)
 $$
 
 </div>
@@ -274,7 +274,7 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,X-\nu\,}{\sqrt{2\nu}}\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
+\frac{X-\nu}{\sqrt{2\nu}}\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
 \text{或}\quad X\xrightarrow[~\nu~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(\nu,2\nu)
 \end{gathered}
 $$
@@ -285,7 +285,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,X-\alpha\beta\,}{\sqrt{\alpha\beta^{2}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{X-\alpha\beta}{\sqrt{\alpha\beta^{2}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 實務上，當 $\alpha$ 足夠大時，我們有
@@ -294,7 +294,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,X-\alpha\beta\,}{\sqrt{\alpha\beta^{2}}}\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(\alpha\beta,\alpha\beta^{2})
+\frac{X-\alpha\beta}{\sqrt{\alpha\beta^{2}}}\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\quad\text{或}\quad X\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(\alpha\beta,\alpha\beta^{2})
 $$
 
 </div>
@@ -302,7 +302,7 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,X-\alpha\beta\,}{\sqrt{\alpha\beta^{2}}}\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
+\frac{X-\alpha\beta}{\sqrt{\alpha\beta^{2}}}\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(0,1)\\[0.45em]
 \text{或}\quad X\xrightarrow[~\alpha~\text{夠大}~]{~\mathrm{a}~}\mathcal{N}(\alpha\beta,\alpha\beta^{2})
 \end{gathered}
 $$
@@ -327,7 +327,7 @@ $$
 Use the central limit theorem to show that
 
 $$
-\lim_{n\to\infty}\int_{0}^{n}e^{-t}\frac{t^{n-1}}{\,(n-1)!\,}\,dt=\frac{1}{\,2\,}
+\lim_{n\to\infty}\int_{0}^{n}e^{-t}\frac{t^{n-1}}{(n-1)!}\,dt=\frac{1}{2}
 $$
 
 </div>
@@ -335,13 +335,13 @@ $$
 可令 $T\sim\mathrm{Gamma}(\alpha=n,\ \beta=1)$ 服從伽瑪分配，則我們有
 
 $$
-\int_{0}^{n}e^{-t}\frac{t^{n-1}}{\,(n-1)!\,}\,dt=\mathbb{P}(T\leqslant n)
+\int_{0}^{n}e^{-t}\frac{t^{n-1}}{(n-1)!}\,dt=\mathbb{P}(T\leqslant n)
 $$
 
 又由於 $\mathbb{E}(T)=n$ 且 <span class="text-nowrap">$\mathrm{Var}(T)=n$，</span>由中央極限定理可知
 
 $$
-\frac{\,T-n\,}{\sqrt{n}}\dconv\mathcal{N}(0,1)
+\frac{T-n}{\sqrt{n}}\dconv\mathcal{N}(0,1)
 $$
 
 由此可得
@@ -350,9 +350,9 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}\int_{0}^{n}e^{-t}\frac{t^{n-1}}{\,(n-1)!\,}\,dt&=\lim_{n\to\infty}\mathbb{P}(T\leqslant n)\\[0.45em]
-&=\lim_{n\to\infty}\mathbb{P}\biggl(\frac{\,T-n\,}{\sqrt{n}}\leqslant\frac{\,n-n\,}{\sqrt{n}}\biggr)\\[0.45em]
-&=\Phi(0)=\frac{1}{\,2\,}
+\lim_{n\to\infty}\int_{0}^{n}e^{-t}\frac{t^{n-1}}{(n-1)!}\,dt&=\lim_{n\to\infty}\mathbb{P}(T\leqslant n)\\[0.45em]
+&=\lim_{n\to\infty}\mathbb{P}\biggl(\frac{T-n}{\sqrt{n}}\leqslant\frac{n-n}{\sqrt{n}}\biggr)\\[0.45em]
+&=\Phi(0)=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -361,10 +361,10 @@ $$
 
 $$
 \begin{aligned}
-&\lim_{n\to\infty}\int_{0}^{n}e^{-t}\frac{t^{n-1}}{\,(n-1)!\,}\,dt\\[0.3em]
+&\lim_{n\to\infty}\int_{0}^{n}e^{-t}\frac{t^{n-1}}{(n-1)!}\,dt\\[0.3em]
 &=\lim_{n\to\infty}\mathbb{P}(T\leqslant n)\\[0.3em]
-&=\lim_{n\to\infty}\mathbb{P}\biggl(\frac{\,T-n\,}{\sqrt{n}}\leqslant\frac{\,n-n\,}{\sqrt{n}}\biggr)\\[0.3em]
-&=\Phi(0)=\frac{1}{\,2\,}
+&=\lim_{n\to\infty}\mathbb{P}\biggl(\frac{T-n}{\sqrt{n}}\leqslant\frac{n-n}{\sqrt{n}}\biggr)\\[0.3em]
+&=\Phi(0)=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -382,13 +382,13 @@ Suppose a gambler bets $5$ dollars on each of $50$ independent fair games. Use t
 令 $X$ 表示 $50$ 次賭局中贏的次數，可知
 
 $$
-X\sim\mathrm{Bin}\biggl(50,\ p=\frac{1}{\,2\,}\biggr)
+X\sim\mathrm{Bin}\biggl(50,\ p=\frac{1}{2}\biggr)
 $$
 
 由題意敘述，輸超過 $75$ 元即表示 <span class="text-nowrap">$X-(50-X)<-15$，</span>其中 $(50-X)$ 表輸之次數。又由 CLT 延伸可知
 
 $$
-\frac{\,X-50\times\frac{1}{\,2\,}\,}{\sqrt{50\times\frac{1}{\,2\,}\times\bigl(1-\frac{1}{\,2\,}\bigr)}}\xrightarrow[~\text{CLT}~]{~\mathrm{a}~}\mathcal{N}(0,1)
+\frac{X-50\times\frac{1}{2}}{\sqrt{50\times\frac{1}{2}\times\bigl(1-\frac{1}{2}\bigr)}}\xrightarrow[~\text{CLT}~]{~\mathrm{a}~}\mathcal{N}(0,1)
 $$
 
 故所求為
@@ -398,7 +398,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(X-(50-X)<-15\bigr)&=\mathbb{P}(2X<35)=\mathbb{P}(X<17.5)\\[0.45em]
-&=\mathbb{P}\Biggl(\frac{\,X-50\times\frac{1}{\,2\,}\,}{\sqrt{50\times\frac{1}{\,2\,}\times\bigl(1-\frac{1}{\,2\,}\bigr)}}<\frac{\,17.5-50\times\frac{1}{\,2\,}\,}{\sqrt{50\times\frac{1}{\,2\,}\times\bigl(1-\frac{1}{\,2\,}\bigr)}}\Biggr)\\[0.45em]
+&=\mathbb{P}\Biggl(\frac{X-50\times\frac{1}{2}}{\sqrt{50\times\frac{1}{2}\times\bigl(1-\frac{1}{2}\bigr)}}<\frac{17.5-50\times\frac{1}{2}}{\sqrt{50\times\frac{1}{2}\times\bigl(1-\frac{1}{2}\bigr)}}\Biggr)\\[0.45em]
 &\fallingdotseq\mathbb{P}(Z<-2.12)=0.017
 \end{aligned}
 $$
@@ -410,8 +410,8 @@ $$
 \begin{aligned}
 &\mathbb{P}\bigl(X-(50-X)<-15\bigr)\\[0.3em]
 &=\mathbb{P}(2X<35)=\mathbb{P}(X<17.5)\\[0.3em]
-&=\mathbb{P}\Biggl(\frac{\,X-50\times\frac{1}{\,2\,}\,}{\sqrt{50\times\frac{1}{\,2\,}\times\bigl(1-\frac{1}{\,2\,}\bigr)}}\\[0.2em]
-&\qquad<\frac{\,17.5-50\times\frac{1}{\,2\,}\,}{\sqrt{50\times\frac{1}{\,2\,}\times\bigl(1-\frac{1}{\,2\,}\bigr)}}\Biggr)\\[0.3em]
+&=\mathbb{P}\Biggl(\frac{X-50\times\frac{1}{2}}{\sqrt{50\times\frac{1}{2}\times\bigl(1-\frac{1}{2}\bigr)}}\\[0.2em]
+&\qquad<\frac{17.5-50\times\frac{1}{2}}{\sqrt{50\times\frac{1}{2}\times\bigl(1-\frac{1}{2}\bigr)}}\Biggr)\\[0.3em]
 &\fallingdotseq\mathbb{P}(Z<-2.12)=0.017
 \end{aligned}
 $$
@@ -436,7 +436,7 @@ $$
 則由[指數分配](/lecture-notes/gamma-function-exponential-distribution/#def-exponential-distribution)的期望值與變異數可知
 
 $$
-\mathbb{E}(Y_i)=\frac{1}{\,\lambda\,},\quad\mathrm{Var}(Y_i)=\frac{1}{\,\lambda^{2}\,}
+\mathbb{E}(Y_i)=\frac{1}{\lambda},\quad\mathrm{Var}(Y_i)=\frac{1}{\lambda^{2}}
 $$
 
 由中央極限定理，我們可知
@@ -444,7 +444,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,\lambda X_n-n\,}{\sqrt{n}}=\frac{\,\sum_{i=1}^{n}Y_i-\frac{n}{\,\lambda\,}\,}{\sqrt{\frac{n}{\,\lambda^{2}\,}}}\dconv Z\sim\mathcal{N}(0,1)
+\frac{\lambda X_n-n}{\sqrt{n}}=\frac{\sum_{i=1}^{n}Y_i-\frac{n}{\lambda}}{\sqrt{\frac{n}{\lambda^{2}}}}\dconv Z\sim\mathcal{N}(0,1)
 $$
 
 </div>
@@ -452,7 +452,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,\lambda X_n-n\,}{\sqrt{n}}&=\frac{\,\sum_{i=1}^{n}Y_i-\frac{n}{\,\lambda\,}\,}{\sqrt{\frac{n}{\,\lambda^{2}\,}}}\\[0.45em]
+\frac{\lambda X_n-n}{\sqrt{n}}&=\frac{\sum_{i=1}^{n}Y_i-\frac{n}{\lambda}}{\sqrt{\frac{n}{\lambda^{2}}}}\\[0.45em]
 &\dconv Z\sim\mathcal{N}(0,1)
 \end{aligned}
 $$
@@ -573,25 +573,25 @@ $$
 X_1,X_2,\ldots,X_{300}\iidto\mathrm{Ber}(p=0.4)
 $$
 
-表示該次抽樣的 $300$ 個樣本，並令 $\hat{p}=\frac{1}{\,300\,}\sum_{i=1}^{300}X_i$ 為樣本比例，則由[線性組合的變異數](/lecture-notes/variance-of-linear-combination/#thm-covar-proper2)可得
+表示該次抽樣的 $300$ 個樣本，並令 $\hat{p}=\frac{1}{300}\sum_{i=1}^{300}X_i$ 為樣本比例，則由[線性組合的變異數](/lecture-notes/variance-of-linear-combination/#thm-covar-proper2)可得
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(\hat{p})=\frac{1}{\,300\,}\sum_{i=1}^{300}\mathbb{E}(X_i)=0.4,\quad\mathrm{Var}(\hat{p})=\frac{1}{\,300^{2}\,}\sum_{i=1}^{300}\mathrm{Var}(X_i)=\frac{\,0.4\times0.6\,}{300}
+\mathbb{E}(\hat{p})=\frac{1}{300}\sum_{i=1}^{300}\mathbb{E}(X_i)=0.4,\quad\mathrm{Var}(\hat{p})=\frac{1}{300^{2}}\sum_{i=1}^{300}\mathrm{Var}(X_i)=\frac{0.4\times0.6}{300}
 $$
 
 </div>
 <div class="topic-math-layout topic-math-layout--mobile" markdown="1">
 
 $$
-\mathbb{E}(\hat{p})=\frac{1}{\,300\,}\sum_{i=1}^{300}\mathbb{E}(X_i)=0.4
+\mathbb{E}(\hat{p})=\frac{1}{300}\sum_{i=1}^{300}\mathbb{E}(X_i)=0.4
 $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(\hat{p})&=\frac{1}{\,300^{2}\,}\sum_{i=1}^{300}\mathrm{Var}(X_i)\\[0.2em]
-&=\frac{\,0.4\times0.6\,}{300}
+\mathrm{Var}(\hat{p})&=\frac{1}{300^{2}}\sum_{i=1}^{300}\mathrm{Var}(X_i)\\[0.2em]
+&=\frac{0.4\times0.6}{300}
 \end{aligned}
 $$
 
@@ -666,13 +666,13 @@ $$
 
 ## 本篇小結
 
-本篇處理的是中央極限定理在有限樣本之下的用法。$n\to\infty$ 這個條件實務上無法達成，但中央極限定理本身描述的是一個逐步逼近的過程，因此只要 $n$ 足夠大，直接以標準常態計算所得的機率就落在可允許的誤差範圍之內，這時稱標準常態分配是 $\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}$ 的漸近分配。這個記法並不嚴謹，使用時仍應由中央極限定理出發，依「寫出所求、由定理得到分配收斂、在有限而足夠大的 $n$ 之下改以標準常態計算」這三個步驟處理，[Example 5.21](#ex-uniform-sum-normal-approximation) 即為一次完整的示範。
+本篇處理的是中央極限定理在有限樣本之下的用法。$n\to\infty$ 這個條件實務上無法達成，但中央極限定理本身描述的是一個逐步逼近的過程，因此只要 $n$ 足夠大，直接以標準常態計算所得的機率就落在可允許的誤差範圍之內，這時稱標準常態分配是 $\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$ 的漸近分配。這個記法並不嚴謹，使用時仍應由中央極限定理出發，依「寫出所求、由定理得到分配收斂、在有限而足夠大的 $n$ 之下改以標準常態計算」這三個步驟處理，[Example 5.21](#ex-uniform-sum-normal-approximation) 即為一次完整的示範。
 
 標準化的結構之所以不可任意更動，是因為 $n\to\infty$ 時分子與分母原本會一起退化或一起發散，兩者斂散的速率相同，退化或發散的情形才得以相互抵銷。但在 $n$ 有限的漸近結果之下，反標準化不會遇到這個困擾，因而樣本平均數有 $\overline{X}\xrightarrow[~n~\text{足夠大}~]{~\mathrm{a}~}\mathcal{N}\bigl(\mu,\frac{\sigma^{2}}{n}\bigr)$ 這個近似，樣本和也有相應的兩種寫法。要留意的是，這些都是近似的結果，不是確切服從常態分配。
 
 由於近似的來源是樣本平均數與樣本和，具有可加性的分配便都可以依同一套作法處理，二項分配在 $np\geqslant5$ 且 <span class="text-nowrap">$n(1-p)\geqslant5$、</span>卜瓦松分配在 <span class="text-nowrap">$\lambda\geqslant9$、</span>負二項分配在 $r$ 足夠大、卡方分配在 $\nu$ 足夠大、伽瑪分配在 $\alpha$ 足夠大時，各自以其期望值與變異數作為近似常態分配的參數。至於 $n$ 要多大才夠，並沒有標準的說法，實務上普遍以 $n\geqslant30$ 作為大樣本的分界點。
 
-四道例題分別示範四種用法。[Example 5.22](#ex-gamma-integral-limit) 把一個伽瑪分配的積分認成機率 <span class="text-nowrap">$\mathbb{P}(T\leqslant n)$，</span>再由中央極限定理得到 <span class="text-nowrap">$\Phi(0)=\frac{1}{\,2\,}$；</span>[Example 5.23](#ex-fair-game-loss-approximation) 把「輸超過 $75$ 元」翻譯成二項變數的不等式再作常態近似；[Example 5.24](#ex-gamma-clt) 把 $\mathrm{Gamma}(n,\lambda)$ 拆成 $n$ 個指數變數的和，$(\lambda X_n-n)/\sqrt{n}$ 因而正是標準化的形式；[Example 5.25](#ex-binomial-poisson-and-normal-approximations) 則把二項分配的兩種近似並列，$p$ 很小而 $np$ 為定值時用卜瓦松近似，$p$ 不極端時用常態近似。
+四道例題分別示範四種用法。[Example 5.22](#ex-gamma-integral-limit) 把一個伽瑪分配的積分認成機率 <span class="text-nowrap">$\mathbb{P}(T\leqslant n)$，</span>再由中央極限定理得到 <span class="text-nowrap">$\Phi(0)=\frac{1}{2}$；</span>[Example 5.23](#ex-fair-game-loss-approximation) 把「輸超過 $75$ 元」翻譯成二項變數的不等式再作常態近似；[Example 5.24](#ex-gamma-clt) 把 $\mathrm{Gamma}(n,\lambda)$ 拆成 $n$ 個指數變數的和，$(\lambda X_n-n)/\sqrt{n}$ 因而正是標準化的形式；[Example 5.25](#ex-binomial-poisson-and-normal-approximations) 則把二項分配的兩種近似並列，$p$ 很小而 $np$ 為定值時用卜瓦松近似，$p$ 不極端時用常態近似。
 
 最後的 [Theorem 5.9](#thm-continuity-correction) 處理的是以連續隨機變數近似定義在連續整數上的離散隨機變數時，區間端點應該放在哪裡。嚴格不等式的兩端各向內挪 <span class="text-nowrap">$0.5$、</span>非嚴格不等式的兩端各向外挪 <span class="text-nowrap">$0.5$，</span>單點機率則換成寬度為 $1$ 的區間。[Example 5.26](#ex-sample-proportion-continuity-correction) 把同一個樣本比例的機率算了兩次，未經校正時得 <span class="text-nowrap">$0.922$，</span>經連續性校正之後得 <span class="text-nowrap">$0.932$。</span>
 

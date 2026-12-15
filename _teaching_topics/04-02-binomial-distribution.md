@@ -45,7 +45,7 @@ $0<p<1$ 為伯努利實驗中，成功類的發生機率。
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig X}(x)=\binom{n}{x}p^{x}(1-p)^{n-x}=\binom{n}{x}p^{x}q^{n-x},\ x=0,1,\ldots,n
+p_{\sssig X}(x)=\binom{n}{x}\,p^{x}(1-p)^{n-x}=\binom{n}{x}\,p^{x}q^{n-x},\ x=0,1,\ldots,n
 $$
 
 </div>
@@ -53,8 +53,8 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X}(x)&=\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.45em]
-&=\binom{n}{x}p^{x}q^{n-x},\ x=0,1,\ldots,n
+p_{\sssig X}(x)&=\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.45em]
+&=\binom{n}{x}\,p^{x}q^{n-x},\ x=0,1,\ldots,n
 \end{aligned}
 $$
 
@@ -107,7 +107,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)=\sum_{x=0}^{n}\binom{n}{x}p^{x}(1-p)^{n-x}=\bigl[p+(1-p)\bigr]^{n}=1
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)=\sum_{x=0}^{n}\binom{n}{x}\,p^{x}(1-p)^{n-x}=\bigl[p+(1-p)\bigr]^{n}=1
 $$
 
 </div>
@@ -115,7 +115,7 @@ $$
 
 $$
 \begin{aligned}
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=0}^{n}\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.45em]
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=0}^{n}\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.45em]
 &=\bigl[p+(1-p)\bigr]^{n}=1
 \end{aligned}
 $$
@@ -128,7 +128,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=0}^{n}x\binom{n}{x}p^{x}(1-p)^{n-x}=\sum_{x=0}^{n}x\frac{n!}{x!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
+\mathbb{E}(X)&=\sum_{x=0}^{n}x\binom{n}{x}\,p^{x}(1-p)^{n-x}=\sum_{x=0}^{n}x\frac{n!}{x!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
 &=\sum_{x=1}^{n}\frac{n!}{(x-1)!(n-x)!}p^{x}(1-p)^{n-x}=np\sum_{x=1}^{n}\frac{(n-1)!}{(x-1)!(n-x)!}p^{x-1}(1-p)^{n-x}\\[0.45em]
 &=np\bigl[p+(1-p)\bigr]^{n-1}=np\times1^{n-1}=np
 \end{aligned}
@@ -139,7 +139,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=0}^{n}x\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.45em]
+\mathbb{E}(X)&=\sum_{x=0}^{n}x\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.45em]
 &=\sum_{x=0}^{n}x\frac{n!}{x!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
 &=\sum_{x=1}^{n}\frac{n!}{(x-1)!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
 &=np\sum_{x=1}^{n}\frac{(n-1)!}{(x-1)!(n-x)!}\\[0.25em]
@@ -157,7 +157,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=0}^{n}x(x-1)\binom{n}{x}p^{x}(1-p)^{n-x}=\sum_{x=0}^{n}x(x-1)\frac{n!}{x!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
+\mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=0}^{n}x(x-1)\binom{n}{x}\,p^{x}(1-p)^{n-x}=\sum_{x=0}^{n}x(x-1)\frac{n!}{x!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
 &=n(n-1)p^{2}\sum_{x=2}^{n}\frac{(n-2)!}{(x-2)!(n-x)!}p^{x-2}(1-p)^{n-x}\\[0.45em]
 &=n(n-1)p^{2}\bigl[p+(1-p)\bigr]^{n-2}=n(n-1)p^{2}
 \end{aligned}
@@ -168,7 +168,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[&X(X-1)\bigr]=\sum_{x=0}^{n}x(x-1)\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.45em]
+\mathbb{E}\bigl[&X(X-1)\bigr]=\sum_{x=0}^{n}x(x-1)\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.45em]
 &=\sum_{x=0}^{n}x(x-1)\frac{n!}{x!(n-x)!}p^{x}(1-p)^{n-x}\\[0.45em]
 &=n(n-1)p^{2}\sum_{x=2}^{n}\frac{(n-2)!}{(x-2)!(n-x)!}\\[0.25em]
 &\qquad\qquad  p^{x-2}(1-p)^{n-x}\\[0.45em]
@@ -231,7 +231,7 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=0}^{n}e^{tx}\binom{n}{x}p^{x}(1-p)^{n-x}=\sum_{x=0}^{n}\binom{n}{x}\bigl(pe^{t}\bigr)^{x}(1-p)^{n-x}\\[0.45em]
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=0}^{n}e^{tx}\binom{n}{x}\,p^{x}(1-p)^{n-x}=\sum_{x=0}^{n}\binom{n}{x}\,\bigl(pe^{t}\bigr)^{x}(1-p)^{n-x}\\[0.45em]
 &=\bigl[pe^{t}+(1-p)\bigr]^{n}=\bigl(pe^{t}+q\bigr)^{n},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -242,8 +242,8 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.45em]
-&=\sum_{x=0}^{n}e^{tx}\binom{n}{x}p^{x}(1-p)^{n-x}\\[0.45em]
-&=\sum_{x=0}^{n}\binom{n}{x}\bigl(pe^{t}\bigr)^{x}(1-p)^{n-x}\\[0.45em]
+&=\sum_{x=0}^{n}e^{tx}\binom{n}{x}\,p^{x}(1-p)^{n-x}\\[0.45em]
+&=\sum_{x=0}^{n}\binom{n}{x}\,\bigl(pe^{t}\bigr)^{x}(1-p)^{n-x}\\[0.45em]
 &=\bigl[pe^{t}+(1-p)\bigr]^{n}\\[0.25em]
 &=\bigl(pe^{t}+q\bigr)^{n},\ t\in\mathbb{R}
 \end{aligned}
@@ -372,7 +372,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ p_{\sssig X}(x)=\binom{16}{x}(0.75)^{x}(0.25)^{16-x},\ x=0,1,\ldots,16
+\Longrightarrow\ p_{\sssig X}(x)=\binom{16}{x}\,(0.75)^{x}(0.25)^{16-x},\ x=0,1,\ldots,16
 $$
 
 </div>
@@ -380,7 +380,7 @@ $$
 
 $$
 \begin{aligned}
-&\Longrightarrow\ p_{\sssig X}(x)=\binom{16}{x}(0.75)^{x}(0.25)^{16-x},\\[0.25em]
+&\Longrightarrow\ p_{\sssig X}(x)=\binom{16}{x}\,(0.75)^{x}(0.25)^{16-x},\\[0.25em]
 &\qquad\qquad x=0,1,\ldots,16
 \end{aligned}
 $$
@@ -434,7 +434,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant1)=1-\mathbb{P}(X=0)=1-\binom{8}{0}(1-0.03)^{8}=1-(0.97)^{8}\fallingdotseq0.2163
+\mathbb{P}(X\geqslant1)=1-\mathbb{P}(X=0)=1-\binom{8}{0}\,(1-0.03)^{8}=1-(0.97)^{8}\fallingdotseq0.2163
 $$
 
 </div>
@@ -443,7 +443,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant1)&=1-\mathbb{P}(X=0)\\[0.45em]
-&=1-\binom{8}{0}(1-0.03)^{8}\\[0.45em]
+&=1-\binom{8}{0}\,(1-0.03)^{8}\\[0.45em]
 &=1-(0.97)^{8}\fallingdotseq0.2163
 \end{aligned}
 $$
@@ -470,7 +470,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant7)=\mathbb{P}(X=7)+\mathbb{P}(X=8)=\binom{8}{7}(0.6)^{7}(0.4)^{1}+\binom{8}{8}(0.6)^{8}(0.4)^{0}\fallingdotseq0.1064
+\mathbb{P}(X\geqslant7)=\mathbb{P}(X=7)+\mathbb{P}(X=8)=\binom{8}{7}\,(0.6)^{7}(0.4)^{1}+\binom{8}{8}\,(0.6)^{8}(0.4)^{0}\fallingdotseq0.1064
 $$
 
 </div>
@@ -479,8 +479,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant7)&=\mathbb{P}(X=7)+\mathbb{P}(X=8)\\[0.45em]
-&=\binom{8}{7}(0.6)^{7}(0.4)^{1}\\[0.25em]
-&\qquad+\binom{8}{8}(0.6)^{8}(0.4)^{0}\\[0.45em]
+&=\binom{8}{7}\,(0.6)^{7}(0.4)^{1}\\[0.25em]
+&\qquad+\binom{8}{8}\,(0.6)^{8}(0.4)^{0}\\[0.45em]
 &\fallingdotseq0.1064
 \end{aligned}
 $$
@@ -512,7 +512,7 @@ Y=\left\lbrace
 \right.
 $$
 
-表示挑選到的硬幣，則依題意可令 $Y\sim\mathrm{Ber}\bigl(\frac{1}{\,2\,}\bigr)$ 這一分配，且有
+表示挑選到的硬幣，則依題意可令 $Y\sim\mathrm{Ber}\bigl(\frac{1}{2}\bigr)$ 這一分配，且有
 {: .topic-paren-cont}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
@@ -539,7 +539,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\mathbb{E}\bigl[\mathbb{E}(X\mid Y)\bigr]=100\times0.5\times\frac{1}{\,2\,}+100\times0.25\times\frac{1}{\,2\,}=37.5
+\mathbb{E}(X)=\mathbb{E}\bigl[\mathbb{E}(X\mid Y)\bigr]=100\times0.5\times\frac{1}{2}+100\times0.25\times\frac{1}{2}=37.5
 $$
 
 </div>
@@ -548,8 +548,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\mathbb{E}\bigl[\mathbb{E}(X\mid Y)\bigr]\\[0.45em]
-&=100\times0.5\times\frac{1}{\,2\,}\\[0.25em]
-&\qquad+100\times0.25\times\frac{1}{\,2\,}\\[0.45em]
+&=100\times0.5\times\frac{1}{2}\\[0.25em]
+&\qquad+100\times0.25\times\frac{1}{2}\\[0.45em]
 &=37.5
 \end{aligned}
 $$
@@ -571,13 +571,13 @@ Assume that the distribution of $N$ is <span class="text-nowrap">$\mathrm{Bin}(m
 
 $$
 \begin{aligned}
-p_{\sssig Y}(y)&=\mathbb{E}\bigl[p_{\sssig Y\mid N}(y\mid N)\bigr]=\sum_{n=y}^{m}\binom{n}{y}q^{y}(1-q)^{n-y}\times\binom{m}{n}p^{n}(1-p)^{m-n}\\[0.45em]
-&=\sum_{n=y}^{m}\frac{n!}{\,y!(n-y)!\,}q^{y}(1-q)^{n-y}\times\frac{m!}{\,n!(m-n)!\,}p^{n}(1-p)^{m-n}\\[0.45em]
-&=\frac{m!}{\,(m-y)!\,y!\,}q^{y}(1-q)^{-y}\sum_{n=y}^{m}\frac{(m-y)!}{\,(n-y)!(m-n)!\,}\bigl[p(1-q)\bigr]^{n}(1-p)^{m-n}\\[0.45em]
-&=\frac{m!}{\,(m-y)!\,y!\,}q^{y}(1-q)^{-y}\bigl[p(1-q)\bigr]^{y}\\[0.25em]
-&\qquad \times\sum_{n=y}^{m}\frac{(m-y)!}{\,(n-y)!(m-n)!\,}\bigl[p(1-q)\bigr]^{n-y}(1-p)^{m-n}\\[0.45em]
-&=\frac{m!}{\,(m-y)!\,y!\,}(pq)^{y}\times\bigl[p(1-q)+(1-p)\bigr]^{m-y}\\[0.45em]
-&=\binom{m}{y}(pq)^{y}(1-pq)^{m-y},\ y=0,1,2,\ldots,m
+p_{\sssig Y}(y)&=\mathbb{E}\bigl[p_{\sssig Y\mid N}(y\mid N)\bigr]=\sum_{n=y}^{m}\binom{n}{y}\,q^{y}(1-q)^{n-y}\times\binom{m}{n}\,p^{n}(1-p)^{m-n}\\[0.45em]
+&=\sum_{n=y}^{m}\frac{n!}{y!(n-y)!}q^{y}(1-q)^{n-y}\times\frac{m!}{n!(m-n)!}p^{n}(1-p)^{m-n}\\[0.45em]
+&=\frac{m!}{(m-y)!\,y!}q^{y}(1-q)^{-y}\sum_{n=y}^{m}\frac{(m-y)!}{(n-y)!(m-n)!}\bigl[p(1-q)\bigr]^{n}(1-p)^{m-n}\\[0.45em]
+&=\frac{m!}{(m-y)!\,y!}q^{y}(1-q)^{-y}\bigl[p(1-q)\bigr]^{y}\\[0.25em]
+&\qquad \times\sum_{n=y}^{m}\frac{(m-y)!}{(n-y)!(m-n)!}\bigl[p(1-q)\bigr]^{n-y}(1-p)^{m-n}\\[0.45em]
+&=\frac{m!}{(m-y)!\,y!}(pq)^{y}\times\bigl[p(1-q)+(1-p)\bigr]^{m-y}\\[0.45em]
+&=\binom{m}{y}\,(pq)^{y}(1-pq)^{m-y},\ y=0,1,2,\ldots,m
 \end{aligned}
 $$
 
@@ -587,19 +587,19 @@ $$
 $$
 \begin{aligned}
 p_{\sssig Y}(y)&=\mathbb{E}\bigl[p_{\sssig Y\mid N}(y\mid N)\bigr]\\[0.45em]
-&=\sum_{n=y}^{m}\binom{n}{y}q^{y}(1-q)^{n-y}\\[0.25em]
-&\qquad\qquad \times\binom{m}{n}p^{n}(1-p)^{m-n}\\[0.45em]
-&=\sum_{n=y}^{m}\frac{n!}{\,y!(n-y)!\,}q^{y}(1-q)^{n-y}\\[0.25em]
-&\qquad\qquad \times\frac{m!}{\,n!(m-n)!\,}p^{n}(1-p)^{m-n}\\[0.45em]
-&=\frac{m!}{\,(m-y)!\,y!\,}q^{y}(1-q)^{-y}\\[0.25em]
-&\qquad \sum_{n=y}^{m}\frac{(m-y)!}{\,(n-y)!(m-n)!\,}\\[0.25em]
+&=\sum_{n=y}^{m}\binom{n}{y}\,q^{y}(1-q)^{n-y}\\[0.25em]
+&\qquad\qquad \times\binom{m}{n}\,p^{n}(1-p)^{m-n}\\[0.45em]
+&=\sum_{n=y}^{m}\frac{n!}{y!(n-y)!}q^{y}(1-q)^{n-y}\\[0.25em]
+&\qquad\qquad \times\frac{m!}{n!(m-n)!}p^{n}(1-p)^{m-n}\\[0.45em]
+&=\frac{m!}{(m-y)!\,y!}q^{y}(1-q)^{-y}\\[0.25em]
+&\qquad \sum_{n=y}^{m}\frac{(m-y)!}{(n-y)!(m-n)!}\\[0.25em]
 &\qquad\qquad \bigl[p(1-q)\bigr]^{n}(1-p)^{m-n}\\[0.45em]
-&=\frac{m!}{\,(m-y)!\,y!\,}q^{y}(1-q)^{-y}\bigl[p(1-q)\bigr]^{y}\\[0.25em]
-&\qquad \times\sum_{n=y}^{m}\frac{(m-y)!}{\,(n-y)!(m-n)!\,}\\[0.25em]
+&=\frac{m!}{(m-y)!\,y!}q^{y}(1-q)^{-y}\bigl[p(1-q)\bigr]^{y}\\[0.25em]
+&\qquad \times\sum_{n=y}^{m}\frac{(m-y)!}{(n-y)!(m-n)!}\\[0.25em]
 &\qquad\qquad \bigl[p(1-q)\bigr]^{n-y}(1-p)^{m-n}\\[0.45em]
-&=\frac{m!}{\,(m-y)!\,y!\,}(pq)^{y}\\[0.25em]
+&=\frac{m!}{(m-y)!\,y!}(pq)^{y}\\[0.25em]
 &\qquad\qquad \times\bigl[p(1-q)+(1-p)\bigr]^{m-y}\\[0.45em]
-&=\binom{m}{y}(pq)^{y}(1-pq)^{m-y},\\[0.25em]
+&=\binom{m}{y}\,(pq)^{y}(1-pq)^{m-y},\\[0.25em]
 &\qquad\qquad y=0,1,2,\ldots,m
 \end{aligned}
 $$
@@ -630,7 +630,7 @@ Suppose that $X_1$ and $X_2$ are independent random variables with moment-genera
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\Bigl(\frac{1}{\,3\,}+\frac{2}{\,3\,}e^{t}\Bigr)^{4}\quad \text{and}\quad \frac{2}{\,5\,}e^{t}+\frac{1}{\,5\,}e^{2t}+\frac{2}{\,5\,}e^{3t}
+\Bigl(\frac{1}{3}+\frac{2}{3}\,e^{t}\Bigr)^{4}\quad \text{and}\quad \frac{2}{5}\,e^{t}+\frac{1}{5}\,e^{2t}+\frac{2}{5}\,e^{3t}
 $$
 
 </div>
@@ -638,8 +638,8 @@ $$
 
 $$
 \begin{gathered}
-\Bigl(\frac{1}{\,3\,}+\frac{2}{\,3\,}e^{t}\Bigr)^{4}\\[0.35em]
-\text{and}\quad \frac{2}{\,5\,}e^{t}+\frac{1}{\,5\,}e^{2t}+\frac{2}{\,5\,}e^{3t}
+\Bigl(\frac{1}{3}+\frac{2}{3}\,e^{t}\Bigr)^{4}\\[0.35em]
+\text{and}\quad \frac{2}{5}\,e^{t}+\frac{1}{5}\,e^{2t}+\frac{2}{5}\,e^{3t}
 \end{gathered}
 $$
 
@@ -653,14 +653,14 @@ respectively. Find
 </ol>
 </div>
 
-(1) 依 mgf 的唯一性可知 $X_1\sim\mathrm{Bin}\bigl(4,\ \frac{2}{\,3\,}\bigr)$ 這項結果，另外隨機變數 $X_2$ 的機率質量函數為
+(1) 依 mgf 的唯一性可知 $X_1\sim\mathrm{Bin}\bigl(4,\ \frac{2}{3}\bigr)$ 這項結果，另外隨機變數 $X_2$ 的機率質量函數為
 {: .topic-paren-item}
 
 $$
 p_{\sssig X_2}(x_2)=\left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{2}{\,5\,}, & x_2=1,3\\[0.7em]
-\dfrac{1}{\,5\,}, & x_2=2
+\dfrac{2}{5}, & x_2=1,3\\[0.7em]
+\dfrac{1}{5}, & x_2=2
 \end{array}
 \right.
 $$
@@ -674,9 +674,9 @@ $$
 \begin{aligned}
 \mathbb{P}(X_1+X_2=4)&=p_{\sssig X_1X_2}(1,3)+p_{\sssig X_1X_2}(2,2)+p_{\sssig X_1X_2}(3,1)\\[0.45em]
 &=p_{\sssig X_1}(1)\,p_{\sssig X_2}(3)+p_{\sssig X_1}(2)\,p_{\sssig X_2}(2)+p_{\sssig X_1}(3)\,p_{\sssig X_2}(1)\\[0.45em]
-&=\binom{4}{1}\Bigl(\frac{2}{\,3\,}\Bigr)^{1}\Bigl(\frac{1}{\,3\,}\Bigr)^{3}\times\frac{2}{\,5\,}+\binom{4}{2}\Bigl(\frac{2}{\,3\,}\Bigr)^{2}\Bigl(\frac{1}{\,3\,}\Bigr)^{2}\times\frac{1}{\,5\,}\\[0.45em]
-&\qquad +\binom{4}{3}\Bigl(\frac{2}{\,3\,}\Bigr)^{3}\Bigl(\frac{1}{\,3\,}\Bigr)^{1}\times\frac{2}{\,5\,}\\[0.45em]
-&=\frac{104}{\,405\,}
+&=\binom{4}{1}\,\Bigl(\frac{2}{3}\Bigr)^{1}\Bigl(\frac{1}{3}\Bigr)^{3}\times\frac{2}{5}+\binom{4}{2}\,\Bigl(\frac{2}{3}\Bigr)^{2}\Bigl(\frac{1}{3}\Bigr)^{2}\times\frac{1}{5}\\[0.45em]
+&\qquad +\binom{4}{3}\,\Bigl(\frac{2}{3}\Bigr)^{3}\Bigl(\frac{1}{3}\Bigr)^{1}\times\frac{2}{5}\\[0.45em]
+&=\frac{104}{405}
 \end{aligned}
 $$
 
@@ -689,10 +689,10 @@ $$
 &\qquad\qquad +p_{\sssig X_1X_2}(3,1)\\[0.45em]
 &=p_{\sssig X_1}(1)\,p_{\sssig X_2}(3)+p_{\sssig X_1}(2)\,p_{\sssig X_2}(2)\\[0.25em]
 &\qquad\qquad +p_{\sssig X_1}(3)\,p_{\sssig X_2}(1)\\[0.45em]
-&=\binom{4}{1}\Bigl(\frac{2}{\,3\,}\Bigr)^{1}\Bigl(\frac{1}{\,3\,}\Bigr)^{3}\times\frac{2}{\,5\,}\\[0.25em]
-&\qquad +\binom{4}{2}\Bigl(\frac{2}{\,3\,}\Bigr)^{2}\Bigl(\frac{1}{\,3\,}\Bigr)^{2}\times\frac{1}{\,5\,}\\[0.25em]
-&\qquad +\binom{4}{3}\Bigl(\frac{2}{\,3\,}\Bigr)^{3}\Bigl(\frac{1}{\,3\,}\Bigr)^{1}\times\frac{2}{\,5\,}\\[0.45em]
-&=\frac{104}{\,405\,}
+&=\binom{4}{1}\,\Bigl(\frac{2}{3}\Bigr)^{1}\Bigl(\frac{1}{3}\Bigr)^{3}\times\frac{2}{5}\\[0.25em]
+&\qquad +\binom{4}{2}\,\Bigl(\frac{2}{3}\Bigr)^{2}\Bigl(\frac{1}{3}\Bigr)^{2}\times\frac{1}{5}\\[0.25em]
+&\qquad +\binom{4}{3}\,\Bigl(\frac{2}{3}\Bigr)^{3}\Bigl(\frac{1}{3}\Bigr)^{1}\times\frac{2}{5}\\[0.45em]
+&=\frac{104}{405}
 \end{aligned}
 $$
 
@@ -704,7 +704,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig Y}(t)=M_{\sssig X_1}(2t)\,M_{\sssig X_2}(-3t)=\Bigl(\frac{1}{\,3\,}+\frac{2}{\,3\,}e^{2t}\Bigr)^{4}\times\Bigl(\frac{2}{\,5\,}e^{-3t}+\frac{1}{\,5\,}e^{-6t}+\frac{2}{\,5\,}e^{-9t}\Bigr)
+M_{\sssig Y}(t)=M_{\sssig X_1}(2t)\,M_{\sssig X_2}(-3t)=\Bigl(\frac{1}{3}+\frac{2}{3}\,e^{2t}\Bigr)^{4}\times\Bigl(\frac{2}{5}\,e^{-3t}+\frac{1}{5}\,e^{-6t}+\frac{2}{5}\,e^{-9t}\Bigr)
 $$
 
 </div>
@@ -713,8 +713,8 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=M_{\sssig X_1}(2t)\,M_{\sssig X_2}(-3t)\\[0.45em]
-&=\Bigl(\frac{1}{\,3\,}+\frac{2}{\,3\,}e^{2t}\Bigr)^{4}\\[0.25em]
-&\qquad\times\Bigl(\frac{2}{\,5\,}e^{-3t}+\frac{1}{\,5\,}e^{-6t}+\frac{2}{\,5\,}e^{-9t}\Bigr)
+&=\Bigl(\frac{1}{3}+\frac{2}{3}\,e^{2t}\Bigr)^{4}\\[0.25em]
+&\qquad\times\Bigl(\frac{2}{5}\,e^{-3t}+\frac{1}{5}\,e^{-6t}+\frac{2}{5}\,e^{-9t}\Bigr)
 \end{aligned}
 $$
 
@@ -724,7 +724,7 @@ $$
 
 ## 本篇小結
 
-[Definition 4.3](#def-binomial) 把伯努利分配推廣到 $n$ 次實驗，其中 $X$ 記錄 $n$ 次伯努利實驗中成功的次數，值域為 <span class="text-nowrap">$\lbrace\,0,1,\ldots,n\,\rbrace$，</span>機率函數為 <span class="text-nowrap">$\binom{n}{x}p^{x}q^{n-x}$，</span>其中的組合數對應「哪幾次成功」的選法，而 $n$ 是一個固定的常數，不是參數。證明的四個步驟依序驗證機率函數的加總為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=np$、</span>再以階乘動差 $\mathbb{E}\bigl[X(X-1)\bigr]=n(n-1)p^{2}$ 得到 $\mathbb{E}\bigl(X^{2}\bigr)$ 進而算出 <span class="text-nowrap">$\mathrm{Var}(X)=npq$，</span>最後直接由定義求得 $M_{\sssig X}(t)=\bigl(pe^{t}+q\bigr)^{n}$ 這一式。其中機率函數的加總、兩個動差的計算與動差母函數的推導，都用到 [Theorem 2.18](/lecture-notes/moment-system/#thm-binomial) 的二項式定理。
+[Definition 4.3](#def-binomial) 把伯努利分配推廣到 $n$ 次實驗，其中 $X$ 記錄 $n$ 次伯努利實驗中成功的次數，值域為 <span class="text-nowrap">$\lbrace\,0,1,\ldots,n\,\rbrace$，</span>機率函數為 <span class="text-nowrap">$\binom{n}{x}\,p^{x}q^{n-x}$，</span>其中的組合數對應「哪幾次成功」的選法，而 $n$ 是一個固定的常數，不是參數。證明的四個步驟依序驗證機率函數的加總為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=np$、</span>再以階乘動差 $\mathbb{E}\bigl[X(X-1)\bigr]=n(n-1)p^{2}$ 得到 $\mathbb{E}\bigl(X^{2}\bigr)$ 進而算出 <span class="text-nowrap">$\mathrm{Var}(X)=npq$，</span>最後直接由定義求得 $M_{\sssig X}(t)=\bigl(pe^{t}+q\bigr)^{n}$ 這一式。其中機率函數的加總、兩個動差的計算與動差母函數的推導，都用到 [Theorem 2.18](/lecture-notes/moment-system/#thm-binomial) 的二項式定理。
 
 定義之後的幾點說明依序涵蓋 $n=1$ 時二項分配即為伯努利分配、成功機率相同且彼此獨立的兩個二項變數相加仍為二項分配 (可加性)、機率函數中的組合數所對應的直觀意義，以及 $p$ 的大小決定分配的形狀，$p$ 大於、等於、小於 $0.5$ 時分別為左偏、對稱與右偏。可加性的證明只需把兩個 mgf 相乘，指數因而相加，再由 mgf 的唯一性辨識出結果；同一個論證也給出 $n$ 個獨立且同分配的伯努利變數相加後即服從二項分配。
 

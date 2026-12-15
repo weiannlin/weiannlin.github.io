@@ -52,17 +52,17 @@ $$
 \mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]\leqslant 1+\sqrt{1-\rho^{2}}
 $$
 
-[Hint: Use the fact that $\max(a, b)=\frac{1}{\,2\,}\bigl(\lvert a+b\rvert+\lvert a-b\rvert\bigr)$ for all $a, b\geqslant 0$ and the Cauchy-Schwarz inequality.]
+[Hint: Use the fact that $\max(a, b)=\frac{1}{2}\bigl(\lvert a+b\rvert+\lvert a-b\rvert\bigr)$ for all $a, b\geqslant 0$ and the Cauchy-Schwarz inequality.]
 </div>
 
-由於 $\max(a, b)$ $=$ $\frac{1}{\,2\,}\bigl(\lvert a+b\rvert+\lvert a-b\rvert\bigr)$ 這條等式在 $a, b \geqslant 0$ 之下成立，故知道
+由於 $\max(a, b)$ $=$ $\frac{1}{2}\bigl(\lvert a+b\rvert+\lvert a-b\rvert\bigr)$ 這條等式在 $a, b \geqslant 0$ 之下成立，故知道
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]&=\mathbb{E}\Bigl[\frac{1}{\,2\,}\bigl(\lvert X^{2}+Y^{2}\rvert+\lvert X^{2}-Y^{2}\rvert\bigr)\Bigr]=\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert X^{2}+Y^{2}\rvert\bigr]+\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert X^{2}-Y^{2}\rvert\bigr]\\[0.45em]
-&=\frac{1}{\,2\,}\mathbb{E}(X^{2}+Y^{2})+\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]
+\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]&=\mathbb{E}\Bigl[\frac{1}{2}\bigl(\lvert X^{2}+Y^{2}\rvert+\lvert X^{2}-Y^{2}\rvert\bigr)\Bigr]=\frac{1}{2}\mathbb{E}\bigl[\lvert X^{2}+Y^{2}\rvert\bigr]+\frac{1}{2}\mathbb{E}\bigl[\lvert X^{2}-Y^{2}\rvert\bigr]\\[0.45em]
+&=\frac{1}{2}\mathbb{E}(X^{2}+Y^{2})+\frac{1}{2}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]
 \end{aligned}
 $$
 
@@ -71,9 +71,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]&=\mathbb{E}\Bigl[\frac{1}{\,2\,}\bigl(\lvert X^{2}+Y^{2}\rvert+\lvert X^{2}-Y^{2}\rvert\bigr)\Bigr]\\[0.45em]
-&=\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert X^{2}+Y^{2}\rvert\bigr]+\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert X^{2}-Y^{2}\rvert\bigr]\\[0.45em]
-&=\frac{1}{\,2\,}\mathbb{E}(X^{2}+Y^{2})+\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]
+\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]&=\mathbb{E}\Bigl[\frac{1}{2}\bigl(\lvert X^{2}+Y^{2}\rvert+\lvert X^{2}-Y^{2}\rvert\bigr)\Bigr]\\[0.45em]
+&=\frac{1}{2}\mathbb{E}\bigl[\lvert X^{2}+Y^{2}\rvert\bigr]+\frac{1}{2}\mathbb{E}\bigl[\lvert X^{2}-Y^{2}\rvert\bigr]\\[0.45em]
+&=\frac{1}{2}\mathbb{E}(X^{2}+Y^{2})+\frac{1}{2}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]
 \end{aligned}
 $$
 
@@ -81,7 +81,7 @@ $$
 
 由於 $\mathbb{E}(X)$ $=$ $\mathbb{E}(Y)$ $=$ $0$ 且 $\mathrm{Var}(X)$ $=$ $\mathrm{Var}(Y)$ $=$ <span class="text-nowrap">$1$，</span>故 <span class="text-nowrap">$\mathbb{E}(X^{2})=\mathbb{E}(Y^{2})=1$。</span>
 
-可知 $\frac{1}{\,2\,}\mathbb{E}(X^{2}+Y^{2})$ $=$ $\frac{1}{\,2\,}\bigl[\mathbb{E}(X^{2})+\mathbb{E}(Y^{2})\bigr]$ $=$ <span class="text-nowrap">$1$，</span>並由柯西不等式可知
+可知 $\frac{1}{2}\mathbb{E}(X^{2}+Y^{2})$ $=$ $\frac{1}{2}\bigl[\mathbb{E}(X^{2})+\mathbb{E}(Y^{2})\bigr]$ $=$ <span class="text-nowrap">$1$，</span>並由柯西不等式可知
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
@@ -160,7 +160,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]=\frac{1}{\,2\,}\mathbb{E}(X^{2}+Y^{2})+\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]\leqslant 1+\sqrt{1-\rho^{2}}
+\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]=\frac{1}{2}\mathbb{E}(X^{2}+Y^{2})+\frac{1}{2}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]\leqslant 1+\sqrt{1-\rho^{2}}
 $$
 
 </div>
@@ -168,8 +168,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]&=\frac{1}{\,2\,}\mathbb{E}(X^{2}+Y^{2})\\[0.25em]
-&\qquad+\frac{1}{\,2\,}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]\\[0.45em]
+\mathbb{E}\bigl[\max(X^{2}, Y^{2})\bigr]&=\frac{1}{2}\mathbb{E}(X^{2}+Y^{2})\\[0.25em]
+&\qquad+\frac{1}{2}\mathbb{E}\bigl[\lvert (X+Y)(X-Y)\rvert\bigr]\\[0.45em]
 &\leqslant 1+\sqrt{1-\rho^{2}}
 \end{aligned}
 $$
@@ -644,7 +644,7 @@ $$
 $$
 \begin{aligned}
 \Longrightarrow\ \operatorname{Corr}(X_1+X_2, X_2+X_3)&=\frac{\operatorname{Cov}(X_1+X_2, X_2+X_3)}{\sqrt{\mathrm{Var}(X_1+X_2)\mathrm{Var}(X_2+X_3)}}\\[0.45em]
-&=\frac{\sigma^{2}}{\sqrt{2\sigma^{2}\cdot 2\sigma^{2}}}=\frac{1}{\,2\,}
+&=\frac{\sigma^{2}}{\sqrt{2\sigma^{2}\cdot 2\sigma^{2}}}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -655,7 +655,7 @@ $$
 \begin{aligned}
 \Longrightarrow\ \operatorname{Corr}(&X_1+X_2, X_2+X_3)\\[0.45em]
 &=\frac{\operatorname{Cov}(X_1+X_2, X_2+X_3)}{\sqrt{\mathrm{Var}(X_1+X_2)\mathrm{Var}(X_2+X_3)}}\\[0.45em]
-&=\frac{\sigma^{2}}{\sqrt{2\sigma^{2}\cdot 2\sigma^{2}}}=\frac{1}{\,2\,}
+&=\frac{\sigma^{2}}{\sqrt{2\sigma^{2}\cdot 2\sigma^{2}}}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -718,7 +718,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbf{C}_{\sssig \mathbf{A}\boldsymbol{X}}=\mathbf{D}^{-1}\mathrm{Var}(\mathbf{A}\boldsymbol{X})\mathbf{D}^{-1}=\begin{bmatrix} 1 & \frac{1}{\,2\,}\\[0.35em] \frac{1}{\,2\,} & 1 \end{bmatrix}
+\mathbf{C}_{\sssig \mathbf{A}\boldsymbol{X}}=\mathbf{D}^{-1}\mathrm{Var}(\mathbf{A}\boldsymbol{X})\mathbf{D}^{-1}=\begin{bmatrix} 1 & \frac{1}{2}\\[0.35em] \frac{1}{2} & 1 \end{bmatrix}
 $$
 
 </div>
@@ -727,7 +727,7 @@ $$
 $$
 \begin{aligned}
 \mathbf{C}_{\sssig \mathbf{A}\boldsymbol{X}}&=\mathbf{D}^{-1}\mathrm{Var}(\mathbf{A}\boldsymbol{X})\mathbf{D}^{-1}\\[0.55em]
-&=\begin{bmatrix} 1 & \frac{1}{\,2\,}\\[0.35em] \frac{1}{\,2\,} & 1 \end{bmatrix}
+&=\begin{bmatrix} 1 & \frac{1}{2}\\[0.35em] \frac{1}{2} & 1 \end{bmatrix}
 \end{aligned}
 $$
 
@@ -736,7 +736,7 @@ $$
 此即
 
 $$
-\operatorname{Corr}(X_1+X_2, X_2+X_3)=\frac{1}{\,2\,}
+\operatorname{Corr}(X_1+X_2, X_2+X_3)=\frac{1}{2}
 $$
 
 </div>

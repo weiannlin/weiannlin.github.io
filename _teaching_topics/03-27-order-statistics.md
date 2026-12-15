@@ -51,7 +51,7 @@ $$
 Let $X$ and $Y$ have joint probability density function
 
 $$
-f_{\sssig XY}(x,y)=\frac{\,12\,}{7}x(x+y),\quad 0<x,y<1
+f_{\sssig XY}(x,y)=\frac{12}{7}x(x+y),\quad 0<x,y<1
 $$
 
 and let $U=\min(X,Y)$ and <span class="text-nowrap">$V=\max(X,Y)$.</span> Find the joint probability density function of <span class="text-nowrap">$(U,V)$.</span>
@@ -98,7 +98,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig UV}^{*}(u,v)=f_{\sssig XY}(v,u)\lvert\mathbf{J}\rvert=\frac{\,12\,}{7}v(v+u),\ 0<u<v<1
+f_{\sssig UV}^{*}(u,v)=f_{\sssig XY}(v,u)\lvert\mathbf{J}\rvert=\frac{12}{7}v(v+u),\ 0<u<v<1
 $$
 
 </div>
@@ -107,7 +107,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig UV}^{*}(u,v)&=f_{\sssig XY}(v,u)\lvert\mathbf{J}\rvert\\[0.45em]
-&=\frac{\,12\,}{7}v(v+u),\ 0<u<v<1
+&=\frac{12}{7}v(v+u),\ 0<u<v<1
 \end{aligned}
 $$
 
@@ -152,7 +152,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig UV}^{**}(u,v)=f_{\sssig XY}(u,v)\lvert\mathbf{J}\rvert=\frac{\,12\,}{7}u(u+v),\ 0<u<v<1
+f_{\sssig UV}^{**}(u,v)=f_{\sssig XY}(u,v)\lvert\mathbf{J}\rvert=\frac{12}{7}u(u+v),\ 0<u<v<1
 $$
 
 </div>
@@ -161,7 +161,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig UV}^{**}(u,v)&=f_{\sssig XY}(u,v)\lvert\mathbf{J}\rvert\\[0.45em]
-&=\frac{\,12\,}{7}u(u+v),\ 0<u<v<1
+&=\frac{12}{7}u(u+v),\ 0<u<v<1
 \end{aligned}
 $$
 
@@ -172,7 +172,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\Longrightarrow\ \ f_{\sssig UV}(u,v)=f_{\sssig UV}^{*}(u,v)+f_{\sssig UV}^{**}(u,v)=\frac{\,12\,}{7}(u+v)^{2},\ 0<u<v<1
+\Longrightarrow\ \ f_{\sssig UV}(u,v)=f_{\sssig UV}^{*}(u,v)+f_{\sssig UV}^{**}(u,v)=\frac{12}{7}(u+v)^{2},\ 0<u<v<1
 $$
 
 </div>
@@ -181,7 +181,7 @@ $$
 $$
 \begin{aligned}
 \Longrightarrow\ \ f_{\sssig UV}(u,v)&=f_{\sssig UV}^{*}(u,v)+f_{\sssig UV}^{**}(u,v)\\[0.45em]
-&=\frac{\,12\,}{7}(u+v)^{2},\ 0<u<v<1
+&=\frac{12}{7}(u+v)^{2},\ 0<u<v<1
 \end{aligned}
 $$
 
@@ -373,7 +373,7 @@ Let <span class="text-nowrap">$X_1$,</span> <span class="text-nowrap">$X_2$,</sp
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_1>X_2\mid X_1>X_3)=\frac{\,\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)\,}{\mathbb{P}(X_1>X_3)}
+\mathbb{P}(X_1>X_2\mid X_1>X_3)=\frac{\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)}{\mathbb{P}(X_1>X_3)}
 $$
 
 </div>
@@ -382,7 +382,7 @@ $$
 $$
 \begin{aligned}
 &\mathbb{P}(X_1>X_2\mid X_1>X_3)\\[0.35em]
-&=\frac{\,\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)\,}{\mathbb{P}(X_1>X_3)}
+&=\frac{\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)}{\mathbb{P}(X_1>X_3)}
 \end{aligned}
 $$
 
@@ -394,7 +394,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)=\frac{1}{\,3\,},\quad\mathbb{P}(X_1>X_3)=\frac{1}{\,2\,}
+\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)=\frac{1}{3},\quad\mathbb{P}(X_1>X_3)=\frac{1}{2}
 $$
 
 </div>
@@ -402,8 +402,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)=\frac{1}{\,3\,},\\[0.55em]
-\mathbb{P}(X_1>X_3)=\frac{1}{\,2\,}
+\mathbb{P}\bigl(\lbrace X_1>X_2\rbrace\cap\lbrace X_1>X_3\rbrace\bigr)=\frac{1}{3},\\[0.55em]
+\mathbb{P}(X_1>X_3)=\frac{1}{2}
 \end{gathered}
 $$
 
@@ -413,7 +413,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(X_1>X_2\mid X_1>X_3)=\frac{2}{\,3\,}
+\mathbb{P}(X_1>X_2\mid X_1>X_3)=\frac{2}{3}
 $$
 
 (2) 依照條件機率之定義，所求為
@@ -422,7 +422,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_1>X_2\mid X_1<X_3)=\frac{\,\mathbb{P}(X_3>X_1>X_2)\,}{\mathbb{P}(X_1<X_3)}
+\mathbb{P}(X_1>X_2\mid X_1<X_3)=\frac{\mathbb{P}(X_3>X_1>X_2)}{\mathbb{P}(X_1<X_3)}
 $$
 
 </div>
@@ -430,7 +430,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X_1>X_2\mid X_1<X_3)&=\frac{\,\mathbb{P}(X_3>X_1>X_2)\,}{\mathbb{P}(X_1<X_3)}
+\mathbb{P}(X_1>X_2\mid X_1<X_3)&=\frac{\mathbb{P}(X_3>X_1>X_2)}{\mathbb{P}(X_1<X_3)}
 \end{aligned}
 $$
 
@@ -442,7 +442,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_3>X_1>X_2)=\frac{1}{\,6\,},\quad\mathbb{P}(X_1<X_3)=\frac{1}{\,2\,}
+\mathbb{P}(X_3>X_1>X_2)=\frac{1}{6},\quad\mathbb{P}(X_1<X_3)=\frac{1}{2}
 $$
 
 </div>
@@ -450,8 +450,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}(X_3>X_1>X_2)=\frac{1}{\,6\,},\\[0.55em]
-\mathbb{P}(X_1<X_3)=\frac{1}{\,2\,}
+\mathbb{P}(X_3>X_1>X_2)=\frac{1}{6},\\[0.55em]
+\mathbb{P}(X_1<X_3)=\frac{1}{2}
 \end{gathered}
 $$
 
@@ -461,7 +461,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(X_1>X_2\mid X_1<X_3)=\frac{1}{\,3\,}
+\mathbb{P}(X_1>X_2\mid X_1<X_3)=\frac{1}{3}
 $$
 
 </div>
@@ -477,9 +477,9 @@ $$
 
 [Definition 3.21](#def-order-stat) 把一組隨機變數依大小重新排列。若 $X_{\sssig (1)}$ $\leqslant\cdots\leqslant$ $X_{\sssig (n)}$ 是 $X_1,\ldots,X_n$ 的一組重排，這一組新的隨機變數就是該組隨機變數的順序統計量，通常另以 $Y_1$ 到 $Y_n$ 表示。排序本身只是把大小關係固定下來，因此順序統計量之間的大小關係是一定的；其中最受關注的是最小的 $Y_1$ 與最大的 $Y_n$ 這兩個，但任意兩個順序統計量所組成的聯合分配同樣值得討論。
 
-[Example 3.60](#ex-order-statistics-joint-pdf) 與 [Example 3.61](#ex-order-statistics-independent-pair) 求的都是 $U=\min(X,Y)$ 與 $V=\max(X,Y)$ 的聯合機率密度函數，作法也完全相同。先把 $X>Y$ 與 $X<Y$ 兩種大小順序分別列出，各自由 $U$ 與 $V$ 解回 $X$ 與 <span class="text-nowrap">$Y$、</span>算出 $\mathbf{J}$ 的值，代入 joint pdf 得到兩個轉換後的結果，最後把兩者相加。前一題的答案是 $\frac{\,12\,}{7}(u+v)^{2}$ 這個式子，後一題則先由 $X$ 與 $Y$ 獨立把 joint pdf 寫成兩個 marginal pdf 的乘積，答案是 $6uv(u+v)$ 這個式子，兩者的範圍都是 <span class="text-nowrap">$0<u<v<1$。</span>
+[Example 3.60](#ex-order-statistics-joint-pdf) 與 [Example 3.61](#ex-order-statistics-independent-pair) 求的都是 $U=\min(X,Y)$ 與 $V=\max(X,Y)$ 的聯合機率密度函數，作法也完全相同。先把 $X>Y$ 與 $X<Y$ 兩種大小順序分別列出，各自由 $U$ 與 $V$ 解回 $X$ 與 <span class="text-nowrap">$Y$、</span>算出 $\mathbf{J}$ 的值，代入 joint pdf 得到兩個轉換後的結果，最後把兩者相加。前一題的答案是 $\frac{12}{7}(u+v)^{2}$ 這個式子，後一題則先由 $X$ 與 $Y$ 獨立把 joint pdf 寫成兩個 marginal pdf 的乘積，答案是 $6uv(u+v)$ 這個式子，兩者的範圍都是 <span class="text-nowrap">$0<u<v<1$。</span>
 
-兩道例題所示範的，是順序統計量在任意聯合分配之中都該有的作法。先討論順序的所有可能情況，逐一對應此時的每一個順序統計量是原本的哪一個隨機變數，分列轉換之後再行加總。而在隨機樣本的情況中，同分配的對稱性會使各種情況的結果完全變為同一個，加總因而只剩下一個與階乘有關的倍數，排序的問題也就成了古典機率中的排列組合問題。[Example 3.62](#ex-three-iid-order-probability) 正是如此。我們甚至不知道 $X_1, X_2, X_3$ 共同的分配是哪一個，只憑獨立且同分配所帶來的對稱性，就可以知道 $\mathbb{P}(X_1>X_2\mid X_1>X_3)$ 這個機率是 <span class="text-nowrap">$\frac{2}{\,3\,}$，</span>而 $\mathbb{P}(X_1>X_2\mid X_1<X_3)$ 這個機率是 <span class="text-nowrap">$\frac{1}{\,3\,}$。</span>
+兩道例題所示範的，是順序統計量在任意聯合分配之中都該有的作法。先討論順序的所有可能情況，逐一對應此時的每一個順序統計量是原本的哪一個隨機變數，分列轉換之後再行加總。而在隨機樣本的情況中，同分配的對稱性會使各種情況的結果完全變為同一個，加總因而只剩下一個與階乘有關的倍數，排序的問題也就成了古典機率中的排列組合問題。[Example 3.62](#ex-three-iid-order-probability) 正是如此。我們甚至不知道 $X_1, X_2, X_3$ 共同的分配是哪一個，只憑獨立且同分配所帶來的對稱性，就可以知道 $\mathbb{P}(X_1>X_2\mid X_1>X_3)$ 這個機率是 <span class="text-nowrap">$\frac{2}{3}$，</span>而 $\mathbb{P}(X_1>X_2\mid X_1<X_3)$ 這個機率是 <span class="text-nowrap">$\frac{1}{3}$。</span>
 
 [下一篇](/lecture-notes/order-statistics-distributions/)便由這個對稱性出發，推導隨機樣本的整套順序統計量所具有的聯合機率密度函數，以及其中第 $i$ 個順序統計量的抽樣分配。
 

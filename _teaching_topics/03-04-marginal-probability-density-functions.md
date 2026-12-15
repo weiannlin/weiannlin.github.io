@@ -88,7 +88,7 @@ $$
 \begin{aligned}
 1&=\int_{0}^{1}\int_{0}^{1}c\,xy(1-x)\,dx\,dy=c\int_{0}^{1}\int_{0}^{1}(x-x^{2})y\,dx\,dy\\[0.45em]
 &=c\int_{0}^{1}y\int_{0}^{1}(x-x^{2})\,dx\,dy=c\int_{0}^{1}y\left[\frac{1}{2}x^{2}-\frac{1}{3}x^{3}\right]_{0}^{1}\,dy\\[0.45em]
-&=\frac{c}{\,6\,}\int_{0}^{1}y\,dy=\frac{c}{\,6\,}\left[\frac{1}{2}y^{2}\right]_{0}^{1}=\frac{c}{\,12\,}\qquad\therefore\, c=12
+&=\frac{c}{6}\int_{0}^{1}y\,dy=\frac{c}{6}\left[\frac{1}{2}y^{2}\right]_{0}^{1}=\frac{c}{12}\qquad\therefore\, c=12
 \end{aligned}
 $$
 
@@ -101,8 +101,8 @@ $$
 &=c\int_{0}^{1}\int_{0}^{1}(x-x^{2})y\,dx\,dy\\[0.45em]
 &=c\int_{0}^{1}y\int_{0}^{1}(x-x^{2})\,dx\,dy\\[0.45em]
 &=c\int_{0}^{1}y\left[\frac{1}{2}x^{2}-\frac{1}{3}x^{3}\right]_{0}^{1}\,dy\\[0.45em]
-&=\frac{c}{\,6\,}\int_{0}^{1}y\,dy=\frac{c}{\,6\,}\left[\frac{1}{2}y^{2}\right]_{0}^{1}\\[0.45em]
-&=\frac{c}{\,12\,}\qquad\therefore\, c=12
+&=\frac{c}{6}\int_{0}^{1}y\,dy=\frac{c}{6}\left[\frac{1}{2}y^{2}\right]_{0}^{1}\\[0.45em]
+&=\frac{c}{12}\qquad\therefore\, c=12
 \end{aligned}
 $$
 
@@ -123,7 +123,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig X}(x)&=\int_{0}^{1}12\,xy(1-x)\,dy=12\,x(1-x)\int_{0}^{1}y\,dy\\[0.45em]
-&=12\,x(1-x)\left[\frac{1}{\,2\,}y^{2}\right]_{0}^{1}=6\,x(1-x),\ 0<x<1
+&=12\,x(1-x)\left[\frac{1}{2}y^{2}\right]_{0}^{1}=6\,x(1-x),\ 0<x<1
 \end{aligned}
 $$
 
@@ -134,7 +134,7 @@ $$
 \begin{aligned}
 f_{\sssig X}(x)&=\int_{0}^{1}12\,xy(1-x)\,dy\\[0.45em]
 &=12\,x(1-x)\int_{0}^{1}y\,dy\\[0.45em]
-&=12\,x(1-x)\left[\frac{1}{\,2\,}y^{2}\right]_{0}^{1}\\[0.45em]
+&=12\,x(1-x)\left[\frac{1}{2}y^{2}\right]_{0}^{1}\\[0.45em]
 &=6\,x(1-x),\ 0<x<1
 \end{aligned}
 $$
@@ -313,7 +313,7 @@ $$
 \begin{aligned}
 1&=\int_{0}^{1}\int_{0}^{y}k\,(x+y)\,dx\,dy=k\int_{0}^{1}\int_{0}^{y}(x+y)\,dx\,dy\\[0.45em]
 &=k\int_{0}^{1}\left[\frac{1}{2}x^{2}+xy\right]_{0}^{y}\,dy=k\int_{0}^{1}\frac{3}{2}y^{2}\,dy\\[0.45em]
-&=k\left[\frac{1}{2}y^{3}\right]_{0}^{1}=\frac{k}{\,2\,}\qquad\therefore\, k=2
+&=k\left[\frac{1}{2}y^{3}\right]_{0}^{1}=\frac{k}{2}\qquad\therefore\, k=2
 \end{aligned}
 $$
 
@@ -326,7 +326,7 @@ $$
 &=k\int_{0}^{1}\int_{0}^{y}(x+y)\,dx\,dy\\[0.45em]
 &=k\int_{0}^{1}\left[\frac{1}{2}x^{2}+xy\right]_{0}^{y}\,dy\\[0.45em]
 &=k\int_{0}^{1}\frac{3}{2}y^{2}\,dy=k\left[\frac{1}{2}y^{3}\right]_{0}^{1}\\[0.45em]
-&=\frac{k}{\,2\,}\qquad\therefore\, k=2
+&=\frac{k}{2}\qquad\therefore\, k=2
 \end{aligned}
 $$
 

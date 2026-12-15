@@ -49,7 +49,7 @@ $\nu>0$ 為司徒頓 $t$ 分配的自由度，通常設為正整數，但不限�
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig T}(t)=\frac{\Gamma\bigl(\frac{\nu+1}{2}\bigr)}{\Gamma\bigl(\frac{\nu}{2}\bigr)\sqrt{\nu\pi}}\biggl(1+\frac{\,t^{2}\,}{\nu}\biggr)^{-\frac{\nu+1}{2}}=\frac{1}{\,\mathcal{B}\bigl(\frac{\nu}{2},\frac{1}{2}\bigr)\sqrt{\nu}\,}\biggl(1+\frac{\,t^{2}\,}{\nu}\biggr)^{-\frac{\nu+1}{2}},\ -\infty<t<\infty
+f_{\sssig T}(t)=\frac{\Gamma\bigl(\frac{\nu+1}{2}\bigr)}{\Gamma\bigl(\frac{\nu}{2}\bigr)\sqrt{\nu\pi}}\,\biggl(1+\frac{t^{2}}{\nu}\biggr)^{-\frac{\nu+1}{2}}=\frac{1}{\mathcal{B}\bigl(\frac{\nu}{2},\frac{1}{2}\bigr)\sqrt{\nu}}\,\biggl(1+\frac{t^{2}}{\nu}\biggr)^{-\frac{\nu+1}{2}},\ -\infty<t<\infty
 $$
 
 </div>
@@ -57,8 +57,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig T}(t)&=\frac{\Gamma\bigl(\frac{\nu+1}{2}\bigr)}{\Gamma\bigl(\frac{\nu}{2}\bigr)\sqrt{\nu\pi}}\biggl(1+\frac{\,t^{2}\,}{\nu}\biggr)^{-\frac{\nu+1}{2}}\\[0.45em]
-&=\frac{1}{\,\mathcal{B}\bigl(\frac{\nu}{2},\frac{1}{2}\bigr)\sqrt{\nu}\,}\biggl(1+\frac{\,t^{2}\,}{\nu}\biggr)^{-\frac{\nu+1}{2}},\\[0.25em]
+f_{\sssig T}(t)&=\frac{\Gamma\bigl(\frac{\nu+1}{2}\bigr)}{\Gamma\bigl(\frac{\nu}{2}\bigr)\sqrt{\nu\pi}}\,\biggl(1+\frac{t^{2}}{\nu}\biggr)^{-\frac{\nu+1}{2}}\\[0.45em]
+&=\frac{1}{\mathcal{B}\bigl(\frac{\nu}{2},\frac{1}{2}\bigr)\sqrt{\nu}}\,\biggl(1+\frac{t^{2}}{\nu}\biggr)^{-\frac{\nu+1}{2}},\\[0.25em]
 &\qquad-\infty<t<\infty
 \end{aligned}
 $$
@@ -72,7 +72,7 @@ $$
 $$
 \begin{gathered}
 \mathbb{E}(T)=0,\ \nu>1\quad(\,\nu\leqslant1\ \text{時期望值發散}\,)\\[0.45em]
-\mathrm{Var}(T)=\frac{\nu}{\,\nu-2\,},\ \nu>2\quad(\,\nu\leqslant2\ \text{時變異數發散}\,)
+\mathrm{Var}(T)=\frac{\nu}{\nu-2},\ \nu>2\quad(\,\nu\leqslant2\ \text{時變異數發散}\,)
 \end{gathered}
 $$
 
@@ -88,7 +88,7 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(T)&=\frac{\nu}{\,\nu-2\,},\ \nu>2\\[0.25em]
+\mathrm{Var}(T)&=\frac{\nu}{\nu-2},\ \nu>2\\[0.25em]
 &\qquad(\,\nu\leqslant2\ \text{時變異數發散}\,)
 \end{aligned}
 $$
@@ -105,7 +105,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\boxed{\ \text{令 }Z\sim\mathcal{N}(0,1)\indep X\sim\chi^{2}(\nu)\text{，定義 }T=\frac{Z}{\,\sqrt{X/\nu}\,}\text{，則 }T\sim t(\nu)\ }
+\boxed{\ \text{令 }Z\sim\mathcal{N}(0,1)\indep X\sim\chi^{2}(\nu)\text{，定義 }T=\frac{Z}{\sqrt{X/\nu}}\text{，則 }T\sim t(\nu)\ }
 $$
 
 </div>
@@ -115,7 +115,7 @@ $$
 \boxed{
 \begin{gathered}
 \text{令 }Z\sim\mathcal{N}(0,1)\indep X\sim\chi^{2}(\nu)\text{，}\\[0.35em]
-\text{定義 }T=\frac{Z}{\,\sqrt{X/\nu}\,}\text{，則 }T\sim t(\nu)
+\text{定義 }T=\frac{Z}{\sqrt{X/\nu}}\text{，則 }T\sim t(\nu)
 \end{gathered}
 }
 $$
@@ -136,7 +136,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(T)=\mathbb{E}\biggl(\frac{Z}{\,\sqrt{X/\nu}\,}\biggr)=\mathbb{E}(Z)\,\mathbb{E}\biggl(\frac{1}{\,\sqrt{X/\nu}\,}\biggr)=0\times\nu^{\frac{1}{2}}\times\mathbb{E}\bigl(X^{-\frac{1}{2}}\bigr)=0
+\mathbb{E}(T)=\mathbb{E}\biggl(\frac{Z}{\sqrt{X/\nu}}\biggr)=\mathbb{E}(Z)\,\mathbb{E}\biggl(\frac{1}{\sqrt{X/\nu}}\biggr)=0\times\nu^{\frac{1}{2}}\times\mathbb{E}\bigl(X^{-\frac{1}{2}}\bigr)=0
 $$
 
 </div>
@@ -144,8 +144,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(T)&=\mathbb{E}\biggl(\frac{Z}{\,\sqrt{X/\nu}\,}\biggr)\\[0.45em]
-&=\mathbb{E}(Z)\,\mathbb{E}\biggl(\frac{1}{\,\sqrt{X/\nu}\,}\biggr)\\[0.45em]
+\mathbb{E}(T)&=\mathbb{E}\biggl(\frac{Z}{\sqrt{X/\nu}}\biggr)\\[0.45em]
+&=\mathbb{E}(Z)\,\mathbb{E}\biggl(\frac{1}{\sqrt{X/\nu}}\biggr)\\[0.45em]
 &=0\times\nu^{\frac{1}{2}}\times\mathbb{E}\bigl(X^{-\frac{1}{2}}\bigr)=0
 \end{aligned}
 $$
@@ -160,8 +160,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(T^{2}\bigr)&=\mathbb{E}\biggl(\frac{Z^{2}}{\,X/\nu\,}\biggr)=\mathbb{E}\bigl(Z^{2}\bigr)\times\nu\times\mathbb{E}\biggl(\frac{1}{\,X\,}\biggr)\\[0.45em]
-&=1\times\nu\times\mathbb{E}\bigl(X^{-1}\bigr)=\nu\times\frac{1}{\,\nu-2\,}=\frac{\nu}{\,\nu-2\,}
+\mathbb{E}\bigl(T^{2}\bigr)&=\mathbb{E}\biggl(\frac{Z^{2}}{X/\nu}\biggr)=\mathbb{E}\bigl(Z^{2}\bigr)\times\nu\times\mathbb{E}\biggl(\frac{1}{X}\biggr)\\[0.45em]
+&=1\times\nu\times\mathbb{E}\bigl(X^{-1}\bigr)=\nu\times\frac{1}{\nu-2}=\frac{\nu}{\nu-2}
 \end{aligned}
 $$
 
@@ -170,10 +170,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(T^{2}\bigr)&=\mathbb{E}\biggl(\frac{Z^{2}}{\,X/\nu\,}\biggr)\\[0.45em]
-&=\mathbb{E}\bigl(Z^{2}\bigr)\times\nu\times\mathbb{E}\biggl(\frac{1}{\,X\,}\biggr)\\[0.45em]
+\mathbb{E}\bigl(T^{2}\bigr)&=\mathbb{E}\biggl(\frac{Z^{2}}{X/\nu}\biggr)\\[0.45em]
+&=\mathbb{E}\bigl(Z^{2}\bigr)\times\nu\times\mathbb{E}\biggl(\frac{1}{X}\biggr)\\[0.45em]
 &=1\times\nu\times\mathbb{E}\bigl(X^{-1}\bigr)\\[0.45em]
-&=\nu\times\frac{1}{\,\nu-2\,}=\frac{\nu}{\,\nu-2\,}
+&=\nu\times\frac{1}{\nu-2}=\frac{\nu}{\nu-2}
 \end{aligned}
 $$
 
@@ -182,10 +182,10 @@ $$
 故有
 
 $$
-\mathrm{Var}(T)=\frac{\nu}{\,\nu-2\,}
+\mathrm{Var}(T)=\frac{\nu}{\nu-2}
 $$
 
-其中，$\mathbb{E}\bigl(X^{-1}\bigr)=\frac{1}{\,\nu-2\,}$ 在 $\nu\leqslant2$ 時並不存在，故 $\mathbb{E}\bigl(T^{2}\bigr)$ 不存在。
+其中，$\mathbb{E}\bigl(X^{-1}\bigr)=\frac{1}{\nu-2}$ 在 $\nu\leqslant2$ 時並不存在，故 $\mathbb{E}\bigl(T^{2}\bigr)$ 不存在。
 
 再求三階原動差，可得
 
@@ -223,7 +223,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(T^{4}\bigr)&=\mathbb{E}\bigl[Z^{4}(X/\nu)^{-2}\bigr]=\mathbb{E}\bigl(Z^{4}\bigr)\,\mathbb{E}\bigl[(X/\nu)^{-2}\bigr]=3\times\nu^{2}\times\mathbb{E}\bigl(X^{-2}\bigr)\\[0.45em]
-&=3\times\nu^{2}\times\frac{1}{\,(\nu-2)(\nu-4)\,}=\frac{3\nu^{2}}{\,(\nu-2)(\nu-4)\,}
+&=3\times\nu^{2}\times\frac{1}{(\nu-2)(\nu-4)}=\frac{3\nu^{2}}{(\nu-2)(\nu-4)}
 \end{aligned}
 $$
 
@@ -235,8 +235,8 @@ $$
 \mathbb{E}\bigl(T^{4}\bigr)&=\mathbb{E}\bigl[Z^{4}(X/\nu)^{-2}\bigr]\\[0.45em]
 &=\mathbb{E}\bigl(Z^{4}\bigr)\,\mathbb{E}\bigl[(X/\nu)^{-2}\bigr]\\[0.45em]
 &=3\times\nu^{2}\times\mathbb{E}\bigl(X^{-2}\bigr)\\[0.45em]
-&=3\times\nu^{2}\times\frac{1}{\,(\nu-2)(\nu-4)\,}\\[0.45em]
-&=\frac{3\nu^{2}}{\,(\nu-2)(\nu-4)\,}
+&=3\times\nu^{2}\times\frac{1}{(\nu-2)(\nu-4)}\\[0.45em]
+&=\frac{3\nu^{2}}{(\nu-2)(\nu-4)}
 \end{aligned}
 $$
 
@@ -245,10 +245,10 @@ $$
 故有
 
 $$
-\alpha_{\sssig 4}=\frac{\,3(\nu-2)\,}{\nu-4}>3\ \ (\nu>4)
+\alpha_{\sssig 4}=\frac{3(\nu-2)}{\nu-4}>3\ \ (\nu>4)
 $$
 
-由此可知 $t$ 分配為厚尾分配。其中，$\mathbb{E}\bigl(X^{-2}\bigr)=\frac{1}{\,(\nu-2)(\nu-4)\,}$ 在 $\nu\leqslant4$ 時並不存在，故 $\mathbb{E}\bigl(T^{4}\bigr)$ 不存在。
+由此可知 $t$ 分配為厚尾分配。其中，$\mathbb{E}\bigl(X^{-2}\bigr)=\frac{1}{(\nu-2)(\nu-4)}$ 在 $\nu\leqslant4$ 時並不存在，故 $\mathbb{E}\bigl(T^{4}\bigr)$ 不存在。
 
 原式得證。 <span class="topic-qed">$\square$</span>
 </div>
@@ -262,7 +262,7 @@ $$
 
 </div>
 
-(3) $t$ 分配與標準常態分配非常相似，其中，當自由度 $\nu$ 上升時，變異數 $\mathrm{Var}(T)=\frac{\nu}{\,\nu-2\,}$ 會向下趨近於 <span class="text-nowrap">$1$；</span>而峰態係數 $\alpha_{\sssig 4}=\frac{\,3(\nu-2)\,}{\nu-4}$ 則向下趨近於 <span class="text-nowrap">$3$，</span>與標準常態分配越來越接近。進一步而言，我們有
+(3) $t$ 分配與標準常態分配非常相似，其中，當自由度 $\nu$ 上升時，變異數 $\mathrm{Var}(T)=\frac{\nu}{\nu-2}$ 會向下趨近於 <span class="text-nowrap">$1$；</span>而峰態係數 $\alpha_{\sssig 4}=\frac{3(\nu-2)}{\nu-4}$ 則向下趨近於 <span class="text-nowrap">$3$，</span>與標準常態分配越來越接近。進一步而言，我們有
 {: .topic-paren-item}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
@@ -296,7 +296,7 @@ $$
 {: #standard-cauchy-distribution .topic-paren-item}
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,\pi(1+x^{2})\,},\ -\infty<x<\infty
+f_{\sssig X}(x)=\frac{1}{\pi(1+x^{2})},\ -\infty<x<\infty
 $$
 
 由於此分配雙尾衰減過慢、尾部機率過於肥厚，使絕對一階動差 $\mathbb{E}(\lvert X\rvert)$ 發散，依定義其期望值不存在，變異數與更高階動差亦隨之發散。
@@ -348,16 +348,16 @@ Which one of the following statements regarding the $t$-distribution is **incorr
   <figcaption><span class="topic-figure__label">Fig. 4.8.</span> 兩條密度曲線各取一塊機率相同的右尾，起點分別為 $t_{\alpha}(10)$ 與 <span class="text-nowrap">$t_{\alpha}(1)$，</span>可見前者的位置落在後者的左邊。</figcaption>
 </figure>
 
-由上圖可見，固定右尾機率 $0<\alpha<\frac{1}{\,2\,}$ 時，自由度較大的 $t$ 分配尾部較薄，故對應的右尾點數值較小，即
+由上圖可見，固定右尾機率 $0<\alpha<\frac{1}{2}$ 時，自由度較大的 $t$ 分配尾部較薄，故對應的右尾點數值較小，即
 
 $$
-t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2),\ \forall\,0<\nu_1<\nu_2,\ 0<\alpha<\frac{1}{\,2\,}
+t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2),\ \forall\,0<\nu_1<\nu_2,\ 0<\alpha<\frac{1}{2}
 $$
 
-基於同樣的理由，在 $0<\alpha<\frac{1}{\,2\,}$ 之下，我們也有
+基於同樣的理由，在 $0<\alpha<\frac{1}{2}$ 之下，我們也有
 
 $$
-z_{\sssig \alpha}<t_{\alpha}(\nu),\ \forall\,\nu>0,\ 0<\alpha<\frac{1}{\,2\,}
+z_{\sssig \alpha}<t_{\alpha}(\nu),\ \forall\,\nu>0,\ 0<\alpha<\frac{1}{2}
 $$
 
 </div>
@@ -372,13 +372,13 @@ $$
 若 $X_1,X_2,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2})$ (<span class="text-nowrap">$n\geqslant2$</span>) 成立，其中 $\mu$ 為待估參數，且 $\sigma^{2}$ 未知，則我們有下列結果
 
 $$
-T=\frac{\,\overline{X}-\mu\,}{\frac{S}{\,\sqrt{n}\,}}\sim t(n-1)
+T=\frac{\overline{X}-\mu}{\frac{S}{\sqrt{n}}}\sim t(n-1)
 $$
 
 其中
 
 $$
-S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}\bigl(X_i-\overline{X}\bigr)^{2}
+S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}\bigl(X_i-\overline{X}\bigr)^{2}
 $$
 
 </div>
@@ -391,7 +391,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(n-1)\indep\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\,\sqrt{n}\,}}\sim\mathcal{N}(0,1)
+\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)\indep\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\sim\mathcal{N}(0,1)
 $$
 
 </div>
@@ -399,8 +399,8 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(n-1)\\[0.35em]
-\indep\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\,\sqrt{n}\,}}\sim\mathcal{N}(0,1)
+\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)\\[0.35em]
+\indep\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\sim\mathcal{N}(0,1)
 \end{gathered}
 $$
 
@@ -411,7 +411,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X=\frac{\,(n-1)S^{2}\,}{\sigma^{2}},\quad Z=\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\,\sqrt{n}\,}},\quad T=\frac{Z}{\,\sqrt{\frac{X}{\,n-1\,}}\,}
+X=\frac{(n-1)S^{2}}{\sigma^{2}},\quad Z=\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}},\quad T=\frac{Z}{\sqrt{\frac{X}{n-1}}}
 $$
 
 </div>
@@ -419,20 +419,20 @@ $$
 
 $$
 \begin{gathered}
-X=\frac{\,(n-1)S^{2}\,}{\sigma^{2}},\\[0.45em]
-Z=\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\,\sqrt{n}\,}},\\[0.45em]
-T=\frac{Z}{\,\sqrt{\frac{X}{\,n-1\,}}\,}
+X=\frac{(n-1)S^{2}}{\sigma^{2}},\\[0.45em]
+Z=\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}},\\[0.45em]
+T=\frac{Z}{\sqrt{\frac{X}{n-1}}}
 \end{gathered}
 $$
 
 </div>
 
-則 $T$ 符合 $t$ 分配的建構式 <span class="text-nowrap">$T=\frac{Z}{\,\sqrt{X/\nu}\,}$，</span>代入並化簡可得
+則 $T$ 符合 $t$ 分配的建構式 <span class="text-nowrap">$T=\frac{Z}{\sqrt{X/\nu}}$，</span>代入並化簡可得
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-T=\frac{Z}{\,\sqrt{\frac{X}{\,n-1\,}}\,}=\frac{\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}}{\,\sqrt{\frac{\frac{(n-1)S^{2}}{\sigma^{2}}}{n-1}}\,}=\frac{\,\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\,}{\frac{\,S\,}{\sigma}}=\frac{\,\overline{X}-\mu\,}{\frac{S}{\,\sqrt{n}\,}}\sim t(n-1)
+T=\frac{Z}{\sqrt{\frac{X}{n-1}}}=\frac{\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}}{\sqrt{\frac{\frac{(n-1)S^{2}}{\sigma^{2}}}{n-1}}}=\frac{\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}}{\frac{S}{\sigma}}=\frac{\overline{X}-\mu}{\frac{S}{\sqrt{n}}}\sim t(n-1)
 $$
 
 </div>
@@ -440,8 +440,8 @@ $$
 
 $$
 \begin{aligned}
-T&=\frac{Z}{\,\sqrt{\frac{X}{\,n-1\,}}\,}=\frac{\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}}{\,\sqrt{\frac{\frac{(n-1)S^{2}}{\sigma^{2}}}{n-1}}\,}\\[0.45em]
-&=\frac{\,\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\,}{\frac{\,S\,}{\sigma}}=\frac{\,\overline{X}-\mu\,}{\frac{S}{\,\sqrt{n}\,}}\sim t(n-1)
+T&=\frac{Z}{\sqrt{\frac{X}{n-1}}}=\frac{\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}}{\sqrt{\frac{\frac{(n-1)S^{2}}{\sigma^{2}}}{n-1}}}\\[0.45em]
+&=\frac{\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}}{\frac{S}{\sigma}}=\frac{\overline{X}-\mu}{\frac{S}{\sqrt{n}}}\sim t(n-1)
 \end{aligned}
 $$
 
@@ -457,7 +457,7 @@ $$
 若 $X_1,X_2,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2})$ 成立，其中 $\mu$ 為待估參數且 $\sigma^{2}$ 已知，則
 
 $$
-Z=\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\,\sqrt{n}\,}}\sim\mathcal{N}(0,1)
+Z=\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\sim\mathcal{N}(0,1)
 $$
 
 <div class="topic-proof" markdown="1">
@@ -471,7 +471,7 @@ $$
 若 $X_1,X_2,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2})$ 成立，其中 $\sigma^{2}$ 為待估參數且 $\mu$ 未知，則
 
 $$
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(n-1)
+\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)
 $$
 
 <div class="topic-proof" markdown="1">
@@ -483,7 +483,7 @@ $$
 此外，在科克蘭定理的應用中，我們可以一併得到下面這個結果:
 
 $$
-\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\,\sqrt{n}\,}}\indep\frac{\,(n-1)S^{2}\,}{\sigma^{2}}
+\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\indep\frac{(n-1)S^{2}}{\sigma^{2}}
 $$
 
 在建構 $t$ 分配時，這是必不可缺的條件之一。
@@ -500,7 +500,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,nS^{\prime2}\,}{\sigma^{2}}=\frac{\,\sum_{i=1}^{n}(X_i-\mu)^{2}\,}{\sigma^{2}}=\sum_{i=1}^{n}\biggl(\frac{\,X_i-\mu\,}{\sigma}\biggr)^{2}\sim\chi^{2}(n)
+\frac{nS^{\prime2}}{\sigma^{2}}=\frac{\sum_{i=1}^{n}(X_i-\mu)^{2}}{\sigma^{2}}=\sum_{i=1}^{n}\biggl(\frac{X_i-\mu}{\sigma}\biggr)^{2}\sim\chi^{2}(n)
 $$
 
 </div>
@@ -508,8 +508,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,nS^{\prime2}\,}{\sigma^{2}}&=\frac{\,\sum_{i=1}^{n}(X_i-\mu)^{2}\,}{\sigma^{2}}\\[0.45em]
-&=\sum_{i=1}^{n}\biggl(\frac{\,X_i-\mu\,}{\sigma}\biggr)^{2}\sim\chi^{2}(n)
+\frac{nS^{\prime2}}{\sigma^{2}}&=\frac{\sum_{i=1}^{n}(X_i-\mu)^{2}}{\sigma^{2}}\\[0.45em]
+&=\sum_{i=1}^{n}\biggl(\frac{X_i-\mu}{\sigma}\biggr)^{2}\sim\chi^{2}(n)
 \end{aligned}
 $$
 
@@ -518,7 +518,7 @@ $$
 其中
 
 $$
-S^{\prime2}=\frac{1}{\,n\,}\sum_{i=1}^{n}(X_i-\mu)^{2}
+S^{\prime2}=\frac{1}{n}\sum_{i=1}^{n}(X_i-\mu)^{2}
 $$
 
 <div class="topic-proof" markdown="1">
@@ -539,7 +539,7 @@ $$
 
 五點說明之中，第一點給出建構式 <span class="text-nowrap">$T=\frac{Z}{\sqrt{X/\nu}}$，</span>其中 $Z$ 為標準常態變數、$X$ 為與之獨立的卡方變數，$t$ 分配的自由度就是 $X$ 的自由度。第二點的證明正是靠這個建構式與獨立性完成。每一階原動差都拆成 $Z$ 的動差與 $X$ 的負次方動差兩者相乘，奇數階因 $\mathbb{E}(Z)=\mathbb{E}\bigl(Z^{3}\bigr)=0$ 而為 <span class="text-nowrap">$0$，</span>二階與四階則由 $\mathbb{E}\bigl(X^{-1}\bigr)=\frac{1}{\nu-2}$ 與 $\mathbb{E}\bigl(X^{-2}\bigr)=\frac{1}{(\nu-2)(\nu-4)}$ 得到 $\mathrm{Var}(T)=\frac{\nu}{\nu-2}$ 與峰態係數 $\alpha_{\sssig 4}=\frac{3(\nu-2)}{\nu-4}$ 這兩個結果。各階動差存在與否也由此得知，$\mathbb{E}\bigl(X^{-\frac{k}{2}}\bigr)$ 要在 $\nu>k$ 時才存在，因此自由度不夠大時，該階以上的動差全部發散。
 
-第三點到第五點把 $t$ 分配放回標準常態分配旁邊比較。$\nu$ 上升時變異數向下趨近 $1$ 而峰態係數向下趨近 <span class="text-nowrap">$3$，</span>極限即為標準常態分配；$\nu=1$ 時則為標準柯西分配，期望值與變異數皆發散。[Example 4.54](#ex-student-t-1) 逐項檢驗這幾件事，錯誤的是期望值那一項，因為 $t$ 分配的期望值只要存在就必定為 <span class="text-nowrap">$0$。</span>其後那則註記由圖形說明另一項。相同的右尾機率 $0<\alpha<\frac{1}{\,2\,}$ 之下，自由度較大者的右尾點較小，也就是 $t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2)$ 對一切 $0<\nu_1<\nu_2$ 成立，並因此有 $z_{\sssig \alpha}<t_{\alpha}(\nu)$ 這條不等式。
+第三點到第五點把 $t$ 分配放回標準常態分配旁邊比較。$\nu$ 上升時變異數向下趨近 $1$ 而峰態係數向下趨近 <span class="text-nowrap">$3$，</span>極限即為標準常態分配；$\nu=1$ 時則為標準柯西分配，期望值與變異數皆發散。[Example 4.54](#ex-student-t-1) 逐項檢驗這幾件事，錯誤的是期望值那一項，因為 $t$ 分配的期望值只要存在就必定為 <span class="text-nowrap">$0$。</span>其後那則註記由圖形說明另一項。相同的右尾機率 $0<\alpha<\frac{1}{2}$ 之下，自由度較大者的右尾點較小，也就是 $t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2)$ 對一切 $0<\nu_1<\nu_2$ 成立，並因此有 $z_{\sssig \alpha}<t_{\alpha}(\nu)$ 這條不等式。
 
 最後一節轉入常態母體下的抽樣分配。[Theorem 4.24](#thm-xbar-samp-dist) 把 $\sigma$ 換成樣本標準差 $S$ 之後，$\frac{\overline{X}-\mu}{S/\sqrt{n}}$ 服從 $t(n-1)$ 分配，證明的作法是指出它正好符合建構式。分子是標準化過的樣本平均數，分母是 $\frac{(n-1)S^{2}}{\sigma^{2}}$ 除以自由度之後開根號，而兩者的獨立性由科克蘭定理保證。同一節另外整理了三個結果，分別是$\sigma^{2}$ 已知時 $\frac{\overline{X}-\mu}{\sigma/\sqrt{n}}$ 為標準常態分配、$\mu$ 未知時 $\frac{(n-1)S^{2}}{\sigma^{2}}$ 服從 $\chi^{2}(n-1)$ 分配，以及 $\mu$ 已知時 $\frac{nS^{\prime2}}{\sigma^{2}}$ 服從 $\chi^{2}(n)$ 分配，最後這一個只作為推導的橋樑，實務上用不到。
 

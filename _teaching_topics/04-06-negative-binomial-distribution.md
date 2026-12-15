@@ -27,7 +27,7 @@ excerpt: "負二項分配描述獨立伯努利實驗直到累計第 $r$ 次成�
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-(1-q)^{-r}=\sum_{k=0}^{\infty}\binom{k+r-1}{k}q^{k}=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}q^{k}=\sum_{k=0}^{\infty}\binom{-r}{k}(-q)^{k}
+(1-q)^{-r}=\sum_{k=0}^{\infty}\binom{k+r-1}{k}\,q^{k}=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}\,q^{k}=\sum_{k=0}^{\infty}\binom{-r}{k}\,(-q)^{k}
 $$
 
 </div>
@@ -35,9 +35,9 @@ $$
 
 $$
 \begin{aligned}
-(1-q)^{-r}&=\sum_{k=0}^{\infty}\binom{k+r-1}{k}q^{k}\\[0.45em]
-&=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}q^{k}\\[0.45em]
-&=\sum_{k=0}^{\infty}\binom{-r}{k}(-q)^{k}
+(1-q)^{-r}&=\sum_{k=0}^{\infty}\binom{k+r-1}{k}\,q^{k}\\[0.45em]
+&=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}\,q^{k}\\[0.45em]
+&=\sum_{k=0}^{\infty}\binom{-r}{k}\,(-q)^{k}
 \end{aligned}
 $$
 
@@ -58,7 +58,7 @@ $$
 \begin{aligned}
 (1-q)^{-r}&=\frac{(1-0)^{-r}}{0!}q^{0}+\frac{r(1-0)^{-r-1}}{1!}q^{1}+\frac{r(r+1)(1-0)^{-r-2}}{2!}q^{2}+\cdots\\[0.45em]
 &=\frac{1}{0!}q^{0}+\frac{r}{1!}q^{1}+\frac{(r+1)r}{2!}q^{2}+\frac{(r+2)(r+1)r}{3!}q^{3}+\cdots\\[0.45em]
-&=\sum_{k=0}^{\infty}\frac{P^{k+r-1}_{k}}{k!}\,q^{k}=\sum_{k=0}^{\infty}\binom{k+r-1}{k}q^{k}=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}q^{k}
+&=\sum_{k=0}^{\infty}\frac{P^{k+r-1}_{k}}{k!}\,q^{k}=\sum_{k=0}^{\infty}\binom{k+r-1}{k}\,q^{k}=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}\,q^{k}
 \end{aligned}
 $$
 
@@ -72,8 +72,8 @@ $$
 &=\frac{1}{0!}q^{0}+\frac{r}{1!}q^{1}+\frac{(r+1)r}{2!}q^{2}\\[0.25em]
 &\qquad +\frac{(r+2)(r+1)r}{3!}q^{3}+\cdots\\[0.45em]
 &=\sum_{k=0}^{\infty}\frac{P^{k+r-1}_{k}}{k!}\,q^{k}\\[0.25em]
-&=\sum_{k=0}^{\infty}\binom{k+r-1}{k}q^{k}\\[0.25em]
-&=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}q^{k}
+&=\sum_{k=0}^{\infty}\binom{k+r-1}{k}\,q^{k}\\[0.25em]
+&=\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}\,q^{k}
 \end{aligned}
 $$
 
@@ -88,7 +88,7 @@ $$
 [上述定理](#thm-negative-binomial-series)末式中的廣義組合數定義為
 
 $$
-\binom{-r}{k}=\frac{\,(-r)(-r-1)\cdots(-r-k+1)\,}{k!}
+\binom{-r}{k}=\frac{(-r)(-r-1)\cdots(-r-k+1)}{k!}
 $$
 
 由此定義可得
@@ -97,9 +97,9 @@ $$
 
 $$
 \begin{aligned}
-\binom{k+r-1}{k}&=\frac{\,(k+r-1)(k+r-2)\cdots(r+1)r(r-1)\cdots1\,}{(r-1)!\,k!}\\[0.45em]
-&=\frac{\,(k+r-1)(k+r-2)\cdots(r+1)r\,}{k!}\\[0.45em]
-&=(-1)^{k}\frac{\,(-k-r+1)(-k-r+2)\cdots(-r-1)(-r)\,}{k!}\\[0.45em]
+\binom{k+r-1}{k}&=\frac{(k+r-1)(k+r-2)\cdots(r+1)r(r-1)\cdots1}{(r-1)!\,k!}\\[0.45em]
+&=\frac{(k+r-1)(k+r-2)\cdots(r+1)r}{k!}\\[0.45em]
+&=(-1)^{k}\frac{(-k-r+1)(-k-r+2)\cdots(-r-1)(-r)}{k!}\\[0.45em]
 &=(-1)^{k}\binom{-r}{k}
 \end{aligned}
 $$
@@ -112,7 +112,7 @@ $$
 \binom{k+r-1}{k}&=\Bigl((k+r-1)(k+r-2)\cdots\\[0.4em]
 &\qquad (r+1)r(r-1)\cdots1\Bigr)\\[0.4em]
 &\qquad\Big/\bigl((r-1)!\,k!\bigr)\\[0.4em]
-&=\frac{\,(k+r-1)(k+r-2)\cdots(r+1)r\,}{k!}\\[0.4em]
+&=\frac{(k+r-1)(k+r-2)\cdots(r+1)r}{k!}\\[0.4em]
 &=(-1)^{k}\Bigl((-k-r+1)(-k-r+2)\cdots\\[0.4em]
 &\qquad (-r-1)(-r)\Bigr)\Big/k!\\[0.4em]
 &=(-1)^{k}\binom{-r}{k}
@@ -126,7 +126,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-(1-q)^{-r}=\sum_{k=0}^{\infty}\binom{-r}{k}(-q)^{k}=\sum_{k=0}^{\infty}\binom{-r}{k}1^{-r-k}(-q)^{k}
+(1-q)^{-r}=\sum_{k=0}^{\infty}\binom{-r}{k}\,(-q)^{k}=\sum_{k=0}^{\infty}\binom{-r}{k}\,1^{-r-k}(-q)^{k}
 $$
 
 </div>
@@ -134,8 +134,8 @@ $$
 
 $$
 \begin{aligned}
-(1-q)^{-r}&=\sum_{k=0}^{\infty}\binom{-r}{k}(-q)^{k}\\[0.45em]
-&=\sum_{k=0}^{\infty}\binom{-r}{k}1^{-r-k}(-q)^{k}
+(1-q)^{-r}&=\sum_{k=0}^{\infty}\binom{-r}{k}\,(-q)^{k}\\[0.45em]
+&=\sum_{k=0}^{\infty}\binom{-r}{k}\,1^{-r-k}(-q)^{k}
 \end{aligned}
 $$
 
@@ -175,7 +175,7 @@ $0<p<1$ 為伯努利實驗中，成功類的發生機率；$r\in\mathbb{N}$ 為�
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig X}(x)=\binom{x-1}{r-1}p^{r}\,(1-p)^{x-r}=\binom{x-1}{r-1}p^{r}\,q^{x-r},\ x=r,r+1,\ldots,\infty
+p_{\sssig X}(x)=\binom{x-1}{r-1}\,p^{r}(1-p)^{x-r}=\binom{x-1}{r-1}\,p^{r}q^{x-r},\ x=r,r+1,\ldots,\infty
 $$
 
 </div>
@@ -183,8 +183,8 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X}(x)&=\binom{x-1}{r-1}p^{r}\,(1-p)^{x-r}\\[0.45em]
-&=\binom{x-1}{r-1}p^{r}\,q^{x-r},\\[0.25em]
+p_{\sssig X}(x)&=\binom{x-1}{r-1}\,p^{r}(1-p)^{x-r}\\[0.45em]
+&=\binom{x-1}{r-1}\,p^{r}q^{x-r},\\[0.25em]
 &\qquad x=r,r+1,\ldots,\infty
 \end{aligned}
 $$
@@ -199,8 +199,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{r}{\,p\,},\qquad \mathrm{Var}(X)=\frac{\,r(1-p)\,}{p^{2}}=\frac{rq}{\,p^{2}\,}\\[0.6em]
-M_{\sssig X}(t)=\biggl[\frac{pe^{t}}{\,1-(1-p)e^{t}\,}\biggr]^{r}=\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r},\ t<-\ln q
+\mathbb{E}(X)=\frac{r}{p},\qquad \mathrm{Var}(X)=\frac{r(1-p)}{p^{2}}=\frac{rq}{p^{2}}\\[0.6em]
+M_{\sssig X}(t)=\biggl[\frac{pe^{t}}{1-(1-p)e^{t}}\biggr]^{r}=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r},\ t<-\ln q
 \end{gathered}
 $$
 
@@ -209,15 +209,15 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{r}{\,p\,},\\[0.5em]
-\mathrm{Var}(X)=\frac{\,r(1-p)\,}{p^{2}}=\frac{rq}{\,p^{2}\,}
+\mathbb{E}(X)=\frac{r}{p},\\[0.5em]
+\mathrm{Var}(X)=\frac{r(1-p)}{p^{2}}=\frac{rq}{p^{2}}
 \end{gathered}
 $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\biggl[\frac{pe^{t}}{\,1-(1-p)e^{t}\,}\biggr]^{r}\\[0.3em]
-&=\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r},\ t<-\ln q
+M_{\sssig X}(t)&=\biggl[\frac{pe^{t}}{1-(1-p)e^{t}}\biggr]^{r}\\[0.3em]
+&=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -239,7 +239,7 @@ $$
 
 $$
 \begin{aligned}
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=r}^{\infty}\binom{x-1}{r-1}p^{r}q^{x-r}=p^{r}\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}q^{k}\\[0.45em]
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=r}^{\infty}\binom{x-1}{r-1}\,p^{r}q^{x-r}=p^{r}\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}\,q^{k}\\[0.45em]
 &=p^{r}(1-q)^{-r}=p^{r}p^{-r}=1
 \end{aligned}
 $$
@@ -249,8 +249,8 @@ $$
 
 $$
 \begin{aligned}
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=r}^{\infty}\binom{x-1}{r-1}p^{r}q^{x-r}\\[0.25em]
-&=p^{r}\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}q^{k}\\[0.25em]
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)&=\sum_{x=r}^{\infty}\binom{x-1}{r-1}\,p^{r}q^{x-r}\\[0.25em]
+&=p^{r}\sum_{k=0}^{\infty}\binom{k+r-1}{r-1}\,q^{k}\\[0.25em]
 &=p^{r}(1-q)^{-r}=p^{r}p^{-r}=1
 \end{aligned}
 $$
@@ -263,9 +263,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=r}^{\infty}x\binom{x-1}{r-1}p^{r}q^{x-r}=\sum_{x=r}^{\infty}x\frac{(x-1)!}{\,(x-r)!(r-1)!\,}p^{r}q^{x-r}\\[0.45em]
-&=\frac{r}{p}\sum_{x=r}^{\infty}\frac{x!}{\,(x-r)!\,r!\,}p^{r+1}q^{x-r}=\frac{r}{p}\sum_{x=r}^{\infty}\binom{x}{r}p^{r+1}q^{x-r}\\[0.45em]
-&=\frac{r}{p}\sum_{s=t}^{\infty}\binom{s-1}{t-1}p^{t}q^{s-t}=\frac{r}{p}\\[0.45em]
+\mathbb{E}(X)&=\sum_{x=r}^{\infty}x\binom{x-1}{r-1}\,p^{r}q^{x-r}=\sum_{x=r}^{\infty}x\frac{(x-1)!}{(x-r)!(r-1)!}p^{r}q^{x-r}\\[0.45em]
+&=\frac{r}{p}\sum_{x=r}^{\infty}\frac{x!}{(x-r)!\,r!}p^{r+1}q^{x-r}=\frac{r}{p}\sum_{x=r}^{\infty}\binom{x}{r}\,p^{r+1}q^{x-r}\\[0.45em]
+&=\frac{r}{p}\sum_{s=t}^{\infty}\binom{s-1}{t-1}\,p^{t}q^{s-t}=\frac{r}{p}\\[0.45em]
 &\qquad\qquad [\text{令 }x=s-1,\ r=t-1]
 \end{aligned}
 $$
@@ -275,11 +275,11 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=r}^{\infty}x\binom{x-1}{r-1}p^{r}q^{x-r}\\[0.45em]
-&=\sum_{x=r}^{\infty}x\frac{(x-1)!}{\,(x-r)!(r-1)!\,}p^{r}q^{x-r}\\[0.45em]
-&=\frac{r}{p}\sum_{x=r}^{\infty}\frac{x!}{\,(x-r)!\,r!\,}p^{r+1}q^{x-r}\\[0.45em]
-&=\frac{r}{p}\sum_{x=r}^{\infty}\binom{x}{r}p^{r+1}q^{x-r}\\[0.45em]
-&=\frac{r}{p}\sum_{s=t}^{\infty}\binom{s-1}{t-1}p^{t}q^{s-t}=\frac{r}{p}\\[0.45em]
+\mathbb{E}(X)&=\sum_{x=r}^{\infty}x\binom{x-1}{r-1}\,p^{r}q^{x-r}\\[0.45em]
+&=\sum_{x=r}^{\infty}x\frac{(x-1)!}{(x-r)!(r-1)!}p^{r}q^{x-r}\\[0.45em]
+&=\frac{r}{p}\sum_{x=r}^{\infty}\frac{x!}{(x-r)!\,r!}p^{r+1}q^{x-r}\\[0.45em]
+&=\frac{r}{p}\sum_{x=r}^{\infty}\binom{x}{r}\,p^{r+1}q^{x-r}\\[0.45em]
+&=\frac{r}{p}\sum_{s=t}^{\infty}\binom{s-1}{t-1}\,p^{t}q^{s-t}=\frac{r}{p}\\[0.45em]
 &\quad [\text{令 }x=s-1,\ r=t-1]
 \end{aligned}
 $$
@@ -292,11 +292,11 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[(X+1)X\bigr]&=\sum_{x=r}^{\infty}(x+1)x\binom{x-1}{r-1}p^{r}q^{x-r}\\[0.45em]
-&=\sum_{x=r}^{\infty}(x+1)x\frac{(x-1)!}{\,(x-r)!(r-1)!\,}p^{r}q^{x-r}\\[0.45em]
-&=\frac{\,(r+1)r\,}{p^{2}}\sum_{x=r}^{\infty}\frac{(x+1)!}{\,(x-r)!\,(r+1)!\,}p^{r+2}q^{x-r}\\[0.45em]
-&=\frac{\,(r+1)r\,}{p^{2}}\sum_{x=r}^{\infty}\binom{x+1}{r+1}p^{r+2}q^{x-r}\\[0.45em]
-&=\frac{\,(r+1)r\,}{p^{2}}\sum_{s=t}^{\infty}\binom{s-1}{t-1}p^{t}q^{s-t}=\frac{\,(r+1)r\,}{p^{2}}\\[0.45em]
+\mathbb{E}\bigl[(X+1)X\bigr]&=\sum_{x=r}^{\infty}(x+1)x\binom{x-1}{r-1}\,p^{r}q^{x-r}\\[0.45em]
+&=\sum_{x=r}^{\infty}(x+1)x\frac{(x-1)!}{(x-r)!(r-1)!}p^{r}q^{x-r}\\[0.45em]
+&=\frac{(r+1)r}{p^{2}}\sum_{x=r}^{\infty}\frac{(x+1)!}{(x-r)!\,(r+1)!}p^{r+2}q^{x-r}\\[0.45em]
+&=\frac{(r+1)r}{p^{2}}\sum_{x=r}^{\infty}\binom{x+1}{r+1}\,p^{r+2}q^{x-r}\\[0.45em]
+&=\frac{(r+1)r}{p^{2}}\sum_{s=t}^{\infty}\binom{s-1}{t-1}\,p^{t}q^{s-t}=\frac{(r+1)r}{p^{2}}\\[0.45em]
 &\qquad\qquad [\text{令 }x=s-2,\ r=t-2]
 \end{aligned}
 $$
@@ -307,12 +307,12 @@ $$
 $$
 \begin{aligned}
 &\mathbb{E}\bigl[(X+1)X\bigr]\\[0.3em]
-&=\sum_{x=r}^{\infty}(x+1)x\binom{x-1}{r-1}p^{r}q^{x-r}\\[0.25em]
-&=\sum_{x=r}^{\infty}(x+1)x\frac{(x-1)!}{\,(x-r)!(r-1)!\,}p^{r}q^{x-r}\\[0.25em]
-&=\frac{\,(r+1)r\,}{p^{2}}\sum_{x=r}^{\infty}\frac{(x+1)!}{\,(x-r)!\,(r+1)!\,}p^{r+2}q^{x-r}\\[0.25em]
-&=\frac{\,(r+1)r\,}{p^{2}}\sum_{x=r}^{\infty}\binom{x+1}{r+1}p^{r+2}q^{x-r}\\[0.25em]
-&=\frac{\,(r+1)r\,}{p^{2}}\sum_{s=t}^{\infty}\binom{s-1}{t-1}p^{t}q^{s-t}\\[0.25em]
-&=\frac{\,(r+1)r\,}{p^{2}}\\[0.25em]
+&=\sum_{x=r}^{\infty}(x+1)x\binom{x-1}{r-1}\,p^{r}q^{x-r}\\[0.25em]
+&=\sum_{x=r}^{\infty}(x+1)x\frac{(x-1)!}{(x-r)!(r-1)!}p^{r}q^{x-r}\\[0.25em]
+&=\frac{(r+1)r}{p^{2}}\sum_{x=r}^{\infty}\frac{(x+1)!}{(x-r)!\,(r+1)!}p^{r+2}q^{x-r}\\[0.25em]
+&=\frac{(r+1)r}{p^{2}}\sum_{x=r}^{\infty}\binom{x+1}{r+1}\,p^{r+2}q^{x-r}\\[0.25em]
+&=\frac{(r+1)r}{p^{2}}\sum_{s=t}^{\infty}\binom{s-1}{t-1}\,p^{t}q^{s-t}\\[0.25em]
+&=\frac{(r+1)r}{p^{2}}\\[0.25em]
 &\quad\ \ [\text{令 }x=s-2,\ r=t-2]
 \end{aligned}
 $$
@@ -324,7 +324,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(X^{2}\bigr)=\mathbb{E}\bigl[(X+1)X\bigr]-\mathbb{E}(X)=\frac{\,r^{2}+r-rp\,}{p^{2}}
+\mathbb{E}\bigl(X^{2}\bigr)=\mathbb{E}\bigl[(X+1)X\bigr]-\mathbb{E}(X)=\frac{r^{2}+r-rp}{p^{2}}
 $$
 
 </div>
@@ -333,7 +333,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\mathbb{E}\bigl[(X+1)X\bigr]-\mathbb{E}(X)\\[0.45em]
-&=\frac{\,r^{2}+r-rp\,}{p^{2}}
+&=\frac{r^{2}+r-rp}{p^{2}}
 \end{aligned}
 $$
 
@@ -344,7 +344,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{r^{2}+r-rp}{p^{2}}-\biggl(\frac{r}{p}\biggr)^{2}=\frac{\,r(1-p)\,}{p^{2}}=\frac{\,rq\,}{p^{2}}
+\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{r^{2}+r-rp}{p^{2}}-\biggl(\frac{r}{p}\biggr)^{2}=\frac{r(1-p)}{p^{2}}=\frac{rq}{p^{2}}
 $$
 
 </div>
@@ -354,7 +354,7 @@ $$
 \begin{aligned}
 \mathrm{Var}(X)&=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
 &=\frac{r^{2}+r-rp}{p^{2}}-\biggl(\frac{r}{p}\biggr)^{2}\\[0.45em]
-&=\frac{\,r(1-p)\,}{p^{2}}=\frac{\,rq\,}{p^{2}}
+&=\frac{r(1-p)}{p^{2}}=\frac{rq}{p^{2}}
 \end{aligned}
 $$
 
@@ -366,8 +366,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=r}^{\infty}e^{tx}\binom{x-1}{r-1}p^{r}q^{x-r}\\[0.45em]
-&=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}e^{t(x-r)}q^{x-r}=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}\bigl(qe^{t}\bigr)^{x-r}\\[0.45em]
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=r}^{\infty}e^{tx}\binom{x-1}{r-1}\,p^{r}q^{x-r}\\[0.45em]
+&=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}e^{t(x-r)}q^{x-r}=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}\,\bigl(qe^{t}\bigr)^{x-r}\\[0.45em]
 &=\bigl(pe^{t}\bigr)^{r}\cdot\bigl(1-qe^{t}\bigr)^{-r}=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r},\ t<-\ln q
 \end{aligned}
 $$
@@ -378,9 +378,9 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.45em]
-&=\sum_{x=r}^{\infty}e^{tx}\binom{x-1}{r-1}p^{r}q^{x-r}\\[0.45em]
+&=\sum_{x=r}^{\infty}e^{tx}\binom{x-1}{r-1}\,p^{r}q^{x-r}\\[0.45em]
 &=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}e^{t(x-r)}q^{x-r}\\[0.45em]
-&=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}\bigl(qe^{t}\bigr)^{x-r}\\[0.45em]
+&=\bigl(pe^{t}\bigr)^{r}\sum_{x=r}^{\infty}\binom{x-1}{r-1}\,\bigl(qe^{t}\bigr)^{x-r}\\[0.45em]
 &=\bigl(pe^{t}\bigr)^{r}\cdot\bigl(1-qe^{t}\bigr)^{-r}\\[0.45em]
 &=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r},\ t<-\ln q
 \end{aligned}
@@ -421,7 +421,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig W}(t)&=M_{\sssig X}(t)\,M_{\sssig Y}(t)\\[0.45em]
-&=\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r_1}\,\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r_2}=\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r_1+r_2},\ t<-\ln q
+&=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r_1}\,\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r_2}=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r_1+r_2},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -431,8 +431,8 @@ $$
 $$
 \begin{aligned}
 M_{\sssig W}(t)&=M_{\sssig X}(t)\,M_{\sssig Y}(t)\\[0.45em]
-&=\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r_1}\,\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r_2}\\[0.45em]
-&=\biggl(\frac{pe^{t}}{\,1-qe^{t}\,}\biggr)^{r_1+r_2},\ t<-\ln q
+&=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r_1}\,\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r_2}\\[0.45em]
+&=\biggl(\frac{pe^{t}}{1-qe^{t}}\biggr)^{r_1+r_2},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -477,7 +477,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig Y}(y)=\binom{y+r-1}{r-1}p^{r}(1-p)^{y}=\binom{-r}{y}p^{r}(p-1)^{y},\ y=0,1,\ldots,\infty
+p_{\sssig Y}(y)=\binom{y+r-1}{r-1}\,p^{r}(1-p)^{y}=\binom{-r}{y}\,p^{r}(p-1)^{y},\ y=0,1,\ldots,\infty
 $$
 
 </div>
@@ -485,8 +485,8 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig Y}(y)&=\binom{y+r-1}{r-1}p^{r}(1-p)^{y}\\[0.45em]
-&=\binom{-r}{y}p^{r}(p-1)^{y},\\[0.25em]
+p_{\sssig Y}(y)&=\binom{y+r-1}{r-1}\,p^{r}(1-p)^{y}\\[0.45em]
+&=\binom{-r}{y}\,p^{r}(p-1)^{y},\\[0.25em]
 &\qquad y=0,1,\ldots,\infty
 \end{aligned}
 $$
@@ -496,7 +496,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(Y)=\mathbb{E}(X-r)=\mathbb{E}(X)-r=\frac{r}{\,p\,}-\frac{\,pr\,}{p}=\frac{\,r(1-p)\,}{p}=\frac{\,rq\,}{p}
+\mathbb{E}(Y)=\mathbb{E}(X-r)=\mathbb{E}(X)-r=\frac{r}{p}-\frac{pr}{p}=\frac{r(1-p)}{p}=\frac{rq}{p}
 $$
 
 </div>
@@ -505,7 +505,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y)&=\mathbb{E}(X-r)=\mathbb{E}(X)-r\\[0.45em]
-&=\frac{r}{\,p\,}-\frac{\,pr\,}{p}=\frac{\,r(1-p)\,}{p}=\frac{\,rq\,}{p}
+&=\frac{r}{p}-\frac{pr}{p}=\frac{r(1-p)}{p}=\frac{rq}{p}
 \end{aligned}
 $$
 
@@ -518,7 +518,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl[e^{t(X-r)}\bigr]=\mathbb{E}\bigl(e^{tX}\bigr)e^{-rt}=\biggl(\frac{p}{\,1-qe^{t}\,}\biggr)^{r},\ t<-\ln q
+M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl[e^{t(X-r)}\bigr]=\mathbb{E}\bigl(e^{tX}\bigr)e^{-rt}=\biggl(\frac{p}{1-qe^{t}}\biggr)^{r},\ t<-\ln q
 $$
 
 </div>
@@ -528,7 +528,7 @@ $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl[e^{t(X-r)}\bigr]\\[0.45em]
 &=\mathbb{E}\bigl(e^{tX}\bigr)e^{-rt}\\[0.45em]
-&=\biggl(\frac{p}{\,1-qe^{t}\,}\biggr)^{r},\ t<-\ln q
+&=\biggl(\frac{p}{1-qe^{t}}\biggr)^{r},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -598,7 +598,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant18)=\sum_{x=18}^{20}\binom{20}{x}(0.95)^{x}(0.05)^{20-x}\fallingdotseq0.9245
+\mathbb{P}(X\geqslant18)=\sum_{x=18}^{20}\binom{20}{x}\,(0.95)^{x}(0.05)^{20-x}\fallingdotseq0.9245
 $$
 
 </div>
@@ -606,7 +606,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant18)&=\sum_{x=18}^{20}\binom{20}{x}(0.95)^{x}(0.05)^{20-x}\\[0.45em]
+\mathbb{P}(X\geqslant18)&=\sum_{x=18}^{20}\binom{20}{x}\,(0.95)^{x}(0.05)^{20-x}\\[0.45em]
 &\fallingdotseq0.9245
 \end{aligned}
 $$
@@ -654,7 +654,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(W=25)=\binom{25-1}{2-1}(1-0.05)^{25-2}(0.05)^{2}\fallingdotseq0.01844
+\mathbb{P}(W=25)=\binom{25-1}{2-1}\,(1-0.05)^{25-2}(0.05)^{2}\fallingdotseq0.01844
 $$
 
 </div>
@@ -662,7 +662,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(W=25)&=\binom{25-1}{2-1}(1-0.05)^{25-2}(0.05)^{2}\\[0.25em]
+\mathbb{P}(W=25)&=\binom{25-1}{2-1}\,(1-0.05)^{25-2}(0.05)^{2}\\[0.25em]
 &\fallingdotseq0.01844
 \end{aligned}
 $$
@@ -704,7 +704,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\leqslant7)=\sum_{x=5}^{7}\binom{x-1}{5-1}(0.4)^{x-5}(0.6)^{5}\fallingdotseq0.4199
+\mathbb{P}(X\leqslant7)=\sum_{x=5}^{7}\binom{x-1}{5-1}\,(0.4)^{x-5}(0.6)^{5}\fallingdotseq0.4199
 $$
 
 </div>
@@ -712,7 +712,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\leqslant7)&=\sum_{x=5}^{7}\binom{x-1}{5-1}(0.4)^{x-5}(0.6)^{5}\\[0.45em]
+\mathbb{P}(X\leqslant7)&=\sum_{x=5}^{7}\binom{x-1}{5-1}\,(0.4)^{x-5}(0.6)^{5}\\[0.45em]
 &\fallingdotseq0.4199
 \end{aligned}
 $$
@@ -725,7 +725,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\leqslant9)=\sum_{x=5}^{9}\binom{x-1}{5-1}(0.4)^{x-5}(0.6)^{5}\fallingdotseq0.7334
+\mathbb{P}(X\leqslant9)=\sum_{x=5}^{9}\binom{x-1}{5-1}\,(0.4)^{x-5}(0.6)^{5}\fallingdotseq0.7334
 $$
 
 </div>
@@ -733,7 +733,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\leqslant9)&=\sum_{x=5}^{9}\binom{x-1}{5-1}(0.4)^{x-5}(0.6)^{5}\\[0.45em]
+\mathbb{P}(X\leqslant9)&=\sum_{x=5}^{9}\binom{x-1}{5-1}\,(0.4)^{x-5}(0.6)^{5}\\[0.45em]
 &\fallingdotseq0.7334
 \end{aligned}
 $$
@@ -753,7 +753,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(Y\leqslant5)=\sum_{x=3}^{5}\binom{x-1}{3-1}(0.4)^{x-3}(0.6)^{3}=0.68256
+\mathbb{P}(Y\leqslant5)=\sum_{x=3}^{5}\binom{x-1}{3-1}\,(0.4)^{x-3}(0.6)^{3}=0.68256
 $$
 
 </div>
@@ -761,7 +761,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y\leqslant5)&=\sum_{x=3}^{5}\binom{x-1}{3-1}(0.4)^{x-3}(0.6)^{3}\\[0.45em]
+\mathbb{P}(Y\leqslant5)&=\sum_{x=3}^{5}\binom{x-1}{3-1}\,(0.4)^{x-3}(0.6)^{3}\\[0.45em]
 &=0.68256
 \end{aligned}
 $$
@@ -830,8 +830,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(S_{t-1}=k-1)\,\mathbb{P}(X_t=1)&=\binom{t-1}{k-1}p^{k-1}(1-p)^{t-k}\times p\\[0.45em]
-&=\binom{t-1}{k-1}p^{k}(1-p)^{t-k},\ t=k,k+1,\ldots
+\mathbb{P}(S_{t-1}=k-1)\,\mathbb{P}(X_t=1)&=\binom{t-1}{k-1}\,p^{k-1}(1-p)^{t-k}\times p\\[0.45em]
+&=\binom{t-1}{k-1}\,p^{k}(1-p)^{t-k},\ t=k,k+1,\ldots
 \end{aligned}
 $$
 
@@ -840,9 +840,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(S_{t-1}=k-1)\,\mathbb{P}(X_t=1)&=\binom{t-1}{k-1}p^{k-1}(1-p)^{t-k}\\[0.25em]
+\mathbb{P}(S_{t-1}=k-1)\,\mathbb{P}(X_t=1)&=\binom{t-1}{k-1}\,p^{k-1}(1-p)^{t-k}\\[0.25em]
 &\qquad\times p\\[0.25em]
-&=\binom{t-1}{k-1}p^{k}(1-p)^{t-k},\\[0.25em]
+&=\binom{t-1}{k-1}\,p^{k}(1-p)^{t-k},\\[0.25em]
 &\qquad\qquad t=k,k+1,\ldots
 \end{aligned}
 $$
@@ -854,7 +854,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow-before" markdown="1">
 
 $$
-p_{\sssig T_k}(t)=\binom{t-1}{k-1}p^{k}(1-p)^{t-k},\ t=k,k+1,\ldots\qquad\therefore\, T_{k}\sim\mathcal{NB}(k,\ p)
+p_{\sssig T_k}(t)=\binom{t-1}{k-1}\,p^{k}(1-p)^{t-k},\ t=k,k+1,\ldots\qquad\therefore\, T_{k}\sim\mathcal{NB}(k,\ p)
 $$
 
 </div>
@@ -862,7 +862,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig T_k}(t)&=\binom{t-1}{k-1}p^{k}(1-p)^{t-k},\\[0.25em]
+p_{\sssig T_k}(t)&=\binom{t-1}{k-1}\,p^{k}(1-p)^{t-k},\\[0.25em]
 &\qquad\qquad t=k,k+1,\ldots\\[0.4em]
 &\qquad\therefore\, T_{k}\sim\mathcal{NB}(k,\ p)
 \end{aligned}
@@ -883,7 +883,7 @@ $$
 
 [Theorem 4.7](#thm-negative-binomial-series) 的負二項級數把 $(1-q)^{-r}$ 展開成 $q$ 的冪級數，係數是 $\binom{k+r-1}{k}$ 這個組合數，成立的條件為 <span class="text-nowrap">$\lvert q\rvert<1$。</span>證明的作法是直接對 $(1-q)^{-r}$ 作馬克勞林展開，逐項的係數即為排列數除以階乘。把組合數改寫成 $(-1)^{k}\binom{-r}{k}$ 之後，整個式子的形式與 [Theorem 2.18](/lecture-notes/moment-system/#thm-binomial) 的二項式定理相同，只是次方變成負的，這也是這個級數名稱的由來。
 
-[Definition 4.7](#def-negative-binomial) 的負二項分配記錄的是進行伯努利實驗，直到出現第 $r$ 次成功實驗所需要的實驗次數，值域自 $r$ 起算，機率函數為 $\binom{x-1}{r-1}p^{r}q^{x-r}$ 這個式子，其中的組合數對應「前 $x-1$ 次之中哪 $r-1$ 次成功」的選法。證明的四個步驟依序為以負二項級數驗證機率函數的加總為 <span class="text-nowrap">$1$、</span>把 $x\binom{x-1}{r-1}$ 改寫成 $r\binom{x}{r}$ 這個形式，把加總湊成另一個負二項分配的機率函數而求得 <span class="text-nowrap">$\mathbb{E}(X)=\frac{r}{\,p\,}$、</span>再以 $\mathbb{E}\bigl[(X+1)X\bigr]$ 得到 $\mathbb{E}\bigl(X^{2}\bigr)$ 進而算出變異數 <span class="text-nowrap">$\frac{\,rq\,}{p^{2}}$，</span>最後直接由定義求得動差母函數。
+[Definition 4.7](#def-negative-binomial) 的負二項分配記錄的是進行伯努利實驗，直到出現第 $r$ 次成功實驗所需要的實驗次數，值域自 $r$ 起算，機率函數為 $\binom{x-1}{r-1}\,p^{r}q^{x-r}$ 這個式子，其中的組合數對應「前 $x-1$ 次之中哪 $r-1$ 次成功」的選法。證明的四個步驟依序為以負二項級數驗證機率函數的加總為 <span class="text-nowrap">$1$、</span>把 $x\binom{x-1}{r-1}$ 改寫成 $r\binom{x}{r}$ 這個形式，把加總湊成另一個負二項分配的機率函數而求得 <span class="text-nowrap">$\mathbb{E}(X)=\frac{r}{p}$、</span>再以 $\mathbb{E}\bigl[(X+1)X\bigr]$ 得到 $\mathbb{E}\bigl(X^{2}\bigr)$ 進而算出變異數 <span class="text-nowrap">$\frac{rq}{p^{2}}$，</span>最後直接由定義求得動差母函數。
 
 定義之後的幾點說明依序涵蓋 $r=1$ 時負二項分配即為幾何分配、成功機率相同且彼此獨立的兩個負二項變數相加仍為負二項分配 (可加性)、$r$ 個獨立且成功機率相同的幾何變數相加即為負二項分配，以及實驗負二項與失敗負二項兩種定義的差別，後者記錄的是失敗次數 <span class="text-nowrap">$Y=X-r$，</span>值域自 $0$ 起算，期望值少了 $r$ 而變異數不變。可加性的證明只需把兩個動差母函數相乘，指數因而相加，再由動差母函數的唯一性辨識出結果。
 

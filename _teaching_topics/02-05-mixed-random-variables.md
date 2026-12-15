@@ -316,7 +316,7 @@ f_{\sssig Y}(y)=\frac{1}{4}\,f_{\sssig d}(y)+\frac{3}{4}\,f_{\sssig c}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 \dfrac{1}{4}, & y=0\\[0.6em]
-\dfrac{3}{4}e^{-y}, & y>0\\[0.6em]
+\dfrac{3}{4}\,e^{-y}, & y>0\\[0.6em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -332,7 +332,7 @@ f_{\sssig Y}(y)&=\frac{1}{4}\,f_{\sssig d}(y)+\frac{3}{4}\,f_{\sssig c}(y)\\[0.5
 \left\lbrace
 \begin{array}{c@{\quad}l}
 \dfrac{1}{4}, & y=0\\[0.6em]
-\dfrac{3}{4}e^{-y}, & y>0\\[0.6em]
+\dfrac{3}{4}\,e^{-y}, & y>0\\[0.6em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -371,7 +371,7 @@ F_{\sssig Y}(y)=\frac{1}{4}F_{\sssig d}(y)+\frac{3}{4}F_{\sssig c}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & y<0\\[0.6em]
-1-\dfrac{3}{4}e^{-y}, & y\geqslant0
+1-\dfrac{3}{4}\,e^{-y}, & y\geqslant0
 \end{array}
 \right.
 $$
@@ -386,7 +386,7 @@ F_{\sssig Y}(y)&=\frac{1}{4}F_{\sssig d}(y)+\frac{3}{4}F_{\sssig c}(y)\\[0.5em]
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & y<0\\[0.6em]
-1-\dfrac{3}{4}e^{-y}, & y\geqslant0
+1-\dfrac{3}{4}\,e^{-y}, & y\geqslant0
 \end{array}
 \right.
 \end{aligned}
@@ -399,7 +399,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(Y>1)=1-F_{\sssig Y}(1)=1-\left(1-\frac{3}{4}e^{-1}\right)\fallingdotseq0.2759
+\mathbb{P}(Y>1)=1-F_{\sssig Y}(1)=1-\left(1-\frac{3}{4}\,e^{-1}\right)\fallingdotseq0.2759
 $$
 
 </div>
@@ -408,7 +408,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(Y>1)&=1-F_{\sssig Y}(1)\\[0.4em]
-&=1-\left(1-\frac{3}{4}e^{-1}\right)\\[0.4em]
+&=1-\left(1-\frac{3}{4}\,e^{-1}\right)\\[0.4em]
 &\fallingdotseq0.2759
 \end{aligned}
 $$

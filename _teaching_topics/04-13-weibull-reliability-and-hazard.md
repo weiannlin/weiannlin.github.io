@@ -27,7 +27,7 @@ excerpt: "韋伯分配由指數分配經冪次轉換界定，常用於壽命與�
 令 $X$ 表示機件或生物的壽命 <span lang="en">(lifetime)</span>，經常被用來描述損壞或死亡的風險隨時間增高的情形。令 $X$ 為一個非負連續隨機變數，且 $\alpha,\gamma>0$ 為二常數，若 $X$ 滿足
 
 $$
-\left(\frac{\,X\,}{\alpha}\right)^{\gamma}\sim\mathrm{Exp}(1)
+\left(\frac{X}{\alpha}\right)^{\gamma}\sim\mathrm{Exp}(1)
 $$
 
 則 $X$ 服從韋伯分配。
@@ -53,7 +53,7 @@ $\alpha>0$ 為比例參數；$\gamma>0$ 為形狀參數。
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{\gamma}{\,\alpha\,}\left(\frac{\,x\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}},\ x\geqslant0
+f_{\sssig X}(x)=\frac{\gamma}{\alpha}\left(\frac{x}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}},\ x\geqslant0
 $$
 
 </div>
@@ -61,7 +61,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{\gamma}{\,\alpha\,}\left(\frac{\,x\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}},\\[0.45em]
+f_{\sssig X}(x)&=\frac{\gamma}{\alpha}\left(\frac{x}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}},\\[0.45em]
 &\quad\ x\geqslant0
 \end{aligned}
 $$
@@ -73,20 +73,20 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\alpha\,\Gamma\left(\frac{1}{\,\gamma\,}+1\right),\quad \mathrm{Var}(X)=\alpha^{2}\left[\Gamma\left(\frac{2}{\,\gamma\,}+1\right)-\left[\Gamma\left(\frac{1}{\,\gamma\,}+1\right)\right]^{2}\right]
+\mathbb{E}(X)=\alpha\,\Gamma\left(\frac{1}{\gamma}+1\right),\quad \mathrm{Var}(X)=\alpha^{2}\left[\Gamma\left(\frac{2}{\gamma}+1\right)-\left[\Gamma\left(\frac{1}{\gamma}+1\right)\right]^{2}\right]
 $$
 
 </div>
 <div class="topic-math-layout topic-math-layout--mobile" markdown="1">
 
 $$
-\mathbb{E}(X)=\alpha\,\Gamma\left(\frac{1}{\,\gamma\,}+1\right),
+\mathbb{E}(X)=\alpha\,\Gamma\left(\frac{1}{\gamma}+1\right),
 $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(X)=\alpha^{2}\biggl[&\Gamma\left(\frac{2}{\,\gamma\,}+1\right)\\[0.3em]
-&\qquad-\left[\Gamma\left(\frac{1}{\,\gamma\,}+1\right)\right]^{2}\biggr]
+\mathrm{Var}(X)=\alpha^{2}\biggl[&\Gamma\left(\frac{2}{\gamma}+1\right)\\[0.3em]
+&\qquad-\left[\Gamma\left(\frac{1}{\gamma}+1\right)\right]^{2}\biggr]
 \end{aligned}
 $$
 
@@ -108,7 +108,7 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{\gamma}{\,\alpha\,}\left(\frac{\,x\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}\,dx\\[0.45em]
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{\gamma}{\alpha}\left(\frac{x}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}\,dx\\[0.45em]
 &=\int_{0}^{\infty}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}\,d\left(\frac{x}{\alpha}\right)^{\gamma}=1
 \end{aligned}
 $$
@@ -118,17 +118,17 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{\gamma}{\,\alpha\,}\left(\frac{\,x\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}\,dx\\[0.45em]
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{\gamma}{\alpha}\left(\frac{x}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}\,dx\\[0.45em]
 &=\int_{0}^{\infty}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}\,d\left(\frac{x}{\alpha}\right)^{\gamma}=1
 \end{aligned}
 $$
 
 </div>
 
-令 $Y=\left(\frac{\,X\,}{\alpha}\right)^{\gamma}\sim\mathrm{Exp}(1)$ 這個分配，我們有 <span class="text-nowrap">$X=\alpha Y^{\frac{1}{\gamma}}$，</span>則可先計算 $Y$ 之 $k$ 階原動差為
+令 $Y=\left(\frac{X}{\alpha}\right)^{\gamma}\sim\mathrm{Exp}(1)$ 這個分配，我們有 <span class="text-nowrap">$X=\alpha Y^{\frac{1}{\gamma}}$，</span>則可先計算 $Y$ 之 $k$ 階原動差為
 
 $$
-\mathbb{E}\bigl(Y^{k}\bigr)=\int_{0}^{\infty}y^{k}\,e^{-y}\,dy=\Gamma(k+1),\ k>0
+\mathbb{E}\bigl(Y^{k}\bigr)=\int_{0}^{\infty}y^{k}e^{-y}\,dy=\Gamma(k+1),\ k>0
 $$
 
 則可知 $X$ 之一二階原動差為
@@ -137,8 +137,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\mathbb{E}\bigl(\alpha Y^{\frac{1}{\gamma}}\bigr)=\alpha\,\mathbb{E}\bigl(Y^{\frac{1}{\gamma}}\bigr)=\alpha\,\Gamma\left(\frac{1}{\,\gamma\,}+1\right)\\[0.7em]
-\mathbb{E}\bigl(X^{2}\bigr)=\mathbb{E}\bigl(\alpha^{2}Y^{\frac{2}{\gamma}}\bigr)=\alpha^{2}\,\mathbb{E}\bigl(Y^{\frac{2}{\gamma}}\bigr)=\alpha^{2}\,\Gamma\left(\frac{2}{\,\gamma\,}+1\right)
+\mathbb{E}(X)=\mathbb{E}\bigl(\alpha Y^{\frac{1}{\gamma}}\bigr)=\alpha\,\mathbb{E}\bigl(Y^{\frac{1}{\gamma}}\bigr)=\alpha\,\Gamma\left(\frac{1}{\gamma}+1\right)\\[0.7em]
+\mathbb{E}\bigl(X^{2}\bigr)=\mathbb{E}\bigl(\alpha^{2}Y^{\frac{2}{\gamma}}\bigr)=\alpha^{2}\,\mathbb{E}\bigl(Y^{\frac{2}{\gamma}}\bigr)=\alpha^{2}\,\Gamma\left(\frac{2}{\gamma}+1\right)
 \end{gathered}
 $$
 
@@ -148,14 +148,14 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\mathbb{E}\bigl(\alpha Y^{\frac{1}{\gamma}}\bigr)=\alpha\,\mathbb{E}\bigl(Y^{\frac{1}{\gamma}}\bigr)\\[0.45em]
-&=\alpha\,\Gamma\left(\frac{1}{\,\gamma\,}+1\right)
+&=\alpha\,\Gamma\left(\frac{1}{\gamma}+1\right)
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\mathbb{E}\bigl(\alpha^{2}Y^{\frac{2}{\gamma}}\bigr)=\alpha^{2}\,\mathbb{E}\bigl(Y^{\frac{2}{\gamma}}\bigr)\\[0.45em]
-&=\alpha^{2}\,\Gamma\left(\frac{2}{\,\gamma\,}+1\right)
+&=\alpha^{2}\,\Gamma\left(\frac{2}{\gamma}+1\right)
 \end{aligned}
 $$
 
@@ -166,7 +166,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\alpha^{2}\left[\Gamma\left(\frac{2}{\,\gamma\,}+1\right)-\left[\Gamma\left(\frac{1}{\,\gamma\,}+1\right)\right]^{2}\right]
+\mathrm{Var}(X)=\alpha^{2}\left[\Gamma\left(\frac{2}{\gamma}+1\right)-\left[\Gamma\left(\frac{1}{\gamma}+1\right)\right]^{2}\right]
 $$
 
 </div>
@@ -174,8 +174,8 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(X)=\alpha^{2}\biggl[&\Gamma\left(\frac{2}{\,\gamma\,}+1\right)\\[0.3em]
-&\qquad-\left[\Gamma\left(\frac{1}{\,\gamma\,}+1\right)\right]^{2}\biggr]
+\mathrm{Var}(X)=\alpha^{2}\biggl[&\Gamma\left(\frac{2}{\gamma}+1\right)\\[0.3em]
+&\qquad-\left[\Gamma\left(\frac{1}{\gamma}+1\right)\right]^{2}\biggr]
 \end{aligned}
 $$
 
@@ -238,7 +238,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\mathbb{P}(X>a+b\mid X>a)=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}=\mathbb{P}(X>b)
+\mathbb{P}(X>a+b\mid X>a)=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}=\mathbb{P}(X>b)
 $$
 
 </div>
@@ -301,9 +301,9 @@ $$
 
 $$
 \begin{aligned}
-h_{\sssig X}(t)&=\lim_{\triangle t\to0}\frac{\,\mathbb{P}(t\leqslant X\leqslant t+\triangle t\mid X\geqslant t)\,}{\triangle t}=\frac{\lim_{\triangle t\to0}\mathbb{P}(t\leqslant X\leqslant t+\triangle t)/\triangle t}{\mathbb{P}(X\geqslant t)}\\[0.45em]
-&=\frac{1}{\,\mathbb{P}(X\geqslant t)\,}\lim_{\triangle t\to0}\frac{\,\int_{t}^{t+\triangle t}f_{\sssig X}(x)\,dx\,}{\triangle t}=\frac{1}{\,\mathbb{P}(X\geqslant t)\,}\lim_{\triangle t\to0}\frac{\,F_{\sssig X}(t+\triangle t)-F_{\sssig X}(t)\,}{\triangle t}\\[0.45em]
-&=\frac{f_{\sssig X}(t)}{\,\mathbb{P}(X\geqslant t)\,}
+h_{\sssig X}(t)&=\lim_{\triangle t\to0}\frac{\mathbb{P}(t\leqslant X\leqslant t+\triangle t\mid X\geqslant t)}{\triangle t}=\frac{\lim_{\triangle t\to0}\mathbb{P}(t\leqslant X\leqslant t+\triangle t)/\triangle t}{\mathbb{P}(X\geqslant t)}\\[0.45em]
+&=\frac{1}{\mathbb{P}(X\geqslant t)}\lim_{\triangle t\to0}\frac{\int_{t}^{t+\triangle t}f_{\sssig X}(x)\,dx}{\triangle t}=\frac{1}{\mathbb{P}(X\geqslant t)}\lim_{\triangle t\to0}\frac{F_{\sssig X}(t+\triangle t)-F_{\sssig X}(t)}{\triangle t}\\[0.45em]
+&=\frac{f_{\sssig X}(t)}{\mathbb{P}(X\geqslant t)}
 \end{aligned}
 $$
 
@@ -313,11 +313,11 @@ $$
 $$
 \begin{aligned}
 &h_{\sssig X}(t)\\[0.45em]
-&=\lim_{\triangle t\to0}\frac{\,\mathbb{P}(t\leqslant X\leqslant t+\triangle t\mid X\geqslant t)\,}{\triangle t}\\[0.45em]
+&=\lim_{\triangle t\to0}\frac{\mathbb{P}(t\leqslant X\leqslant t+\triangle t\mid X\geqslant t)}{\triangle t}\\[0.45em]
 &=\frac{\lim_{\triangle t\to0}\mathbb{P}(t\leqslant X\leqslant t+\triangle t)/\triangle t}{\mathbb{P}(X\geqslant t)}\\[0.45em]
 &=\frac{1}{\mathbb{P}(X\geqslant t)}\lim_{\triangle t\to0}\frac{\int_{t}^{t+\triangle t}f_{\sssig X}(x)\,dx}{\triangle t}\\[0.45em]
 &=\frac{1}{\mathbb{P}(X\geqslant t)}\lim_{\triangle t\to0}\frac{F_{\sssig X}(t+\triangle t)-F_{\sssig X}(t)}{\triangle t}\\[0.45em]
-&=\frac{f_{\sssig X}(t)}{\,\mathbb{P}(X\geqslant t)\,}
+&=\frac{f_{\sssig X}(t)}{\mathbb{P}(X\geqslant t)}
 \end{aligned}
 $$
 
@@ -332,7 +332,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant t)&=\mathbb{P}(X^{\gamma}\geqslant t^{\gamma})=\int_{t^{\gamma}}^{\infty}\frac{1}{\,\alpha^{\gamma}\,}e^{-\frac{s}{\alpha^{\gamma}}}\,ds\\[0.45em]
+\mathbb{P}(X\geqslant t)&=\mathbb{P}(X^{\gamma}\geqslant t^{\gamma})=\int_{t^{\gamma}}^{\infty}\frac{1}{\alpha^{\gamma}}\,e^{-\frac{s}{\alpha^{\gamma}}}\,ds\\[0.45em]
 &=\left[-e^{-\frac{s}{\alpha^{\gamma}}}\right]^{\infty}_{t^{\gamma}}=e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}
 \end{aligned}
 $$
@@ -343,7 +343,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant t)&=\mathbb{P}(X^{\gamma}\geqslant t^{\gamma})\\[0.45em]
-&=\int_{t^{\gamma}}^{\infty}\frac{1}{\,\alpha^{\gamma}\,}e^{-\frac{s}{\alpha^{\gamma}}}\,ds\\[0.45em]
+&=\int_{t^{\gamma}}^{\infty}\frac{1}{\alpha^{\gamma}}\,e^{-\frac{s}{\alpha^{\gamma}}}\,ds\\[0.45em]
 &=\left[-e^{-\frac{s}{\alpha^{\gamma}}}\right]^{\infty}_{t^{\gamma}}=e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}
 \end{aligned}
 $$
@@ -356,7 +356,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-h_{\sssig X}(t)=\frac{f_{\sssig X}(t)}{\,\mathbb{P}(X\geqslant t)\,}=\frac{\,\frac{\gamma}{\,\alpha\,}\left(\frac{\,t\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}\,}{e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}}=\frac{\gamma}{\,\alpha\,}\left(\frac{\,t\,}{\,\alpha\,}\right)^{\gamma-1}
+h_{\sssig X}(t)=\frac{f_{\sssig X}(t)}{\mathbb{P}(X\geqslant t)}=\frac{\frac{\gamma}{\alpha}\left(\frac{t}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}}{e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}}=\frac{\gamma}{\alpha}\left(\frac{t}{\alpha}\right)^{\gamma-1}
 $$
 
 </div>
@@ -364,9 +364,9 @@ $$
 
 $$
 \begin{aligned}
-h_{\sssig X}(t)&=\frac{f_{\sssig X}(t)}{\,\mathbb{P}(X\geqslant t)\,}\\[0.45em]
-&=\frac{\,\frac{\gamma}{\,\alpha\,}\left(\frac{\,t\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}\,}{e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}}\\[0.45em]
-&=\frac{\gamma}{\,\alpha\,}\left(\frac{\,t\,}{\,\alpha\,}\right)^{\gamma-1}
+h_{\sssig X}(t)&=\frac{f_{\sssig X}(t)}{\mathbb{P}(X\geqslant t)}\\[0.45em]
+&=\frac{\frac{\gamma}{\alpha}\left(\frac{t}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}}{e^{-\left(\frac{t}{\alpha}\right)^{\gamma}}}\\[0.45em]
+&=\frac{\gamma}{\alpha}\left(\frac{t}{\alpha}\right)^{\gamma-1}
 \end{aligned}
 $$
 
@@ -426,7 +426,7 @@ $$
 {: .topic-paren-item}
 
 $$
-h_{\sssig X}(t)=\frac{f_{\sssig X}(t)}{1-F_{\sssig X}(t)}=-\frac{d}{\,dt\,}\ln\bigl[1-F_{\sssig X}(t)\bigr]
+h_{\sssig X}(t)=\frac{f_{\sssig X}(t)}{1-F_{\sssig X}(t)}=-\frac{d}{dt}\ln\bigl[1-F_{\sssig X}(t)\bigr]
 $$
 
 則我們有
@@ -436,7 +436,7 @@ $$
 
 $$
 \begin{aligned}
-\int_{0}^{x}h_{\sssig X}(t)\,dt&=\int_{0}^{x}-\frac{d}{\,dt\,}\ln\bigl[1-F_{\sssig X}(t)\bigr]\,dt=-\int_{0}^{x}d\ln\bigl[1-F_{\sssig X}(t)\bigr]\\[0.45em]
+\int_{0}^{x}h_{\sssig X}(t)\,dt&=\int_{0}^{x}-\frac{d}{dt}\ln\bigl[1-F_{\sssig X}(t)\bigr]\,dt=-\int_{0}^{x}d\ln\bigl[1-F_{\sssig X}(t)\bigr]\\[0.45em]
 &=-\ln\bigl[1-F_{\sssig X}(t)\bigr]^{x}_{0}=-\ln\bigl[1-F_{\sssig X}(x)\bigr]
 \end{aligned}
 $$
@@ -446,7 +446,7 @@ $$
 
 $$
 \begin{aligned}
-\int_{0}^{x}h_{\sssig X}(t)\,dt&=\int_{0}^{x}-\frac{d}{\,dt\,}\ln\bigl[1-F_{\sssig X}(t)\bigr]\,dt\\[0.45em]
+\int_{0}^{x}h_{\sssig X}(t)\,dt&=\int_{0}^{x}-\frac{d}{dt}\ln\bigl[1-F_{\sssig X}(t)\bigr]\,dt\\[0.45em]
 &=-\int_{0}^{x}d\ln\bigl[1-F_{\sssig X}(t)\bigr]\\[0.45em]
 &=-\ln\bigl[1-F_{\sssig X}(t)\bigr]^{x}_{0}\\[0.45em]
 &=-\ln\bigl[1-F_{\sssig X}(x)\bigr]
@@ -519,7 +519,7 @@ Let the lifetime $T$ of a component follow a Weibull distribution with probabili
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig T}(t)=\frac{\,\nu\,t^{\nu-1}\,}{\beta^{\nu}}\exp\left\lbrace-\left(\frac{t}{\beta}\right)^{\nu}\right\rbrace,\ t\geqslant0,\ \nu>0,\ \beta>0
+f_{\sssig T}(t)=\frac{\nu\,t^{\nu-1}}{\beta^{\nu}}\,\exp\left\lbrace-\left(\frac{t}{\beta}\right)^{\nu}\right\rbrace,\ t\geqslant0,\ \nu>0,\ \beta>0
 $$
 
 </div>
@@ -527,7 +527,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig T}(t)&=\frac{\,\nu\,t^{\nu-1}\,}{\beta^{\nu}}\exp\left\lbrace-\left(\frac{t}{\beta}\right)^{\nu}\right\rbrace,\\[0.45em]
+f_{\sssig T}(t)&=\frac{\nu\,t^{\nu-1}}{\beta^{\nu}}\,\exp\left\lbrace-\left(\frac{t}{\beta}\right)^{\nu}\right\rbrace,\\[0.45em]
 &\quad\ t\geqslant0,\ \nu>0,\ \beta>0
 \end{aligned}
 $$
@@ -541,7 +541,7 @@ $$
 </ol>
 </div>
 
-(1) 由於 <span class="text-nowrap">$T\sim\mathrm{Weibull}(\beta,\nu)$，</span>可令 $Y=\left(\frac{\,T\,}{\beta}\right)^{\nu}\sim\mathrm{Exp}(1)$ 這個分配，則由於 <span class="text-nowrap">$T=\beta\,Y^{\frac{1}{\nu}}$，</span>我們有
+(1) 由於 <span class="text-nowrap">$T\sim\mathrm{Weibull}(\beta,\nu)$，</span>可令 $Y=\left(\frac{T}{\beta}\right)^{\nu}\sim\mathrm{Exp}(1)$ 這個分配，則由於 <span class="text-nowrap">$T=\beta\,Y^{\frac{1}{\nu}}$，</span>我們有
 {: .topic-paren-item}
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
@@ -601,8 +601,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(T_i>t)&=\mathbb{P}\left(\frac{\,T_i^{\nu}\,}{\beta^{\nu}}>\frac{\,t^{\nu}\,}{\beta^{\nu}}\right)=1-F_{\sssig Y}\left(\frac{\,t^{\nu}\,}{\beta^{\nu}}\right)\\[0.45em]
-&=1-\left(1-e^{-\frac{\,t^{\nu}\,}{\beta^{\nu}}}\right)=e^{-\frac{\,t^{\nu}\,}{\beta^{\nu}}},\ t\geqslant0
+\mathbb{P}(T_i>t)&=\mathbb{P}\left(\frac{T_i^{\nu}}{\beta^{\nu}}>\frac{t^{\nu}}{\beta^{\nu}}\right)=1-F_{\sssig Y}\left(\frac{t^{\nu}}{\beta^{\nu}}\right)\\[0.45em]
+&=1-\left(1-e^{-\frac{t^{\nu}}{\beta^{\nu}}}\right)=e^{-\frac{t^{\nu}}{\beta^{\nu}}},\ t\geqslant0
 \end{aligned}
 $$
 
@@ -611,10 +611,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(T_i>t)&=\mathbb{P}\left(\frac{\,T_i^{\nu}\,}{\beta^{\nu}}>\frac{\,t^{\nu}\,}{\beta^{\nu}}\right)\\[0.45em]
-&=1-F_{\sssig Y}\left(\frac{\,t^{\nu}\,}{\beta^{\nu}}\right)\\[0.45em]
-&=1-\left(1-e^{-\frac{\,t^{\nu}\,}{\beta^{\nu}}}\right)\\[0.45em]
-&=e^{-\frac{\,t^{\nu}\,}{\beta^{\nu}}},\ t\geqslant0
+\mathbb{P}(T_i>t)&=\mathbb{P}\left(\frac{T_i^{\nu}}{\beta^{\nu}}>\frac{t^{\nu}}{\beta^{\nu}}\right)\\[0.45em]
+&=1-F_{\sssig Y}\left(\frac{t^{\nu}}{\beta^{\nu}}\right)\\[0.45em]
+&=1-\left(1-e^{-\frac{t^{\nu}}{\beta^{\nu}}}\right)\\[0.45em]
+&=e^{-\frac{t^{\nu}}{\beta^{\nu}}},\ t\geqslant0
 \end{aligned}
 $$
 
@@ -624,14 +624,14 @@ $$
 {: .topic-paren-cont}
 
 $$
-F_{\sssig T_{\sssig (1)}}(t)=1-e^{-\frac{\,n\,t^{\nu}\,}{\beta^{\nu}}},\ t\geqslant0
+F_{\sssig T_{\sssig (1)}}(t)=1-e^{-\frac{n\,t^{\nu}}{\beta^{\nu}}},\ t\geqslant0
 $$
 
 由此可知
 {: .topic-paren-cont}
 
 $$
-f_{\sssig T_{\sssig (1)}}(t)=\frac{\,n\,\nu\,t^{\nu-1}\,}{\beta^{\nu}}e^{-\frac{\,n\,t^{\nu}\,}{\beta^{\nu}}},\ t\geqslant0
+f_{\sssig T_{\sssig (1)}}(t)=\frac{n\,\nu\,t^{\nu-1}}{\beta^{\nu}}\,e^{-\frac{n\,t^{\nu}}{\beta^{\nu}}},\ t\geqslant0
 $$
 
 此即
@@ -732,8 +732,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant2\mid X\geqslant1)&=\frac{\,\mathbb{P}(X\geqslant2,X\geqslant1)\,}{\mathbb{P}(X\geqslant1)}=\frac{\,\mathbb{P}(X\geqslant2)\,}{\mathbb{P}(X\geqslant1)}\\[0.45em]
-&=\frac{\,R_{\sssig X}(2)\,}{R_{\sssig X}(1)}=\frac{\,e^{-4}\,}{\,e^{-\frac{1}{4}}\,}=e^{-\frac{15}{4}}
+\mathbb{P}(X\geqslant2\mid X\geqslant1)&=\frac{\mathbb{P}(X\geqslant2,X\geqslant1)}{\mathbb{P}(X\geqslant1)}=\frac{\mathbb{P}(X\geqslant2)}{\mathbb{P}(X\geqslant1)}\\[0.45em]
+&=\frac{R_{\sssig X}(2)}{R_{\sssig X}(1)}=\frac{e^{-4}}{e^{-\frac{1}{4}}}=e^{-\frac{15}{4}}
 \end{aligned}
 $$
 
@@ -742,9 +742,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant2\mid X\geqslant1)&=\frac{\,\mathbb{P}(X\geqslant2,X\geqslant1)\,}{\mathbb{P}(X\geqslant1)}\\[0.45em]
-&=\frac{\,\mathbb{P}(X\geqslant2)\,}{\mathbb{P}(X\geqslant1)}=\frac{\,R_{\sssig X}(2)\,}{R_{\sssig X}(1)}\\[0.45em]
-&=\frac{\,e^{-4}\,}{\,e^{-\frac{1}{4}}\,}=e^{-\frac{15}{4}}
+\mathbb{P}(X\geqslant2\mid X\geqslant1)&=\frac{\mathbb{P}(X\geqslant2,X\geqslant1)}{\mathbb{P}(X\geqslant1)}\\[0.45em]
+&=\frac{\mathbb{P}(X\geqslant2)}{\mathbb{P}(X\geqslant1)}=\frac{R_{\sssig X}(2)}{R_{\sssig X}(1)}\\[0.45em]
+&=\frac{e^{-4}}{e^{-\frac{1}{4}}}=e^{-\frac{15}{4}}
 \end{aligned}
 $$
 
@@ -755,7 +755,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-由風險函數 $\lambda(t)=t^{3}=\frac{4}{\,4^{1/4}\,}\bigl(\frac{t}{\,4^{1/4}\,}\bigr)^{4-1}$ 亦可辨識出 $X$ 服從參數為 $\alpha=4^{1/4},\ \gamma=4$ 的[韋伯分配](#def-weibull-distribution)，不過本題直接由可靠度函數計算所求的存活機率會更為簡捷。
+由風險函數 $\lambda(t)=t^{3}=\frac{4}{4^{1/4}}\bigl(\frac{t}{4^{1/4}}\bigr)^{4-1}$ 亦可辨識出 $X$ 服從參數為 $\alpha=4^{1/4},\ \gamma=4$ 的[韋伯分配](#def-weibull-distribution)，不過本題直接由可靠度函數計算所求的存活機率會更為簡捷。
 
 </div>
 
@@ -766,7 +766,7 @@ $$
 For a positive continuous random variable <span class="text-nowrap">$T$,</span> its hazard rate function $r(t)$ is defined as
 
 $$
-r(t)=\frac{f(t)}{\,1-F(t)\,}
+r(t)=\frac{f(t)}{1-F(t)}
 $$
 
 where $f(t)$ is the probability density function of $T$ and $F(t)$ is its cumulative distribution function. Suppose the hazard rate function for the lifetime of a smoker is twice that of a non-smoker. If the probability that a $50$-year-old non-smoker survives past age $60$ is <span class="text-nowrap">$0.7$,</span> what is the corresponding probability that a $50$-year-old smoker survives past age <span class="text-nowrap">$60$?</span>
@@ -779,7 +779,7 @@ where $f(t)$ is the probability density function of $T$ and $F(t)$ is its cumula
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(Y\geqslant60\mid Y\geqslant50)=\frac{\,\mathbb{P}(Y\geqslant60)\,}{\mathbb{P}(Y\geqslant50)}=0.7
+\mathbb{P}(Y\geqslant60\mid Y\geqslant50)=\frac{\mathbb{P}(Y\geqslant60)}{\mathbb{P}(Y\geqslant50)}=0.7
 $$
 
 </div>
@@ -787,7 +787,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y\geqslant60\mid Y\geqslant50)&=\frac{\,\mathbb{P}(Y\geqslant60)\,}{\mathbb{P}(Y\geqslant50)}=0.7
+\mathbb{P}(Y\geqslant60\mid Y\geqslant50)&=\frac{\mathbb{P}(Y\geqslant60)}{\mathbb{P}(Y\geqslant50)}=0.7
 \end{aligned}
 $$
 
@@ -819,7 +819,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y\geqslant60\mid Y\geqslant50)&=\frac{\,\mathbb{P}(Y\geqslant60)\,}{\mathbb{P}(Y\geqslant50)}=\frac{\,\exp\left\lbrace-\int_{0}^{60}r_{\sssig Y}(t)\,dt\right\rbrace\,}{\,\exp\left\lbrace-\int_{0}^{50}r_{\sssig Y}(t)\,dt\right\rbrace\,}\\[0.45em]
+\mathbb{P}(Y\geqslant60\mid Y\geqslant50)&=\frac{\mathbb{P}(Y\geqslant60)}{\mathbb{P}(Y\geqslant50)}=\frac{\exp\left\lbrace-\int_{0}^{60}r_{\sssig Y}(t)\,dt\right\rbrace}{\exp\left\lbrace-\int_{0}^{50}r_{\sssig Y}(t)\,dt\right\rbrace}\\[0.45em]
 &=\exp\left\lbrace-\int_{50}^{60}r_{\sssig Y}(t)\,dt\right\rbrace=0.7
 \end{aligned}
 $$
@@ -829,8 +829,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Y\geqslant60\mid Y\geqslant50)&=\frac{\,\mathbb{P}(Y\geqslant60)\,}{\mathbb{P}(Y\geqslant50)}\\[0.45em]
-&=\frac{\,\exp\left\lbrace-\int_{0}^{60}r_{\sssig Y}(t)\,dt\right\rbrace\,}{\,\exp\left\lbrace-\int_{0}^{50}r_{\sssig Y}(t)\,dt\right\rbrace\,}\\[0.45em]
+\mathbb{P}(Y\geqslant60\mid Y\geqslant50)&=\frac{\mathbb{P}(Y\geqslant60)}{\mathbb{P}(Y\geqslant50)}\\[0.45em]
+&=\frac{\exp\left\lbrace-\int_{0}^{60}r_{\sssig Y}(t)\,dt\right\rbrace}{\exp\left\lbrace-\int_{0}^{50}r_{\sssig Y}(t)\,dt\right\rbrace}\\[0.45em]
 &=\exp\left\lbrace-\int_{50}^{60}r_{\sssig Y}(t)\,dt\right\rbrace=0.7
 \end{aligned}
 $$
@@ -843,7 +843,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant60\mid X\geqslant50)&=\frac{\,\mathbb{P}(X\geqslant60)\,}{\mathbb{P}(X\geqslant50)}=\frac{\,\exp\left\lbrace-\int_{0}^{60}r_{\sssig X}(t)\,dt\right\rbrace\,}{\,\exp\left\lbrace-\int_{0}^{50}r_{\sssig X}(t)\,dt\right\rbrace\,}\\[0.45em]
+\mathbb{P}(X\geqslant60\mid X\geqslant50)&=\frac{\mathbb{P}(X\geqslant60)}{\mathbb{P}(X\geqslant50)}=\frac{\exp\left\lbrace-\int_{0}^{60}r_{\sssig X}(t)\,dt\right\rbrace}{\exp\left\lbrace-\int_{0}^{50}r_{\sssig X}(t)\,dt\right\rbrace}\\[0.45em]
 &=\exp\left\lbrace-\int_{50}^{60}r_{\sssig X}(t)\,dt\right\rbrace=\exp\left\lbrace-\int_{50}^{60}2r_{\sssig Y}(t)\,dt\right\rbrace\\[0.45em]
 &=\left[\exp\left\lbrace-\int_{50}^{60}r_{\sssig Y}(t)\,dt\right\rbrace\right]^{2}=0.7^{2}
 \end{aligned}
@@ -854,8 +854,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(&X\geqslant60\mid X\geqslant50)=\frac{\,\mathbb{P}(X\geqslant60)\,}{\mathbb{P}(X\geqslant50)}\\[0.45em]
-&=\frac{\,\exp\left\lbrace-\int_{0}^{60}r_{\sssig X}(t)\,dt\right\rbrace\,}{\,\exp\left\lbrace-\int_{0}^{50}r_{\sssig X}(t)\,dt\right\rbrace\,}\\[0.45em]
+\mathbb{P}(&X\geqslant60\mid X\geqslant50)=\frac{\mathbb{P}(X\geqslant60)}{\mathbb{P}(X\geqslant50)}\\[0.45em]
+&=\frac{\exp\left\lbrace-\int_{0}^{60}r_{\sssig X}(t)\,dt\right\rbrace}{\exp\left\lbrace-\int_{0}^{50}r_{\sssig X}(t)\,dt\right\rbrace}\\[0.45em]
 &=\exp\left\lbrace-\int_{50}^{60}r_{\sssig X}(t)\,dt\right\rbrace\\[0.45em]
 &=\exp\left\lbrace-\int_{50}^{60}2r_{\sssig Y}(t)\,dt\right\rbrace\\[0.45em]
 &=\left[\exp\left\lbrace-\int_{50}^{60}r_{\sssig Y}(t)\,dt\right\rbrace\right]^{2}=0.7^{2}
@@ -875,11 +875,11 @@ $$
 
 ## 本篇小結
 
-[Definition 4.15](#def-weibull-distribution) 由 $\left(\frac{\,X\,}{\alpha}\right)^{\gamma}\sim\mathrm{Exp}(1)$ 這條關係界定韋伯分配，其中 $\alpha$ 是比例參數、$\gamma$ 是形狀參數，機率函數為 $\frac{\gamma}{\,\alpha\,}\left(\frac{\,x\,}{\,\alpha\,}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}$ 這個式子。證明的三個步驟依序為把積分變數換成 $\left(\frac{x}{\alpha}\right)^{\gamma}$ 之後直接驗證積分為 <span class="text-nowrap">$1$、</span>由 $Y\sim\mathrm{Exp}(1)$ 的 $k$ 階原動差 $\Gamma(k+1)$ 得到 $X$ 的一二階原動差，再相減得到變異數。期望值與變異數因而都要用伽瑪函數表示。定義之後的四點說明指出 $\gamma=1$ 時韋伯分配即為 <span class="text-nowrap">$\mathrm{Exp}(\beta=\alpha)$、</span>$\gamma=2$ 時被稱作雷利分配並可用來描述兩個獨立同分配的常態變數所構成之隨機向量的長度，以及韋伯分配比指數分配更適合描述壽命的原因在於風險。
+[Definition 4.15](#def-weibull-distribution) 由 $\left(\frac{X}{\alpha}\right)^{\gamma}\sim\mathrm{Exp}(1)$ 這條關係界定韋伯分配，其中 $\alpha$ 是比例參數、$\gamma$ 是形狀參數，機率函數為 $\frac{\gamma}{\alpha}\left(\frac{x}{\alpha}\right)^{\gamma-1}e^{-\left(\frac{x}{\alpha}\right)^{\gamma}}$ 這個式子。證明的三個步驟依序為把積分變數換成 $\left(\frac{x}{\alpha}\right)^{\gamma}$ 之後直接驗證積分為 <span class="text-nowrap">$1$、</span>由 $Y\sim\mathrm{Exp}(1)$ 的 $k$ 階原動差 $\Gamma(k+1)$ 得到 $X$ 的一二階原動差，再相減得到變異數。期望值與變異數因而都要用伽瑪函數表示。定義之後的四點說明指出 $\gamma=1$ 時韋伯分配即為 <span class="text-nowrap">$\mathrm{Exp}(\beta=\alpha)$、</span>$\gamma=2$ 時被稱作雷利分配並可用來描述兩個獨立同分配的常態變數所構成之隨機向量的長度，以及韋伯分配比指數分配更適合描述壽命的原因在於風險。
 
 [Definition 4.16](#def-reliability-function) 的可靠度函數是 $1-F_{\sssig X}(t)$ 這個尾機率，讀作該物品能使用超過 $t$ 時間的機率；生物統計學上把它記為 $S_{\sssig X}(t)$ 並稱為存活函數。無記憶性正是以它定義的，寫成可靠度函數的形式即 $R_{\sssig X}(a+b)=R_{\sssig X}(a)\,R_{\sssig X}(b)$ 這條乘法關係。[Definition 4.17](#def-hazard-function) 的風險函數則是 $\frac{f_{\sssig X}(t)}{R_{\sssig X}(t)}$ 這個比值，也就是已知在 $t$ 尚未故障的條件下，下一瞬間故障的機率密度；把條件機率的極限寫開來，得到的正是同一個式子。
 
-韋伯分配的風險函數為 $\frac{\gamma}{\,\alpha\,}\left(\frac{\,t\,}{\,\alpha\,}\right)^{\gamma-1}$ 這個式子，指數上的 $\gamma-1$ 決定它是遞增、常數還是遞減。當 $\gamma>1$ 時風險隨壽命增高，稱為正時間相關性；$\gamma=1$ 時風險恆定，這正是無記憶性，也對應到 $\gamma=1$ 時韋伯分配退回指數分配這件事；$\gamma<1$ 時風險遞減，稱為負時間相關性。機件的損傷只會隨使用而累積，通常較貼近 $\gamma>1$ 的情況，這就是韋伯分配比指數分配更適合描述壽命的理由。[Theorem 4.16](#thm-hazard-to-distribution) 反過來說明風險函數本身就足以決定分配。把風險函數看成 $-\ln\bigl[1-F_{\sssig X}(t)\bigr]$ 的導數，積分之後即得 cdf，再微分一次即得 pdf。
+韋伯分配的風險函數為 $\frac{\gamma}{\alpha}\left(\frac{t}{\alpha}\right)^{\gamma-1}$ 這個式子，指數上的 $\gamma-1$ 決定它是遞增、常數還是遞減。當 $\gamma>1$ 時風險隨壽命增高，稱為正時間相關性；$\gamma=1$ 時風險恆定，這正是無記憶性，也對應到 $\gamma=1$ 時韋伯分配退回指數分配這件事；$\gamma<1$ 時風險遞減，稱為負時間相關性。機件的損傷只會隨使用而累積，通常較貼近 $\gamma>1$ 的情況，這就是韋伯分配比指數分配更適合描述壽命的理由。[Theorem 4.16](#thm-hazard-to-distribution) 反過來說明風險函數本身就足以決定分配。把風險函數看成 $-\ln\bigl[1-F_{\sssig X}(t)\bigr]$ 的導數，積分之後即得 cdf，再微分一次即得 pdf。
 
 三道例題各練一種用法。[Example 4.35](#ex-weibull-1) 先以 $Y\sim\mathrm{Exp}(1)$ 求得韋伯分配的壽命期望值，再說明 $n$ 個獨立同分配的韋伯變數取極小值之後仍為韋伯分配，比例參數縮成原來的 $n^{-\frac{1}{\nu}}$ 倍，因此串聯系統的故障前平均時間不會比單一元件來得長。[Example 4.36](#ex-weibull-2) 由風險函數 $\lambda(t)=t^{3}$ 出發，先用 [Theorem 4.16](#thm-hazard-to-distribution) 還原出 cdf 與可靠度函數，再算條件存活機率。[Example 4.37](#ex-weibull-3) 則不必求出分配。兩個時點的可靠度相除，指數上只剩下風險函數在該時間段上的積分，由於抽菸者的風險是兩倍，答案因而是不抽菸者存活機率的平方。
 

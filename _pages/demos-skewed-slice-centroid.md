@@ -15,7 +15,7 @@ Given $X=x_0$, the [conditional expectation](/lecture-notes/conditional-expectat
 To see the distinction directly on a unimodal surface, let $X\sim\mathcal{N}(0,\sigma_1^{2})$ and let $Y\mid(X=x)$ follow a right-skewed shifted [gamma distribution](/lecture-notes/gamma-distribution/#def-gamma-distribution) of shape $\alpha=2$ and scale $\theta(x)=\theta_0+\gamma\ln\bigl(1+e^{1.4x}\bigr)$ ($\theta_0>0$, $\gamma\geqslant 0$), positioned so that the slice peak lies on the straight line $y_{\sssig\mathrm{mode}}(x)=\beta x$. Thus $f_{\sssig Y\mid X}(y\mid x)=0$ for $y<\beta x-\theta(x)$, whereas for $y\geqslant\beta x-\theta(x)$ the conditional pdf is
 
 $$
-f_{\sssig Y\mid X}(y\mid x)=\frac{y-\beta x+\theta(x)}{\theta(x)^{2}}\exp\!\left(-\frac{y-\beta x+\theta(x)}{\theta(x)}\right)
+f_{\sssig Y\mid X}(y\mid x)=\frac{y-\beta x+\theta(x)}{\theta(x)^{2}}\,\exp\!\left(-\frac{y-\beta x+\theta(x)}{\theta(x)}\right)
 $$
 
 Since a $\mathrm{Gamma}(2,\theta)$ variable has mode $\theta$, mean $2\theta$, and variance $2\theta^{2}$, shifting its origin to $\beta x-\theta(x)$ places the slice peak and the direct [regression function](/lecture-notes/double-expectation-theorem/#thm-regression-function) on two distinct curves:

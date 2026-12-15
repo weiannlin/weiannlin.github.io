@@ -189,7 +189,7 @@ $$
 </div>
 
 <ol class="topic-list-paren">
-  <li>Let $Y_1=X_1+X_2$ and <span class="text-nowrap">$Y_2=\frac{X_1}{\,X_1+X_2\,}$.</span> Find the joint pdf of $Y_1$ and <span class="text-nowrap">$Y_2$.</span></li>
+  <li>Let $Y_1=X_1+X_2$ and <span class="text-nowrap">$Y_2=\frac{X_1}{X_1+X_2}$.</span> Find the joint pdf of $Y_1$ and <span class="text-nowrap">$Y_2$.</span></li>
   <li>Find the marginal pdf of $Y_1$ and the marginal pdf of <span class="text-nowrap">$Y_2$.</span></li>
 </ol>
 </div>
@@ -200,7 +200,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Y_1=X_1+X_2,\ \ Y_2=\frac{X_1}{\,X_1+X_2\,}\qquad\therefore\, X_1=Y_1Y_2,\ \ X_2=Y_1-Y_1Y_2
+Y_1=X_1+X_2,\ \ Y_2=\frac{X_1}{X_1+X_2}\qquad\therefore\, X_1=Y_1Y_2,\ \ X_2=Y_1-Y_1Y_2
 $$
 
 </div>
@@ -208,7 +208,7 @@ $$
 
 $$
 \begin{aligned}
-Y_1&=X_1+X_2,\ \ Y_2=\frac{X_1}{\,X_1+X_2\,}\\[0.4em]
+Y_1&=X_1+X_2,\ \ Y_2=\frac{X_1}{X_1+X_2}\\[0.4em]
 &\qquad\therefore\, X_1=Y_1Y_2,\ \ X_2=Y_1-Y_1Y_2
 \end{aligned}
 $$
@@ -404,7 +404,7 @@ $$
 \begin{aligned}
 M_{\sssig W}(t)&=M_{\sssig X}(t)\,M_{\sssig Y}(t)=\frac{1}{4}\bigl(e^{t}+e^{2t}+e^{3t}+e^{4t}\bigr)\times\frac{1}{3}\bigl(e^{t}+e^{2t}+e^{3t}\bigr)\\[0.45em]
 &=\frac{1}{12}\bigl(e^{2t}+2e^{3t}+3e^{4t}+3e^{5t}+2e^{6t}+e^{7t}\bigr)\\[0.45em]
-&=\frac{1}{12}e^{2t}+\frac{2}{12}e^{3t}+\frac{3}{12}e^{4t}+\frac{3}{12}e^{5t}+\frac{2}{12}e^{6t}+\frac{1}{12}e^{7t},\ t\in\mathbb{R}
+&=\frac{1}{12}\,e^{2t}+\frac{2}{12}\,e^{3t}+\frac{3}{12}\,e^{4t}+\frac{3}{12}\,e^{5t}+\frac{2}{12}\,e^{6t}+\frac{1}{12}\,e^{7t},\ t\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -418,8 +418,8 @@ M_{\sssig W}(t)&=M_{\sssig X}(t)\,M_{\sssig Y}(t)\\[0.45em]
 &\qquad\quad \times\frac{1}{3}\bigl(e^{t}+e^{2t}+e^{3t}\bigr)\\[0.45em]
 &=\frac{1}{12}\bigl(e^{2t}+2e^{3t}+3e^{4t}\\[0.2em]
 &\qquad\quad +3e^{5t}+2e^{6t}+e^{7t}\bigr)\\[0.45em]
-&=\frac{1}{12}e^{2t}+\frac{2}{12}e^{3t}+\frac{3}{12}e^{4t}\\[0.2em]
-&\qquad\quad +\frac{3}{12}e^{5t}+\frac{2}{12}e^{6t}+\frac{1}{12}e^{7t},\\[0.2em]
+&=\frac{1}{12}\,e^{2t}+\frac{2}{12}\,e^{3t}+\frac{3}{12}\,e^{4t}\\[0.2em]
+&\qquad\quad +\frac{3}{12}\,e^{5t}+\frac{2}{12}\,e^{6t}+\frac{1}{12}\,e^{7t},\\[0.2em]
 &\qquad\quad t\in\mathbb{R}
 \end{aligned}
 $$
@@ -463,7 +463,7 @@ $$
 p_{\sssig X_1}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,e^{-1}1^{x}\,}{x!}, & x=0,\ 1,\ 2,\ \ldots\\[0.9em]
+\dfrac{e^{-1}1^{x}}{x!}, & x=0,\ 1,\ 2,\ \ldots\\[0.9em]
 0, & \text{otherwise}
 \end{array}
 \right.
@@ -497,7 +497,7 @@ $$
 p_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,e^{-3}3^{y}\,}{y!}, & y=0,\ 1,\ 2,\ \ldots\\[0.9em]
+\dfrac{e^{-3}3^{y}}{y!}, & y=0,\ 1,\ 2,\ \ldots\\[0.9em]
 0, & \text{otherwise}
 \end{array}
 \right.
@@ -507,7 +507,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(Y=0)=\frac{\,e^{-3}3^{0}\,}{0!}=e^{-3}
+\mathbb{P}(Y=0)=\frac{e^{-3}3^{0}}{0!}=e^{-3}
 $$
 
 (3) 由 (2) 可知 <span class="text-nowrap">$Y\sim\mathrm{Poi}(\lambda=3)$，</span>則

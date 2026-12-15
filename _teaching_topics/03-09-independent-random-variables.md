@@ -339,7 +339,7 @@ Let $X$ and $Y$ denote two binary random variables, and let $\mathbb{P}(Y=j\mid 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\alpha=\frac{\,\mathbb{P}(Y=1\mid X=1)\,}{\,\mathbb{P}(Y=0\mid X=1)\,},\quad \beta=\frac{\,\mathbb{P}(Y=1\mid X=0)\,}{\,\mathbb{P}(Y=0\mid X=0)\,}
+\alpha=\frac{\mathbb{P}(Y=1\mid X=1)}{\mathbb{P}(Y=0\mid X=1)},\quad \beta=\frac{\mathbb{P}(Y=1\mid X=0)}{\mathbb{P}(Y=0\mid X=0)}
 $$
 
 </div>
@@ -347,20 +347,20 @@ $$
 
 $$
 \begin{gathered}
-\alpha=\frac{\,\mathbb{P}(Y=1\mid X=1)\,}{\,\mathbb{P}(Y=0\mid X=1)\,},\\[0.45em]
-\beta=\frac{\,\mathbb{P}(Y=1\mid X=0)\,}{\,\mathbb{P}(Y=0\mid X=0)\,}
+\alpha=\frac{\mathbb{P}(Y=1\mid X=1)}{\mathbb{P}(Y=0\mid X=1)},\\[0.45em]
+\beta=\frac{\mathbb{P}(Y=1\mid X=0)}{\mathbb{P}(Y=0\mid X=0)}
 \end{gathered}
 $$
 
 </div>
 
-and let <span class="text-nowrap">$\theta=\frac{\,\alpha\,}{\,\beta\,}$.</span>
+and let <span class="text-nowrap">$\theta=\frac{\alpha}{\beta}$.</span>
 
 <ol class="topic-list-paren">
   <li>Show that if $X$ and $Y$ are independent, then <span class="text-nowrap">$\theta=1$.</span></li>
   <li>Show that $\theta$ can be expressed as
 $$
-\frac{\,\mathbb{P}(X=1\mid Y=1)\,\mathbb{P}(X=0\mid Y=0)\,}{\,\mathbb{P}(X=0\mid Y=1)\,\mathbb{P}(X=1\mid Y=0)\,}
+\frac{\mathbb{P}(X=1\mid Y=1)\,\mathbb{P}(X=0\mid Y=0)}{\mathbb{P}(X=0\mid Y=1)\,\mathbb{P}(X=1\mid Y=0)}
 $$
   </li>
   <li>Are $X$ and $Y$ independent if <span class="text-nowrap">$\theta=1$?</span></li>
@@ -393,8 +393,8 @@ $$
 
 $$
 \begin{gathered}
-\alpha=\frac{\,\mathbb{P}(Y=1\mid X=1)\,}{\,\mathbb{P}(Y=0\mid X=1)\,}=\frac{\,\mathbb{P}(Y=1)\,}{\,\mathbb{P}(Y=0)\,}\\[0.45em]
-\beta=\frac{\,\mathbb{P}(Y=1\mid X=0)\,}{\,\mathbb{P}(Y=0\mid X=0)\,}=\frac{\,\mathbb{P}(Y=1)\,}{\,\mathbb{P}(Y=0)\,}
+\alpha=\frac{\mathbb{P}(Y=1\mid X=1)}{\mathbb{P}(Y=0\mid X=1)}=\frac{\mathbb{P}(Y=1)}{\mathbb{P}(Y=0)}\\[0.45em]
+\beta=\frac{\mathbb{P}(Y=1\mid X=0)}{\mathbb{P}(Y=0\mid X=0)}=\frac{\mathbb{P}(Y=1)}{\mathbb{P}(Y=0)}
 \end{gathered}
 $$
 
@@ -402,7 +402,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\alpha=\beta\qquad\therefore\, \theta=\frac{\,\alpha\,}{\,\beta\,}=1
+\alpha=\beta\qquad\therefore\, \theta=\frac{\alpha}{\beta}=1
 $$
 
 (2) 依題意設定可知
@@ -412,11 +412,11 @@ $$
 
 $$
 \begin{aligned}
-\theta&=\frac{\,\alpha\,}{\,\beta\,}=\frac{\,\mathbb{P}(Y=1\mid X=1)\,\mathbb{P}(Y=0\mid X=0)\,}{\,\mathbb{P}(Y=0\mid X=1)\,\mathbb{P}(Y=1\mid X=0)\,}\\[0.55em]
-&=\frac{\,\dfrac{\,\mathbb{P}(Y=1,X=1)\,}{\mathbb{P}(X=1)}\,\dfrac{\,\mathbb{P}(Y=0,X=0)\,}{\mathbb{P}(X=0)}\,}{\,\dfrac{\,\mathbb{P}(Y=0,X=1)\,}{\mathbb{P}(X=1)}\,\dfrac{\,\mathbb{P}(Y=1,X=0)\,}{\mathbb{P}(X=0)}\,}\\[0.55em]
-&=\frac{\,\mathbb{P}(X=1,Y=1)\,\mathbb{P}(X=0,Y=0)\,}{\,\mathbb{P}(X=1,Y=0)\,\mathbb{P}(X=0,Y=1)\,}\\[0.55em]
-&=\frac{\,\dfrac{\,\mathbb{P}(X=1,Y=1)\,}{\mathbb{P}(Y=1)}\,\dfrac{\,\mathbb{P}(X=0,Y=0)\,}{\mathbb{P}(Y=0)}\,}{\,\dfrac{\,\mathbb{P}(X=1,Y=0)\,}{\mathbb{P}(Y=0)}\,\dfrac{\,\mathbb{P}(X=0,Y=1)\,}{\mathbb{P}(Y=1)}\,}\\[0.55em]
-&=\frac{\,\mathbb{P}(X=1\mid Y=1)\,\mathbb{P}(X=0\mid Y=0)\,}{\,\mathbb{P}(X=0\mid Y=1)\,\mathbb{P}(X=1\mid Y=0)\,}
+\theta&=\frac{\alpha}{\beta}=\frac{\mathbb{P}(Y=1\mid X=1)\,\mathbb{P}(Y=0\mid X=0)}{\mathbb{P}(Y=0\mid X=1)\,\mathbb{P}(Y=1\mid X=0)}\\[0.55em]
+&=\frac{\dfrac{\mathbb{P}(Y=1,X=1)}{\mathbb{P}(X=1)}\,\dfrac{\mathbb{P}(Y=0,X=0)}{\mathbb{P}(X=0)}}{\dfrac{\mathbb{P}(Y=0,X=1)}{\mathbb{P}(X=1)}\,\dfrac{\mathbb{P}(Y=1,X=0)}{\mathbb{P}(X=0)}}\\[0.55em]
+&=\frac{\mathbb{P}(X=1,Y=1)\,\mathbb{P}(X=0,Y=0)}{\mathbb{P}(X=1,Y=0)\,\mathbb{P}(X=0,Y=1)}\\[0.55em]
+&=\frac{\dfrac{\mathbb{P}(X=1,Y=1)}{\mathbb{P}(Y=1)}\,\dfrac{\mathbb{P}(X=0,Y=0)}{\mathbb{P}(Y=0)}}{\dfrac{\mathbb{P}(X=1,Y=0)}{\mathbb{P}(Y=0)}\,\dfrac{\mathbb{P}(X=0,Y=1)}{\mathbb{P}(Y=1)}}\\[0.55em]
+&=\frac{\mathbb{P}(X=1\mid Y=1)\,\mathbb{P}(X=0\mid Y=0)}{\mathbb{P}(X=0\mid Y=1)\,\mathbb{P}(X=1\mid Y=0)}
 \end{aligned}
 $$
 
@@ -425,7 +425,7 @@ $$
 
 $$
 \begin{aligned}
-\theta&=\frac{\,\alpha\,}{\,\beta\,}\\[0.55em]
+\theta&=\frac{\alpha}{\beta}\\[0.55em]
 &=\frac{\mathbb{P}(Y=1\mid X=1)\,\mathbb{P}(Y=0\mid X=0)}{\mathbb{P}(Y=0\mid X=1)\,\mathbb{P}(Y=1\mid X=0)}\\[0.55em]
 &=\frac{\dfrac{\mathbb{P}(Y=1,X=1)}{\mathbb{P}(X=1)}\,\dfrac{\mathbb{P}(Y=0,X=0)}{\mathbb{P}(X=0)}}{\dfrac{\mathbb{P}(Y=0,X=1)}{\mathbb{P}(X=1)}\,\dfrac{\mathbb{P}(Y=1,X=0)}{\mathbb{P}(X=0)}}\\[0.55em]
 &=\frac{\mathbb{P}(X=1,Y=1)\,\mathbb{P}(X=0,Y=0)}{\mathbb{P}(X=1,Y=0)\,\mathbb{P}(X=0,Y=1)}\\[0.55em]
@@ -539,7 +539,7 @@ $$
 Find <span class="text-nowrap">$\mathbb{P}(4X>Y\mid 4Z<2)$.</span>
 </div>
 
-令 <span class="text-nowrap">$g(x,y)=2$，</span><span class="text-nowrap">$h(z)=\frac{1}{\,2\,}$，</span>由 $f_{\sssig XYZ}(x,y,z)=g(x,y)\,h(z)$ 以及下面的集合分解
+令 <span class="text-nowrap">$g(x,y)=2$，</span><span class="text-nowrap">$h(z)=\frac{1}{2}$，</span>由 $f_{\sssig XYZ}(x,y,z)=g(x,y)\,h(z)$ 以及下面的集合分解
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
@@ -588,7 +588,7 @@ $$
 即
 
 $$
-\mathbb{P}(4X>Y)=\frac{3}{\,4\,}
+\mathbb{P}(4X>Y)=\frac{3}{4}
 $$
 
 </div>

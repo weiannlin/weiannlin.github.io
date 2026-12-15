@@ -117,7 +117,7 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(Z\leqslant Y^{2}\bigr)&=\int_{0}^{1}\mathbb{P}\bigl(Z\leqslant Y^{2}\bigm\vert Y=y\bigr)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=\int_{0}^{1}\mathbb{P}\bigl(Z\leqslant y^{2}\bigm\vert Y=y\bigr)\,f_{\sssig Y}(y)\,dy\\[0.45em]
-&=\int_{0}^{1}\biggl[\int_{0}^{y^{2}}1\,dz\biggr]\times 1\,dy=\int_{0}^{1}y^{2}\,dy=\frac{1}{\,3\,}
+&=\int_{0}^{1}\biggl[\int_{0}^{y^{2}}1\,dz\biggr]\times 1\,dy=\int_{0}^{1}y^{2}\,dy=\frac{1}{3}
 \end{aligned}
 $$
 
@@ -129,7 +129,7 @@ $$
 \mathbb{P}\bigl(Z\leqslant Y^{2}\bigr)&=\int_{0}^{1}\mathbb{P}\bigl(Z\leqslant Y^{2}\bigm\vert Y=y\bigr)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=\int_{0}^{1}\mathbb{P}\bigl(Z\leqslant y^{2}\bigm\vert Y=y\bigr)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=\int_{0}^{1}\biggl[\int_{0}^{y^{2}}1\,dz\biggr]\times 1\,dy\\[0.45em]
-&=\int_{0}^{1}y^{2}\,dy=\frac{1}{\,3\,}
+&=\int_{0}^{1}y^{2}\,dy=\frac{1}{3}
 \end{aligned}
 $$
 
@@ -160,7 +160,7 @@ $$
 &=\int_{0}^{1}\int_{0}^{1}\mathbb{P}(X\geqslant yz)\,f_{\sssig YZ}(y,z)\,dy\,dz\\[0.45em]
 &=\int_{0}^{1}\int_{0}^{1}\biggl[\int_{yz}^{1}f_{\sssig X\mid YZ}(x\mid y,z)\,dx\biggr]\,f_{\sssig YZ}(y,z)\,dy\,dz\\[0.45em]
 &=\int_{0}^{1}\int_{0}^{1}\biggl[\int_{yz}^{1}1\,dx\biggr]\,f_{\sssig YZ}(y,z)\,dy\,dz\\[0.45em]
-&=\int_{0}^{1}\int_{0}^{1}(1-yz)\,dy\,dz=\int_{0}^{1}\Bigl(1-\frac{1}{2}z\Bigr)\,dz=\frac{3}{\,4\,}
+&=\int_{0}^{1}\int_{0}^{1}(1-yz)\,dy\,dz=\int_{0}^{1}\Bigl(1-\frac{1}{2}z\Bigr)\,dz=\frac{3}{4}
 \end{aligned}
 $$
 
@@ -177,7 +177,7 @@ $$
 &\quad f_{\sssig YZ}(y,z)\,dy\,dz\\[0.45em]
 &=\int_{0}^{1}\int_{0}^{1}\biggl[\int_{yz}^{1}1\,dx\biggr]\,f_{\sssig YZ}(y,z)\,dy\,dz\\[0.45em]
 &=\int_{0}^{1}\int_{0}^{1}(1-yz)\,dy\,dz\\[0.45em]
-&=\int_{0}^{1}\Bigl(1-\frac{1}{2}z\Bigr)\,dz=\frac{3}{\,4\,}
+&=\int_{0}^{1}\Bigl(1-\frac{1}{2}z\Bigr)\,dz=\frac{3}{4}
 \end{aligned}
 $$
 
@@ -250,8 +250,8 @@ $$
 \text{又}\ \ \mathbb{P}(X\geqslant 3YZ\mid Z=z)&=\mathbb{P}(X\geqslant 3Yz\mid Z=z)=\mathbb{P}(X\geqslant 3Yz)\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{\quad}l}
-1-\frac{3}{\,2\,}z, & 0<z\leqslant\frac{1}{\,3\,}\\[0.8em]
-\frac{1}{\,6z\,}, & \frac{1}{\,3\,}<z<1
+1-\frac{3}{2}z, & 0<z\leqslant\frac{1}{3}\\[0.8em]
+\frac{1}{6z}, & \frac{1}{3}<z<1
 \end{array}
 \right.
 \end{aligned}
@@ -266,8 +266,8 @@ $$
 &=\mathbb{P}(X\geqslant 3Yz)\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{}l}
-1-\frac{3}{\,2\,}z, & 0<z\leqslant\frac{1}{\,3\,}\\[0.8em]
-\frac{1}{\,6z\,}, & \frac{1}{\,3\,}<z<1
+1-\frac{3}{2}z, & 0<z\leqslant\frac{1}{3}\\[0.8em]
+\frac{1}{6z}, & \frac{1}{3}<z<1
 \end{array}
 \right.
 \end{aligned}
@@ -280,7 +280,7 @@ $$
 $$
 \begin{aligned}
 \text{故}\ \ \mathbb{P}(X\geqslant 3YZ)&=\mathbb{E}\bigl[\mathbb{P}(X\geqslant 3YZ\mid Z)\bigr]\\[0.45em]
-&=\int_{0}^{\frac{1}{3}}\Bigl(1-\frac{3}{\,2\,}z\Bigr)\,dz+\int_{\frac{1}{3}}^{1}\frac{1}{\,6z\,}\,dz=\frac{1}{\,4\,}+\frac{1}{\,6\,}\ln 3
+&=\int_{0}^{\frac{1}{3}}\Bigl(1-\frac{3}{2}z\Bigr)\,dz+\int_{\frac{1}{3}}^{1}\frac{1}{6z}\,dz=\frac{1}{4}+\frac{1}{6}\ln 3
 \end{aligned}
 $$
 
@@ -290,8 +290,8 @@ $$
 $$
 \begin{aligned}
 \text{故}\ \ \mathbb{P}(X\geqslant 3YZ)&=\mathbb{E}\bigl[\mathbb{P}(X\geqslant 3YZ\mid Z)\bigr]\\[0.45em]
-&=\int_{0}^{\frac{1}{3}}\Bigl(1-\frac{3}{\,2\,}z\Bigr)\,dz+\int_{\frac{1}{3}}^{1}\frac{1}{\,6z\,}\,dz\\[0.45em]
-&=\frac{1}{\,4\,}+\frac{1}{\,6\,}\ln 3
+&=\int_{0}^{\frac{1}{3}}\Bigl(1-\frac{3}{2}z\Bigr)\,dz+\int_{\frac{1}{3}}^{1}\frac{1}{6z}\,dz\\[0.45em]
+&=\frac{1}{4}+\frac{1}{6}\ln 3
 \end{aligned}
 $$
 

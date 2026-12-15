@@ -25,7 +25,7 @@ excerpt: "在未知完整分配而僅掌握部分動差時，仍可由非負函�
 令 $h(\cdot)$ 為一非負可測實值函數，$X$ 為一[隨機變數](/lecture-notes/random-variables-and-pmf/#def-random-variable)，$a>0$ 為一常數且 $\mathbb{E}\bigl[h(X)\bigr]<\infty$ 成立，則
 
 $$
-\mathbb{P}\bigl(h(X)\geqslant a\bigr)\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{a}
+\mathbb{P}\bigl(h(X)\geqslant a\bigr)\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{a}
 $$
 
 </div>
@@ -64,7 +64,7 @@ $$
 故可得
 
 $$
-\mathbb{P}\bigl(h(X)\geqslant a\bigr)\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{a}
+\mathbb{P}\bigl(h(X)\geqslant a\bigr)\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{a}
 $$
 
 原式得證。 <span class="topic-qed">$\square$</span>
@@ -83,7 +83,7 @@ $$
 若 $X$ 為一非負隨機變數，$a>0$ 為一常數且 $\mathbb{E}(\lvert X\rvert)<\infty$，則
 
 $$
-\mathbb{P}(X\geqslant a)\leqslant\frac{\,\mathbb{E}(X)\,}{a}
+\mathbb{P}(X\geqslant a)\leqslant\frac{\mathbb{E}(X)}{a}
 $$
 
 </div>
@@ -96,7 +96,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(h(X)\geqslant a\bigr)=\mathbb{P}(X\geqslant a)\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{a}=\frac{\,\mathbb{E}(X)\,}{a}
+\mathbb{P}\bigl(h(X)\geqslant a\bigr)=\mathbb{P}(X\geqslant a)\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{a}=\frac{\mathbb{E}(X)}{a}
 $$
 
 </div>
@@ -105,7 +105,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(h(X)\geqslant a\bigr)&=\mathbb{P}(X\geqslant a)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{a}=\frac{\,\mathbb{E}(X)\,}{a}
+&\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{a}=\frac{\mathbb{E}(X)}{a}
 \end{aligned}
 $$
 
@@ -125,7 +125,7 @@ $$
 若在 [Theorem 2.31](#thm-nonnegative-function-bound) 中令 $h(x)=(x_{+})^{r}=\bigl[\max\lbrace x,0\rbrace\bigr]^{r}$，其中 $r>0$，且已知 $\mathbb{E}(\lvert X\rvert^{r})<\infty$，則馬可夫不等式可以進一步擴展為
 
 $$
-\mathbb{P}(X\geqslant a)\leqslant\frac{\,\mathbb{E}(X^{r})\,}{a^{r}}
+\mathbb{P}(X\geqslant a)\leqslant\frac{\mathbb{E}(X^{r})}{a^{r}}
 $$
 
 此處的 $h(x)=(x_{+})^{r}$ 在整條實數線上連續且非負，因而符合該定理對 $h(\cdot)$ 的要求；又 $X$ 為非負隨機變數，故 $h(X)=X^{r}$。我們證明如下:
@@ -140,7 +140,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(h(X)\geqslant a^{r}\bigr)&=\mathbb{P}(X^{r}\geqslant a^{r})=\mathbb{P}(X\geqslant a)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{a^{r}}=\frac{\,\mathbb{E}(X^{r})\,}{a^{r}}
+&\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{a^{r}}=\frac{\mathbb{E}(X^{r})}{a^{r}}
 \end{aligned}
 $$
 
@@ -151,8 +151,8 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(h(X)\geqslant a^{r}\bigr)&=\mathbb{P}(X^{r}\geqslant a^{r})\\[0.45em]
 &=\mathbb{P}(X\geqslant a)\\[.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[h(X)\bigr]\,}{a^{r}}\\[0.45em]
-&=\frac{\,\mathbb{E}(X^{r})\,}{a^{r}}
+&\leqslant\frac{\mathbb{E}\bigl[h(X)\bigr]}{a^{r}}\\[0.45em]
+&=\frac{\mathbb{E}(X^{r})}{a^{r}}
 \end{aligned}
 $$
 
@@ -166,7 +166,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(h(X)\geqslant a^{r}\bigr)=\mathbb{P}(X^{r}\geqslant a^{r})\leqslant\frac{\,\mathbb{E}(X^{r})\,}{a^{r}}
+\mathbb{P}\bigl(h(X)\geqslant a^{r}\bigr)=\mathbb{P}(X^{r}\geqslant a^{r})\leqslant\frac{\mathbb{E}(X^{r})}{a^{r}}
 $$
 
 </div>
@@ -174,7 +174,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\bigl(h(X)\geqslant a^{r}\bigr)&=\mathbb{P}(X^{r}\geqslant a^{r})\leqslant\frac{\,\mathbb{E}(X^{r})\,}{a^{r}}
+\mathbb{P}\bigl(h(X)\geqslant a^{r}\bigr)&=\mathbb{P}(X^{r}\geqslant a^{r})\leqslant\frac{\mathbb{E}(X^{r})}{a^{r}}
 \end{aligned}
 $$
 
@@ -213,7 +213,7 @@ $$
 在 [Theorem 2.32](#thm-markov) 中，若 <span class="text-nowrap">$\mathbb{E}(X)>0$，</span>由於期望值 $\mathbb{E}(X)$ 本身為正常數，對任意 $k>0$ 取門檻常數 <span class="text-nowrap">$a=k\,\mathbb{E}(X)$，</span>即得其倍數形式如下
 
 $$
-\mathbb{P}\bigl(X\geqslant k\,\mathbb{E}(X)\bigr)\leqslant\frac{\mathbb{E}(X)}{\,k\,\mathbb{E}(X)\,}=\frac{1}{\,k\,}
+\mathbb{P}\bigl(X\geqslant k\,\mathbb{E}(X)\bigr)\leqslant\frac{\mathbb{E}(X)}{k\,\mathbb{E}(X)}=\frac{1}{k}
 $$
 
 此式表明「非負隨機變數 $X$ 不小於其期望值 $k$ 倍」的機率至多為 <span class="text-nowrap">$\frac{1}{k}$。</span>舉例來說，所得達世界人均所得十倍以上的人口比例，至多為世界總人口的十分之一。
@@ -235,7 +235,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}\quad\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<a\bigr)\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{a^{2}}\quad\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<a\bigr)\geqslant1-\frac{\sigma_{\sssig X}^{2}}{a^{2}}
 $$
 
 </div>
@@ -243,8 +243,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}\\[0.45em]
-\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<a\bigr)\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{a^{2}}\\[0.45em]
+\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<a\bigr)\geqslant1-\frac{\sigma_{\sssig X}^{2}}{a^{2}}
 \end{gathered}
 $$
 
@@ -263,7 +263,7 @@ $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)&=\mathbb{P}\bigl(h(\lvert X-\mu_{\sssig X}\rvert)\geqslant h(a)\bigr)\\[0.45em]
 &=\mathbb{P}\bigl((X-\mu_{\sssig X})^{2}\geqslant a^{2}\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]\,}{a^{2}}=\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}
+&\leqslant\frac{\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]}{a^{2}}=\frac{\sigma_{\sssig X}^{2}}{a^{2}}
 \end{aligned}
 $$
 
@@ -275,8 +275,8 @@ $$
 &\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\\[.45em]
 &=\mathbb{P}\bigl(h(\lvert X-\mu_{\sssig X}\rvert)\geqslant h(a)\bigr)\\[0.45em]
 &=\mathbb{P}\bigl((X-\mu_{\sssig X})^{2}\geqslant a^{2}\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]\,}{a^{2}}\\[.45em]
-&=\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}
+&\leqslant\frac{\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]}{a^{2}}\\[.45em]
+&=\frac{\sigma_{\sssig X}^{2}}{a^{2}}
 \end{aligned}
 $$
 
@@ -289,7 +289,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<a\bigr)&=1-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\\[0.45em]
-&\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}
+&\geqslant1-\frac{\sigma_{\sssig X}^{2}}{a^{2}}
 \end{aligned}
 $$
 
@@ -299,7 +299,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<a\bigr)&=1-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\\[0.45em]
-&\geqslant1-\frac{\,\sigma_{\sssig X}^{2}\,}{a^{2}}
+&\geqslant1-\frac{\sigma_{\sssig X}^{2}}{a^{2}}
 \end{aligned}
 $$
 
@@ -331,7 +331,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,k^{2}\,}\quad\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<k\,\sigma_{\sssig X}\bigr)\geqslant1-\frac{1}{\,k^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{k^{2}}\quad\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<k\,\sigma_{\sssig X}\bigr)\geqslant1-\frac{1}{k^{2}}
 $$
 
 </div>
@@ -339,8 +339,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,k^{2}\,}\\[0.45em]
-\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<k\,\sigma_{\sssig X}\bigr)\geqslant1-\frac{1}{\,k^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{k^{2}}\\[0.45em]
+\text{且}\quad\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert<k\,\sigma_{\sssig X}\bigr)\geqslant1-\frac{1}{k^{2}}
 \end{gathered}
 $$
 
@@ -452,7 +452,7 @@ $$
 由 $k>0$ 與 $\sigma_{\sssig X}>0$ 可知 $k^{2}\sigma_{\sssig X}^{2}>0$，兩側同除以 $k^{2}\sigma_{\sssig X}^{2}$，即為
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{\,k^{2}\sigma_{\sssig X}^{2}\,}=\frac{1}{\,k^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{k^{2}\sigma_{\sssig X}^{2}}=\frac{1}{k^{2}}
 $$
 
 原式得證。 <span class="topic-qed">$\square$</span>
@@ -484,7 +484,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{\,\sigma_{\sssig X}^{2}+a^{2}\,}\quad\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{\,\sigma_{\sssig X}^{2}+a^{2}\,}
+\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{\sigma_{\sssig X}^{2}+a^{2}}\quad\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{\sigma_{\sssig X}^{2}+a^{2}}
 $$
 
 </div>
@@ -492,8 +492,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{\,\sigma_{\sssig X}^{2}+a^{2}\,}\\[0.45em]
-\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{\,\sigma_{\sssig X}^{2}+a^{2}\,}
+\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{\sigma_{\sssig X}^{2}+a^{2}}\\[0.45em]
+\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{\sigma_{\sssig X}^{2}+a^{2}}
 \end{gathered}
 $$
 
@@ -531,7 +531,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)&=\mathbb{P}(Y\geqslant a)\leqslant\mathbb{P}\bigl(h(Y)\geqslant h(a)\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl[h(Y)\bigr]\,}{h(a)}=\frac{\,\mathbb{E}\bigl[(Y+c)^{2}\bigr]\,}{(a+c)^{2}},\quad c>0
+&\leqslant\frac{\mathbb{E}\bigl[h(Y)\bigr]}{h(a)}=\frac{\mathbb{E}\bigl[(Y+c)^{2}\bigr]}{(a+c)^{2}},\quad c>0
 \end{aligned}
 $$
 
@@ -541,8 +541,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}&\bigl(X-\mu_{\sssig X}\geqslant a\bigr)=\mathbb{P}(Y\geqslant a)\\[0.45em]
-&\leqslant\mathbb{P}\bigl(h(Y)\geqslant h(a)\bigr)\leqslant\frac{\,\mathbb{E}\bigl[h(Y)\bigr]\,}{h(a)}\\[0.45em]
-&=\frac{\,\mathbb{E}\bigl[(Y+c)^{2}\bigr]\,}{(a+c)^{2}},\quad c>0
+&\leqslant\mathbb{P}\bigl(h(Y)\geqslant h(a)\bigr)\leqslant\frac{\mathbb{E}\bigl[h(Y)\bigr]}{h(a)}\\[0.45em]
+&=\frac{\mathbb{E}\bigl[(Y+c)^{2}\bigr]}{(a+c)^{2}},\quad c>0
 \end{aligned}
 $$
 
@@ -551,7 +551,7 @@ $$
 此式對每一個 $c>0$ 都成立，此即
 
 $$
-\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\inf_{c>0}\frac{\,\mathbb{E}\bigl[(Y+c)^{2}\bigr]\,}{(a+c)^{2}}
+\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\inf_{c>0}\frac{\mathbb{E}\bigl[(Y+c)^{2}\bigr]}{(a+c)^{2}}
 $$
 
 又由 $\mathbb{E}(Y)=0$ 可知
@@ -577,15 +577,15 @@ $$
 故可知
 
 $$
-\inf_{c>0}\frac{\,\mathbb{E}\bigl[(Y+c)^{2}\bigr]\,}{(a+c)^{2}}=\inf_{c>0}\frac{\,\sigma_{\sssig X}^{2}+c^{2}\,}{(a+c)^{2}}
+\inf_{c>0}\frac{\mathbb{E}\bigl[(Y+c)^{2}\bigr]}{(a+c)^{2}}=\inf_{c>0}\frac{\sigma_{\sssig X}^{2}+c^{2}}{(a+c)^{2}}
 $$
 
-並可令 $g(c)=\frac{\,\sigma_{\sssig X}^{2}+c^{2}\,}{(a+c)^{2}}$，則由微積分可知，一階條件 <span lang="en">(first-order condition, f.o.c.)</span> 為
+並可令 $g(c)=\frac{\sigma_{\sssig X}^{2}+c^{2}}{(a+c)^{2}}$，則由微積分可知，一階條件 <span lang="en">(first-order condition, f.o.c.)</span> 為
 
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-g^{\prime}(c)=\frac{\,2ca-2\sigma_{\sssig X}^{2}\,}{(a+c)^{3}}=0
+g^{\prime}(c)=\frac{2ca-2\sigma_{\sssig X}^{2}}{(a+c)^{3}}=0
 $$
 
 </div>
@@ -593,7 +593,7 @@ $$
 <div class="topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ c=\frac{\,\sigma_{\sssig X}^{2}\,}{a}
+\Longrightarrow\ c=\frac{\sigma_{\sssig X}^{2}}{a}
 $$
 
 </div>
@@ -604,8 +604,8 @@ $$
 
 $$
 \begin{aligned}
-\inf_{c>0}\frac{\,\sigma_{\sssig X}^{2}+c^{2}\,}{(a+c)^{2}}&=\frac{\,\sigma_{\sssig X}^{2}+c^{2}\,}{(a+c)^{2}}\Bigg|_{c=\frac{\sigma_{\sssig X}^{2}}{a}}=\frac{\,\sigma_{\sssig X}^{2}+\bigl(\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}\,}{\bigl(a+\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}}\\[0.45em]
-&=\frac{\,\sigma_{\sssig X}^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)\,}{a^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)^{2}}=\frac{\sigma_{\sssig X}^{2}}{\,a^{2}+\sigma_{\sssig X}^{2}\,}
+\inf_{c>0}\frac{\sigma_{\sssig X}^{2}+c^{2}}{(a+c)^{2}}&=\frac{\sigma_{\sssig X}^{2}+c^{2}}{(a+c)^{2}}\Bigg|_{c=\frac{\sigma_{\sssig X}^{2}}{a}}=\frac{\sigma_{\sssig X}^{2}+\bigl(\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}}{\bigl(a+\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}}\\[0.45em]
+&=\frac{\sigma_{\sssig X}^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)}{a^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)^{2}}=\frac{\sigma_{\sssig X}^{2}}{a^{2}+\sigma_{\sssig X}^{2}}
 \end{aligned}
 $$
 
@@ -614,9 +614,9 @@ $$
 
 $$
 \begin{aligned}
-\inf_{c>0}&\frac{\,\sigma_{\sssig X}^{2}+c^{2}\,}{(a+c)^{2}}=\frac{\,\sigma_{\sssig X}^{2}+c^{2}\,}{(a+c)^{2}}\Bigg|_{c=\frac{\sigma_{\sssig X}^{2}}{a}}\\[0.45em]
-&=\frac{\,\sigma_{\sssig X}^{2}+\bigl(\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}\,}{\bigl(a+\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}}=\frac{\,\sigma_{\sssig X}^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)\,}{a^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)^{2}}\\[0.45em]
-&=\frac{\sigma_{\sssig X}^{2}}{\,a^{2}+\sigma_{\sssig X}^{2}\,}
+\inf_{c>0}&\frac{\sigma_{\sssig X}^{2}+c^{2}}{(a+c)^{2}}=\frac{\sigma_{\sssig X}^{2}+c^{2}}{(a+c)^{2}}\Bigg|_{c=\frac{\sigma_{\sssig X}^{2}}{a}}\\[0.45em]
+&=\frac{\sigma_{\sssig X}^{2}+\bigl(\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}}{\bigl(a+\frac{\sigma_{\sssig X}^{2}}{a}\bigr)^{2}}=\frac{\sigma_{\sssig X}^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)}{a^{2}\bigl(1+\frac{\sigma_{\sssig X}^{2}}{a^{2}}\bigr)^{2}}\\[0.45em]
+&=\frac{\sigma_{\sssig X}^{2}}{a^{2}+\sigma_{\sssig X}^{2}}
 \end{aligned}
 $$
 
@@ -625,7 +625,7 @@ $$
 故可知
 
 $$
-\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\frac{\,\sigma_{\sssig X}^{2}\,}{\,a^{2}+\sigma_{\sssig X}^{2}\,}
+\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant a\bigr)\leqslant\frac{\sigma_{\sssig X}^{2}}{a^{2}+\sigma_{\sssig X}^{2}}
 $$
 
 另一部分同理可證。原式得證。 <span class="topic-qed">$\square$</span>
@@ -642,7 +642,7 @@ $$
 若將單邊柴比雪夫不等式的左右兩尾合併，可得
 
 $$
-\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\leqslant\frac{\,2\,\sigma_{\sssig X}^{2}\,}{\,\sigma_{\sssig X}^{2}+a^{2}\,}
+\mathbb{P}\bigl(\lvert X-\mu_{\sssig X}\rvert\geqslant a\bigr)\leqslant\frac{2\,\sigma_{\sssig X}^{2}}{\sigma_{\sssig X}^{2}+a^{2}}
 $$
 
 此式稱為**弱版**的柴比雪夫不等式。另一方面，針對單尾事件而言，坎特利不等式可視為強化版的馬可夫不等式，因其額外納入二階動差資訊並對平移常數 $c>0$ 取下確界，從而收緊單尾機率上界；下文介紹的[車諾夫不等式 <span lang="en">(Chernoff inequality)</span>](#thm-chernoff) 亦循相同思路，藉由納入動差母函數所含的各階動差資訊進一步壓低上界。
@@ -655,7 +655,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,1+k^{2}\,}\quad\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,1+k^{2}\,}
+\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{1+k^{2}}\quad\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{1+k^{2}}
 $$
 
 </div>
@@ -663,8 +663,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,1+k^{2}\,}\\[0.45em]
-\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{\,1+k^{2}\,}
+\mathbb{P}\bigl(X-\mu_{\sssig X}\geqslant k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{1+k^{2}}\\[0.45em]
+\text{且}\quad\mathbb{P}\bigl(X-\mu_{\sssig X}\leqslant-k\,\sigma_{\sssig X}\bigr)\leqslant\frac{1}{1+k^{2}}
 \end{gathered}
 $$
 
@@ -678,7 +678,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant\mu_{\sssig X}+\sigma_{\sssig X})\leqslant\frac{1}{\,2\,}\quad\text{且}\quad\mathbb{P}(X\leqslant\mu_{\sssig X}-\sigma_{\sssig X})\leqslant\frac{1}{\,2\,}
+\mathbb{P}(X\geqslant\mu_{\sssig X}+\sigma_{\sssig X})\leqslant\frac{1}{2}\quad\text{且}\quad\mathbb{P}(X\leqslant\mu_{\sssig X}-\sigma_{\sssig X})\leqslant\frac{1}{2}
 $$
 
 </div>
@@ -686,8 +686,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}(X\geqslant\mu_{\sssig X}+\sigma_{\sssig X})\leqslant\frac{1}{\,2\,}\\[0.45em]
-\text{且}\quad\mathbb{P}(X\leqslant\mu_{\sssig X}-\sigma_{\sssig X})\leqslant\frac{1}{\,2\,}
+\mathbb{P}(X\geqslant\mu_{\sssig X}+\sigma_{\sssig X})\leqslant\frac{1}{2}\\[0.45em]
+\text{且}\quad\mathbb{P}(X\leqslant\mu_{\sssig X}-\sigma_{\sssig X})\leqslant\frac{1}{2}
 \end{gathered}
 $$
 
@@ -728,7 +728,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant a)&=\mathbb{P}(t\,X\geqslant t\,a)=\mathbb{P}\bigl(e^{tX}\geqslant e^{ta}\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl(e^{tX}\bigr)\,}{e^{ta}}=e^{-ta}\,M_{\sssig X}(t),\quad\forall\,0<t<h
+&\leqslant\frac{\mathbb{E}\bigl(e^{tX}\bigr)}{e^{ta}}=e^{-ta}\,M_{\sssig X}(t),\quad\forall\,0<t<h
 \end{aligned}
 $$
 
@@ -738,7 +738,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(&X\geqslant a)=\mathbb{P}(t\,X\geqslant t\,a)\\[0.45em]
-&=\mathbb{P}\bigl(e^{tX}\geqslant e^{ta}\bigr)\leqslant\frac{\,\mathbb{E}\bigl(e^{tX}\bigr)\,}{e^{ta}}\\[0.45em]
+&=\mathbb{P}\bigl(e^{tX}\geqslant e^{ta}\bigr)\leqslant\frac{\mathbb{E}\bigl(e^{tX}\bigr)}{e^{ta}}\\[0.45em]
 &=e^{-ta}\,M_{\sssig X}(t),\quad\forall\,0<t<h
 \end{aligned}
 $$
@@ -753,7 +753,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\leqslant a)&=\mathbb{P}(t\,X\geqslant t\,a)=\mathbb{P}\bigl(e^{tX}\geqslant e^{ta}\bigr)\\[0.45em]
-&\leqslant\frac{\,\mathbb{E}\bigl(e^{tX}\bigr)\,}{e^{ta}}=e^{-ta}\,M_{\sssig X}(t),\quad\forall\,{-h}<t<0
+&\leqslant\frac{\mathbb{E}\bigl(e^{tX}\bigr)}{e^{ta}}=e^{-ta}\,M_{\sssig X}(t),\quad\forall\,{-h}<t<0
 \end{aligned}
 $$
 
@@ -763,7 +763,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(&X\leqslant a)=\mathbb{P}(t\,X\geqslant t\,a)\\[0.45em]
-&=\mathbb{P}\bigl(e^{tX}\geqslant e^{ta}\bigr)\leqslant\frac{\,\mathbb{E}\bigl(e^{tX}\bigr)\,}{e^{ta}}\\[0.45em]
+&=\mathbb{P}\bigl(e^{tX}\geqslant e^{ta}\bigr)\leqslant\frac{\mathbb{E}\bigl(e^{tX}\bigr)}{e^{ta}}\\[0.45em]
 &=e^{-ta}\,M_{\sssig X}(t),\quad\forall\,{-h}<t<0
 \end{aligned}
 $$

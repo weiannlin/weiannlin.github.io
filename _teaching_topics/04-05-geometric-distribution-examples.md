@@ -45,7 +45,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(Y)=\frac{1}{\,p\,}=\frac{1}{\,0.6\,}\fallingdotseq1.667,\qquad \mathrm{Var}(Y)=\frac{\,1-p\,}{p^{2}}=\frac{\,1-0.6\,}{0.6^{2}}\fallingdotseq1.111
+\mathbb{E}(Y)=\frac{1}{p}=\frac{1}{0.6}\fallingdotseq1.667,\qquad \mathrm{Var}(Y)=\frac{1-p}{p^{2}}=\frac{1-0.6}{0.6^{2}}\fallingdotseq1.111
 $$
 
 </div>
@@ -53,8 +53,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(Y)=\frac{1}{\,p\,}=\frac{1}{\,0.6\,}\fallingdotseq1.667,\\[0.45em]
-\mathrm{Var}(Y)=\frac{\,1-p\,}{p^{2}}=\frac{\,1-0.6\,}{0.6^{2}}\fallingdotseq1.111
+\mathbb{E}(Y)=\frac{1}{p}=\frac{1}{0.6}\fallingdotseq1.667,\\[0.45em]
+\mathrm{Var}(Y)=\frac{1-p}{p^{2}}=\frac{1-0.6}{0.6^{2}}\fallingdotseq1.111
 \end{gathered}
 $$
 
@@ -100,7 +100,7 @@ Consider a coin-tossing experiment in which the probability of “head” is $p$
 $$
 \begin{aligned}
 p_{\sssig X}(1)+p_{\sssig X}(3)+p_{\sssig X}(5)+\cdots&=p+p(1-p)^{2}+p(1-p)^{4}+\cdots\\[0.45em]
-&=\frac{p}{\,1-(1-p)^{2}\,}=\frac{1}{\,2-p\,}
+&=\frac{p}{1-(1-p)^{2}}=\frac{1}{2-p}
 \end{aligned}
 $$
 
@@ -111,7 +111,7 @@ $$
 \begin{aligned}
 p_{\sssig X}(1)+p_{\sssig X}(3)+p_{\sssig X}(5)+\cdots&=p+p(1-p)^{2}\\[0.25em]
 &\qquad+p(1-p)^{4}+\cdots\\[0.35em]
-&=\frac{p}{\,1-(1-p)^{2}\,}=\frac{1}{\,2-p\,}
+&=\frac{p}{1-(1-p)^{2}}=\frac{1}{2-p}
 \end{aligned}
 $$
 
@@ -131,7 +131,7 @@ How many times would you expect to roll a fair die before all $6$ sides appear a
 依題意可令 $X_i,\ i=1,\ldots,6$ 表示首次擲出第 $i$ 個不曾出現的面所需的投擲次數，則由幾何分配可知
 
 $$
-X_i\sim\mathrm{Geo}\Bigl(p=\frac{\,7-i\,}{6}\Bigr),\ i=1,\ldots,6
+X_i\sim\mathrm{Geo}\Bigl(p=\frac{7-i}{6}\Bigr),\ i=1,\ldots,6
 $$
 
 所求為
@@ -139,7 +139,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X_1+\cdots+X_6)=\sum_{i=1}^{6}\mathbb{E}(X_i)=\sum_{i=1}^{6}\frac{6}{\,7-i\,}=14.7
+\mathbb{E}(X_1+\cdots+X_6)=\sum_{i=1}^{6}\mathbb{E}(X_i)=\sum_{i=1}^{6}\frac{6}{7-i}=14.7
 $$
 
 </div>
@@ -148,7 +148,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X_1+\cdots+X_6)&=\sum_{i=1}^{6}\mathbb{E}(X_i)\\[0.3em]
-&=\sum_{i=1}^{6}\frac{6}{\,7-i\,}=14.7
+&=\sum_{i=1}^{6}\frac{6}{7-i}=14.7
 \end{aligned}
 $$
 
@@ -168,7 +168,7 @@ An urn contains $r$ balls numbered <span class="text-nowrap">$1,2,\ldots,r$.</sp
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X_i\sim\mathrm{Geo}\Bigl(p=\frac{\,r+1-i\,}{r}\Bigr),\ i=1,\ldots,k
+X_i\sim\mathrm{Geo}\Bigl(p=\frac{r+1-i}{r}\Bigr),\ i=1,\ldots,k
 $$
 
 </div>
@@ -176,7 +176,7 @@ $$
 
 $$
 \begin{aligned}
-X_i&\sim\mathrm{Geo}\Bigl(p=\frac{\,r+1-i\,}{r}\Bigr),\\[0.45em]
+X_i&\sim\mathrm{Geo}\Bigl(p=\frac{r+1-i}{r}\Bigr),\\[0.45em]
 &\quad\ i=1,\ldots,k
 \end{aligned}
 $$
@@ -188,7 +188,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X_1+\cdots+X_k)=\sum_{i=1}^{k}\mathbb{E}(X_i)=\sum_{i=1}^{k}\frac{r}{\,r+1-i\,}
+\mathbb{E}(X_1+\cdots+X_k)=\sum_{i=1}^{k}\mathbb{E}(X_i)=\sum_{i=1}^{k}\frac{r}{r+1-i}
 $$
 
 </div>
@@ -197,7 +197,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X_1+\cdots+X_k)&=\sum_{i=1}^{k}\mathbb{E}(X_i)\\[0.3em]
-&=\sum_{i=1}^{k}\frac{r}{\,r+1-i\,}
+&=\sum_{i=1}^{k}\frac{r}{r+1-i}
 \end{aligned}
 $$
 
@@ -239,8 +239,8 @@ $$
 $$
 \Longrightarrow\ p_{\sssig X}(x)=\left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{1}{\,3\,}, & x=0\\[0.5em]
-\frac{2}{\,3\,}, & x=1\\[0.5em]
+\frac{1}{3}, & x=0\\[0.5em]
+\frac{2}{3}, & x=1\\[0.5em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -265,8 +265,8 @@ $$
 $$
 \Longrightarrow\ p_{\sssig X}(x)=\left\lbrace
 \begin{array}{c@{}l}
-\frac{1}{\,3\,}, & x=0\\[0.4em]
-\frac{2}{\,3\,}, & x=1\\[0.4em]
+\frac{1}{3}, & x=0\\[0.4em]
+\frac{2}{3}, & x=1\\[0.4em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -282,22 +282,22 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-(N-1\mid X=0)\sim\mathrm{Geo}\Bigl(p=\frac{2}{\,3\,}\Bigr)
+(N-1\mid X=0)\sim\mathrm{Geo}\Bigl(p=\frac{2}{3}\Bigr)
 $$
 
 <div class="topic-math-follow" markdown="1">
 
 $$
 \begin{aligned}
-&\Longrightarrow\ \mathbb{E}(N-1\mid X=0)=\frac{3}{\,2\,}\\[0.35em]
-&\Longrightarrow\ \mathbb{E}(N\mid X=0)=\frac{\,5\,}{2}
+&\Longrightarrow\ \mathbb{E}(N-1\mid X=0)=\frac{3}{2}\\[0.35em]
+&\Longrightarrow\ \mathbb{E}(N\mid X=0)=\frac{5}{2}
 \end{aligned}
 $$
 
 </div>
 
 $$
-(N-1\mid X=1)\sim\mathrm{Geo}\Bigl(p=\frac{1}{\,3\,}\Bigr)
+(N-1\mid X=1)\sim\mathrm{Geo}\Bigl(p=\frac{1}{3}\Bigr)
 $$
 
 <div class="topic-math-follow" markdown="1">
@@ -315,22 +315,22 @@ $$
 <div class="topic-math-layout topic-math-layout--mobile" markdown="1">
 
 $$
-(N-1\mid X=0)\sim\mathrm{Geo}\Bigl(p=\frac{2}{\,3\,}\Bigr)
+(N-1\mid X=0)\sim\mathrm{Geo}\Bigl(p=\frac{2}{3}\Bigr)
 $$
 
 <div class="topic-math-follow" markdown="1">
 
 $$
 \begin{aligned}
-&\Longrightarrow\ \mathbb{E}(N-1\mid X=0)=\frac{3}{\,2\,}\\[0.3em]
-&\Longrightarrow\ \mathbb{E}(N\mid X=0)=\frac{\,5\,}{2}
+&\Longrightarrow\ \mathbb{E}(N-1\mid X=0)=\frac{3}{2}\\[0.3em]
+&\Longrightarrow\ \mathbb{E}(N\mid X=0)=\frac{5}{2}
 \end{aligned}
 $$
 
 </div>
 
 $$
-(N-1\mid X=1)\sim\mathrm{Geo}\Bigl(p=\frac{1}{\,3\,}\Bigr)
+(N-1\mid X=1)\sim\mathrm{Geo}\Bigl(p=\frac{1}{3}\Bigr)
 $$
 
 <div class="topic-math-follow" markdown="1">
@@ -355,7 +355,7 @@ $$
 \begin{aligned}
 \mathbb{E}(N)&=\mathbb{E}\bigl[\mathbb{E}(N\mid X)\bigr]\\[0.45em]
 &=\mathbb{E}(N\mid X=0)\,\mathbb{P}(X=0)+\mathbb{E}(N\mid X=1)\,\mathbb{P}(X=1)\\[0.45em]
-&=\frac{\,5\,}{2}\times\frac{1}{\,3\,}+4\times\frac{2}{\,3\,}=\frac{\,7\,}{2}
+&=\frac{5}{2}\times\frac{1}{3}+4\times\frac{2}{3}=\frac{7}{2}
 \end{aligned}
 $$
 
@@ -367,7 +367,7 @@ $$
 \mathbb{E}(N)&=\mathbb{E}\bigl[\mathbb{E}(N\mid X)\bigr]\\[0.3em]
 &=\mathbb{E}(N\mid X=0)\,\mathbb{P}(X=0)\\[0.3em]
 &\qquad+\mathbb{E}(N\mid X=1)\,\mathbb{P}(X=1)\\[0.3em]
-&=\frac{\,5\,}{2}\times\frac{1}{\,3\,}+4\times\frac{2}{\,3\,}=\frac{\,7\,}{2}
+&=\frac{5}{2}\times\frac{1}{3}+4\times\frac{2}{3}=\frac{7}{2}
 \end{aligned}
 $$
 
@@ -384,7 +384,7 @@ $$
 &=\sum_{x=0}^{1}\mathbb{P}(N=4\mid X=x)\,\mathbb{P}(X=x)\\[0.45em]
 &=\mathbb{P}(N=4\mid X=0)\,\mathbb{P}(X=0)\\[0.45em]
 &\qquad +\mathbb{P}(N=4\mid X=1)\,\mathbb{P}(X=1)\\[0.45em]
-&=\Bigl(\frac{1}{\,3\,}\Bigr)^{2}\Bigl(\frac{2}{\,3\,}\Bigr)\times\frac{1}{\,3\,}+\Bigl(\frac{2}{\,3\,}\Bigr)^{2}\Bigl(\frac{1}{\,3\,}\Bigr)\times\frac{2}{\,3\,}=\frac{10}{\,81\,}
+&=\Bigl(\frac{1}{3}\Bigr)^{2}\Bigl(\frac{2}{3}\Bigr)\times\frac{1}{3}+\Bigl(\frac{2}{3}\Bigr)^{2}\Bigl(\frac{1}{3}\Bigr)\times\frac{2}{3}=\frac{10}{81}
 \end{aligned}
 $$
 
@@ -397,9 +397,9 @@ $$
 &=\sum_{x=0}^{1}\mathbb{P}(N=4\mid X=x)\,\mathbb{P}(X=x)\\[0.3em]
 &=\mathbb{P}(N=4\mid X=0)\,\mathbb{P}(X=0)\\[0.3em]
 &\qquad +\mathbb{P}(N=4\mid X=1)\,\mathbb{P}(X=1)\\[0.3em]
-&=\Bigl(\frac{1}{\,3\,}\Bigr)^{2}\Bigl(\frac{2}{\,3\,}\Bigr)\times\frac{1}{\,3\,}\\[0.3em]
-&\qquad +\Bigl(\frac{2}{\,3\,}\Bigr)^{2}\Bigl(\frac{1}{\,3\,}\Bigr)\times\frac{2}{\,3\,}\\[0.3em]
-&=\frac{10}{\,81\,}
+&=\Bigl(\frac{1}{3}\Bigr)^{2}\Bigl(\frac{2}{3}\Bigr)\times\frac{1}{3}\\[0.3em]
+&\qquad +\Bigl(\frac{2}{3}\Bigr)^{2}\Bigl(\frac{1}{3}\Bigr)\times\frac{2}{3}\\[0.3em]
+&=\frac{10}{81}
 \end{aligned}
 $$
 
@@ -415,9 +415,9 @@ $$
 \mathrm{Var}(N)&=\mathbb{E}\bigl[\mathrm{Var}(N\mid X)\bigr]+\mathrm{Var}\bigl[\mathbb{E}(N\mid X)\bigr]\\[0.45em]
 &=\mathrm{Var}(N\mid X=0)\,\mathbb{P}(X=0)+\mathrm{Var}(N\mid X=1)\,\mathbb{P}(X=1)\\[0.45em]
 &\qquad +\mathrm{Var}\bigl[\mathbb{E}(N\mid X)\bigr]\\[0.45em]
-&=\frac{\frac{1}{\,3\,}}{\,\bigl(\frac{2}{\,3\,}\bigr)^{2}\,}\times\frac{1}{\,3\,}+\frac{\frac{2}{\,3\,}}{\,\bigl(\frac{1}{\,3\,}\bigr)^{2}\,}\times\frac{2}{\,3\,}\\[0.45em]
-&\qquad +\biggl[\Bigl(\frac{\,5\,}{2}\Bigr)^{2}\times\frac{1}{\,3\,}+4^{2}\times\frac{2}{\,3\,}\biggr]-\Bigl(\frac{\,7\,}{2}\Bigr)^{2}\\[0.45em]
-&=\frac{\,19\,}{4}
+&=\frac{\frac{1}{3}}{\bigl(\frac{2}{3}\bigr)^{2}}\times\frac{1}{3}+\frac{\frac{2}{3}}{\bigl(\frac{1}{3}\bigr)^{2}}\times\frac{2}{3}\\[0.45em]
+&\qquad +\biggl[\Bigl(\frac{5}{2}\Bigr)^{2}\times\frac{1}{3}+4^{2}\times\frac{2}{3}\biggr]-\Bigl(\frac{7}{2}\Bigr)^{2}\\[0.45em]
+&=\frac{19}{4}
 \end{aligned}
 $$
 
@@ -430,10 +430,10 @@ $$
 &=\mathrm{Var}(N\mid X=0)\,\mathbb{P}(X=0)\\[0.3em]
 &\qquad +\mathrm{Var}(N\mid X=1)\,\mathbb{P}(X=1)\\[0.3em]
 &\qquad +\mathrm{Var}\bigl[\mathbb{E}(N\mid X)\bigr]\\[0.3em]
-&=\frac{\frac{1}{\,3\,}}{\,\bigl(\frac{2}{\,3\,}\bigr)^{2}\,}\times\frac{1}{\,3\,}+\frac{\frac{2}{\,3\,}}{\,\bigl(\frac{1}{\,3\,}\bigr)^{2}\,}\times\frac{2}{\,3\,}\\[0.3em]
-&\qquad +\biggl[\Bigl(\frac{\,5\,}{2}\Bigr)^{2}\times\frac{1}{\,3\,}+4^{2}\times\frac{2}{\,3\,}\biggr]\\[0.3em]
-&\qquad -\Bigl(\frac{\,7\,}{2}\Bigr)^{2}\\[0.3em]
-&=\frac{\,19\,}{4}
+&=\frac{\frac{1}{3}}{\bigl(\frac{2}{3}\bigr)^{2}}\times\frac{1}{3}+\frac{\frac{2}{3}}{\bigl(\frac{1}{3}\bigr)^{2}}\times\frac{2}{3}\\[0.3em]
+&\qquad +\biggl[\Bigl(\frac{5}{2}\Bigr)^{2}\times\frac{1}{3}+4^{2}\times\frac{2}{3}\biggr]\\[0.3em]
+&\qquad -\Bigl(\frac{7}{2}\Bigr)^{2}\\[0.3em]
+&=\frac{19}{4}
 \end{aligned}
 $$
 
@@ -542,11 +542,11 @@ $$
 
 ## 本篇小結
 
-[Example 4.10](#ex-geometric-ex-1) 與 [Example 4.11](#ex-geometric-ex-2) 是實驗幾何分配的直接計算。前者的成功機率為 <span class="text-nowrap">$0.6$，</span>期望值 $\frac{1}{\,p\,}$ 與變異數 $\frac{\,1-p\,}{p^{2}}$ 代入即得，而「至少需抽取 $2$ 次」由餘事件處理，只要扣掉第一次就抽中的機率。後者所求的是「所需次數為奇數」的機率，把 $p_{\sssig X}(1),\ p_{\sssig X}(3),\ p_{\sssig X}(5),\ldots$ 逐項相加，得到的是首項為 $p$ 而公比為 $(1-p)^{2}$ 的無窮等比級數，總和為 $\frac{1}{\,2-p\,}$ 這個結果。
+[Example 4.10](#ex-geometric-ex-1) 與 [Example 4.11](#ex-geometric-ex-2) 是實驗幾何分配的直接計算。前者的成功機率為 <span class="text-nowrap">$0.6$，</span>期望值 $\frac{1}{p}$ 與變異數 $\frac{1-p}{p^{2}}$ 代入即得，而「至少需抽取 $2$ 次」由餘事件處理，只要扣掉第一次就抽中的機率。後者所求的是「所需次數為奇數」的機率，把 $p_{\sssig X}(1),\ p_{\sssig X}(3),\ p_{\sssig X}(5),\ldots$ 逐項相加，得到的是首項為 $p$ 而公比為 $(1-p)^{2}$ 的無窮等比級數，總和為 $\frac{1}{2-p}$ 這個結果。
 
-[Example 4.12](#ex-geometric-ex-3) 與 [Example 4.13](#ex-geometric-ex-4) 用的是同一個手法。「等到出現 $6$ 個不同的面」或「等到記錄下 $k$ 個不同的號碼」，都可以把總次數切成一段一段，每一段是「從已經出現 $i-1$ 個不同結果，到出現第 $i$ 個不同結果」所需的次數。每一段各自服從一個幾何分配，成功機率是尚未出現的結果所佔的比例，因而隨著 $i$ 遞減；總期望值就是各段期望值相加，也就是一串倒數之和。擲公正骰子的情形算出來是 $14.7$ 次，$r$ 個球取到 $k$ 個不同號碼的情形則是 $k$ 個形如 $\frac{r}{\,r+1-i\,}$ 的分數相加。
+[Example 4.12](#ex-geometric-ex-3) 與 [Example 4.13](#ex-geometric-ex-4) 用的是同一個手法。「等到出現 $6$ 個不同的面」或「等到記錄下 $k$ 個不同的號碼」，都可以把總次數切成一段一段，每一段是「從已經出現 $i-1$ 個不同結果，到出現第 $i$ 個不同結果」所需的次數。每一段各自服從一個幾何分配，成功機率是尚未出現的結果所佔的比例，因而隨著 $i$ 遞減；總期望值就是各段期望值相加，也就是一串倒數之和。擲公正骰子的情形算出來是 $14.7$ 次，$r$ 個球取到 $k$ 個不同號碼的情形則是 $k$ 個形如 $\frac{r}{r+1-i}$ 的分數相加。
 
-[Example 4.14](#ex-geometric-ex-5) 的抽樣要抽到男女都出現才停止，本身不是幾何分配，但只要引入一個輔助變數 $X$ 記錄第一個樣本的性別，在給定 $X$ 之後，剩下要抽的人數 $N-1$ 就是一個幾何變數。第一個抽到女生時還要等一個男生，成功機率為 <span class="text-nowrap">$\frac{2}{\,3\,}$；</span>第一個抽到男生時還要等一個女生，成功機率為 <span class="text-nowrap">$\frac{1}{\,3\,}$。</span>三個小題因而分別由雙重期望值、全機率定理與變異數分解定理完成，答案依序是 <span class="text-nowrap">$\frac{\,7\,}{2}$、</span>$\frac{10}{\,81\,}$ 與 <span class="text-nowrap">$\frac{\,19\,}{4}$。</span>其中變異數的計算用到 $\mathrm{Var}(N\mid X=x)=\mathrm{Var}(N-1\mid X=x)$ 這個關係，因為兩者只差一個常數。
+[Example 4.14](#ex-geometric-ex-5) 的抽樣要抽到男女都出現才停止，本身不是幾何分配，但只要引入一個輔助變數 $X$ 記錄第一個樣本的性別，在給定 $X$ 之後，剩下要抽的人數 $N-1$ 就是一個幾何變數。第一個抽到女生時還要等一個男生，成功機率為 <span class="text-nowrap">$\frac{2}{3}$；</span>第一個抽到男生時還要等一個女生，成功機率為 <span class="text-nowrap">$\frac{1}{3}$。</span>三個小題因而分別由雙重期望值、全機率定理與變異數分解定理完成，答案依序是 <span class="text-nowrap">$\frac{7}{2}$、</span>$\frac{10}{81}$ 與 <span class="text-nowrap">$\frac{19}{4}$。</span>其中變異數的計算用到 $\mathrm{Var}(N\mid X=x)=\mathrm{Var}(N-1\mid X=x)$ 這個關係，因為兩者只差一個常數。
 
 [Example 4.15](#ex-geometric-ex-6) 記錄的是被擊落之前所能安全完成的任務數，值域自 $0$ 起算，屬於失敗幾何分配。已經安全完成 $k$ 次之後還能再完成幾次，其分配與一開始的 $X$ 完全相同，這正是無記憶性所述的性質。
 

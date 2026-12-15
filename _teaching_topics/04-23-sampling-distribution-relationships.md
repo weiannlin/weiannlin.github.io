@@ -57,7 +57,7 @@ $$
 {: .topic-paren-item}
 
 $$
-F\sim\mathcal{F}(\nu_1,\nu_2)\qquad\Longrightarrow\ \frac{1}{\,F\,}\sim\mathcal{F}(\nu_2,\nu_1)
+F\sim\mathcal{F}(\nu_1,\nu_2)\qquad\Longrightarrow\ \frac{1}{F}\sim\mathcal{F}(\nu_2,\nu_1)
 $$
 
 (4)
@@ -73,7 +73,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F\sim\mathcal{F}(\nu_1,\nu_2)\qquad\Longrightarrow\ F\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{\,1\,}{1}=1
+F\sim\mathcal{F}(\nu_1,\nu_2)\qquad\Longrightarrow\ F\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{1}{1}=1
 $$
 
 </div>
@@ -82,7 +82,7 @@ $$
 $$
 \begin{aligned}
 F&\sim\mathcal{F}(\nu_1,\nu_2)\\[0.4em]
-&\qquad\Longrightarrow\ F\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{\,1\,}{1}=1
+&\qquad\Longrightarrow\ F\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{1}{1}=1
 \end{aligned}
 $$
 
@@ -97,21 +97,21 @@ $$
 {: .topic-paren-item}
 
 $$
-T=\frac{Z}{\,\sqrt{X/\nu}\,}\sim t(\nu)
+T=\frac{Z}{\sqrt{X/\nu}}\sim t(\nu)
 $$
 
 由此可得
 {: .topic-paren-cont}
 
 $$
-T^{2}=\frac{Z^{2}}{\,X/\nu\,}
+T^{2}=\frac{Z^{2}}{X/\nu}
 $$
 
 又 $Z^{2}\sim\chi^{2}(1)\indep X$ 成立，故
 {: .topic-paren-cont}
 
 $$
-T^{2}=\frac{\,Z^{2}/1\,}{X/\nu}\sim\mathcal{F}(1,\nu)
+T^{2}=\frac{Z^{2}/1}{X/\nu}\sim\mathcal{F}(1,\nu)
 $$
 
 (2) 令 $Z\sim t(\infty)$ 成立，則由 (1) 之結果可知
@@ -132,35 +132,35 @@ $$
 {: .topic-paren-item}
 
 $$
-F=\frac{\,X_1/\nu_1\,}{X_2/\nu_2}\sim\mathcal{F}(\nu_1,\nu_2)
+F=\frac{X_1/\nu_1}{X_2/\nu_2}\sim\mathcal{F}(\nu_1,\nu_2)
 $$
 
 由此可得
 {: .topic-paren-cont}
 
 $$
-\frac{1}{\,F\,}=\frac{\,X_2/\nu_2\,}{X_1/\nu_1}\sim\mathcal{F}(\nu_2,\nu_1)
+\frac{1}{F}=\frac{X_2/\nu_2}{X_1/\nu_1}\sim\mathcal{F}(\nu_2,\nu_1)
 $$
 
 (4) 令 $X_1\sim\chi^{2}(\nu_1)\indep X_2\sim\chi^{2}(\nu_2)$ 成立，則我們有
 {: .topic-paren-item}
 
 $$
-F=\frac{\,X_1/\nu_1\,}{X_2/\nu_2}\sim\mathcal{F}(\nu_1,\nu_2)
+F=\frac{X_1/\nu_1}{X_2/\nu_2}\sim\mathcal{F}(\nu_1,\nu_2)
 $$
 
 其中由後文的[弱大數法則](/lecture-notes/weak-law-and-central-limit-theorem/#thm-weak-law-of-large-numbers) (WLLN) 可得
 {: .topic-paren-cont}
 
 $$
-\mathop{\mathrm{plim}}\limits_{\nu_2\to\infty}\frac{X_2}{\,\nu_2\,}=1
+\mathop{\mathrm{plim}}\limits_{\nu_2\to\infty}\frac{X_2}{\nu_2}=1
 $$
 
 故當 $\nu_2\to\infty$ 時，有
 {: .topic-paren-cont}
 
 $$
-F=\frac{X_1}{\,\nu_1\,}\sim\mathcal{F}(\nu_1,\infty)
+F=\frac{X_1}{\nu_1}\sim\mathcal{F}(\nu_1,\infty)
 $$
 
 由此可得
@@ -174,7 +174,7 @@ $$
 {: .topic-paren-item}
 
 $$
-F=\frac{\,X_1/\nu_1\,}{X_2/\nu_2}\sim\mathcal{F}(\nu_1,\nu_2)
+F=\frac{X_1/\nu_1}{X_2/\nu_2}\sim\mathcal{F}(\nu_1,\nu_2)
 $$
 
 由 (4) 的過程可知
@@ -183,7 +183,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathop{\mathrm{plim}}\limits_{\nu_1\to\infty}\frac{X_1}{\,\nu_1\,}=1\quad\text{且}\quad\mathop{\mathrm{plim}}\limits_{\nu_2\to\infty}\frac{X_2}{\,\nu_2\,}=1
+\mathop{\mathrm{plim}}\limits_{\nu_1\to\infty}\frac{X_1}{\nu_1}=1\quad\text{且}\quad\mathop{\mathrm{plim}}\limits_{\nu_2\to\infty}\frac{X_2}{\nu_2}=1
 $$
 
 </div>
@@ -191,8 +191,8 @@ $$
 
 $$
 \begin{gathered}
-\mathop{\mathrm{plim}}\limits_{\nu_1\to\infty}\frac{X_1}{\,\nu_1\,}=1\\[0.45em]
-\text{且}\ \mathop{\mathrm{plim}}\limits_{\nu_2\to\infty}\frac{X_2}{\,\nu_2\,}=1
+\mathop{\mathrm{plim}}\limits_{\nu_1\to\infty}\frac{X_1}{\nu_1}=1\\[0.45em]
+\text{且}\ \mathop{\mathrm{plim}}\limits_{\nu_2\to\infty}\frac{X_2}{\nu_2}=1
 \end{gathered}
 $$
 
@@ -204,7 +204,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F=\frac{\,X_1/\nu_1\,}{X_2/\nu_2}\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{1}{\,1\,}=1
+F=\frac{X_1/\nu_1}{X_2/\nu_2}\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{1}{1}=1
 $$
 
 </div>
@@ -212,7 +212,7 @@ $$
 
 $$
 \begin{aligned}
-F=\frac{\,X_1/\nu_1\,}{X_2/\nu_2}&\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{1}{\,1\,}=1
+F=\frac{X_1/\nu_1}{X_2/\nu_2}&\xrightarrow[\nu_1\to\infty,\ \nu_2\to\infty]{\mathrm{p}}\frac{1}{1}=1
 \end{aligned}
 $$
 

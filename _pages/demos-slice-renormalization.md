@@ -28,7 +28,7 @@ To examine this rescaling in a clean parametric family before introducing covari
 
 $$
 \begin{gathered}
-f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\tau}\exp\!\left(-\frac{x^{2}}{2\sigma_1^{2}}-\frac{(y-\beta x)^{2}}{2\tau^{2}}\right)\\[0.32em]
+f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\tau}\,\exp\!\left(-\frac{x^{2}}{2\sigma_1^{2}}-\frac{(y-\beta x)^{2}}{2\tau^{2}}\right)\\[0.32em]
 f_{\sssig X}(x)=\phi(x;0,\sigma_1),\qquad f_{\sssig Y}(y)=\phi\!\left(y;\,0,\sqrt{\beta^{2}\sigma_1^{2}+\tau^{2}}\right)
 \end{gathered}
 $$
@@ -38,7 +38,7 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\tau}\exp\!\left(-\frac{x^{2}}{2\sigma_1^{2}}-\frac{(y-\beta x)^{2}}{2\tau^{2}}\right)\\[0.32em]
+f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\tau}\,\exp\!\left(-\frac{x^{2}}{2\sigma_1^{2}}-\frac{(y-\beta x)^{2}}{2\tau^{2}}\right)\\[0.32em]
 f_{\sssig X}(x)=\phi(x;0,\sigma_1)\\[0.28em]
 f_{\sssig Y}(y)=\phi\!\left(y;\,0,\sqrt{\beta^{2}\sigma_1^{2}+\tau^{2}}\right)
 \end{gathered}
@@ -46,7 +46,7 @@ $$
 
 </div>
 
-where $\phi(u;\mu,s)=\frac{1}{\sqrt{2\pi}s}\exp\bigl(-(u-\mu)^{2}/(2s^{2})\bigr)$. Here $\beta$ tilts the orientation of the bell across the $(x,y)$ plane without requiring covariance or correlation notation.
+where $\phi(u;\mu,s)=\frac{1}{\sqrt{2\pi}s}\,\exp\bigl(-(u-\mu)^{2}/(2s^{2})\bigr)$. Here $\beta$ tilts the orientation of the bell across the $(x,y)$ plane without requiring covariance or correlation notation.
 
 **Parameters and three geometric regimes to inspect below:**
 

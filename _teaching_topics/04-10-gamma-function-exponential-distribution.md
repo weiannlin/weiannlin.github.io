@@ -38,7 +38,7 @@ $$
 \begin{gathered}
 \Gamma(n)=(n-1)!,\ \text{其中}\ n\in\mathbb{N}\\[0.7em]
 \Gamma(\alpha)=(\alpha-1)\Gamma(\alpha-1),\ \text{其中}\ \alpha>1\\[0.7em]
-\Gamma\Bigl(\frac{1}{\,2\,}\Bigr)=\sqrt{\pi}\\[0.7em]
+\Gamma\Bigl(\frac{1}{2}\Bigr)=\sqrt{\pi}\\[0.7em]
 \Gamma(\alpha+n)=\Gamma(\alpha)\times\alpha\times(\alpha+1)\times(\alpha+2)\times\ldots\times(\alpha+n-1),\ \text{其中}\ \alpha>0,\ n\in\mathbb{N}
 \end{gathered}
 $$
@@ -55,7 +55,7 @@ $$
 $$
 
 $$
-\Gamma\Bigl(\frac{1}{\,2\,}\Bigr)=\sqrt{\pi}
+\Gamma\Bigl(\frac{1}{2}\Bigr)=\sqrt{\pi}
 $$
 
 $$
@@ -71,7 +71,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-若令 $y=\beta x\ \Longleftrightarrow\ x=\frac{\,y\,}{\beta}$ 這組關係，則可由代換積分得到
+若令 $y=\beta x\ \Longleftrightarrow\ x=\frac{y}{\beta}$ 這組關係，則可由代換積分得到
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
@@ -122,14 +122,14 @@ $$
 
 **參數與參數範圍**:
 
-$\beta>0$ 為期望值，而 $\lambda=\frac{1}{\,\beta\,}>0$ 為偶發事件發生的**頻率 (rate)**。
+$\beta>0$ 為期望值，而 $\lambda=\frac{1}{\beta}>0$ 為偶發事件發生的**頻率 (rate)**。
 
 **機率函數**:
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}},\ x\geqslant0\quad \text{或}\quad f_{\sssig X}(x)=\lambda e^{-\lambda x},\ x\geqslant0
+f_{\sssig X}(x)=\frac{1}{\beta}\,e^{-\frac{x}{\beta}},\ x\geqslant0\quad \text{或}\quad f_{\sssig X}(x)=\lambda\,e^{-\lambda x},\ x\geqslant0
 $$
 
 </div>
@@ -137,9 +137,9 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig X}(x)=\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}},\ x\geqslant0\\[0.45em]
+f_{\sssig X}(x)=\frac{1}{\beta}\,e^{-\frac{x}{\beta}},\ x\geqslant0\\[0.45em]
 \text{或}\\[0.45em]
-f_{\sssig X}(x)=\lambda e^{-\lambda x},\ x\geqslant0
+f_{\sssig X}(x)=\lambda\,e^{-\lambda x},\ x\geqslant0
 \end{gathered}
 $$
 
@@ -151,8 +151,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\beta=\frac{1}{\,\lambda\,},\quad \mathrm{Var}(X)=\beta^{2}=\frac{1}{\,\lambda^{2}\,}\\[0.7em]
-M_{\sssig X}(t)=(1-\beta t)^{-1},\ t<\frac{1}{\,\beta\,}\quad \text{或}\quad M_{\sssig X}(t)=\frac{\lambda}{\,\lambda-t\,},\ t<\lambda
+\mathbb{E}(X)=\beta=\frac{1}{\lambda},\quad \mathrm{Var}(X)=\beta^{2}=\frac{1}{\lambda^{2}}\\[0.7em]
+M_{\sssig X}(t)=(1-\beta t)^{-1},\ t<\frac{1}{\beta}\quad \text{或}\quad M_{\sssig X}(t)=\frac{\lambda}{\lambda-t},\ t<\lambda
 \end{gathered}
 $$
 
@@ -161,11 +161,11 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\beta=\frac{1}{\,\lambda\,},\\[0.45em]
-\mathrm{Var}(X)=\beta^{2}=\frac{1}{\,\lambda^{2}\,}\\[0.45em]
-M_{\sssig X}(t)=(1-\beta t)^{-1},\ t<\frac{1}{\,\beta\,}\\[0.45em]
+\mathbb{E}(X)=\beta=\frac{1}{\lambda},\\[0.45em]
+\mathrm{Var}(X)=\beta^{2}=\frac{1}{\lambda^{2}}\\[0.45em]
+M_{\sssig X}(t)=(1-\beta t)^{-1},\ t<\frac{1}{\beta}\\[0.45em]
 \text{或}\\[0.45em]
-M_{\sssig X}(t)=\frac{\lambda}{\,\lambda-t\,},\ t<\lambda
+M_{\sssig X}(t)=\frac{\lambda}{\lambda-t},\ t<\lambda
 \end{gathered}
 $$
 
@@ -186,7 +186,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx=\int_{0}^{\infty}\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}}\,dx=\Bigl[-e^{-\frac{x}{\beta}}\Bigr]^{\infty}_{0}=0-(-1)=1
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx=\int_{0}^{\infty}\frac{1}{\beta}\,e^{-\frac{x}{\beta}}\,dx=\Bigl[-e^{-\frac{x}{\beta}}\Bigr]^{\infty}_{0}=0-(-1)=1
 $$
 
 </div>
@@ -194,7 +194,7 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}}\,dx=\Bigl[-e^{-\frac{x}{\beta}}\Bigr]^{\infty}_{0}\\[0.45em]
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{1}{\beta}\,e^{-\frac{x}{\beta}}\,dx=\Bigl[-e^{-\frac{x}{\beta}}\Bigr]^{\infty}_{0}\\[0.45em]
 &=0-(-1)=1
 \end{aligned}
 $$
@@ -206,7 +206,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\int_{x\in\mathcal{R}_{\sssig X}}x\,f_{\sssig X}(x)\,dx=\frac{1}{\,\beta\,}\int_{0}^{\infty}x^{2-1}e^{-\frac{x}{\beta}}\,dx=\frac{1}{\,\beta\,}\times\beta^{2}\Gamma(2)=\beta
+\mathbb{E}(X)=\int_{x\in\mathcal{R}_{\sssig X}}x\,f_{\sssig X}(x)\,dx=\frac{1}{\beta}\int_{0}^{\infty}x^{2-1}e^{-\frac{x}{\beta}}\,dx=\frac{1}{\beta}\times\beta^{2}\Gamma(2)=\beta
 $$
 
 </div>
@@ -215,8 +215,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\int_{x\in\mathcal{R}_{\sssig X}}x\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{1}{\,\beta\,}\int_{0}^{\infty}x^{2-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\frac{1}{\,\beta\,}\times\beta^{2}\Gamma(2)=\beta
+&=\frac{1}{\beta}\int_{0}^{\infty}x^{2-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{1}{\beta}\times\beta^{2}\Gamma(2)=\beta
 \end{aligned}
 $$
 
@@ -228,8 +228,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}\,f_{\sssig X}(x)\,dx=\frac{1}{\,\beta\,}\int_{0}^{\infty}x^{3-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\frac{1}{\,\beta\,}\times\beta^{3}\Gamma(3)=2\beta^{2}
+\mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}\,f_{\sssig X}(x)\,dx=\frac{1}{\beta}\int_{0}^{\infty}x^{3-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{1}{\beta}\times\beta^{3}\Gamma(3)=2\beta^{2}
 \end{aligned}
 $$
 
@@ -239,8 +239,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{1}{\,\beta\,}\int_{0}^{\infty}x^{3-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\frac{1}{\,\beta\,}\times\beta^{3}\Gamma(3)=2\beta^{2}
+&=\frac{1}{\beta}\int_{0}^{\infty}x^{3-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{1}{\beta}\times\beta^{3}\Gamma(3)=2\beta^{2}
 \end{aligned}
 $$
 
@@ -272,9 +272,9 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{0}^{\infty}e^{tx}\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}}\,dx=\int_{0}^{\infty}\frac{1}{\,\beta\,}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
-&=\Biggl[\frac{1}{\,\beta\bigl(t-\frac{1}{\beta}\bigr)\,}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\Biggr]^{\infty}_{0}\qquad \Bigl(\text{當}\ t<\frac{1}{\,\beta\,}\ \text{時此積分收斂}\Bigr)\\[0.45em]
-&=0-\frac{1}{\,\beta\bigl(t-\frac{1}{\beta}\bigr)\,}=\frac{1}{\,1-\beta t\,},\ t<\frac{1}{\,\beta\,}
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{0}^{\infty}e^{tx}\frac{1}{\beta}\,e^{-\frac{x}{\beta}}\,dx=\int_{0}^{\infty}\frac{1}{\beta}\,e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
+&=\Biggl[\frac{1}{\beta\bigl(t-\frac{1}{\beta}\bigr)}\,e^{\bigl(t-\frac{1}{\beta}\bigr)x}\Biggr]^{\infty}_{0}\qquad \Bigl(\text{當}\ t<\frac{1}{\beta}\ \text{時此積分收斂}\Bigr)\\[0.45em]
+&=0-\frac{1}{\beta\bigl(t-\frac{1}{\beta}\bigr)}=\frac{1}{1-\beta t},\ t<\frac{1}{\beta}
 \end{aligned}
 $$
 
@@ -283,12 +283,12 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{0}^{\infty}e^{tx}\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\int_{0}^{\infty}\frac{1}{\,\beta\,}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
-&=\Biggl[\frac{1}{\,\beta\bigl(t-\frac{1}{\beta}\bigr)\,}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\Biggr]^{\infty}_{0}\\[0.25em]
-&\qquad \Bigl(\text{當}\ t<\frac{1}{\,\beta\,}\ \text{時此積分收斂}\Bigr)\\[0.45em]
-&=0-\frac{1}{\,\beta\bigl(t-\frac{1}{\beta}\bigr)\,}\\[0.45em]
-&=\frac{1}{\,1-\beta t\,},\ t<\frac{1}{\,\beta\,}
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{0}^{\infty}e^{tx}\frac{1}{\beta}\,e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\int_{0}^{\infty}\frac{1}{\beta}\,e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
+&=\Biggl[\frac{1}{\beta\bigl(t-\frac{1}{\beta}\bigr)}\,e^{\bigl(t-\frac{1}{\beta}\bigr)x}\Biggr]^{\infty}_{0}\\[0.25em]
+&\qquad \Bigl(\text{當}\ t<\frac{1}{\beta}\ \text{時此積分收斂}\Bigr)\\[0.45em]
+&=0-\frac{1}{\beta\bigl(t-\frac{1}{\beta}\bigr)}\\[0.45em]
+&=\frac{1}{1-\beta t},\ t<\frac{1}{\beta}
 \end{aligned}
 $$
 
@@ -346,7 +346,7 @@ $$
 $$
 \begin{aligned}
 F_{\sssig T}(t)&=\mathbb{P}(T\leqslant t)=1-\mathbb{P}(T>t)=1-\mathbb{P}(Y=0)\\[0.45em]
-&=1-\frac{e^{-\lambda t}(\lambda t)^{0}}{\,0!\,}=1-e^{-\lambda t},\ t>0
+&=1-\frac{e^{-\lambda t}(\lambda t)^{0}}{0!}=1-e^{-\lambda t},\ t>0
 \end{aligned}
 $$
 
@@ -356,7 +356,7 @@ $$
 $$
 \begin{aligned}
 F_{\sssig T}(t)&=\mathbb{P}(T\leqslant t)=1-\mathbb{P}(T>t)\\[0.45em]
-&=1-\mathbb{P}(Y=0)=1-\frac{e^{-\lambda t}(\lambda t)^{0}}{\,0!\,}\\[0.45em]
+&=1-\mathbb{P}(Y=0)=1-\frac{e^{-\lambda t}(\lambda t)^{0}}{0!}\\[0.45em]
 &=1-e^{-\lambda t},\ t>0
 \end{aligned}
 $$
@@ -366,7 +366,7 @@ $$
 由此可得
 
 $$
-f_{\sssig T}(t)=\frac{d\,F_{\sssig T}(t)}{d\,t}=\lambda e^{-\lambda t},\ t>0
+f_{\sssig T}(t)=\frac{dF_{\sssig T}(t)}{dt}=\lambda\,e^{-\lambda t},\ t>0
 $$
 
 此即
@@ -391,7 +391,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{taX}\bigr)=M_{\sssig X}(at)=(1-a\beta t)^{-1},\ t<\frac{1}{\,a\beta\,}
+M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{taX}\bigr)=M_{\sssig X}(at)=(1-a\beta t)^{-1},\ t<\frac{1}{a\beta}
 $$
 
 </div>
@@ -401,7 +401,7 @@ $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{taX}\bigr)\\[0.45em]
 &=M_{\sssig X}(at)\\[0.45em]
-&=(1-a\beta t)^{-1},\ t<\frac{1}{\,a\beta\,}
+&=(1-a\beta t)^{-1},\ t<\frac{1}{a\beta}
 \end{aligned}
 $$
 
@@ -419,7 +419,7 @@ $$
 此性質稱為指數分配的**比例伸縮性質**，參數 $\beta$ 亦因此稱為比例參數，與後文[伽瑪分配](/lecture-notes/gamma-distribution/#def-gamma-distribution)中的比例參數 $\beta$ 相對應。
 {: .topic-paren-cont}
 
-(3) 由於 $\beta=\frac{1}{\,\lambda\,}$ 為一對一的倒數關係，$\beta$ 與 $\lambda$ 只要給定其一，另一個隨即確定；兩者僅是同一個參數的不同詮釋角度，不應視為兩個相異的參數。
+(3) 由於 $\beta=\frac{1}{\lambda}$ 為一對一的倒數關係，$\beta$ 與 $\lambda$ 只要給定其一，另一個隨即確定；兩者僅是同一個參數的不同詮釋角度，不應視為兩個相異的參數。
 {: .topic-paren-item}
 
 ## 指數分配的例題
@@ -441,12 +441,12 @@ $$
 T\sim\mathrm{Exp}(\lambda=10)
 $$
 
-又 $6$ 分鐘代表 $\frac{1}{\,10\,}$ 小時，故所求為
+又 $6$ 分鐘代表 $\frac{1}{10}$ 小時，故所求為
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\Bigl(T\geqslant\frac{1}{\,10\,}\Bigr)=\int_{\frac{1}{10}}^{\infty}10e^{-10t}\,dt=e^{-10\cdot\frac{1}{10}}=e^{-1}\fallingdotseq0.3679
+\mathbb{P}\Bigl(T\geqslant\frac{1}{10}\Bigr)=\int_{\frac{1}{10}}^{\infty}10e^{-10t}\,dt=e^{-10\cdot\frac{1}{10}}=e^{-1}\fallingdotseq0.3679
 $$
 
 </div>
@@ -454,7 +454,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\Bigl(T\geqslant\frac{1}{\,10\,}\Bigr)&=\int_{\frac{1}{10}}^{\infty}10e^{-10t}\,dt\\[0.45em]
+\mathbb{P}\Bigl(T\geqslant\frac{1}{10}\Bigr)&=\int_{\frac{1}{10}}^{\infty}10e^{-10t}\,dt\\[0.45em]
 &=e^{-10\cdot\frac{1}{10}}=e^{-1}\fallingdotseq0.3679
 \end{aligned}
 $$
@@ -466,13 +466,13 @@ $$
 令 $Y$ 表示六分鐘內打斷事件的發生次數，則我們有
 
 $$
-Y\sim\mathrm{Poi}\Bigl(\lambda=\frac{10}{\,60\,}\times6=1\Bigr)
+Y\sim\mathrm{Poi}\Bigl(\lambda=\frac{10}{60}\times6=1\Bigr)
 $$
 
 所求為
 
 $$
-\mathbb{P}(Y=0)=\frac{e^{-1}1^{0}}{\,0!\,}=e^{-1}\fallingdotseq0.3679
+\mathbb{P}(Y=0)=\frac{e^{-1}1^{0}}{0!}=e^{-1}\fallingdotseq0.3679
 $$
 
 </div>
@@ -493,14 +493,14 @@ Consumers arrive at a convenience store at random at a rate of $120$ people per 
 {: .topic-paren-item}
 
 $$
-X\sim\mathrm{Poi}\Bigl(\lambda=\frac{120}{\,60\,}\times3=6\Bigr)
+X\sim\mathrm{Poi}\Bigl(\lambda=\frac{120}{60}\times3=6\Bigr)
 $$
 
 所求為
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(X=2)=\frac{e^{-6}6^{2}}{\,2!\,}\fallingdotseq0.04462
+\mathbb{P}(X=2)=\frac{e^{-6}6^{2}}{2!}\fallingdotseq0.04462
 $$
 
 (2) 承上題假設，若令 $Y$ 表示直到下一位顧客抵達所需的等候時間，單位為分鐘，則
@@ -535,13 +535,13 @@ $$
 
 ## 本篇小結
 
-[Definition 4.12](#def-gamma-function) 的伽瑪函數由 $\int_{0}^{\infty}x^{\alpha-1}e^{-x}\,dx$ 這個積分界定，參數 $\alpha$ 只要求為正數。它的四項特性之中，$\Gamma(n)=(n-1)!$ 說明它在正整數上就是階乘，$\Gamma(\alpha)=(\alpha-1)\Gamma(\alpha-1)$ 是自變數每次減 $1$ 的遞迴關係，$\Gamma\bigl(\frac{1}{\,2\,}\bigr)=\sqrt{\pi}$ 給出半整數處的值，最後一項則是遞迴關係連用 $n$ 次的結果。緊接著的 Note 把被積函數的指數改成 $-\frac{y}{\beta}$ 這個形式，經代換積分之後得到 $\beta^{\alpha}\Gamma(\alpha)$ 這個值，本篇推導期望值與二階動差時用的正是這個變形。
+[Definition 4.12](#def-gamma-function) 的伽瑪函數由 $\int_{0}^{\infty}x^{\alpha-1}e^{-x}\,dx$ 這個積分界定，參數 $\alpha$ 只要求為正數。它的四項特性之中，$\Gamma(n)=(n-1)!$ 說明它在正整數上就是階乘，$\Gamma(\alpha)=(\alpha-1)\Gamma(\alpha-1)$ 是自變數每次減 $1$ 的遞迴關係，$\Gamma\bigl(\frac{1}{2}\bigr)=\sqrt{\pi}$ 給出半整數處的值，最後一項則是遞迴關係連用 $n$ 次的結果。緊接著的 Note 把被積函數的指數改成 $-\frac{y}{\beta}$ 這個形式，經代換積分之後得到 $\beta^{\alpha}\Gamma(\alpha)$ 這個值，本篇推導期望值與二階動差時用的正是這個變形。
 
-[Definition 4.13](#def-exponential-distribution) 的指數分配記錄的是卜瓦松過程中，等候直到一次偶發事件發生所需的等待時間，值域為非負實數集合 <span class="text-nowrap">$[0,\infty)$</span> (即 $\lbrace\,x\mid x\geqslant0\,\rbrace$)，機率函數可以寫成 $\frac{1}{\,\beta\,}e^{-\frac{x}{\beta}}$ 或 $\lambda e^{-\lambda x}$ 兩種形式。證明依序驗證機率函數的積分為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=\beta$、</span>再由 $\mathbb{E}\bigl(X^{2}\bigr)=2\beta^{2}$ 算出 <span class="text-nowrap">$\mathrm{Var}(X)=\beta^{2}$，</span>最後直接由定義求得 $M_{\sssig X}(t)=(1-\beta t)^{-1}$ 這一式。其中期望值與二階動差都是把 $x^{2-1}$ 與 $x^{3-1}$ 湊成伽瑪函數變形的形式，再分別以 $\Gamma(2)$ 與 $\Gamma(3)$ 求得；動差母函數則要求 $t<\frac{1}{\,\beta\,}$ 才會收斂。
+[Definition 4.13](#def-exponential-distribution) 的指數分配記錄的是卜瓦松過程中，等候直到一次偶發事件發生所需的等待時間，值域為非負實數集合 <span class="text-nowrap">$[0,\infty)$</span> (即 $\lbrace\,x\mid x\geqslant0\,\rbrace$)，機率函數可以寫成 $\frac{1}{\beta}\,e^{-\frac{x}{\beta}}$ 或 $\lambda\,e^{-\lambda x}$ 兩種形式。證明依序驗證機率函數的積分為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=\beta$、</span>再由 $\mathbb{E}\bigl(X^{2}\bigr)=2\beta^{2}$ 算出 <span class="text-nowrap">$\mathrm{Var}(X)=\beta^{2}$，</span>最後直接由定義求得 $M_{\sssig X}(t)=(1-\beta t)^{-1}$ 這一式。其中期望值與二階動差都是把 $x^{2-1}$ 與 $x^{3-1}$ 湊成伽瑪函數變形的形式，再分別以 $\Gamma(2)$ 與 $\Gamma(3)$ 求得；動差母函數則要求 $t<\frac{1}{\beta}$ 才會收斂。
 
 定義之後的三點說明，第一點是上述的完整推導，第二點給出兩項延伸性質。以 $\lambda$ 表示參數時，它與卜瓦松分配的 $\lambda$ 是同一個量，都是偶發事件的發生頻率，因而有 $\mathbb{P}(T>t)=\mathbb{P}(Y=0)$ 這條對偶關係。等待時間超過 $t$ 與 $t$ 時長內一次都沒有發生，講的是同一件事情。由這條關係算出 $F_{\sssig T}(t)=1-e^{-\lambda t}$ 之後再微分，即證得單位時間內的次數服從卜瓦松分配時，等待時間服從指數分配。比例伸縮性質則只需把 $M_{\sssig X}(t)$ 的引數換成 <span class="text-nowrap">$at$，</span>$\beta$ 隨之變為 <span class="text-nowrap">$a\beta$，</span>$\beta$ 因此被稱作比例參數。第三點提醒 $\beta$ 與 $\lambda$ 只是同一個參數的兩種詮釋，決定其一另一個即隨之決定。
 
-兩道例題示範的正是同一個問題的兩個角度。[Example 4.26](#ex-exponential-1) 的法一以指數分配算間隔時間超過 $\frac{1}{\,10\,}$ 小時的機率，法二以卜瓦松分配算六分鐘內一次都沒有發生的機率，兩者都得到 <span class="text-nowrap">$e^{-1}$，</span>這正是對偶關係的具體演練。[Example 4.27](#ex-exponential-2) 則把兩個角度分成兩小題。第一小題求 $3$ 分鐘內恰有 $2$ 人抵達的機率，用的是 $\mathrm{Poi}(6)$ 分配；第二小題求下一位顧客在 $2$ 分鐘內抵達的機率，用的是 $\mathrm{Exp}(\lambda=2)$ 分配。兩小題的參數換算都以「每分鐘 $2$ 人」為準。
+兩道例題示範的正是同一個問題的兩個角度。[Example 4.26](#ex-exponential-1) 的法一以指數分配算間隔時間超過 $\frac{1}{10}$ 小時的機率，法二以卜瓦松分配算六分鐘內一次都沒有發生的機率，兩者都得到 <span class="text-nowrap">$e^{-1}$，</span>這正是對偶關係的具體演練。[Example 4.27](#ex-exponential-2) 則把兩個角度分成兩小題。第一小題求 $3$ 分鐘內恰有 $2$ 人抵達的機率，用的是 $\mathrm{Poi}(6)$ 分配；第二小題求下一位顧客在 $2$ 分鐘內抵達的機率，用的是 $\mathrm{Exp}(\lambda=2)$ 分配。兩小題的參數換算都以「每分鐘 $2$ 人」為準。
 
 [下一篇](/lecture-notes/exponential-memoryless-and-minima/)證明指數分配的無記憶性，說明它是連續型分配之中唯一具有這個性質的分配，並給出兩個獨立指數變數取極小值與比較先後次序的結果。
 

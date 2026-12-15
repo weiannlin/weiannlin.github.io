@@ -37,7 +37,11 @@
         asconv: '\\xrightarrow{~~\\mathrm{a.s.}~~}',
         rconv: '\\xrightarrow{~~\\mathrm{r}~~}',
         aconv: '\\xrightarrow{~~\\mathrm{a}~~}',
-        iidto: '\\overset{\\mathrm{iid}}{\\sim}'
+        iidto: '\\overset{\\mathrm{iid}}{\\sim}',
+        /* 2026-12-11 分式方案一: 僅對頂層展示態分式 (\displaystyle 與 \dfrac) 左右對稱微幅加寬 2mu，
+           行內分式、巢狀子分式與指數上下標分式維持原生緊湊線寬；大括號間留一格空白避免觸發 Liquid 雙括號語法。 */
+        frac: ['\\mathchoice{ {\\mkern2mu {#1}\\mkern2mu \\over \\mkern2mu {#2}\\mkern2mu} }{ { {#1} \\over {#2} } }{ { {#1} \\over {#2} } }{ { {#1} \\over {#2} } }', 2],
+        dfrac: ['{\\displaystyle{\\mkern2mu {#1}\\mkern2mu \\over \\mkern2mu {#2}\\mkern2mu}}', 2]
       }
     }
   };

@@ -290,8 +290,8 @@ $$
 Find the constant $c$ such that each of the following functions is a probability density function.
 
 <ol class="topic-list-paren">
-  <li>$g(x)=c\cdot e^{-\frac{(x-3)^{2}}{12}},\quad x\in\mathbb{R}$</li>
-  <li>$h(x)=c\cdot x^{6}e^{-3x},\quad x>0$</li>
+  <li>$g(x)=c\,e^{-\frac{(x-3)^{2}}{12}},\quad x\in\mathbb{R}$</li>
+  <li>$h(x)=c\,x^{6}e^{-3x},\quad x>0$</li>
 </ol>
 </div>
 
@@ -302,7 +302,7 @@ Find the constant $c$ such that each of the following functions is a probability
 
 $$
 \begin{aligned}
-1&=\int_{-\infty}^{\infty}g(x)\,dx=\int_{-\infty}^{\infty}c\cdot e^{-\frac{(x-3)^{2}}{12}}\,dx\\[0.45em]
+1&=\int_{-\infty}^{\infty}g(x)\,dx=\int_{-\infty}^{\infty}c\,e^{-\frac{(x-3)^{2}}{12}}\,dx\\[0.45em]
 &=c\sqrt{2\pi\cdot6}\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\cdot6}}\,e^{-\frac{(x-3)^{2}}{12}}\,dx\\[0.45em]
 &=c\sqrt{2\pi\cdot6}
 \end{aligned}
@@ -314,7 +314,7 @@ $$
 $$
 \begin{aligned}
 1&=\int_{-\infty}^{\infty}g(x)\,dx\\[0.45em]
-&=\int_{-\infty}^{\infty}c\cdot e^{-\frac{(x-3)^{2}}{12}}\,dx\\[0.45em]
+&=\int_{-\infty}^{\infty}c\,e^{-\frac{(x-3)^{2}}{12}}\,dx\\[0.45em]
 &=c\sqrt{2\pi\cdot6}\\[0.45em]
 &\qquad\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi\cdot6}}\,e^{-\frac{(x-3)^{2}}{12}}\,dx\\[0.45em]
 &=c\sqrt{2\pi\cdot6}
@@ -333,7 +333,7 @@ $$
 
 $$
 \begin{aligned}
-1&=\int_{0}^{\infty}h(x)\,dx=\int_{0}^{\infty}c\cdot x^{6}e^{-3x}\,dx=c\int_{0}^{\infty}x^{6}e^{-3x}\,dx\\[0.45em]
+1&=\int_{0}^{\infty}h(x)\,dx=\int_{0}^{\infty}c\,x^{6}e^{-3x}\,dx=c\int_{0}^{\infty}x^{6}e^{-3x}\,dx\\[0.45em]
 &=c\left(\frac{1}{3}\right)^{7}\Gamma(7)=c\left(\frac{1}{3}\right)^{7}6!
 \end{aligned}
 $$
@@ -344,7 +344,7 @@ $$
 $$
 \begin{aligned}
 1&=\int_{0}^{\infty}h(x)\,dx\\[0.45em]
-&=\int_{0}^{\infty}c\cdot x^{6}e^{-3x}\,dx\\[0.45em]
+&=\int_{0}^{\infty}c\,x^{6}e^{-3x}\,dx\\[0.45em]
 &=c\int_{0}^{\infty}x^{6}e^{-3x}\,dx=c\left(\frac{1}{3}\right)^{7}\Gamma(7)\\[0.45em]
 &=c\left(\frac{1}{3}\right)^{7}6!
 \end{aligned}

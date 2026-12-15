@@ -90,7 +90,7 @@ $$
 f_{\sssig X_n}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-1, & \text{if }x=2+\frac{1}{\,n\,}\\[0.6em]
+1, & \text{if }x=2+\frac{1}{n}\\[0.6em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -110,7 +110,7 @@ $$
   </div>
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$1,$</div>
-    <div class="topic-cases__cond">$\text{if }x=2+\frac{1}{\,n\,}$</div>
+    <div class="topic-cases__cond">$\text{if }x=2+\frac{1}{n}$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
   </div>
@@ -129,8 +129,8 @@ $$
 F_{\sssig X_n}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-0, & x<2+\frac{1}{\,n\,}\\[0.6em]
-1, & x\geqslant2+\frac{1}{\,n\,}
+0, & x<2+\frac{1}{n}\\[0.6em]
+1, & x\geqslant2+\frac{1}{n}
 \end{array}
 \right.
 $$
@@ -149,9 +149,9 @@ $$
   </div>
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
-    <div class="topic-cases__cond">$x<2+\frac{1}{\,n\,}$</div>
+    <div class="topic-cases__cond">$x<2+\frac{1}{n}$</div>
     <div class="topic-cases__val">$1,$</div>
-    <div class="topic-cases__cond">$x\geqslant2+\frac{1}{\,n\,}$</div>
+    <div class="topic-cases__cond">$x\geqslant2+\frac{1}{n}$</div>
   </div>
 </div>
 
@@ -260,7 +260,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-本題中，由於區間序列滿足 $\lim_{n\to\infty}\bigl(-\infty,\,2+\frac{1}{\,n\,}\bigr)=(-\infty,2]$ 這一極限關係，逐點極限 $\lim_{n\to\infty}F_{\sssig X_n}(x)$ 在 $x=2$ 處並非[右連續](/lecture-notes/cumulative-distribution-functions/#thm-cdf-properties) <span lang="en">(right-continuous)</span>，故其本身不是合法的 cdf (不論離散或連續隨機變數，其 cdf 皆須為右連續函數)。這正是分配收斂僅要求極限在 $F_{\sssig X}$ 的連續點上與 $F_{\sssig X}(x)$ 相等、而不要求在跳躍點 $x=2$ 處亦相等的原因。
+本題中，由於區間序列滿足 $\lim_{n\to\infty}\bigl(-\infty,\,2+\frac{1}{n}\bigr)=(-\infty,2]$ 這一極限關係，逐點極限 $\lim_{n\to\infty}F_{\sssig X_n}(x)$ 在 $x=2$ 處並非[右連續](/lecture-notes/cumulative-distribution-functions/#thm-cdf-properties) <span lang="en">(right-continuous)</span>，故其本身不是合法的 cdf (不論離散或連續隨機變數，其 cdf 皆須為右連續函數)。這正是分配收斂僅要求極限在 $F_{\sssig X}$ 的連續點上與 $F_{\sssig X}(x)$ 相等、而不要求在跳躍點 $x=2$ 處亦相等的原因。
 
 </div>
 
@@ -273,9 +273,9 @@ For <span class="text-nowrap">$n\geqslant5$,</span> let $X_n$ be a random variab
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_n=0)=\frac{1}{\,n\,},\quad
-\mathbb{P}(X_n=1)=\frac{1}{\,2\,}+\frac{1}{\,n\,},\quad
-\mathbb{P}(X_n=2)=\frac{1}{\,2\,}-\frac{2}{\,n\,}
+\mathbb{P}(X_n=0)=\frac{1}{n},\quad
+\mathbb{P}(X_n=1)=\frac{1}{2}+\frac{1}{n},\quad
+\mathbb{P}(X_n=2)=\frac{1}{2}-\frac{2}{n}
 $$
 
 </div>
@@ -283,9 +283,9 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}(X_n=0)=\frac{1}{\,n\,},\\[0.45em]
-\mathbb{P}(X_n=1)=\frac{1}{\,2\,}+\frac{1}{\,n\,},\\[0.45em]
-\mathbb{P}(X_n=2)=\frac{1}{\,2\,}-\frac{2}{\,n\,}
+\mathbb{P}(X_n=0)=\frac{1}{n},\\[0.45em]
+\mathbb{P}(X_n=1)=\frac{1}{2}+\frac{1}{n},\\[0.45em]
+\mathbb{P}(X_n=2)=\frac{1}{2}-\frac{2}{n}
 \end{gathered}
 $$
 
@@ -310,8 +310,8 @@ F_{\sssig X_n}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & x<0\\[0.6em]
-\frac{1}{\,n\,}, & 0\leqslant x<1\\[0.6em]
-\frac{1}{\,2\,}+\frac{2}{\,n\,}, & 1\leqslant x<2\\[0.6em]
+\frac{1}{n}, & 0\leqslant x<1\\[0.6em]
+\frac{1}{2}+\frac{2}{n}, & 1\leqslant x<2\\[0.6em]
 1, & x\geqslant2
 \end{array}
 \right.
@@ -332,9 +332,9 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$x<0$</div>
-    <div class="topic-cases__val">$\frac{1}{\,n\,},$</div>
+    <div class="topic-cases__val">$\frac{1}{n},$</div>
     <div class="topic-cases__cond">$0\leqslant x<1$</div>
-    <div class="topic-cases__val">$\frac{1}{\,2\,}+\frac{2}{\,n\,},$</div>
+    <div class="topic-cases__val">$\frac{1}{2}+\frac{2}{n},$</div>
     <div class="topic-cases__cond">$1\leqslant x<2$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$x\geqslant2$</div>
@@ -353,7 +353,7 @@ $$
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & x<1\\[0.6em]
-\frac{1}{\,2\,}, & 1\leqslant x<2\\[0.6em]
+\frac{1}{2}, & 1\leqslant x<2\\[0.6em]
 1, & x\geqslant2
 \end{array}
 \right.
@@ -374,7 +374,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$x<1$</div>
-    <div class="topic-cases__val">$\frac{1}{\,2\,},$</div>
+    <div class="topic-cases__val">$\frac{1}{2},$</div>
     <div class="topic-cases__cond">$1\leqslant x<2$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$x\geqslant2$</div>
@@ -393,7 +393,7 @@ F_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & x<1\\[0.6em]
-\frac{1}{\,2\,}, & 1\leqslant x<2\\[0.6em]
+\frac{1}{2}, & 1\leqslant x<2\\[0.6em]
 1, & x\geqslant2
 \end{array}
 \right.
@@ -414,7 +414,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$x<1$</div>
-    <div class="topic-cases__val">$\frac{1}{\,2\,},$</div>
+    <div class="topic-cases__val">$\frac{1}{2},$</div>
     <div class="topic-cases__cond">$1\leqslant x<2$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$x\geqslant2$</div>
@@ -435,7 +435,7 @@ $$
 p_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\frac{1}{\,2\,}, & x=1,2\\[0.6em]
+\frac{1}{2}, & x=1,2\\[0.6em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -454,7 +454,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\frac{1}{\,2\,},$</div>
+    <div class="topic-cases__val">$\frac{1}{2},$</div>
     <div class="topic-cases__cond">$x=1,2$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -473,7 +473,7 @@ F_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & x<1\\[0.6em]
-\frac{1}{\,2\,}, & 1\leqslant x<2\\[0.6em]
+\frac{1}{2}, & 1\leqslant x<2\\[0.6em]
 1, & x\geqslant2
 \end{array}
 \right.
@@ -494,7 +494,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$x<1$</div>
-    <div class="topic-cases__val">$\frac{1}{\,2\,},$</div>
+    <div class="topic-cases__val">$\frac{1}{2},$</div>
     <div class="topic-cases__cond">$1\leqslant x<2$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$x\geqslant2$</div>
@@ -525,10 +525,10 @@ Let $Y_n$ denote the $n$-th order statistic of a random sample of size $n$ from 
 
 $$
 \begin{aligned}
-\mathbb{P}(Z_n\leqslant z)&=\mathbb{P}\bigl(n[1-F(Y_n)]\leqslant z\bigr)=\mathbb{P}\biggl(1-F(Y_n)\leqslant\frac{z}{\,n\,}\biggr)\\[0.45em]
-&=\mathbb{P}\biggl(F(Y_n)\geqslant1-\frac{z}{\,n\,}\biggr)=\mathbb{P}\biggl(Y_n\geqslant F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\\[0.45em]
-&=1-\mathbb{P}\biggl(Y_n<F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)=1-F_{\sssig Y_n}\biggl(F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\\[0.45em]
-&=1-\biggl[F\biggl(F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\biggr]^{n}=1-\Bigl(1-\frac{z}{\,n\,}\Bigr)^{n},\ 0<z<n
+\mathbb{P}(Z_n\leqslant z)&=\mathbb{P}\bigl(n[1-F(Y_n)]\leqslant z\bigr)=\mathbb{P}\biggl(1-F(Y_n)\leqslant\frac{z}{n}\biggr)\\[0.45em]
+&=\mathbb{P}\biggl(F(Y_n)\geqslant1-\frac{z}{n}\biggr)=\mathbb{P}\biggl(Y_n\geqslant F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\\[0.45em]
+&=1-\mathbb{P}\biggl(Y_n<F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)=1-F_{\sssig Y_n}\biggl(F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\\[0.45em]
+&=1-\biggl[F\biggl(F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\biggr]^{n}=1-\Bigl(1-\frac{z}{n}\Bigr)^{n},\ 0<z<n
 \end{aligned}
 $$
 
@@ -538,13 +538,13 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(Z_n\leqslant z)&=\mathbb{P}\bigl(n[1-F(Y_n)]\leqslant z\bigr)\\[0.45em]
-&=\mathbb{P}\biggl(1-F(Y_n)\leqslant\frac{z}{\,n\,}\biggr)\\[0.45em]
-&=\mathbb{P}\biggl(F(Y_n)\geqslant1-\frac{z}{\,n\,}\biggr)\\[0.45em]
-&=\mathbb{P}\biggl(Y_n\geqslant F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\\[0.45em]
-&=1-\mathbb{P}\biggl(Y_n<F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\\[0.45em]
-&=1-F_{\sssig Y_n}\biggl(F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\\[0.45em]
-&=1-\biggl[F\biggl(F^{-1}\Bigl(1-\frac{z}{\,n\,}\Bigr)\biggr)\biggr]^{n}\\[0.45em]
-&=1-\Bigl(1-\frac{z}{\,n\,}\Bigr)^{n},\ 0<z<n
+&=\mathbb{P}\biggl(1-F(Y_n)\leqslant\frac{z}{n}\biggr)\\[0.45em]
+&=\mathbb{P}\biggl(F(Y_n)\geqslant1-\frac{z}{n}\biggr)\\[0.45em]
+&=\mathbb{P}\biggl(Y_n\geqslant F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\\[0.45em]
+&=1-\mathbb{P}\biggl(Y_n<F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\\[0.45em]
+&=1-F_{\sssig Y_n}\biggl(F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\\[0.45em]
+&=1-\biggl[F\biggl(F^{-1}\Bigl(1-\frac{z}{n}\Bigr)\biggr)\biggr]^{n}\\[0.45em]
+&=1-\Bigl(1-\frac{z}{n}\Bigr)^{n},\ 0<z<n
 \end{aligned}
 $$
 
@@ -559,7 +559,7 @@ F_{\sssig Z_n}(z)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & z<0\\[0.6em]
-1-\left(1-\frac{z}{\,n\,}\right)^{n}, & 0\leqslant z<n\\[0.6em]
+1-\left(1-\frac{z}{n}\right)^{n}, & 0\leqslant z<n\\[0.6em]
 1, & z\geqslant n
 \end{array}
 \right.
@@ -580,7 +580,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$z<0$</div>
-    <div class="topic-cases__val">$1-\left(1-\frac{z}{\,n\,}\right)^{n},$</div>
+    <div class="topic-cases__val">$1-\left(1-\frac{z}{n}\right)^{n},$</div>
     <div class="topic-cases__cond">$0\leqslant z<n$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$z\geqslant n$</div>
@@ -594,7 +594,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\lim_{n\to\infty}\left[1-\Bigl(1-\frac{z}{\,n\,}\Bigr)^{n}\right]=1-\lim_{n\to\infty}\Bigl(1-\frac{z}{\,n\,}\Bigr)^{n}=1-e^{-z}
+\lim_{n\to\infty}\left[1-\Bigl(1-\frac{z}{n}\Bigr)^{n}\right]=1-\lim_{n\to\infty}\Bigl(1-\frac{z}{n}\Bigr)^{n}=1-e^{-z}
 $$
 
 </div>
@@ -602,7 +602,7 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}\left[1-\Bigl(1-\frac{z}{\,n\,}\Bigr)^{n}\right]&=1-\lim_{n\to\infty}\Bigl(1-\frac{z}{\,n\,}\Bigr)^{n}\\[0.45em]
+\lim_{n\to\infty}\left[1-\Bigl(1-\frac{z}{n}\Bigr)^{n}\right]&=1-\lim_{n\to\infty}\Bigl(1-\frac{z}{n}\Bigr)^{n}\\[0.45em]
 &=1-e^{-z}
 \end{aligned}
 $$
@@ -697,7 +697,7 @@ $$
 <div class="topic-box__label">Example 5.4</div>
 
 <div lang="en" markdown="1">
-Let $X_1,X_2,\ldots,X_n$ be iid $\mathcal{U}(0,\theta)$ random variables with common pdf $f(x\mid\theta)=\frac{1}{\,\theta\,}\,\mathbb{I}_{(0<x<\theta)}$, and let $Y_1=\min\lbrace X_1,X_2,\ldots,X_n\rbrace$ and $Y_n=\max\lbrace X_1,X_2,\ldots,X_n\rbrace$.
+Let $X_1,X_2,\ldots,X_n$ be iid $\mathcal{U}(0,\theta)$ random variables with common pdf $f(x\mid\theta)=\frac{1}{\theta}\,\mathbb{I}_{(0<x<\theta)}$, and let $Y_1=\min\lbrace X_1,X_2,\ldots,X_n\rbrace$ and $Y_n=\max\lbrace X_1,X_2,\ldots,X_n\rbrace$.
 
 <ol class="topic-list-paren">
   <li>Find the limiting distribution of $Y_n$ as <span class="text-nowrap">$n\to\infty$.</span></li>
@@ -713,8 +713,8 @@ Let $X_1,X_2,\ldots,X_n$ be iid $\mathcal{U}(0,\theta)$ random variables with co
 $$
 \begin{aligned}
 \mathbb{P}(Y_n\leqslant y)&=\mathbb{P}(X_{(n)}\leqslant y)=\mathbb{P}(X_1\leqslant y,X_2\leqslant y,\ldots,X_n\leqslant y)\\[0.45em]
-&=[\mathbb{P}(X_1\leqslant y)]^{n}=\left(\int_{0}^{y}\frac{1}{\,\theta\,}\,dx\right)^{n}=\left(\left[\frac{1}{\,\theta\,}x\right]_{0}^{y}\right)^{n}\\[0.45em]
-&=\left(\frac{\,y\,}{\theta}\right)^{n},\ 0<y<\theta
+&=[\mathbb{P}(X_1\leqslant y)]^{n}=\left(\int_{0}^{y}\frac{1}{\theta}\,dx\right)^{n}=\left(\left[\frac{1}{\theta}x\right]_{0}^{y}\right)^{n}\\[0.45em]
+&=\left(\frac{y}{\theta}\right)^{n},\ 0<y<\theta
 \end{aligned}
 $$
 
@@ -727,9 +727,9 @@ $$
 &=\mathbb{P}(X_1\leqslant y,X_2\leqslant y,\\[0.45em]
 &\qquad\ldots,X_n\leqslant y)\\[0.45em]
 &=[\mathbb{P}(X_1\leqslant y)]^{n}\\[0.45em]
-&=\left(\int_{0}^{y}\frac{1}{\,\theta\,}\,dx\right)^{n}\\[0.45em]
-&=\left(\left[\frac{1}{\,\theta\,}x\right]_{0}^{y}\right)^{n}\\[0.45em]
-&=\left(\frac{\,y\,}{\theta}\right)^{n},\ 0<y<\theta
+&=\left(\int_{0}^{y}\frac{1}{\theta}\,dx\right)^{n}\\[0.45em]
+&=\left(\left[\frac{1}{\theta}x\right]_{0}^{y}\right)^{n}\\[0.45em]
+&=\left(\frac{y}{\theta}\right)^{n},\ 0<y<\theta
 \end{aligned}
 $$
 
@@ -745,7 +745,7 @@ F_{\sssig Y_n}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & y\leqslant0\\[0.6em]
-\left(\frac{\,y\,}{\theta}\right)^{n}, & 0<y<\theta\\[0.6em]
+\left(\frac{y}{\theta}\right)^{n}, & 0<y<\theta\\[0.6em]
 1, & y\geqslant\theta
 \end{array}
 \right.
@@ -766,7 +766,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$y\leqslant0$</div>
-    <div class="topic-cases__val">$\left(\frac{\,y\,}{\theta}\right)^{n},$</div>
+    <div class="topic-cases__val">$\left(\frac{y}{\theta}\right)^{n},$</div>
     <div class="topic-cases__cond">$0<y<\theta$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$y\geqslant\theta$</div>
@@ -863,10 +863,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(Z_n\leqslant z)&=\mathbb{P}(nY_1\leqslant z)=\mathbb{P}\left(Y_1\leqslant\frac{\,z\,}{n}\right)=1-\mathbb{P}\left(Y_1>\frac{\,z\,}{n}\right)\\[0.45em]
-&=1-\mathbb{P}\left(X_1>\frac{\,z\,}{n},X_2>\frac{\,z\,}{n},\ldots,X_n>\frac{\,z\,}{n}\right)\\[0.45em]
-&=1-\left[\mathbb{P}\left(X_1>\frac{\,z\,}{n}\right)\right]^{n}=1-\left(\int_{z/n}^{\theta}\frac{1}{\,\theta\,}\,dx\right)^{n}\\[0.45em]
-&=1-\left(\left[\frac{1}{\,\theta\,}x\right]_{z/n}^{\theta}\right)^{n}=1-\left(1-\frac{\,z\,}{\,n\theta\,}\right)^{n},\ 0<z<n\theta
+\mathbb{P}(Z_n\leqslant z)&=\mathbb{P}(nY_1\leqslant z)=\mathbb{P}\left(Y_1\leqslant\frac{z}{n}\right)=1-\mathbb{P}\left(Y_1>\frac{z}{n}\right)\\[0.45em]
+&=1-\mathbb{P}\left(X_1>\frac{z}{n},X_2>\frac{z}{n},\ldots,X_n>\frac{z}{n}\right)\\[0.45em]
+&=1-\left[\mathbb{P}\left(X_1>\frac{z}{n}\right)\right]^{n}=1-\left(\int_{z/n}^{\theta}\frac{1}{\theta}\,dx\right)^{n}\\[0.45em]
+&=1-\left(\left[\frac{1}{\theta}x\right]_{z/n}^{\theta}\right)^{n}=1-\left(1-\frac{z}{n\theta}\right)^{n},\ 0<z<n\theta
 \end{aligned}
 $$
 
@@ -876,14 +876,14 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(Z_n\leqslant z)&=\mathbb{P}(nY_1\leqslant z)\\[0.45em]
-&=\mathbb{P}\left(Y_1\leqslant\frac{\,z\,}{n}\right)\\[0.45em]
-&=1-\mathbb{P}\left(Y_1>\frac{\,z\,}{n}\right)\\[0.45em]
-&=1-\mathbb{P}\left(X_1>\frac{\,z\,}{n},X_2>\frac{\,z\,}{n},\right.\\[0.45em]
-&\qquad\left.\ldots,X_n>\frac{\,z\,}{n}\right)\\[0.45em]
-&=1-\left[\mathbb{P}\left(X_1>\frac{\,z\,}{n}\right)\right]^{n}\\[0.45em]
-&=1-\left(\int_{z/n}^{\theta}\frac{1}{\,\theta\,}\,dx\right)^{n}\\[0.45em]
-&=1-\left(\left[\frac{1}{\,\theta\,}x\right]_{z/n}^{\theta}\right)^{n}\\[0.45em]
-&=1-\left(1-\frac{\,z\,}{\,n\theta\,}\right)^{n},\ 0<z<n\theta
+&=\mathbb{P}\left(Y_1\leqslant\frac{z}{n}\right)\\[0.45em]
+&=1-\mathbb{P}\left(Y_1>\frac{z}{n}\right)\\[0.45em]
+&=1-\mathbb{P}\left(X_1>\frac{z}{n},X_2>\frac{z}{n},\right.\\[0.45em]
+&\qquad\left.\ldots,X_n>\frac{z}{n}\right)\\[0.45em]
+&=1-\left[\mathbb{P}\left(X_1>\frac{z}{n}\right)\right]^{n}\\[0.45em]
+&=1-\left(\int_{z/n}^{\theta}\frac{1}{\theta}\,dx\right)^{n}\\[0.45em]
+&=1-\left(\left[\frac{1}{\theta}x\right]_{z/n}^{\theta}\right)^{n}\\[0.45em]
+&=1-\left(1-\frac{z}{n\theta}\right)^{n},\ 0<z<n\theta
 \end{aligned}
 $$
 
@@ -899,7 +899,7 @@ F_{\sssig Z_n}(z)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & z\leqslant0\\[0.6em]
-1-\left(1-\frac{\,z\,}{\,n\theta\,}\right)^{n}, & 0<z<n\theta\\[0.6em]
+1-\left(1-\frac{z}{n\theta}\right)^{n}, & 0<z<n\theta\\[0.6em]
 1, & z\geqslant n\theta
 \end{array}
 \right.
@@ -920,7 +920,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$z\leqslant0$</div>
-    <div class="topic-cases__val">$1-\left(1-\frac{\,z\,}{\,n\theta\,}\right)^{n},$</div>
+    <div class="topic-cases__val">$1-\left(1-\frac{z}{n\theta}\right)^{n},$</div>
     <div class="topic-cases__cond">$0<z<n\theta$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$z\geqslant n\theta$</div>
@@ -936,8 +936,8 @@ $$
 
 $$
 \begin{aligned}
-\lim_{n\to\infty}\left[1-\left(1-\frac{\,z\,}{\,n\theta\,}\right)^{n}\right]&=\lim_{n\to\infty}\left[1-\left(1+\frac{\,\Bigl(-\frac{z}{\,\theta\,}\Bigr)\,}{n}\right)^{n}\right]\\[0.45em]
-&=1-e^{-\frac{z}{\,\theta\,}}
+\lim_{n\to\infty}\left[1-\left(1-\frac{z}{n\theta}\right)^{n}\right]&=\lim_{n\to\infty}\left[1-\left(1+\frac{\Bigl(-\frac{z}{\theta}\Bigr)}{n}\right)^{n}\right]\\[0.45em]
+&=1-e^{-\frac{z}{\theta}}
 \end{aligned}
 $$
 
@@ -946,9 +946,9 @@ $$
 
 $$
 \begin{aligned}
-&\lim_{n\to\infty}\left[1-\left(1-\frac{\,z\,}{\,n\theta\,}\right)^{n}\right]\\[0.45em]
-&=\lim_{n\to\infty}\left[1-\left(1+\frac{\,\Bigl(-\frac{z}{\,\theta\,}\Bigr)\,}{n}\right)^{n}\right]\\[0.45em]
-&=1-e^{-\frac{z}{\,\theta\,}}
+&\lim_{n\to\infty}\left[1-\left(1-\frac{z}{n\theta}\right)^{n}\right]\\[0.45em]
+&=\lim_{n\to\infty}\left[1-\left(1+\frac{\Bigl(-\frac{z}{\theta}\Bigr)}{n}\right)^{n}\right]\\[0.45em]
+&=1-e^{-\frac{z}{\theta}}
 \end{aligned}
 $$
 
@@ -964,7 +964,7 @@ $$
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & z\leqslant0\\[0.6em]
-1-e^{-\frac{z}{\,\theta\,}}, & z>0
+1-e^{-\frac{z}{\theta}}, & z>0
 \end{array}
 \right.
 $$
@@ -984,7 +984,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$z\leqslant0$</div>
-    <div class="topic-cases__val">$1-e^{-\frac{z}{\,\theta\,}},$</div>
+    <div class="topic-cases__val">$1-e^{-\frac{z}{\theta}},$</div>
     <div class="topic-cases__cond">$z>0$</div>
   </div>
 </div>
@@ -1001,7 +1001,7 @@ F_{\sssig Z}(z)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & z<0\\[0.6em]
-1-e^{-\frac{z}{\,\theta\,}}, & z\geqslant0
+1-e^{-\frac{z}{\theta}}, & z\geqslant0
 \end{array}
 \right.
 $$
@@ -1021,7 +1021,7 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$z<0$</div>
-    <div class="topic-cases__val">$1-e^{-\frac{z}{\,\theta\,}},$</div>
+    <div class="topic-cases__val">$1-e^{-\frac{z}{\theta}},$</div>
     <div class="topic-cases__cond">$z\geqslant0$</div>
   </div>
 </div>
@@ -1233,9 +1233,9 @@ $$
 
 ## 本篇小結
 
-[Definition 5.1](#def-converge-in-distribution) 把收斂這件事放在 cdf 上，$X_n\dconv X$ 的意思是 $F_{\sssig X_n}$ 這一列函數逐點趨近於 <span class="text-nowrap">$F_{\sssig X}$，</span>而且只在 $F_{\sssig X}$ 自己的連續點上要求相等。這個放寬不是為了方便，[Example 5.1](#ex-point-mass-shift) 就是理由。機率全部集中在 $2+\frac{1}{\,n\,}$ 這個單點上時，逐點極限在 $x=2$ 處取值為 <span class="text-nowrap">$0$，</span>右極限卻是 <span class="text-nowrap">$1$，</span>它本身並不右連續，因而不是任何隨機變數的 cdf。若要求處處相等，這個再自然不過的序列就不會收斂到 <span class="text-nowrap">$X\equiv2$。</span>[Example 5.2](#ex-three-point-pmf-limit) 是同一件事的離散型版本，三個取值點的機率隨 $n$ 變動，$x=0$ 上的機率 $\frac{1}{\,n\,}$ 在極限時消失，剩下的兩個點各分得 <span class="text-nowrap">$\frac{1}{\,2\,}$。</span>
+[Definition 5.1](#def-converge-in-distribution) 把收斂這件事放在 cdf 上，$X_n\dconv X$ 的意思是 $F_{\sssig X_n}$ 這一列函數逐點趨近於 <span class="text-nowrap">$F_{\sssig X}$，</span>而且只在 $F_{\sssig X}$ 自己的連續點上要求相等。這個放寬不是為了方便，[Example 5.1](#ex-point-mass-shift) 就是理由。機率全部集中在 $2+\frac{1}{n}$ 這個單點上時，逐點極限在 $x=2$ 處取值為 <span class="text-nowrap">$0$，</span>右極限卻是 <span class="text-nowrap">$1$，</span>它本身並不右連續，因而不是任何隨機變數的 cdf。若要求處處相等，這個再自然不過的序列就不會收斂到 <span class="text-nowrap">$X\equiv2$。</span>[Example 5.2](#ex-three-point-pmf-limit) 是同一件事的離散型版本，三個取值點的機率隨 $n$ 變動，$x=0$ 上的機率 $\frac{1}{n}$ 在極限時消失，剩下的兩個點各分得 <span class="text-nowrap">$\frac{1}{2}$。</span>
 
-其餘三題的序列都是統計量。[Example 5.3](#ex-max-order-statistic-to-exponential) 的作法是把 $\mathbb{P}(Z_n\leqslant z)$ 一路化為 $Y_n$ 的事件，再引用最大順序統計量的抽樣分配 cdf 為 $[F(y)]^{n}$ 這個結果，於是 $F_{\sssig Z_n}(z)=1-\bigl(1-\frac{z}{\,n\,}\bigr)^{n}$ 這個式子與母體分配 $F$ 完全無關，取極限即得 $\mathrm{Exp}(\beta=1)$ 這個分配。[Example 5.4](#ex-uniform-max-and-min-limit) 的兩個小題方向相反。極大值 $Y_n$ 的 cdf 是 $\bigl(\frac{\,y\,}{\theta}\bigr)^{n}$ 這個式子，$n$ 增大時它在 $[0,\theta)$ 上被壓成 <span class="text-nowrap">$0$，</span>極限因而是退化在 $\theta$ 上的隨機變數；極小值本身也會退化到 <span class="text-nowrap">$0$，</span>但乘上 $n$ 之後尺度剛好抵銷，$Z_n=nY_1$ 收斂至 $\mathrm{Exp}(\beta=\theta)$ 這個分配。兩題合起來說明，同一個統計量乘上一個隨 $n$ 變動的倍數，得到的極限分配可以完全不同。
+其餘三題的序列都是統計量。[Example 5.3](#ex-max-order-statistic-to-exponential) 的作法是把 $\mathbb{P}(Z_n\leqslant z)$ 一路化為 $Y_n$ 的事件，再引用最大順序統計量的抽樣分配 cdf 為 $[F(y)]^{n}$ 這個結果，於是 $F_{\sssig Z_n}(z)=1-\bigl(1-\frac{z}{n}\bigr)^{n}$ 這個式子與母體分配 $F$ 完全無關，取極限即得 $\mathrm{Exp}(\beta=1)$ 這個分配。[Example 5.4](#ex-uniform-max-and-min-limit) 的兩個小題方向相反。極大值 $Y_n$ 的 cdf 是 $\bigl(\frac{y}{\theta}\bigr)^{n}$ 這個式子，$n$ 增大時它在 $[0,\theta)$ 上被壓成 <span class="text-nowrap">$0$，</span>極限因而是退化在 $\theta$ 上的隨機變數；極小值本身也會退化到 <span class="text-nowrap">$0$，</span>但乘上 $n$ 之後尺度剛好抵銷，$Z_n=nY_1$ 收斂至 $\mathrm{Exp}(\beta=\theta)$ 這個分配。兩題合起來說明，同一個統計量乘上一個隨 $n$ 變動的倍數，得到的極限分配可以完全不同。
 
 [Example 5.5](#ex-exponential-max-shifted-by-log-n) 走的則是平移而不是伸縮。指數母體的極大值 $X_{(n)}$ 本身會趨於無窮大，減去 $\ln n$ 之後才穩得住，極限 cdf 為 $e^{-e^{-y}}$ 這個式子，定義域是整條實數線。這個分配不是前面幾章介紹過的任何一個常見分配，卻仍然完全合乎 [Definition 5.1](#def-converge-in-distribution) 的要求，這也正是最後一則 Note 所指出的，極限分配不保證漂亮，能寫出一個合法的 cdf 並在其連續點上取到極限，分配收斂就成立了。
 

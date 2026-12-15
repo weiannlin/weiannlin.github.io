@@ -280,7 +280,7 @@ $$
 <div class="topic-box__label">Example 3.1</div>
 
 <div lang="en" markdown="1">
-Let $(X,Y)$ be a discrete random vector with joint pmf $p_{\sssig XY}(x,y)=c(x+2y)$ for $(x,y)\in\lbrace(0,1),(0,2),(1,0),(1,1),(2,0)\rbrace$, where $c$ is a constant.
+Let $(X,Y)$ be a discrete random vector with joint pmf $p_{\sssig XY}(x,y)=c\,(x+2y)$ for $(x,y)\in\lbrace(0,1),(0,2),(1,0),(1,1),(2,0)\rbrace$, where $c$ is a constant.
 
 <ol class="topic-list-paren">
   <li>Find <span class="text-nowrap">$c$.</span></li>
@@ -316,11 +316,11 @@ $$
 
 </div>
 
-由此可以得到 <span class="text-nowrap">$c=\frac{1}{\,12\,}$，</span>又 $0\leqslant p\_{\sssig XY}(x,y)\leqslant1$ 對聯合值域中的五個點 <span class="text-nowrap">$(0,1)$、</span><span class="text-nowrap">$(0,2)$、</span><span class="text-nowrap">$(1,0)$、</span><span class="text-nowrap">$(1,1)$</span> 與 $(2,0)$ 皆成立，故知道所求為
+由此可以得到 <span class="text-nowrap">$c=\frac{1}{12}$，</span>又 $0\leqslant p\_{\sssig XY}(x,y)\leqslant1$ 對聯合值域中的五個點 <span class="text-nowrap">$(0,1)$、</span><span class="text-nowrap">$(0,2)$、</span><span class="text-nowrap">$(1,0)$、</span><span class="text-nowrap">$(1,1)$</span> 與 $(2,0)$ 皆成立，故知道所求為
 {: .topic-paren-cont}
 
 $$
-c=\frac{1}{\,12\,}
+c=\frac{1}{12}
 $$
 
 (2) 令 $A=\lbrace(1,0),(1,1),(2,0)\rbrace$ 這個集合，則有
@@ -329,7 +329,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\geqslant1,Y\leqslant1)=\mathop{\sum\sum}\limits_{(x,y)\in A}p_{\sssig XY}(x,y)=\frac{\,1+2\cdot0\,}{12}+\frac{\,1+2\cdot1\,}{12}+\frac{\,2+2\cdot0\,}{12}=\frac{1}{\,2\,}
+\mathbb{P}(X\geqslant1,Y\leqslant1)=\mathop{\sum\sum}\limits_{(x,y)\in A}p_{\sssig XY}(x,y)=\frac{1+2\cdot0}{12}+\frac{1+2\cdot1}{12}+\frac{2+2\cdot0}{12}=\frac{1}{2}
 $$
 
 </div>
@@ -338,8 +338,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant1,Y\leqslant1)&=\mathop{\sum\sum}\limits_{(x,y)\in A}p_{\sssig XY}(x,y)\\[0.45em]
-&=\frac{\,1+2\cdot0\,}{12}+\frac{\,1+2\cdot1\,}{12}+\frac{\,2+2\cdot0\,}{12}\\[0.45em]
-&=\frac{1}{\,2\,}
+&=\frac{1+2\cdot0}{12}+\frac{1+2\cdot1}{12}+\frac{2+2\cdot0}{12}\\[0.45em]
+&=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -351,7 +351,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X=0)=p_{\sssig XY}(0,1)+p_{\sssig XY}(0,2)=\frac{\,0+2\cdot1\,}{12}+\frac{\,0+2\cdot2\,}{12}=\frac{1}{\,2\,}
+\mathbb{P}(X=0)=p_{\sssig XY}(0,1)+p_{\sssig XY}(0,2)=\frac{0+2\cdot1}{12}+\frac{0+2\cdot2}{12}=\frac{1}{2}
 $$
 
 </div>
@@ -360,7 +360,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X=0)&=p_{\sssig XY}(0,1)+p_{\sssig XY}(0,2)\\[0.45em]
-&=\frac{\,0+2\cdot1\,}{12}+\frac{\,0+2\cdot2\,}{12}=\frac{1}{\,2\,}
+&=\frac{0+2\cdot1}{12}+\frac{0+2\cdot2}{12}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -375,9 +375,9 @@ $$
 p_{\sssig X}(x)=\sum_{y\in\mathcal{R}_{\sssig Y}}p_{\sssig XY}(x,y)=\sum_{y=0}^{2}p_{\sssig XY}(x,y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{1}{\,2\,}, & x=0\\[0.6em]
-\dfrac{1}{\,3\,}, & x=1\\[0.6em]
-\dfrac{1}{\,6\,}, & x=2\\[0.6em]
+\dfrac{1}{2}, & x=0\\[0.6em]
+\dfrac{1}{3}, & x=1\\[0.6em]
+\dfrac{1}{6}, & x=2\\[0.6em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -392,9 +392,9 @@ p_{\sssig X}(x)&=\sum_{y\in\mathcal{R}_{\sssig Y}}p_{\sssig XY}(x,y)=\sum_{y=0}^
 &=
 \left\lbrace
 \begin{array}{c@{}l}
-\dfrac{1}{\,2\,}, & x=0\\[0.6em]
-\dfrac{1}{\,3\,}, & x=1\\[0.6em]
-\dfrac{1}{\,6\,}, & x=2\\[0.6em]
+\dfrac{1}{2}, & x=0\\[0.6em]
+\dfrac{1}{3}, & x=1\\[0.6em]
+\dfrac{1}{6}, & x=2\\[0.6em]
 0, & \text{o.w.}
 \end{array}
 \right.

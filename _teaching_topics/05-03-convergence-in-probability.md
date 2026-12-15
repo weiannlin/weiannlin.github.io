@@ -158,7 +158,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F_{\sssig X}(x+\varepsilon)-F_{\sssig X}(x)<\frac{\eta}{\,2\,},\quad F_{\sssig X}(x)-F_{\sssig X}(x-\varepsilon)<\frac{\eta}{\,2\,}
+F_{\sssig X}(x+\varepsilon)-F_{\sssig X}(x)<\frac{\eta}{2},\quad F_{\sssig X}(x)-F_{\sssig X}(x-\varepsilon)<\frac{\eta}{2}
 $$
 
 </div>
@@ -166,14 +166,14 @@ $$
 
 $$
 \begin{gathered}
-F_{\sssig X}(x+\varepsilon)-F_{\sssig X}(x)<\frac{\eta}{\,2\,},\\[0.45em]
-F_{\sssig X}(x)-F_{\sssig X}(x-\varepsilon)<\frac{\eta}{\,2\,}
+F_{\sssig X}(x+\varepsilon)-F_{\sssig X}(x)<\frac{\eta}{2},\\[0.45em]
+F_{\sssig X}(x)-F_{\sssig X}(x-\varepsilon)<\frac{\eta}{2}
 \end{gathered}
 $$
 
 </div>
 
-又由 $\mathbb{P}(A_n^{\prime})\to0$ 這個結果，可取一個夠大的 <span class="text-nowrap">$N$，</span>使得 $n\geqslant N$ 時 $\mathbb{P}(A_n^{\prime})<\frac{\eta}{\,2\,}$ 這個不等式成立。把這兩件事代回上式可知，$n\geqslant N$ 時
+又由 $\mathbb{P}(A_n^{\prime})\to0$ 這個結果，可取一個夠大的 <span class="text-nowrap">$N$，</span>使得 $n\geqslant N$ 時 $\mathbb{P}(A_n^{\prime})<\frac{\eta}{2}$ 這個不等式成立。把這兩件事代回上式可知，$n\geqslant N$ 時
 
 $$
 F_{\sssig X}(x)-\eta<F_{\sssig X_n}(x)<F_{\sssig X}(x)+\eta
@@ -215,7 +215,7 @@ $$
 p_{\sssig X_nX}(x_n,x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{1}{\,3\,}, & (x_n,x)=(1,2),(2,3),(3,1)\\[0.8em]
+\dfrac{1}{3}, & (x_n,x)=(1,2),(2,3),(3,1)\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -234,7 +234,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dfrac{1}{\,3\,},$</div>
+    <div class="topic-cases__val">$\dfrac{1}{3},$</div>
     <div class="topic-cases__cond">$(x_n,x)=(1,2),(2,3),(3,1)$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -250,8 +250,8 @@ Show that $X_n$ converges to $X$ in distribution but not in probability.
 
 $$
 \begin{gathered}
-p_{\sssig X_n}(x)=\frac{1}{\,3\,},\ x=1,2,3\\[0.45em]
-p_{\sssig X}(x)=\frac{1}{\,3\,},\ x=1,2,3
+p_{\sssig X_n}(x)=\frac{1}{3},\ x=1,2,3\\[0.45em]
+p_{\sssig X}(x)=\frac{1}{3},\ x=1,2,3
 \end{gathered}
 $$
 
@@ -264,8 +264,8 @@ F_{\sssig X_n}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & x<1\\[0.6em]
-\dfrac{1}{\,3\,}, & 1\leqslant x<2\\[0.8em]
-\dfrac{2}{\,3\,}, & 2\leqslant x<3\\[0.8em]
+\dfrac{1}{3}, & 1\leqslant x<2\\[0.8em]
+\dfrac{2}{3}, & 2\leqslant x<3\\[0.8em]
 1, & x\geqslant3
 \end{array}
 \right.
@@ -286,9 +286,9 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$x<1$</div>
-    <div class="topic-cases__val">$\dfrac{1}{\,3\,},$</div>
+    <div class="topic-cases__val">$\dfrac{1}{3},$</div>
     <div class="topic-cases__cond">$1\leqslant x<2$</div>
-    <div class="topic-cases__val">$\dfrac{2}{\,3\,},$</div>
+    <div class="topic-cases__val">$\dfrac{2}{3},$</div>
     <div class="topic-cases__cond">$2\leqslant x<3$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$x\geqslant3$</div>
@@ -304,8 +304,8 @@ F_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 0, & x<1\\[0.6em]
-\dfrac{1}{\,3\,}, & 1\leqslant x<2\\[0.8em]
-\dfrac{2}{\,3\,}, & 2\leqslant x<3\\[0.8em]
+\dfrac{1}{3}, & 1\leqslant x<2\\[0.8em]
+\dfrac{2}{3}, & 2\leqslant x<3\\[0.8em]
 1, & x\geqslant3
 \end{array}
 \right.
@@ -326,9 +326,9 @@ $$
   <div class="topic-cases__rows">
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$x<1$</div>
-    <div class="topic-cases__val">$\dfrac{1}{\,3\,},$</div>
+    <div class="topic-cases__val">$\dfrac{1}{3},$</div>
     <div class="topic-cases__cond">$1\leqslant x<2$</div>
-    <div class="topic-cases__val">$\dfrac{2}{\,3\,},$</div>
+    <div class="topic-cases__val">$\dfrac{2}{3},$</div>
     <div class="topic-cases__cond">$2\leqslant x<3$</div>
     <div class="topic-cases__val">$1,$</div>
     <div class="topic-cases__cond">$x\geqslant3$</div>
@@ -637,7 +637,7 @@ $$
 Let $X_1,X_2,X_3,\ldots$ be independent random variables such that $X_n$ has pdf
 
 $$
-f_n(x)=\frac{\,n^{n}x^{n-1}e^{-nx}\,}{\Gamma(n)},\ x>0,\ n=1,2,3,\ldots
+f_n(x)=\frac{n^{n}x^{n-1}e^{-nx}}{\Gamma(n)},\ x>0,\ n=1,2,3,\ldots
 $$
 
 <ol class="topic-list-paren">
@@ -650,7 +650,7 @@ $$
 {: .topic-paren-item}
 
 $$
-X_n\sim\mathrm{Gamma}\Bigl(\alpha=n,\ \beta=\frac{1}{\,n\,}\Bigr)
+X_n\sim\mathrm{Gamma}\Bigl(\alpha=n,\ \beta=\frac{1}{n}\Bigr)
 $$
 
 故可知其[動差母函數](/lecture-notes/moment-generating-functions/#def-mgf)為
@@ -659,7 +659,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-M_{\sssig X_n}(t)=\Bigl(1-\frac{t}{\,n\,}\Bigr)^{-n},\ t<n
+M_{\sssig X_n}(t)=\Bigl(1-\frac{t}{n}\Bigr)^{-n},\ t<n
 $$
 
 </div>
@@ -667,7 +667,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\Longrightarrow\ \lim_{n\to\infty}M_{\sssig X_n}(t)=\lim_{n\to\infty}\Bigl(1-\frac{t}{\,n\,}\Bigr)^{-n}=(e^{-t})^{-1}=e^{t},\ t\in\mathbb{R}
+\Longrightarrow\ \lim_{n\to\infty}M_{\sssig X_n}(t)=\lim_{n\to\infty}\Bigl(1-\frac{t}{n}\Bigr)^{-n}=(e^{-t})^{-1}=e^{t},\ t\in\mathbb{R}
 $$
 
 </div>
@@ -675,7 +675,7 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ \lim_{n\to\infty}M_{\sssig X_n}(t)&=\lim_{n\to\infty}\Bigl(1-\frac{t}{\,n\,}\Bigr)^{-n}\\[0.45em]
+\Longrightarrow\ \lim_{n\to\infty}M_{\sssig X_n}(t)&=\lim_{n\to\infty}\Bigl(1-\frac{t}{n}\Bigr)^{-n}\\[0.45em]
 &=(e^{-t})^{-1}=e^{t},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -712,7 +712,7 @@ $$
 <div class="topic-box__label">Example 5.9 ($\overline{X}$ 的一致性, <span lang="en">Continued</span>)</div>
 
 <div lang="en" markdown="1">
-Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i$ be the sample mean. Find the probability limit of <span class="text-nowrap">$\overline{X}$.</span>
+Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$ be the sample mean. Find the probability limit of <span class="text-nowrap">$\overline{X}$.</span>
 </div>
 
 **[法一]**
@@ -728,7 +728,7 @@ $$
 由[柴比雪夫不等式](/lecture-notes/probability-inequalities/#thm-chebyshev)可知
 
 $$
-\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert\geqslant\varepsilon\bigr)\leqslant\frac{\sigma^{2}}{\,n\varepsilon^{2}\,},\ \varepsilon>0
+\mathbb{P}\bigl(\lvert\overline{X}-\mu\rvert\geqslant\varepsilon\bigr)\leqslant\frac{\sigma^{2}}{n\varepsilon^{2}},\ \varepsilon>0
 $$
 
 則有
@@ -751,7 +751,7 @@ $$
 <div class="topic-box__label">Example 5.10 ($S^{2}$ 的一致性, <span lang="en">Continued</span>)</div>
 
 <div lang="en" markdown="1">
-Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ be the sample variance. Find the probability limit of <span class="text-nowrap">$S^{2}$.</span>
+Let $X_1,\ldots,X_n\iidto\mathcal{N}(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ be the sample variance. Find the probability limit of <span class="text-nowrap">$S^{2}$.</span>
 </div>
 
 **[法一]**
@@ -770,9 +770,9 @@ $$
 
 [Definition 5.2](#def-converge-in-probability) 把機率收斂寫成 $\lim_{n\to\infty}\mathbb{P}(\lvert X_n-X\rvert<\varepsilon)=1$ 這條對任意 $\varepsilon>0$ 都要成立的等式，比的是 $X_n$ 與 $X$ 的取值而不是兩者的分配，因此它要求 $X$ 與整個序列定義在同一個機率空間之上，否則 $X_n(\omega)-X(\omega)$ 這個差根本寫不出來。滿足這條等式時，$X$ 稱為 $X_n$ 的機率極限。
 
-[Theorem 5.2](#thm-pconv-implies-dconv) 給出兩種收斂型態的強弱關係，說明機率收斂導致分配收斂，反之不成立。[Example 5.11](#ex-dconv-without-pconv) 就是反向不成立的反例，該題的[聯合 pmf](/lecture-notes/random-vectors-joint-pmf/#def-joint-pmf) 把機率平均放在 <span class="text-nowrap">$(1,2)$、</span>$(2,3)$ 與 $(3,1)$ 三個點上，兩個邊際 pmf 都是 <span class="text-nowrap">$\frac{1}{\,3\,}$、</span>cdf 因而完全相同，可是 $X_n$ 與 $X$ 的取值永遠差一個單位以上，取 $\varepsilon=0.5$ 即得 $\mathbb{P}(\lvert X_n-X\rvert<\varepsilon)=0$ 成立。要否定機率收斂，找到一個這樣的 $\varepsilon$ 即可。
+[Theorem 5.2](#thm-pconv-implies-dconv) 給出兩種收斂型態的強弱關係，說明機率收斂導致分配收斂，反之不成立。[Example 5.11](#ex-dconv-without-pconv) 就是反向不成立的反例，該題的[聯合 pmf](/lecture-notes/random-vectors-joint-pmf/#def-joint-pmf) 把機率平均放在 <span class="text-nowrap">$(1,2)$、</span>$(2,3)$ 與 $(3,1)$ 三個點上，兩個邊際 pmf 都是 <span class="text-nowrap">$\frac{1}{3}$、</span>cdf 因而完全相同，可是 $X_n$ 與 $X$ 的取值永遠差一個單位以上，取 $\varepsilon=0.5$ 即得 $\mathbb{P}(\lvert X_n-X\rvert<\varepsilon)=0$ 成立。要否定機率收斂，找到一個這樣的 $\varepsilon$ 即可。
 
-[Theorem 5.3](#thm-pconv-iff-dconv) 則指出，收斂對象若是一個常數 <span class="text-nowrap">$c$，</span>兩種收斂型態反而等價。證明的關鍵是把 $\mathbb{P}(\lvert X_n-c\rvert<\varepsilon)$ 改寫成 $F_{\sssig X_n}(c+\varepsilon)^{-}-F_{\sssig X_n}(c-\varepsilon)$ 這個差，再配合 $0\leqslant F_{\sssig X_n}(x)\leqslant1$ 這個範圍，兩個方向都由這條恆等式讀得出來。[Example 5.12](#ex-gamma-degenerating-to-one) 是這條定理的直接應用，$\mathrm{Gamma}\bigl(n,\frac{1}{\,n\,}\bigr)$ 的 mgf 在 $n\to\infty$ 時趨於 <span class="text-nowrap">$e^{t}$，</span>也就是退化在 $1$ 上的隨機變數之 mgf，於是分配收斂與機率收斂同時成立。[Example 5.9](#ex-xbar-probability-limit) 與 [Example 5.10](#ex-s-squared-probability-limit) 把同一條定理用在常態隨機樣本上，分別得到 $\overline{X}\pconv\mu$ 與 $S^{2}\pconv\sigma^{2}$ 這兩個結果，這正是這兩個統計量具備一致性的意思；$\overline{X}$ 的部分另有一條不經過分配收斂的路，直接由柴比雪夫不等式配合 $\mathrm{Var}(\overline{X})=\frac{\sigma^{2}}{\,n\,}$ 得到，這條路稍後會再出現於弱大數法則的證明之中。
+[Theorem 5.3](#thm-pconv-iff-dconv) 則指出，收斂對象若是一個常數 <span class="text-nowrap">$c$，</span>兩種收斂型態反而等價。證明的關鍵是把 $\mathbb{P}(\lvert X_n-c\rvert<\varepsilon)$ 改寫成 $F_{\sssig X_n}(c+\varepsilon)^{-}-F_{\sssig X_n}(c-\varepsilon)$ 這個差，再配合 $0\leqslant F_{\sssig X_n}(x)\leqslant1$ 這個範圍，兩個方向都由這條恆等式讀得出來。[Example 5.12](#ex-gamma-degenerating-to-one) 是這條定理的直接應用，$\mathrm{Gamma}\bigl(n,\frac{1}{n}\bigr)$ 的 mgf 在 $n\to\infty$ 時趨於 <span class="text-nowrap">$e^{t}$，</span>也就是退化在 $1$ 上的隨機變數之 mgf，於是分配收斂與機率收斂同時成立。[Example 5.9](#ex-xbar-probability-limit) 與 [Example 5.10](#ex-s-squared-probability-limit) 把同一條定理用在常態隨機樣本上，分別得到 $\overline{X}\pconv\mu$ 與 $S^{2}\pconv\sigma^{2}$ 這兩個結果，這正是這兩個統計量具備一致性的意思；$\overline{X}$ 的部分另有一條不經過分配收斂的路，直接由柴比雪夫不等式配合 $\mathrm{Var}(\overline{X})=\frac{\sigma^{2}}{n}$ 得到，這條路稍後會再出現於弱大數法則的證明之中。
 
 [下一篇](/lecture-notes/convergence-in-mean-and-almost-sure/)接著給出 $r$ 次均方收斂與幾乎確信收斂這兩種收斂型態，並說明它們與機率收斂之間的蘊含關係。
 

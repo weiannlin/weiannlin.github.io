@@ -27,7 +27,7 @@ excerpt: "幾何分配記錄獨立伯努利實驗直到首次成功所需的實�
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-a+ar+ar^{2}+\ldots+ar^{n-1}=\sum_{k=1}^{n}ar^{k-1}=\frac{\,a(1-r^{n})\,}{1-r},\ r\neq1
+a+ar+ar^{2}+\ldots+ar^{n-1}=\sum_{k=1}^{n}ar^{k-1}=\frac{a(1-r^{n})}{1-r},\ r\neq1
 $$
 
 </div>
@@ -36,7 +36,7 @@ $$
 $$
 \begin{aligned}
 a+ar+ar^{2}+\ldots+ar^{n-1}&=\sum_{k=1}^{n}ar^{k-1}\\[0.35em]
-&=\frac{\,a(1-r^{n})\,}{1-r},\ r\neq1
+&=\frac{a(1-r^{n})}{1-r},\ r\neq1
 \end{aligned}
 $$
 
@@ -44,12 +44,12 @@ $$
 
 其中 $a$ 稱為首項、$n$ 是項數、$r$ 是公比 (當 $r=1$ 時，上述 $n$ 項之和為 <span class="text-nowrap">$na$</span>)。
 
-這個級數在 $n\to\infty$ 時被稱為**無窮等比級數 <span lang="en">(infinite geometric series)</span>**；當 $a\neq0$ 時，該級數收斂 <span lang="en">(converge)</span> 的等價條件為 <span class="text-nowrap">$\lvert r\rvert<1$，</span>並且其結果收斂至 <span class="text-nowrap">$\frac{a}{\,1-r\,}$，</span>此即
+這個級數在 $n\to\infty$ 時被稱為**無窮等比級數 <span lang="en">(infinite geometric series)</span>**；當 $a\neq0$ 時，該級數收斂 <span lang="en">(converge)</span> 的等價條件為 <span class="text-nowrap">$\lvert r\rvert<1$，</span>並且其結果收斂至 <span class="text-nowrap">$\frac{a}{1-r}$，</span>此即
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-a+ar+ar^{2}+\ldots=\sum_{k=1}^{\infty}ar^{k-1}=\frac{a}{\,1-r\,},\ \lvert r\rvert<1
+a+ar+ar^{2}+\ldots=\sum_{k=1}^{\infty}ar^{k-1}=\frac{a}{1-r},\ \lvert r\rvert<1
 $$
 
 </div>
@@ -58,7 +58,7 @@ $$
 $$
 \begin{aligned}
 a+ar+ar^{2}+\ldots&=\sum_{k=1}^{\infty}ar^{k-1}\\[0.45em]
-&=\frac{a}{\,1-r\,},\ \lvert r\rvert<1
+&=\frac{a}{1-r},\ \lvert r\rvert<1
 \end{aligned}
 $$
 
@@ -121,8 +121,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{1}{\,p\,},\quad \mathrm{Var}(X)=\frac{\,1-p\,}{p^{2}}=\frac{q}{\,p^{2}\,}\\[0.6em]
-M_{\sssig X}(t)=\frac{pe^{t}}{\,1-(1-p)e^{t}\,}=\frac{pe^{t}}{\,1-qe^{t}\,},\ t<-\ln q
+\mathbb{E}(X)=\frac{1}{p},\quad \mathrm{Var}(X)=\frac{1-p}{p^{2}}=\frac{q}{p^{2}}\\[0.6em]
+M_{\sssig X}(t)=\frac{pe^{t}}{1-(1-p)e^{t}}=\frac{pe^{t}}{1-qe^{t}},\ t<-\ln q
 \end{gathered}
 $$
 
@@ -131,15 +131,15 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{1}{\,p\,},\\[0.5em]
-\mathrm{Var}(X)=\frac{\,1-p\,}{p^{2}}=\frac{q}{\,p^{2}\,}
+\mathbb{E}(X)=\frac{1}{p},\\[0.5em]
+\mathrm{Var}(X)=\frac{1-p}{p^{2}}=\frac{q}{p^{2}}
 \end{gathered}
 $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\frac{pe^{t}}{\,1-(1-p)e^{t}\,}\\[0.3em]
-&=\frac{pe^{t}}{\,1-qe^{t}\,},\ t<-\ln q
+M_{\sssig X}(t)&=\frac{pe^{t}}{1-(1-p)e^{t}}\\[0.3em]
+&=\frac{pe^{t}}{1-qe^{t}},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -158,7 +158,7 @@ $$
 先驗證機率函數的加總為 <span class="text-nowrap">$1$，</span>即
 
 $$
-\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)=\sum_{x=1}^{\infty}p\,q^{x-1}=\frac{p}{\,1-q\,}=1
+\sum_{x\in\mathcal{R}_{\sssig X}}p_{\sssig X}(x)=\sum_{x=1}^{\infty}p\,q^{x-1}=\frac{p}{1-q}=1
 $$
 
 接著求期望值，可得
@@ -167,8 +167,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\sum_{x=1}^{\infty}x\,p\,q^{x-1}=p\sum_{x=1}^{\infty}x\,q^{x-1}=p\sum_{x=1}^{\infty}\frac{d}{\,d\,q\,}\bigl(q^{x}\bigr)=p\frac{d}{\,d\,q\,}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
-&=p\frac{d}{\,d\,q\,}\biggl(\frac{q}{\,1-q\,}\biggr)=p\biggl[\frac{1}{(1-q)^{2}}\biggr]=\frac{p}{\,p^{2}\,}=\frac{1}{\,p\,}
+\mathbb{E}(X)&=\sum_{x=1}^{\infty}x\,p\,q^{x-1}=p\sum_{x=1}^{\infty}x\,q^{x-1}=p\sum_{x=1}^{\infty}\frac{d}{d\,q}\bigl(q^{x}\bigr)=p\frac{d}{d\,q}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
+&=p\frac{d}{d\,q}\biggl(\frac{q}{1-q}\biggr)=p\biggl[\frac{1}{(1-q)^{2}}\biggr]=\frac{p}{p^{2}}=\frac{1}{p}
 \end{aligned}
 $$
 
@@ -178,9 +178,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\sum_{x=1}^{\infty}x\,p\,q^{x-1}=p\sum_{x=1}^{\infty}x\,q^{x-1}\\[0.45em]
-&=p\sum_{x=1}^{\infty}\frac{d}{\,d\,q\,}\bigl(q^{x}\bigr)=p\frac{d}{\,d\,q\,}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
-&=p\frac{d}{\,d\,q\,}\biggl(\frac{q}{\,1-q\,}\biggr)=p\biggl[\frac{1}{(1-q)^{2}}\biggr]\\[0.45em]
-&=\frac{p}{\,p^{2}\,}=\frac{1}{\,p\,}
+&=p\sum_{x=1}^{\infty}\frac{d}{d\,q}\bigl(q^{x}\bigr)=p\frac{d}{d\,q}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
+&=p\frac{d}{d\,q}\biggl(\frac{q}{1-q}\biggr)=p\biggl[\frac{1}{(1-q)^{2}}\biggr]\\[0.45em]
+&=\frac{p}{p^{2}}=\frac{1}{p}
 \end{aligned}
 $$
 
@@ -193,9 +193,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=1}^{\infty}x(x-1)\,p\,q^{x-1}=p\,q\sum_{x=1}^{\infty}x(x-1)\,q^{x-2}\\[0.45em]
-&=p\,q\sum_{x=1}^{\infty}\frac{d^{2}}{\,d\,q^{2}\,}\bigl(q^{x}\bigr)=p\,q\,\frac{d^{2}}{\,d\,q^{2}\,}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
-&=p\,q\frac{d^{2}}{\,d\,q^{2}\,}\biggl(\frac{q}{\,1-q\,}\biggr)=p\,q\,\frac{d}{\,d\,q\,}\biggl[\frac{1}{(1-q)^{2}}\biggr]\\[0.45em]
-&=p\,q\biggl[\frac{2}{(1-q)^{3}}\biggr]=\frac{2q}{\,p^{2}\,}
+&=p\,q\sum_{x=1}^{\infty}\frac{d^{2}}{d\,q^{2}}\bigl(q^{x}\bigr)=p\,q\,\frac{d^{2}}{d\,q^{2}}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
+&=p\,q\frac{d^{2}}{d\,q^{2}}\biggl(\frac{q}{1-q}\biggr)=p\,q\,\frac{d}{d\,q}\biggl[\frac{1}{(1-q)^{2}}\biggr]\\[0.45em]
+&=p\,q\biggl[\frac{2}{(1-q)^{3}}\biggr]=\frac{2q}{p^{2}}
 \end{aligned}
 $$
 
@@ -206,11 +206,11 @@ $$
 \begin{aligned}
 \mathbb{E}\bigl[X(X-1)\bigr]&=\sum_{x=1}^{\infty}x(x-1)\,p\,q^{x-1}\\[0.45em]
 &=p\,q\sum_{x=1}^{\infty}x(x-1)\,q^{x-2}\\[0.45em]
-&=p\,q\sum_{x=1}^{\infty}\frac{d^{2}}{\,d\,q^{2}\,}\bigl(q^{x}\bigr)\\[0.45em]
-&=p\,q\,\frac{d^{2}}{\,d\,q^{2}\,}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
-&=p\,q\frac{d^{2}}{\,d\,q^{2}\,}\biggl(\frac{q}{\,1-q\,}\biggr)\\[0.45em]
-&=p\,q\,\frac{d}{\,d\,q\,}\biggl[\frac{1}{(1-q)^{2}}\biggr]\\[0.45em]
-&=p\,q\biggl[\frac{2}{(1-q)^{3}}\biggr]=\frac{2q}{\,p^{2}\,}
+&=p\,q\sum_{x=1}^{\infty}\frac{d^{2}}{d\,q^{2}}\bigl(q^{x}\bigr)\\[0.45em]
+&=p\,q\,\frac{d^{2}}{d\,q^{2}}\biggl(\sum_{x=1}^{\infty}q^{x}\biggr)\\[0.45em]
+&=p\,q\frac{d^{2}}{d\,q^{2}}\biggl(\frac{q}{1-q}\biggr)\\[0.45em]
+&=p\,q\,\frac{d}{d\,q}\biggl[\frac{1}{(1-q)^{2}}\biggr]\\[0.45em]
+&=p\,q\biggl[\frac{2}{(1-q)^{3}}\biggr]=\frac{2q}{p^{2}}
 \end{aligned}
 $$
 
@@ -221,7 +221,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(X^{2}\bigr)=\mathbb{E}\bigl[X(X-1)\bigr]+\mathbb{E}(X)=\frac{\,2(1-p)\,}{p^{2}}+\frac{1}{\,p\,}=\frac{\,2-p\,}{p^{2}}
+\mathbb{E}\bigl(X^{2}\bigr)=\mathbb{E}\bigl[X(X-1)\bigr]+\mathbb{E}(X)=\frac{2(1-p)}{p^{2}}+\frac{1}{p}=\frac{2-p}{p^{2}}
 $$
 
 </div>
@@ -230,7 +230,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\mathbb{E}\bigl[X(X-1)\bigr]+\mathbb{E}(X)\\[0.45em]
-&=\frac{\,2(1-p)\,}{p^{2}}+\frac{1}{\,p\,}=\frac{\,2-p\,}{p^{2}}
+&=\frac{2(1-p)}{p^{2}}+\frac{1}{p}=\frac{2-p}{p^{2}}
 \end{aligned}
 $$
 
@@ -241,7 +241,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{\,2-p\,}{p^{2}}-\Bigl(\frac{1}{\,p\,}\Bigr)^{2}=\frac{\,1-p\,}{p^{2}}=\frac{q}{\,p^{2}\,}
+\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{2-p}{p^{2}}-\Bigl(\frac{1}{p}\Bigr)^{2}=\frac{1-p}{p^{2}}=\frac{q}{p^{2}}
 $$
 
 </div>
@@ -250,8 +250,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(X)&=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
-&=\frac{\,2-p\,}{p^{2}}-\Bigl(\frac{1}{\,p\,}\Bigr)^{2}\\[0.45em]
-&=\frac{\,1-p\,}{p^{2}}=\frac{q}{\,p^{2}\,}
+&=\frac{2-p}{p^{2}}-\Bigl(\frac{1}{p}\Bigr)^{2}\\[0.45em]
+&=\frac{1-p}{p^{2}}=\frac{q}{p^{2}}
 \end{aligned}
 $$
 
@@ -263,8 +263,8 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{\infty}e^{tx}\,p\,q^{x-1}=\frac{p}{\,q\,}\sum_{x=1}^{\infty}\bigl(qe^{t}\bigr)^{x}\\[0.45em]
-&=\frac{p}{\,q\,}\cdot\frac{qe^{t}}{\,1-qe^{t}\,}=\frac{pe^{t}}{\,1-qe^{t}\,},\ t<-\ln q
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{\infty}e^{tx}\,p\,q^{x-1}=\frac{p}{q}\sum_{x=1}^{\infty}\bigl(qe^{t}\bigr)^{x}\\[0.45em]
+&=\frac{p}{q}\cdot\frac{qe^{t}}{1-qe^{t}}=\frac{pe^{t}}{1-qe^{t}},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -274,9 +274,9 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\sum_{x=1}^{\infty}e^{tx}\,p\,q^{x-1}\\[0.45em]
-&=\frac{p}{\,q\,}\sum_{x=1}^{\infty}\bigl(qe^{t}\bigr)^{x}\\[0.45em]
-&=\frac{p}{\,q\,}\cdot\frac{qe^{t}}{\,1-qe^{t}\,}\\[0.45em]
-&=\frac{pe^{t}}{\,1-qe^{t}\,},\ t<-\ln q
+&=\frac{p}{q}\sum_{x=1}^{\infty}\bigl(qe^{t}\bigr)^{x}\\[0.45em]
+&=\frac{p}{q}\cdot\frac{qe^{t}}{1-qe^{t}}\\[0.45em]
+&=\frac{pe^{t}}{1-qe^{t}},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -301,9 +301,9 @@ $$
 \begin{gathered}
 \mathcal{R}_{\sssig Y}=\lbrace\,\mathbf{0},1,\ldots,\infty\,\rbrace\\[0.7em]
 p_{\sssig Y}(y)=p\,(1-p)^{y}=p\,q^{y},\ y=0,1,\ldots,\infty\\[0.7em]
-\mathbb{E}(Y)=\mathbb{E}(X-1)=\mathbb{E}(X)-1=\frac{1}{\,p\,}-1=\frac{\,1-p\,}{p}=\frac{q}{\,p\,}\\[0.7em]
+\mathbb{E}(Y)=\mathbb{E}(X-1)=\mathbb{E}(X)-1=\frac{1}{p}-1=\frac{1-p}{p}=\frac{q}{p}\\[0.7em]
 \mathrm{Var}(Y)=\mathrm{Var}(X-1)=\mathrm{Var}(X)\\[0.7em]
-M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl[e^{t(X-1)}\bigr]=\mathbb{E}\bigl(e^{tX}\bigr)\,e^{-t}=e^{-t}M_{\sssig X}(t)=\frac{p}{\,1-qe^{t}\,},\ t<-\ln q
+M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl[e^{t(X-1)}\bigr]=\mathbb{E}\bigl(e^{tX}\bigr)\,e^{-t}=e^{-t}M_{\sssig X}(t)=\frac{p}{1-qe^{t}},\ t<-\ln q
 \end{gathered}
 $$
 
@@ -324,7 +324,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y)&=\mathbb{E}(X-1)=\mathbb{E}(X)-1\\[0.45em]
-&=\frac{1}{\,p\,}-1=\frac{\,1-p\,}{p}=\frac{q}{\,p\,}
+&=\frac{1}{p}-1=\frac{1-p}{p}=\frac{q}{p}
 \end{aligned}
 $$
 
@@ -336,7 +336,7 @@ $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl[e^{t(X-1)}\bigr]\\[0.45em]
 &=\mathbb{E}\bigl(e^{tX}\bigr)\,e^{-t}=e^{-t}M_{\sssig X}(t)\\[0.45em]
-&=\frac{p}{\,1-qe^{t}\,},\ t<-\ln q
+&=\frac{p}{1-qe^{t}},\ t<-\ln q
 \end{aligned}
 $$
 
@@ -365,7 +365,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X>x)=\sum_{t=x+1}^{\infty}p\,(1-p)^{t-1}=\frac{\,p\,(1-p)^{x}\,}{\,1-(1-p)\,}=(1-p)^{x}
+\mathbb{P}(X>x)=\sum_{t=x+1}^{\infty}p\,(1-p)^{t-1}=\frac{p\,(1-p)^{x}}{1-(1-p)}=(1-p)^{x}
 $$
 
 </div>
@@ -374,7 +374,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X>x)&=\sum_{t=x+1}^{\infty}p\,(1-p)^{t-1}\\[0.45em]
-&=\frac{\,p\,(1-p)^{x}\,}{\,1-(1-p)\,}=(1-p)^{x}
+&=\frac{p\,(1-p)^{x}}{1-(1-p)}=(1-p)^{x}
 \end{aligned}
 $$
 
@@ -386,8 +386,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}\\[0.45em]
-&=\frac{\,(1-p)^{a+b}\,}{(1-p)^{a}}=(1-p)^{b}=\mathbb{P}(X>b)
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}\\[0.45em]
+&=\frac{(1-p)^{a+b}}{(1-p)^{a}}=(1-p)^{b}=\mathbb{P}(X>b)
 \end{aligned}
 $$
 
@@ -396,8 +396,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}\\[0.45em]
-&=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}=\frac{\,(1-p)^{a+b}\,}{(1-p)^{a}}\\[0.45em]
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}\\[0.45em]
+&=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}=\frac{(1-p)^{a+b}}{(1-p)^{a}}\\[0.45em]
 &=(1-p)^{b}=\mathbb{P}(X>b)
 \end{aligned}
 $$
@@ -459,7 +459,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}\\[0.45em]
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}\\[0.45em]
 &=\mathbb{P}(X>b),\ \forall a,b\in\mathbb{N}
 \end{aligned}
 $$
@@ -469,8 +469,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}\\[0.45em]
-&=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}\\[0.45em]
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}\\[0.45em]
+&=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}\\[0.45em]
 &=\mathbb{P}(X>b),\ \forall a,b\in\mathbb{N}
 \end{aligned}
 $$
@@ -714,9 +714,9 @@ $$
 
 ## 本篇小結
 
-[Theorem 4.3](#thm-geometric-series) 的幾何級數在 $r\neq1$ 時把首項為 <span class="text-nowrap">$a$、</span>公比為 $r$ 的 $n$ 項加總寫成 <span class="text-nowrap">$\frac{\,a(1-r^{n})\,}{1-r}$，</span>並在 $a\neq0$ 且 $\lvert r\rvert<1$ 時使無窮項的加總收斂至 $\frac{a}{\,1-r\,}$ 這個值。前後項的比值恆為公比，正是幾何分配的機率函數所具備的特色。
+[Theorem 4.3](#thm-geometric-series) 的幾何級數在 $r\neq1$ 時把首項為 <span class="text-nowrap">$a$、</span>公比為 $r$ 的 $n$ 項加總寫成 <span class="text-nowrap">$\frac{a(1-r^{n})}{1-r}$，</span>並在 $a\neq0$ 且 $\lvert r\rvert<1$ 時使無窮項的加總收斂至 $\frac{a}{1-r}$ 這個值。前後項的比值恆為公比，正是幾何分配的機率函數所具備的特色。
 
-[Definition 4.6](#def-geometric) 把 $X$ 定義為伯努利實驗做到第一次成功為止所需要的實驗次數，值域為 $\lbrace\,1,\ldots,\infty\,\rbrace$ 這一集合，機率函數為 <span class="text-nowrap">$p\,q^{x-1}$。</span>證明的四個步驟依序為以無窮等比級數驗證加總為 $1$ 這件事、把 $x\,q^{x-1}$ 看成 $q^{x}$ 的一階導數而求得 <span class="text-nowrap">$\mathbb{E}(X)=\frac{1}{\,p\,}$、</span>再以二階導數取得階乘動差 $\mathbb{E}\bigl[X(X-1)\bigr]=\frac{2q}{\,p^{2}\,}$ 進而算出變異數 <span class="text-nowrap">$\frac{q}{\,p^{2}\,}$，</span>最後直接由定義求得 $M_{\sssig X}(t)=\frac{pe^{t}}{\,1-qe^{t}\,}$ 這個式子，其定義域為 <span class="text-nowrap">$t<-\ln q$。</span>換一種計數方式，改記第一次成功之前的失敗次數，得到的 $Y=X-1$ 即為失敗幾何，其值域自 $0$ 起算，期望值降為 <span class="text-nowrap">$\frac{q}{\,p\,}$，</span>變異數不變，動差母函數則少了分子的 $e^{t}$ 這一項。
+[Definition 4.6](#def-geometric) 把 $X$ 定義為伯努利實驗做到第一次成功為止所需要的實驗次數，值域為 $\lbrace\,1,\ldots,\infty\,\rbrace$ 這一集合，機率函數為 <span class="text-nowrap">$p\,q^{x-1}$。</span>證明的四個步驟依序為以無窮等比級數驗證加總為 $1$ 這件事、把 $x\,q^{x-1}$ 看成 $q^{x}$ 的一階導數而求得 <span class="text-nowrap">$\mathbb{E}(X)=\frac{1}{p}$、</span>再以二階導數取得階乘動差 $\mathbb{E}\bigl[X(X-1)\bigr]=\frac{2q}{p^{2}}$ 進而算出變異數 <span class="text-nowrap">$\frac{q}{p^{2}}$，</span>最後直接由定義求得 $M_{\sssig X}(t)=\frac{pe^{t}}{1-qe^{t}}$ 這個式子，其定義域為 <span class="text-nowrap">$t<-\ln q$。</span>換一種計數方式，改記第一次成功之前的失敗次數，得到的 $Y=X-1$ 即為失敗幾何，其值域自 $0$ 起算，期望值降為 <span class="text-nowrap">$\frac{q}{p}$，</span>變異數不變，動差母函數則少了分子的 $e^{t}$ 這一項。
 
 [Theorem 4.4](#thm-memoryless) 的無記憶性說的是 $\mathbb{P}(X>a+b\mid X>a)=\mathbb{P}(X>b)$ 這條等式。已經失敗了 $a$ 次之後，實驗次數再多超過 $b$ 次的機率，與重新進行實驗而次數超過 $b$ 次的機率相同。證明的關鍵只有一步，即 $\mathbb{P}(X>x)=(1-p)^{x}$ 這個尾機率，兩個尾機率相除時 $(1-p)^{a}$ 恰好被約掉。追根究柢，$p_{\sssig X}(a)$ 與 $p_{\sssig X}(a+1)$ 之間固定的比值就是失敗機率 <span class="text-nowrap">$1-p$，</span>尾機率因而也等比，這才是無記憶性的來源。
 

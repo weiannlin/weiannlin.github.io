@@ -48,7 +48,7 @@ $$
 
 $$
 \begin{gathered}
-\mathcal{B}(a,b)=\frac{\,\Gamma(a)\Gamma(b)\,}{\Gamma(a+b)},\ a,b>0\\[0.7em]
+\mathcal{B}(a,b)=\frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)},\ a,b>0\\[0.7em]
 \mathcal{B}(a,b)=\mathcal{B}(b,a)
 \end{gathered}
 $$
@@ -83,7 +83,7 @@ $a,b>0$ 為形狀參數。
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}x^{a-1}(1-x)^{b-1}=\frac{1}{\,\mathcal{B}(a,b)\,}x^{a-1}(1-x)^{b-1},\ 0<x<1
+f_{\sssig X}(x)=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}=\frac{1}{\mathcal{B}(a,b)}\,x^{a-1}(1-x)^{b-1},\ 0<x<1
 $$
 
 </div>
@@ -91,8 +91,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}x^{a-1}(1-x)^{b-1}\\[0.45em]
-&=\frac{1}{\,\mathcal{B}(a,b)\,}x^{a-1}(1-x)^{b-1},\\[0.25em]
+f_{\sssig X}(x)&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}\\[0.45em]
+&=\frac{1}{\mathcal{B}(a,b)}\,x^{a-1}(1-x)^{b-1},\\[0.25em]
 &\qquad 0<x<1
 \end{aligned}
 $$
@@ -104,7 +104,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\frac{a}{\,a+b\,},\quad \mathrm{Var}(X)=\frac{a\,b}{\,(a+b)^{2}(a+b+1)\,}
+\mathbb{E}(X)=\frac{a}{a+b},\quad \mathrm{Var}(X)=\frac{a\,b}{(a+b)^{2}(a+b+1)}
 $$
 
 </div>
@@ -112,8 +112,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{a}{\,a+b\,},\\[0.45em]
-\mathrm{Var}(X)=\frac{a\,b}{\,(a+b)^{2}(a+b+1)\,}
+\mathbb{E}(X)=\frac{a}{a+b},\\[0.45em]
+\mathrm{Var}(X)=\frac{a\,b}{(a+b)^{2}(a+b+1)}
 \end{gathered}
 $$
 
@@ -135,8 +135,8 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{1}\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}x^{a-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{a-1}(1-x)^{b-1}\,dx=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a)\Gamma(b)\,}{\Gamma(a+b)}=1
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{1}\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{a-1}(1-x)^{b-1}\,dx=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}=1
 \end{aligned}
 $$
 
@@ -146,9 +146,9 @@ $$
 $$
 \begin{aligned}
 &\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{0}^{1}\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}x^{a-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{a-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a)\Gamma(b)\,}{\Gamma(a+b)}=1
+&=\int_{0}^{1}\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\,x^{a-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{a-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}=1
 \end{aligned}
 $$
 
@@ -160,8 +160,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\int_{x\in\mathcal{R}_{\sssig X}}xf_{\sssig X}(x)\,dx=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{(a+1)-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a+1)\Gamma(b)\,}{\Gamma(a+b+1)}=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,a\Gamma(a)\Gamma(b)\,}{\,(a+b)\Gamma(a+b)\,}=\frac{a}{\,a+b\,}
+\mathbb{E}(X)&=\int_{x\in\mathcal{R}_{\sssig X}}xf_{\sssig X}(x)\,dx=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{(a+1)-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a+1)\Gamma(b)}{\Gamma(a+b+1)}=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{a\Gamma(a)\Gamma(b)}{(a+b)\Gamma(a+b)}=\frac{a}{a+b}
 \end{aligned}
 $$
 
@@ -171,10 +171,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\int_{x\in\mathcal{R}_{\sssig X}}xf_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{(a+1)-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a+1)\Gamma(b)\,}{\Gamma(a+b+1)}\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,a\Gamma(a)\Gamma(b)\,}{\,(a+b)\Gamma(a+b)\,}\\[0.45em]
-&=\frac{a}{\,a+b\,}
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{(a+1)-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a+1)\Gamma(b)}{\Gamma(a+b+1)}\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{a\Gamma(a)\Gamma(b)}{(a+b)\Gamma(a+b)}\\[0.45em]
+&=\frac{a}{a+b}
 \end{aligned}
 $$
 
@@ -186,8 +186,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}f_{\sssig X}(x)\,dx=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{(a+2)-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a+2)\Gamma(b)\,}{\Gamma(a+b+2)}=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,(a+1)a\Gamma(a)\Gamma(b)\,}{\,(a+b+1)(a+b)\Gamma(a+b)\,}\\[0.45em]
+\mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}f_{\sssig X}(x)\,dx=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{(a+2)-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a+2)\Gamma(b)}{\Gamma(a+b+2)}=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{(a+1)a\Gamma(a)\Gamma(b)}{(a+b+1)(a+b)\Gamma(a+b)}\\[0.45em]
 &=\frac{a(a+1)}{(a+b)(a+b+1)}
 \end{aligned}
 $$
@@ -198,10 +198,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}f_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{(a+2)-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a+2)\Gamma(b)\,}{\Gamma(a+b+2)}\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\\[0.25em]
-&\qquad\cdot\frac{\,(a+1)a\Gamma(a)\Gamma(b)\,}{\,(a+b+1)(a+b)\Gamma(a+b)\,}\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{(a+2)-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a+2)\Gamma(b)}{\Gamma(a+b+2)}\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\\[0.25em]
+&\qquad\cdot\frac{(a+1)a\Gamma(a)\Gamma(b)}{(a+b+1)(a+b)\Gamma(a+b)}\\[0.45em]
 &=\frac{a(a+1)}{(a+b)(a+b+1)}
 \end{aligned}
 $$
@@ -249,8 +249,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{k}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{k}f_{\sssig X}(x)\,dx=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{(a+k)-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a+k)\Gamma(b)\,}{\Gamma(a+b+k)}=\frac{\,\Gamma(a+b)\Gamma(a+k)\,}{\,\Gamma(a)\Gamma(a+b+k)\,}
+\mathbb{E}\bigl(X^{k}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{k}f_{\sssig X}(x)\,dx=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{(a+k)-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a+k)\Gamma(b)}{\Gamma(a+b+k)}=\frac{\Gamma(a+b)\Gamma(a+k)}{\Gamma(a)\Gamma(a+b+k)}
 \end{aligned}
 $$
 
@@ -260,9 +260,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{k}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{k}f_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\int_{0}^{1}x^{(a+k)-1}(1-x)^{b-1}\,dx\\[0.45em]
-&=\frac{\Gamma(a+b)}{\,\Gamma(a)\Gamma(b)\,}\cdot\frac{\,\Gamma(a+k)\Gamma(b)\,}{\Gamma(a+b+k)}\\[0.45em]
-&=\frac{\,\Gamma(a+b)\Gamma(a+k)\,}{\,\Gamma(a)\Gamma(a+b+k)\,}
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\int_{0}^{1}x^{(a+k)-1}(1-x)^{b-1}\,dx\\[0.45em]
+&=\frac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\cdot\frac{\Gamma(a+k)\Gamma(b)}{\Gamma(a+b+k)}\\[0.45em]
+&=\frac{\Gamma(a+b)\Gamma(a+k)}{\Gamma(a)\Gamma(a+b+k)}
 \end{aligned}
 $$
 
@@ -301,7 +301,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig U}(u)=\frac{\Gamma(2)}{\,\Gamma(1)\Gamma(1)\,}u^{1-1}(1-u)^{1-1}=1,\ 0<u<1
+f_{\sssig U}(u)=\frac{\Gamma(2)}{\Gamma(1)\Gamma(1)}\,u^{1-1}(1-u)^{1-1}=1,\ 0<u<1
 $$
 
 </div>
@@ -309,7 +309,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig U}(u)&=\frac{\Gamma(2)}{\,\Gamma(1)\Gamma(1)\,}u^{1-1}(1-u)^{1-1}\\[0.45em]
+f_{\sssig U}(u)&=\frac{\Gamma(2)}{\Gamma(1)\Gamma(1)}\,u^{1-1}(1-u)^{1-1}\\[0.45em]
 &=1,\ 0<u<1
 \end{aligned}
 $$
@@ -331,7 +331,7 @@ $$
 第二，標準均勻分配的[順序統計量](/lecture-notes/order-statistics/#def-order-stat) <span lang="en">(order statistics)</span> 服從貝塔分配，一般均勻分配的順序統計量亦可經線性轉換化為貝塔分配。如[前文順序統計量一篇](/lecture-notes/order-statistics-distributions/#標準均勻分配的順序統計量與貝塔分配)所述，排序操作會改變原本均勻的母體密度，使各階順序統計量分別集中在對應的分位位置附近，恰由貝塔分配刻畫。
 {: .topic-paren-cont}
 
-第三，$\mathrm{Beta}(a,b)$ 分配在期望值 $\frac{a}{\,a+b\,}$ 附近具有較高的機率密度，而參數 $a,b$ 的大小決定了密度在 $\frac{a}{\,a+b\,}$ 周遭的離散程度 (即變異數的大小)。
+第三，$\mathrm{Beta}(a,b)$ 分配在期望值 $\frac{a}{a+b}$ 附近具有較高的機率密度，而參數 $a,b$ 的大小決定了密度在 $\frac{a}{a+b}$ 周遭的離散程度 (即變異數的大小)。
 {: .topic-paren-cont}
 
 <div class="topic-box topic-box--note" markdown="1">
@@ -346,10 +346,10 @@ $$
 
 <figure id="fig-beta-density-family" class="topic-figure topic-figure--wide">
   <img src="/images/lecture-notes/beta-density-family.svg" alt="一條帶箭頭的橫軸，右端標 x，軸上每隔 0.1 畫一小段刻度，刻度數值由左至右標 0、0.2、0.4、0.6、0.8、1，圖中沒有鉛直軸，也沒有縱向的刻度數值。橫軸上方畫五條線，全部同一個深色，只以線型互相區分。一條實線在 0 與 1 之間維持同一個高度，兩端都停在該高度上，不落到橫軸。一條點線在 0.5 處最高，高度約為實線的一倍半。一條長劃與點相間的線在 0.25 處最高，一條長劃與兩點相間的線在 0.75 處最高，兩者形狀左右相反、最高處的高度相同，約為實線的兩倍。一條虛線在 0.5 處形成最高最窄的一個峰，高度約為實線的三倍，兩側下降得比其他各線都陡。除實線之外的四條線，在 0 與 1 兩端都降到橫軸上。圖的左上角有一個五列的圖例，每一列先畫一小段該線的線型，再依序標 a=1, b=1、a=2, b=4、a=2, b=2、a=4, b=2、a=8, b=8。">
-  <figcaption><span class="topic-figure__label">Fig. 4.3.</span> 五條密度曲線畫在同一組座標上，每一條的機率密度都集中在 $\frac{a}{\,a+b\,}$ 附近。$a$ 與 $b$ 相等時曲線左右對稱，一大一小時則偏向其中一側；兩者同時放大時曲線更高更窄，集中的情況更為明顯。$a=b=1$ 那一條是一整段水平線，機率密度在 $0$ 與 $1$ 之間完全均勻。</figcaption>
+  <figcaption><span class="topic-figure__label">Fig. 4.3.</span> 五條密度曲線畫在同一組座標上，每一條的機率密度都集中在 $\frac{a}{a+b}$ 附近。$a$ 與 $b$ 相等時曲線左右對稱，一大一小時則偏向其中一側；兩者同時放大時曲線更高更窄，集中的情況更為明顯。$a=b=1$ 那一條是一整段水平線，機率密度在 $0$ 與 $1$ 之間完全均勻。</figcaption>
 </figure>
 
-由上圖可見，當 $a,b>1$ 時，貝塔分配的機率密度集中在期望值 $\frac{a}{\,a+b\,}$ 附近；即便期望值相同，參數 $a$ 與 $b$ 越大，密度在期望值周遭越為集中 (如 $a=b=8$ 相較於 <span class="text-nowrap">$a=b=2$</span>)。至於 $a=b=1$ 時，密度曲線退化為水平直線，即為標準均勻分配。
+由上圖可見，當 $a,b>1$ 時，貝塔分配的機率密度集中在期望值 $\frac{a}{a+b}$ 附近；即便期望值相同，參數 $a$ 與 $b$ 越大，密度在期望值周遭越為集中 (如 $a=b=8$ 相較於 <span class="text-nowrap">$a=b=2$</span>)。至於 $a=b=1$ 時，密度曲線退化為水平直線，即為標準均勻分配。
 {: .topic-paren-cont}
 
 ## 本篇小結

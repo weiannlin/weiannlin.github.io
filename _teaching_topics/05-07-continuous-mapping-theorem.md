@@ -203,7 +203,7 @@ $$
 $$
 \begin{aligned}
 \lbrace\lvert X_{n}Y_{n}-cd\rvert>\varepsilon\rbrace&=\lbrace\lvert X_{n}(Y_{n}-d)+d(X_{n}-c)\rvert>\varepsilon\rbrace\\[0.45em]
-&\subset\Bigl\lbrace\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace\cup\Bigl\lbrace\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace
+&\subset\Bigl\lbrace\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{2}\Bigr\rbrace\cup\Bigl\lbrace\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{2}\Bigr\rbrace
 \end{aligned}
 $$
 
@@ -215,8 +215,8 @@ $$
 &\lbrace\lvert X_{n}Y_{n}-cd\rvert>\varepsilon\rbrace\\[0.45em]
 &=\lbrace\lvert X_{n}(Y_{n}-d)\\[0.25em]
 &\qquad\qquad+d(X_{n}-c)\rvert>\varepsilon\rbrace\\[0.45em]
-&\subset\Bigl\lbrace\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace\\[0.25em]
-&\qquad\cup\Bigl\lbrace\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace
+&\subset\Bigl\lbrace\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{2}\Bigr\rbrace\\[0.25em]
+&\qquad\cup\Bigl\lbrace\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{2}\Bigr\rbrace
 \end{aligned}
 $$
 
@@ -228,10 +228,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)&=\mathbb{P}\Bigl(\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2\,}\Bigr)\\[0.45em]
-&=\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace\cap\lbrace\lvert X_{n}\rvert\leqslant\lvert c\rvert+1\rbrace\Bigr)\\[0.45em]
-&\qquad+\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace\cap\lbrace\lvert X_{n}\rvert>\lvert c\rvert+1\rbrace\Bigr)\\[0.45em]
-&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2(\lvert c\rvert+1)\,}\biggr)+\mathbb{P}\bigl(\lvert X_{n}\rvert>\lvert c\rvert+1\bigr)
+\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{2}\Bigr)&=\mathbb{P}\Bigl(\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2}\Bigr)\\[0.45em]
+&=\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2}\Bigr\rbrace\cap\lbrace\lvert X_{n}\rvert\leqslant\lvert c\rvert+1\rbrace\Bigr)\\[0.45em]
+&\qquad+\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2}\Bigr\rbrace\cap\lbrace\lvert X_{n}\rvert>\lvert c\rvert+1\rbrace\Bigr)\\[0.45em]
+&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2(\lvert c\rvert+1)}\biggr)+\mathbb{P}\bigl(\lvert X_{n}\rvert>\lvert c\rvert+1\bigr)
 \end{aligned}
 $$
 
@@ -240,13 +240,13 @@ $$
 
 $$
 \begin{aligned}
-&\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)\\[0.45em]
-&=\mathbb{P}\Bigl(\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2\,}\Bigr)\\[0.45em]
-&=\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace\\[0.25em]
+&\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{2}\Bigr)\\[0.45em]
+&=\mathbb{P}\Bigl(\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2}\Bigr)\\[0.45em]
+&=\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2}\Bigr\rbrace\\[0.25em]
 &\qquad\qquad\cap\lbrace\lvert X_{n}\rvert\leqslant\lvert c\rvert+1\rbrace\Bigr)\\[0.45em]
-&\qquad+\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2\,}\Bigr\rbrace\\[0.25em]
+&\qquad+\mathbb{P}\Bigl(\Bigl\lbrace\lvert X_{n}\rvert\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2}\Bigr\rbrace\\[0.25em]
 &\qquad\qquad\cap\lbrace\lvert X_{n}\rvert>\lvert c\rvert+1\rbrace\Bigr)\\[0.45em]
-&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2(\lvert c\rvert+1)\,}\biggr)\\[0.25em]
+&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2(\lvert c\rvert+1)}\biggr)\\[0.25em]
 &\qquad+\mathbb{P}\bigl(\lvert X_{n}\rvert>\lvert c\rvert+1\bigr)
 \end{aligned}
 $$
@@ -279,9 +279,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}\bigl(\lvert X_{n}Y_{n}-cd\rvert>\varepsilon\bigr)&\leqslant\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)\\[0.45em]
-&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2(\lvert c\rvert+1)\,}\biggr)+\mathbb{P}\bigl(\lvert X_{n}\rvert>\lvert c\rvert+1\bigr)\\[0.45em]
-&\qquad+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)
+\mathbb{P}\bigl(\lvert X_{n}Y_{n}-cd\rvert>\varepsilon\bigr)&\leqslant\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{2}\Bigr)+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{2}\Bigr)\\[0.45em]
+&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2(\lvert c\rvert+1)}\biggr)+\mathbb{P}\bigl(\lvert X_{n}\rvert>\lvert c\rvert+1\bigr)\\[0.45em]
+&\qquad+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{2}\Bigr)
 \end{aligned}
 $$
 
@@ -291,11 +291,11 @@ $$
 $$
 \begin{aligned}
 &\mathbb{P}\bigl(\lvert X_{n}Y_{n}-cd\rvert>\varepsilon\bigr)\\[0.45em]
-&\leqslant\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)\\[0.25em]
-&\qquad+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)\\[0.45em]
-&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{\,2(\lvert c\rvert+1)\,}\biggr)\\[0.25em]
+&\leqslant\mathbb{P}\Bigl(\lvert X_{n}(Y_{n}-d)\rvert>\frac{\varepsilon}{2}\Bigr)\\[0.25em]
+&\qquad+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{2}\Bigr)\\[0.45em]
+&\leqslant\mathbb{P}\biggl(\lvert Y_{n}-d\rvert>\frac{\varepsilon}{2(\lvert c\rvert+1)}\biggr)\\[0.25em]
 &\qquad+\mathbb{P}\bigl(\lvert X_{n}\rvert>\lvert c\rvert+1\bigr)\\[0.25em]
-&\qquad+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{\,2\,}\Bigr)
+&\qquad+\mathbb{P}\Bigl(\lvert d(X_{n}-c)\rvert>\frac{\varepsilon}{2}\Bigr)
 \end{aligned}
 $$
 
@@ -534,10 +534,10 @@ $$
 X_{n}-Y_{n}\pconv c-d
 $$
 
-當 $d\neq0$ 時，函數 $g(x)=\frac{1}{\,x\,}$ 在 $x=d$ 處連續，由連續映射定理可得 $\frac{1}{\,Y\_{n}\,}\pconv\frac{1}{\,d\,}$ 這一結果，再搭配 (2) 的乘積性質即得商的機率收斂性質
+當 $d\neq0$ 時，函數 $g(x)=\frac{1}{x}$ 在 $x=d$ 處連續，由連續映射定理可得 $\frac{1}{Y\_{n}}\pconv\frac{1}{d}$ 這一結果，再搭配 (2) 的乘積性質即得商的機率收斂性質
 
 $$
-\frac{\,X_{n}\,}{Y_{n}}\pconv\frac{c}{\,d\,}
+\frac{X_{n}}{Y_{n}}\pconv\frac{c}{d}
 $$
 
 其中 <span class="text-nowrap">$d\neq0$。</span>
@@ -550,7 +550,7 @@ $$
 <div class="topic-box__label">Example 5.27 ($S^{2}$ 的一致性)</div>
 
 <div lang="en" markdown="1">
-Let $X_{1},\ldots,X_{n}\iidto(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_{i}-\overline{X})^{2}$ be the sample variance. Find the probability limit of <span class="text-nowrap">$S^{2}$.</span>
+Let $X_{1},\ldots,X_{n}\iidto(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_{i}-\overline{X})^{2}$ be the sample variance. Find the probability limit of <span class="text-nowrap">$S^{2}$.</span>
 </div>
 
 先把樣本變異數改寫成樣本二階動差與樣本平均數平方的組合，可得
@@ -558,7 +558,7 @@ Let $X_{1},\ldots,X_{n}\iidto(\mu,\sigma^{2})$, and let $S^{2}=\frac{1}{\,n-1\,}
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_{i}-\overline{X})^{2}=\frac{n}{\,n-1\,}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)
+S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_{i}-\overline{X})^{2}=\frac{n}{n-1}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)
 $$
 
 </div>
@@ -566,8 +566,8 @@ $$
 
 $$
 \begin{aligned}
-S^{2}&=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_{i}-\overline{X})^{2}\\[0.45em]
-&=\frac{n}{\,n-1\,}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)
+S^{2}&=\frac{1}{n-1}\sum_{i=1}^{n}(X_{i}-\overline{X})^{2}\\[0.45em]
+&=\frac{n}{n-1}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)
 \end{aligned}
 $$
 
@@ -578,7 +578,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\pconv\mu,\quad\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr)=\sigma^{2}+\mu^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_{i}\pconv\mu,\quad\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr)=\sigma^{2}+\mu^{2}
 $$
 
 </div>
@@ -586,8 +586,8 @@ $$
 
 $$
 \begin{gathered}
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\pconv\mu,\\[0.45em]
-\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr)=\sigma^{2}+\mu^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_{i}\pconv\mu,\\[0.45em]
+\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr)=\sigma^{2}+\mu^{2}
 \end{gathered}
 $$
 
@@ -604,7 +604,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-S^{2}=\frac{n}{\,n-1\,}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)\pconv1\times\bigl(\sigma^{2}+\mu^{2}-\mu^{2}\bigr)=\sigma^{2}
+S^{2}=\frac{n}{n-1}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)\pconv1\times\bigl(\sigma^{2}+\mu^{2}-\mu^{2}\bigr)=\sigma^{2}
 $$
 
 </div>
@@ -612,7 +612,7 @@ $$
 
 $$
 \begin{aligned}
-S^{2}&=\frac{n}{\,n-1\,}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)\\[0.45em]
+S^{2}&=\frac{n}{n-1}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}-\overline{X}^{2}\biggr)\\[0.45em]
 &\pconv1\times\bigl(\sigma^{2}+\mu^{2}-\mu^{2}\bigr)\\[0.25em]
 &=\sigma^{2}
 \end{aligned}
@@ -660,7 +660,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\sqrt{n}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{3}-\mathbb{E}\bigl(X^{3}\bigr)\biggr)=T_{n}\dconv W\sim\mathcal{N}\bigl(0,\mathbb{E}\bigl(X_{i}^{6}\bigr)\bigr)
+\sqrt{n}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}^{3}-\mathbb{E}\bigl(X^{3}\bigr)\biggr)=T_{n}\dconv W\sim\mathcal{N}\bigl(0,\mathbb{E}\bigl(X_{i}^{6}\bigr)\bigr)
 $$
 
 </div>
@@ -668,7 +668,7 @@ $$
 
 $$
 \begin{aligned}
-\sqrt{n}\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{3}-\mathbb{E}\bigl(X^{3}\bigr)\biggr)&=T_{n}\\[0.45em]
+\sqrt{n}\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}^{3}-\mathbb{E}\bigl(X^{3}\bigr)\biggr)&=T_{n}\\[0.45em]
 &\dconv W\sim\mathcal{N}\bigl(0,\mathbb{E}\bigl(X_{i}^{6}\bigr)\bigr)
 \end{aligned}
 $$
@@ -681,7 +681,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\pconv\mathbb{E}(X_{i})=0,\quad\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr),\quad\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{3}\pconv\mathbb{E}\bigl(X_{i}^{3}\bigr)=0
+\frac{1}{n}\sum_{i=1}^{n}X_{i}\pconv\mathbb{E}(X_{i})=0,\quad\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr),\quad\frac{1}{n}\sum_{i=1}^{n}X_{i}^{3}\pconv\mathbb{E}\bigl(X_{i}^{3}\bigr)=0
 $$
 
 </div>
@@ -689,9 +689,9 @@ $$
 
 $$
 \begin{gathered}
-\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\pconv\mathbb{E}(X_{i})=0,\\[0.45em]
-\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr),\\[0.45em]
-\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}^{3}\pconv\mathbb{E}\bigl(X_{i}^{3}\bigr)=0
+\frac{1}{n}\sum_{i=1}^{n}X_{i}\pconv\mathbb{E}(X_{i})=0,\\[0.45em]
+\frac{1}{n}\sum_{i=1}^{n}X_{i}^{2}\pconv\mathbb{E}\bigl(X_{i}^{2}\bigr),\\[0.45em]
+\frac{1}{n}\sum_{i=1}^{n}X_{i}^{3}\pconv\mathbb{E}\bigl(X_{i}^{3}\bigr)=0
 \end{gathered}
 $$
 
@@ -703,7 +703,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-g\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\biggr)=\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\biggr)^{2}\pconv0^{2}
+g\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}\biggr)=\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}\biggr)^{2}\pconv0^{2}
 $$
 
 </div>
@@ -711,7 +711,7 @@ $$
 
 $$
 \begin{aligned}
-g\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\biggr)&=\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}\biggr)^{2}\\[0.45em]
+g\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}\biggr)&=\biggl(\frac{1}{n}\sum_{i=1}^{n}X_{i}\biggr)^{2}\\[0.45em]
 &\pconv0^{2}
 \end{aligned}
 $$
@@ -750,19 +750,19 @@ $$
 <div class="topic-box__label">Example 5.29</div>
 
 <div lang="en" markdown="1">
-Let $X_{1},\ldots,X_{n}\iidto\mathrm{Bernoulli}(p)$ with <span class="text-nowrap">$0<p<1$,</span> and let $U_{n}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_{i}$. Find the limiting distribution of <span class="text-nowrap">$\frac{1}{\,\sqrt{U_{n}}\,}$.</span>
+Let $X_{1},\ldots,X_{n}\iidto\mathrm{Bernoulli}(p)$ with <span class="text-nowrap">$0<p<1$,</span> and let $U_{n}=\frac{1}{n}\sum_{i=1}^{n}X_{i}$. Find the limiting distribution of <span class="text-nowrap">$\frac{1}{\sqrt{U_{n}}}$.</span>
 </div>
 
-由 WLLN 可知 $U\_{n}=\frac{1}{\,n\,}\sum\_{i=1}^{n}X\_{i}\pconv p$ 成立，其中 $X\_{i}$ 服從[伯努利分配](/lecture-notes/bernoulli-trials-and-distribution/#def-bernoulli)，又由 CMT 可令 $g(x)=\frac{1}{\,\sqrt{x}\,}$ 在 $x=p$ 上連續，則可知
+由 WLLN 可知 $U\_{n}=\frac{1}{n}\sum\_{i=1}^{n}X\_{i}\pconv p$ 成立，其中 $X\_{i}$ 服從[伯努利分配](/lecture-notes/bernoulli-trials-and-distribution/#def-bernoulli)，又由 CMT 可令 $g(x)=\frac{1}{\sqrt{x}}$ 在 $x=p$ 上連續，則可知
 
 $$
-g(U_{n})=\frac{1}{\,\sqrt{U_{n}}\,}\pconv\frac{1}{\,\sqrt{p}\,}
+g(U_{n})=\frac{1}{\sqrt{U_{n}}}\pconv\frac{1}{\sqrt{p}}
 $$
 
 此即
 
 $$
-\frac{1}{\,\sqrt{U_{n}}\,}\dconv Y\equiv\frac{1}{\,\sqrt{p}\,}
+\frac{1}{\sqrt{U_{n}}}\dconv Y\equiv\frac{1}{\sqrt{p}}
 $$
 
 </div>
@@ -771,11 +771,11 @@ $$
 
 [Theorem 5.10](#thm-pconv-related) 把機率收斂由單一序列推廣到兩個序列之間的運算，三款結果分別處理線性組合、乘積與連續函數轉換，其中第三款就是連續映射定理。三款證明的共同基礎是同一個集合包含關係，也就是兩項的和偏離其極限之和超過 $a+b$ 時，兩項之中至少有一項各自偏離超過 $a$ 或 <span class="text-nowrap">$b$。</span>有了這個包含關係，機率對聯集的上界就把一個難以直接處理的事件，換成兩個已知趨於零的事件之和。
 
-由這三款還可以再往下推。第 (1) 款取 $a=1$ 與 $b=-1$ 即得 $X\_{n}-Y\_{n}\pconv c-d$ 這一性質；連續映射定理取 $g(x)=\frac{1}{\,x\,}$ 得 $\frac{1}{\,Y\_{n}\,}\pconv\frac{1}{\,d\,}$ 這個結果，再搭配第 (2) 款便得到商的結果 $\frac{\,X\_{n}\,}{Y\_{n}}\pconv\frac{c}{\,d\,}$ 成立，其中 <span class="text-nowrap">$d\neq0$。</span>也就是說，四則運算在機率收斂之下都可以逐項處理。
+由這三款還可以再往下推。第 (1) 款取 $a=1$ 與 $b=-1$ 即得 $X\_{n}-Y\_{n}\pconv c-d$ 這一性質；連續映射定理取 $g(x)=\frac{1}{x}$ 得 $\frac{1}{Y\_{n}}\pconv\frac{1}{d}$ 這個結果，再搭配第 (2) 款便得到商的結果 $\frac{X\_{n}}{Y\_{n}}\pconv\frac{c}{d}$ 成立，其中 <span class="text-nowrap">$d\neq0$。</span>也就是說，四則運算在機率收斂之下都可以逐項處理。
 
-[Example 5.27](#ex-s-squared-consistency-general) 把樣本變異數寫成 $\frac{n}{\,n-1\,}\bigl(\frac{1}{\,n\,}\sum X\_{i}^{2}-\overline{X}^{2}\bigr)$ 這個形式，弱大數法則處理兩個樣本動差，連續映射定理處理 $\overline{X}^{2}$ 這一項，兩者合起來得到 <span class="text-nowrap">$S^{2}\pconv\sigma^{2}$。</span>與先前以動差母函數處理的版本相比，這一題完全沒有用到常態假設，結果卻相同；再取一次平方根，還得到 $S\pconv\sigma$ 這個在後續推論中很常用的結果。
+[Example 5.27](#ex-s-squared-consistency-general) 把樣本變異數寫成 $\frac{n}{n-1}\bigl(\frac{1}{n}\sum X\_{i}^{2}-\overline{X}^{2}\bigr)$ 這個形式，弱大數法則處理兩個樣本動差，連續映射定理處理 $\overline{X}^{2}$ 這一項，兩者合起來得到 <span class="text-nowrap">$S^{2}\pconv\sigma^{2}$。</span>與先前以動差母函數處理的版本相比，這一題完全沒有用到常態假設，結果卻相同；再取一次平方根，還得到 $S\pconv\sigma$ 這個在後續推論中很常用的結果。
 
-[Example 5.28](#ex-symmetric-density-moments) 與 [Example 5.29](#ex-bernoulli-inverse-square-root) 則示範這兩條定理如何分工。前者的第一小題要的是極限分配，因此用中央極限定理，對稱性讓 <span class="text-nowrap">$\mathbb{E}(X^{3})=0$，</span>變異數則化為六階原動差 <span class="text-nowrap">$\mathbb{E}(X^{6})$；</span>第二小題要的是機率極限，因此用弱大數法則求出三個樣本動差的極限，再以連續映射定理處理平方項。後者的作法相同，$U\_{n}\pconv p$ 之後取 <span class="text-nowrap">$g(x)=\frac{1}{\,\sqrt{x}\,}$，</span>得到的極限是一個退化隨機變數，因此收斂到常數 $\frac{1}{\,\sqrt{p}\,}$ 這件事，同時也是分配收斂。
+[Example 5.28](#ex-symmetric-density-moments) 與 [Example 5.29](#ex-bernoulli-inverse-square-root) 則示範這兩條定理如何分工。前者的第一小題要的是極限分配，因此用中央極限定理，對稱性讓 <span class="text-nowrap">$\mathbb{E}(X^{3})=0$，</span>變異數則化為六階原動差 <span class="text-nowrap">$\mathbb{E}(X^{6})$；</span>第二小題要的是機率極限，因此用弱大數法則求出三個樣本動差的極限，再以連續映射定理處理平方項。後者的作法相同，$U\_{n}\pconv p$ 之後取 <span class="text-nowrap">$g(x)=\frac{1}{\sqrt{x}}$，</span>得到的極限是一個退化隨機變數，因此收斂到常數 $\frac{1}{\sqrt{p}}$ 這件事，同時也是分配收斂。
 
 以上各款都是針對機率收斂而生的。如果把分配收斂一併考慮進來，這些運算的結果將稍有變化，[下一篇](/lecture-notes/slutsky-and-delta-method/)的史拉斯基定理處理的正是這件事，其後並由此發展出 Delta 法。
 

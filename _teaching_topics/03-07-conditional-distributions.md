@@ -25,7 +25,7 @@ excerpt: "固定隨機向量中部分變數的取值後，其餘變數所服從�
 若 $Y$ 的 marginal pmf 為 <span class="text-nowrap">$p_{\sssig Y}(y)$，</span>則
 
 $$
-p_{\sssig X\mid Y}(x\mid y)=\frac{\,p_{\sssig XY}(x,y)\,}{p_{\sssig Y}(y)}
+p_{\sssig X\mid Y}(x\mid y)=\frac{p_{\sssig XY}(x,y)}{p_{\sssig Y}(y)}
 $$
 
 為 **$X$ 給定 $Y=y$ 下的條件[機率質量函數](/lecture-notes/random-variables-and-pmf/#def-pmf) <span lang="en">(conditional pmf of $X$ given $Y=y$)</span>**。
@@ -33,7 +33,7 @@ $$
 若 $X$ 的 marginal pmf 為 <span class="text-nowrap">$p_{\sssig X}(x)$，</span>則
 
 $$
-p_{\sssig Y\mid X}(y\mid x)=\frac{\,p_{\sssig XY}(x,y)\,}{p_{\sssig X}(x)}
+p_{\sssig Y\mid X}(y\mid x)=\frac{p_{\sssig XY}(x,y)}{p_{\sssig X}(x)}
 $$
 
 為 **$Y$ 給定 $X=x$ 下的條件機率質量函數 <span lang="en">(conditional pmf of $Y$ given $X=x$)</span>**。
@@ -54,7 +54,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-p_{\sssig Y\mid X}(y\mid x)=\mathbb{P}(Y=y\mid X=x)=\frac{\,\mathbb{P}(X=x,Y=y)\,}{\mathbb{P}(X=x)}
+p_{\sssig Y\mid X}(y\mid x)=\mathbb{P}(Y=y\mid X=x)=\frac{\mathbb{P}(X=x,Y=y)}{\mathbb{P}(X=x)}
 $$
 
 </div>
@@ -63,7 +63,7 @@ $$
 $$
 \begin{aligned}
 p_{\sssig Y\mid X}(y\mid x)&=\mathbb{P}(Y=y\mid X=x)\\[0.45em]
-&=\frac{\,\mathbb{P}(X=x,Y=y)\,}{\mathbb{P}(X=x)}
+&=\frac{\mathbb{P}(X=x,Y=y)}{\mathbb{P}(X=x)}
 \end{aligned}
 $$
 
@@ -106,7 +106,7 @@ $$
 若 $Y$ 的 marginal pdf 為 <span class="text-nowrap">$f_{\sssig Y}(y)$，</span>則
 
 $$
-f_{\sssig X\mid Y}(x\mid y)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}
+f_{\sssig X\mid Y}(x\mid y)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}
 $$
 
 為 **$X$ 給定 $Y=y$ 下的條件[機率密度函數](/lecture-notes/probability-density-functions/#def-pdf) <span lang="en">(conditional pdf of $X$ given $Y=y$)</span>**。
@@ -114,7 +114,7 @@ $$
 若 $X$ 的 marginal pdf 為 <span class="text-nowrap">$f_{\sssig X}(x)$，</span>則
 
 $$
-f_{\sssig Y\mid X}(y\mid x)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig X}(x)}
+f_{\sssig Y\mid X}(y\mid x)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig X}(x)}
 $$
 
 為 **$Y$ 給定 $X=x$ 下的條件機率密度函數 <span lang="en">(conditional pdf of $Y$ given $X=x$)</span>**。

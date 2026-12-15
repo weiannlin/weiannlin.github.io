@@ -231,7 +231,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X=0)&=p_{\sssig X}(0)=\mathbb{E}\bigl[p_{\sssig X\mid N}(0\mid N)\bigr]=\sum_{n=0}^{\infty}p_{\sssig X\mid N}(0\mid n)\,p_{\sssig N}(n)\\[0.45em]
-&=\sum_{n=0}^{\infty}\binom{n}{0}p^{0}(1-p)^{n-0}\cdot\frac{\,e^{-\lambda}\lambda^{n}\,}{n!}=e^{-\lambda}\sum_{n=0}^{\infty}\frac{\bigl[\lambda(1-p)\bigr]^{n}}{n!}\\[0.45em]
+&=\sum_{n=0}^{\infty}\binom{n}{0}\,p^{0}(1-p)^{n-0}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}=e^{-\lambda}\sum_{n=0}^{\infty}\frac{\bigl[\lambda(1-p)\bigr]^{n}}{n!}\\[0.45em]
 &=e^{-\lambda}\cdot e^{\lambda(1-p)}=e^{-\lambda p}
 \end{aligned}
 $$
@@ -243,7 +243,7 @@ $$
 \begin{aligned}
 \mathbb{P}(X=0)&=p_{\sssig X}(0)=\mathbb{E}\bigl[p_{\sssig X\mid N}(0\mid N)\bigr]\\[0.45em]
 &=\sum_{n=0}^{\infty}p_{\sssig X\mid N}(0\mid n)\,p_{\sssig N}(n)\\[0.45em]
-&=\sum_{n=0}^{\infty}\binom{n}{0}p^{0}(1-p)^{n-0}\cdot\frac{\,e^{-\lambda}\lambda^{n}\,}{n!}\\[0.45em]
+&=\sum_{n=0}^{\infty}\binom{n}{0}\,p^{0}(1-p)^{n-0}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.45em]
 &=e^{-\lambda}\sum_{n=0}^{\infty}\frac{\bigl[\lambda(1-p)\bigr]^{n}}{n!}\\[0.45em]
 &=e^{-\lambda}\cdot e^{\lambda(1-p)}=e^{-\lambda p}
 \end{aligned}
@@ -258,7 +258,7 @@ $$
 
 $$
 \begin{aligned}
-p_{\sssig X}(x)&=\mathbb{E}\bigl[p_{\sssig X\mid N}(x\mid N)\bigr]=\sum_{n=x}^{\infty}\binom{n}{x}p^{x}(1-p)^{n-x}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.45em]
+p_{\sssig X}(x)&=\mathbb{E}\bigl[p_{\sssig X\mid N}(x\mid N)\bigr]=\sum_{n=x}^{\infty}\binom{n}{x}\,p^{x}(1-p)^{n-x}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.45em]
 &=\sum_{n=x}^{\infty}\frac{n!}{x!(n-x)!}\cdot p^{x}(1-p)^{n-x}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.2em]
 &\qquad\qquad\bigl[\,\text{令}\ t=n-x\ \Longleftrightarrow\ n=t+x\,\bigr]\\[0.45em]
 &=\sum_{t=0}^{\infty}\frac{e^{-\lambda}\lambda^{t+x}}{x!\,t!}p^{x}(1-p)^{t}=\frac{e^{-\lambda}(\lambda p)^{x}}{x!}\sum_{t=0}^{\infty}\frac{\bigl[\lambda(1-p)\bigr]^{t}}{t!}\\[0.45em]
@@ -272,7 +272,7 @@ $$
 $$
 \begin{aligned}
 p_{\sssig X}(x)&=\mathbb{E}\bigl[p_{\sssig X\mid N}(x\mid N)\bigr]\\[0.45em]
-&=\sum_{n=x}^{\infty}\binom{n}{x}p^{x}(1-p)^{n-x}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.45em]
+&=\sum_{n=x}^{\infty}\binom{n}{x}\,p^{x}(1-p)^{n-x}\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.45em]
 &=\sum_{n=x}^{\infty}\frac{n!}{x!(n-x)!}\cdot p^{x}(1-p)^{n-x}\\[0.2em]
 &\qquad\cdot\frac{e^{-\lambda}\lambda^{n}}{n!}\\[0.2em]
 &\quad \bigl[\,\text{令}\ t=n-x\ \Longleftrightarrow\ n=t+x\,\bigr]\\[0.45em]
@@ -336,7 +336,7 @@ $$
 Let $Y,X_1,X_2,\ldots$ be mutually independent random variables such that $Y$ has pmf
 
 $$
-\mathbb{P}(Y=n)=\frac{\,e^{-\lambda}\lambda^{n}\,}{n!},\ n=0,1,2,\ldots
+\mathbb{P}(Y=n)=\frac{e^{-\lambda}\lambda^{n}}{n!},\ n=0,1,2,\ldots
 $$
 
 and $X_1,X_2,\ldots$ have common pmf
@@ -415,7 +415,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[\,\phi(t,Y)\,\bigr]&=\mathbb{E}\Bigl(\bigl[\,pe^{t}+(1-p)\,\bigr]^{Y}\Bigr)=\sum_{y=0}^{\infty}\bigl[\,pe^{t}+(1-p)\,\bigr]^{y}\,\frac{\,e^{-\lambda}\lambda^{y}\,}{y!}\\[0.45em]
+\mathbb{E}\bigl[\,\phi(t,Y)\,\bigr]&=\mathbb{E}\Bigl(\bigl[\,pe^{t}+(1-p)\,\bigr]^{Y}\Bigr)=\sum_{y=0}^{\infty}\bigl[\,pe^{t}+(1-p)\,\bigr]^{y}\,\frac{e^{-\lambda}\lambda^{y}}{y!}\\[0.45em]
 &=e^{-\lambda}\sum_{y=0}^{\infty}\frac{\bigl(\lambda\,\bigl[\,pe^{t}+(1-p)\,\bigr]\bigr)^{y}}{y!}=e^{\lambda p(e^{t}-1)},\ t\in\mathbb{R}
 \end{aligned}
 $$
@@ -426,7 +426,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\,\phi(t,Y)\,\bigr]&=\mathbb{E}\Bigl(\bigl[\,pe^{t}+(1-p)\,\bigr]^{Y}\Bigr)\\[0.45em]
-&=\sum_{y=0}^{\infty}\bigl[\,pe^{t}+(1-p)\,\bigr]^{y}\,\frac{\,e^{-\lambda}\lambda^{y}\,}{y!}\\[0.45em]
+&=\sum_{y=0}^{\infty}\bigl[\,pe^{t}+(1-p)\,\bigr]^{y}\,\frac{e^{-\lambda}\lambda^{y}}{y!}\\[0.45em]
 &=e^{-\lambda}\sum_{y=0}^{\infty}\frac{\bigl(\lambda\,\bigl[\,pe^{t}+(1-p)\,\bigr]\bigr)^{y}}{y!}\\[0.45em]
 &=e^{\lambda p(e^{t}-1)},\ t\in\mathbb{R}
 \end{aligned}
@@ -513,7 +513,7 @@ $$
 則所求為
 
 $$
-\mathbb{P}(S_{\sssig T}=a+b)=\frac{a}{\,a+b\,}
+\mathbb{P}(S_{\sssig T}=a+b)=\frac{a}{a+b}
 $$
 
 </div>
@@ -748,7 +748,7 @@ $$
 反之，在 [Example 3.33](#ex-gambler-ruin-fair-coin) 的公平賭局下，一旦求得
 
 $$
-\mathbb{P}(S_{\sssig T}=a+b)=\frac{a}{\,a+b\,}
+\mathbb{P}(S_{\sssig T}=a+b)=\frac{a}{a+b}
 $$
 
 便可利用沃德等式的變異數公式反推期望停止時間 <span class="text-nowrap">$\mathbb{E}(T)$，</span>作法如下:
@@ -756,7 +756,7 @@ $$
 <div class="topic-proof" markdown="1">
 **Proof.**
 
-由 [Example 3.33](#ex-gambler-ruin-fair-coin) 已知 $\mathbb{P}(S_{\sssig T}=a+b)$ $=$ $\frac{a}{\,a+b\,}$ 及 $\mathbb{E}(S_{\sssig T})=a$
+由 [Example 3.33](#ex-gambler-ruin-fair-coin) 已知 $\mathbb{P}(S_{\sssig T}=a+b)$ $=$ $\frac{a}{a+b}$ 及 $\mathbb{E}(S_{\sssig T})=a$
 
 且因 $S_{\sssig T}$ 只可能是 $0$ 或 <span class="text-nowrap">$a+b$，</span>故知
 
@@ -766,7 +766,7 @@ $$
 \begin{aligned}
 \mathrm{Var}(S_{\sssig T})&=\mathbb{E}(S_{\sssig T}^{2})-\bigl[\mathbb{E}(S_{\sssig T})\bigr]^{2}\\[0.45em]
 &=\Bigl[0^{2}\,\mathbb{P}(S_{\sssig T}=0)+(a+b)^{2}\,\mathbb{P}(S_{\sssig T}=a+b)\Bigr]-a^{2}\\[0.45em]
-&=(a+b)^{2}\times\frac{a}{\,a+b\,}-a^{2}=a\,(a+b)-a^{2}=ab
+&=(a+b)^{2}\times\frac{a}{a+b}-a^{2}=a\,(a+b)-a^{2}=ab
 \end{aligned}
 $$
 
@@ -778,7 +778,7 @@ $$
 \mathrm{Var}(S_{\sssig T})&=\mathbb{E}(S_{\sssig T}^{2})-\bigl[\mathbb{E}(S_{\sssig T})\bigr]^{2}\\[0.45em]
 &=\Bigl[0^{2}\,\mathbb{P}(S_{\sssig T}=0)\\[0.2em]
 &\qquad+(a+b)^{2}\,\mathbb{P}(S_{\sssig T}=a+b)\Bigr]-a^{2}\\[0.45em]
-&=(a+b)^{2}\times\frac{a}{\,a+b\,}-a^{2}\\[0.45em]
+&=(a+b)^{2}\times\frac{a}{a+b}-a^{2}\\[0.45em]
 &=a\,(a+b)-a^{2}=ab
 \end{aligned}
 $$
@@ -792,7 +792,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(S_{\sssig T})&=\mathrm{Var}(X_i)\,\mathbb{E}(T)+\bigl[\mathbb{E}(X_i)\bigr]^{2}\,\mathrm{Var}(T)\\[0.45em]
-&=\mathrm{Var}(X)\,\mathbb{E}(T)\qquad\therefore\, \mathbb{E}(T)=\frac{\,\mathrm{Var}(S_{\sssig T})\,}{\mathrm{Var}(X)}=\frac{ab}{\,\mathrm{Var}(X)\,}
+&=\mathrm{Var}(X)\,\mathbb{E}(T)\qquad\therefore\, \mathbb{E}(T)=\frac{\mathrm{Var}(S_{\sssig T})}{\mathrm{Var}(X)}=\frac{ab}{\mathrm{Var}(X)}
 \end{aligned}
 $$
 
@@ -804,7 +804,7 @@ $$
 \mathrm{Var}(S_{\sssig T})&=\mathrm{Var}(X_i)\,\mathbb{E}(T)\\[0.2em]
 &\qquad+\bigl[\mathbb{E}(X_i)\bigr]^{2}\,\mathrm{Var}(T)\\[0.45em]
 &=\mathrm{Var}(X)\,\mathbb{E}(T)\\[0.4em]
-&\qquad\therefore\, \mathbb{E}(T)=\frac{\,\mathrm{Var}(S_{\sssig T})\,}{\mathrm{Var}(X)}=\frac{ab}{\,\mathrm{Var}(X)\,}
+&\qquad\therefore\, \mathbb{E}(T)=\frac{\mathrm{Var}(S_{\sssig T})}{\mathrm{Var}(X)}=\frac{ab}{\mathrm{Var}(X)}
 \end{aligned}
 $$
 
@@ -825,7 +825,7 @@ $$
 
 [Example 3.31](#ex-store-laptop-purchases) 是沃德等式最直接的用法。每日進入商店的人數為卜瓦松分配，每位顧客購買 laptop PC 之數量則為 <span class="text-nowrap">$\mathrm{Ber}(p)$，</span>兩者合起來得到 $\mathbb{E}(X)=\lambda p$ 與 <span class="text-nowrap">$\operatorname{SD}(X)=\sqrt{\lambda p}$；</span>再以[全機率定理](/lecture-notes/conditional-law-of-total-probability/#thm-law-of-total-prob-r-v)把條件 pmf 依 $N$ 的機率加權，可得 $\mathbb{P}(X=0)$ $=$ $e^{-\lambda p}$ 以及 <span class="text-nowrap">$X\sim\mathrm{Poi}(\lambda p)$。</span>這裡的加總起點之所以是 $x$ 而非 <span class="text-nowrap">$0$，</span>是因為在固定 $X=x$ 之後，$n$ 不可能小於 <span class="text-nowrap">$x$。</span>[Example 3.32](#ex-poisson-random-sum) 改用另一種做法。先求出給定 $Y=y$ 之下的 $\phi(t,y)$ $=$ $\bigl[\,pe^{t}+(1-p)\,\bigr]^{y}$ 這條式子，再對 $Y$ 取一次期望值，得到 <span class="text-nowrap">$e^{\lambda p(e^{t}-1)}$，</span>正是同一個分配的 mgf。
 
-[Example 3.33](#ex-gambler-ruin-fair-coin) 與 [Example 3.34](#ex-gambler-ruin-biased) 是同一個賭徒破產問題的兩種版本。公平賭局之下每回合的資產增量期望值為 <span class="text-nowrap">$0$，</span>沃德等式因而給出 <span class="text-nowrap">$\mathbb{E}(S_{\sssig T})=a$，</span>再配合 $S_{\sssig T}$ 只有 $0$ 與 $a+b$ 兩種取值，即得 $\mathbb{P}(S_{\sssig T}=a+b)$ $=$ <span class="text-nowrap">$\frac{a}{\,a+b\,}$。</span>不公平賭局之下沒有這個設定可用，$\mathbb{E}(T)$ 無法迴避，故改由 $p_{\sssig i}$ $=$ $p\,p_{\sssig i+1}+q\,p_{\sssig i-1}$ 這條關係式逐項相減、再以等比級數求和，得到 $p\neq\frac{1}{2}$ 與 $p=\frac{1}{2}$ 兩種情形的答案。反過來說，公平賭局的版本一旦知道了破產機率，也可以由變異數倒推出 $\mathbb{E}(T)$ $=$ <span class="text-nowrap">$\frac{ab}{\,\mathrm{Var}(X)\,}$。</span>
+[Example 3.33](#ex-gambler-ruin-fair-coin) 與 [Example 3.34](#ex-gambler-ruin-biased) 是同一個賭徒破產問題的兩種版本。公平賭局之下每回合的資產增量期望值為 <span class="text-nowrap">$0$，</span>沃德等式因而給出 <span class="text-nowrap">$\mathbb{E}(S_{\sssig T})=a$，</span>再配合 $S_{\sssig T}$ 只有 $0$ 與 $a+b$ 兩種取值，即得 $\mathbb{P}(S_{\sssig T}=a+b)$ $=$ <span class="text-nowrap">$\frac{a}{a+b}$。</span>不公平賭局之下沒有這個設定可用，$\mathbb{E}(T)$ 無法迴避，故改由 $p_{\sssig i}$ $=$ $p\,p_{\sssig i+1}+q\,p_{\sssig i-1}$ 這條關係式逐項相減、再以等比級數求和，得到 $p\neq\frac{1}{2}$ 與 $p=\frac{1}{2}$ 兩種情形的答案。反過來說，公平賭局的版本一旦知道了破產機率，也可以由變異數倒推出 $\mathbb{E}(T)$ $=$ <span class="text-nowrap">$\frac{ab}{\mathrm{Var}(X)}$。</span>
 
 至此，所有「給定條件下」的情形都已看過。[下一篇](/lecture-notes/cross-moments-joint-mgf/)轉而處理兩個隨機變數共同變化的情況，由交叉動差與[聯合動差母函數](/lecture-notes/cross-moments-joint-mgf/#def-joint-mgf)談起。
 

@@ -29,7 +29,7 @@ $$
 f_{\sssig XY}(x,y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{6}{\,5\,}\bigl(x+y^{2}\bigr), & 0<x<1,\ 0<y<1\\[0.8em]
+\dfrac{6}{5}\bigl(x+y^{2}\bigr), & 0<x<1,\ 0<y<1\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -48,7 +48,7 @@ $$
     <svg viewBox="0 0 12 12" preserveAspectRatio="none"><path d="M 6 0 L 6 6.8 C 6 9.6 7.6 11.2 11 11.2" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="topic-cases__rows">
-    <div class="topic-cases__val">$\dfrac{6}{\,5\,}\bigl(x+y^{2}\bigr),$</div>
+    <div class="topic-cases__val">$\dfrac{6}{5}\bigl(x+y^{2}\bigr),$</div>
     <div class="topic-cases__cond">$0<x<1,\ 0<y<1$</div>
     <div class="topic-cases__val">$0,$</div>
     <div class="topic-cases__cond">$\text{o.w.}$</div>
@@ -71,8 +71,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\int_{0}^{1}\frac{6}{\,5\,}\bigl(x+y^{2}\bigr)\,dy=\Bigl[\frac{6}{\,5\,}xy+\frac{2}{\,5\,}y^{3}\Bigr]_{0}^{1}\\[0.45em]
-&=\frac{6}{\,5\,}x+\frac{2}{\,5\,},\ 0<x<1
+f_{\sssig X}(x)&=\int_{0}^{1}\frac{6}{5}\bigl(x+y^{2}\bigr)\,dy=\Bigl[\frac{6}{5}xy+\frac{2}{5}y^{3}\Bigr]_{0}^{1}\\[0.45em]
+&=\frac{6}{5}x+\frac{2}{5},\ 0<x<1
 \end{aligned}
 $$
 
@@ -81,9 +81,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\int_{0}^{1}\frac{6}{\,5\,}\bigl(x+y^{2}\bigr)\,dy\\[0.45em]
-&=\Bigl[\frac{6}{\,5\,}xy+\frac{2}{\,5\,}y^{3}\Bigr]_{0}^{1}\\[0.45em]
-&=\frac{6}{\,5\,}x+\frac{2}{\,5\,},\ 0<x<1
+f_{\sssig X}(x)&=\int_{0}^{1}\frac{6}{5}\bigl(x+y^{2}\bigr)\,dy\\[0.45em]
+&=\Bigl[\frac{6}{5}xy+\frac{2}{5}y^{3}\Bigr]_{0}^{1}\\[0.45em]
+&=\frac{6}{5}x+\frac{2}{5},\ 0<x<1
 \end{aligned}
 $$
 
@@ -95,7 +95,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Y\mid X}(y\mid x)=\frac{\frac{6}{\,5\,}\bigl(x+y^{2}\bigr)}{\,\frac{6}{\,5\,}x+\frac{2}{\,5\,}\,}=\frac{3\bigl(x+y^{2}\bigr)}{\,3x+1\,},\ 0<x<1,\ 0<y<1
+f_{\sssig Y\mid X}(y\mid x)=\frac{\frac{6}{5}\bigl(x+y^{2}\bigr)}{\frac{6}{5}x+\frac{2}{5}}=\frac{3\bigl(x+y^{2}\bigr)}{3x+1},\ 0<x<1,\ 0<y<1
 $$
 
 </div>
@@ -103,8 +103,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y\mid X}(y\mid x)&=\frac{\frac{6}{\,5\,}\bigl(x+y^{2}\bigr)}{\,\frac{6}{\,5\,}x+\frac{2}{\,5\,}\,}\\[0.45em]
-&=\frac{3\bigl(x+y^{2}\bigr)}{\,3x+1\,},\\[0.2em]
+f_{\sssig Y\mid X}(y\mid x)&=\frac{\frac{6}{5}\bigl(x+y^{2}\bigr)}{\frac{6}{5}x+\frac{2}{5}}\\[0.45em]
+&=\frac{3\bigl(x+y^{2}\bigr)}{3x+1},\\[0.2em]
 &\quad 0<x<1,\ 0<y<1
 \end{aligned}
 $$
@@ -119,10 +119,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y\mid X=x)&=\int_{0}^{1}y\cdot\frac{3\bigl(x+y^{2}\bigr)}{3x+1}\,dy\\[0.45em]
-&=\int_{0}^{1}\Bigl[\frac{3x}{\,3x+1\,}y+\frac{3}{\,3x+1\,}y^{3}\Bigr]\,dy\\[0.45em]
-&=\Bigl[\frac{3x}{\,2(3x+1)\,}y^{2}+\frac{3}{\,4(3x+1)\,}y^{4}\Bigr]_{0}^{1}\\[0.45em]
-&=\frac{3x}{\,2(3x+1)\,}+\frac{3}{\,4(3x+1)\,}\\[0.45em]
-&=\frac{\,6x+3\,}{12x+4},\ 0<x<1
+&=\int_{0}^{1}\Bigl[\frac{3x}{3x+1}y+\frac{3}{3x+1}y^{3}\Bigr]\,dy\\[0.45em]
+&=\Bigl[\frac{3x}{2(3x+1)}y^{2}+\frac{3}{4(3x+1)}y^{4}\Bigr]_{0}^{1}\\[0.45em]
+&=\frac{3x}{2(3x+1)}+\frac{3}{4(3x+1)}\\[0.45em]
+&=\frac{6x+3}{12x+4},\ 0<x<1
 \end{aligned}
 $$
 
@@ -132,10 +132,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y\mid X=x)&=\int_{0}^{1}y\cdot\frac{3\bigl(x+y^{2}\bigr)}{3x+1}\,dy\\[0.45em]
-&=\int_{0}^{1}\Bigl[\frac{3x}{\,3x+1\,}y+\frac{3}{\,3x+1\,}y^{3}\Bigr]\,dy\\[0.45em]
-&=\Bigl[\frac{3x}{\,2(3x+1)\,}y^{2}+\frac{3}{\,4(3x+1)\,}y^{4}\Bigr]_{0}^{1}\\[0.45em]
-&=\frac{3x}{\,2(3x+1)\,}+\frac{3}{\,4(3x+1)\,}\\[0.45em]
-&=\frac{\,6x+3\,}{12x+4},\ 0<x<1
+&=\int_{0}^{1}\Bigl[\frac{3x}{3x+1}y+\frac{3}{3x+1}y^{3}\Bigr]\,dy\\[0.45em]
+&=\Bigl[\frac{3x}{2(3x+1)}y^{2}+\frac{3}{4(3x+1)}y^{4}\Bigr]_{0}^{1}\\[0.45em]
+&=\frac{3x}{2(3x+1)}+\frac{3}{4(3x+1)}\\[0.45em]
+&=\frac{6x+3}{12x+4},\ 0<x<1
 \end{aligned}
 $$
 
@@ -149,8 +149,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\mathbb{E}(Y\mid X)\bigr]&=\int_{0}^{1}\mathbb{E}(Y\mid X=x)\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{0}^{1}\frac{\,6x+3\,}{12x+4}\cdot\Bigl[\frac{6}{\,5\,}x+\frac{2}{\,5\,}\Bigr]\,dx\\[0.45em]
-&=\int_{0}^{1}\Bigl[\frac{\,6x+3\,}{10}\Bigr]\,dx=\Bigl[\frac{3}{\,10\,}x^{2}+\frac{3}{\,10\,}x\Bigr]_{0}^{1}=\frac{3}{\,5\,}
+&=\int_{0}^{1}\frac{6x+3}{12x+4}\cdot\Bigl[\frac{6}{5}x+\frac{2}{5}\Bigr]\,dx\\[0.45em]
+&=\int_{0}^{1}\Bigl[\frac{6x+3}{10}\Bigr]\,dx=\Bigl[\frac{3}{10}x^{2}+\frac{3}{10}x\Bigr]_{0}^{1}=\frac{3}{5}
 \end{aligned}
 $$
 
@@ -160,9 +160,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\mathbb{E}(Y\mid X)\bigr]&=\int_{0}^{1}\mathbb{E}(Y\mid X=x)\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{0}^{1}\frac{\,6x+3\,}{12x+4}\cdot\Bigl[\frac{6}{\,5\,}x+\frac{2}{\,5\,}\Bigr]\,dx\\[0.45em]
-&=\int_{0}^{1}\Bigl[\frac{\,6x+3\,}{10}\Bigr]\,dx\\[0.45em]
-&=\Bigl[\frac{3}{\,10\,}x^{2}+\frac{3}{\,10\,}x\Bigr]_{0}^{1}=\frac{3}{\,5\,}
+&=\int_{0}^{1}\frac{6x+3}{12x+4}\cdot\Bigl[\frac{6}{5}x+\frac{2}{5}\Bigr]\,dx\\[0.45em]
+&=\int_{0}^{1}\Bigl[\frac{6x+3}{10}\Bigr]\,dx\\[0.45em]
+&=\Bigl[\frac{3}{10}x^{2}+\frac{3}{10}x\Bigr]_{0}^{1}=\frac{3}{5}
 \end{aligned}
 $$
 
@@ -174,11 +174,11 @@ $$
 <div class="topic-box__label">Example 3.22</div>
 
 <div lang="en" markdown="1">
-Suppose that $Y$ has a $\mathrm{Gamma}\bigl(\frac{\,k\,}{2},\frac{\,k\,}{2}\bigr)$ distribution with <span class="text-nowrap">$k>0$,</span> where the gamma density and the gamma function are
+Suppose that $Y$ has a $\mathrm{Gamma}\bigl(\frac{k}{2},\frac{k}{2}\bigr)$ distribution with <span class="text-nowrap">$k>0$,</span> where the gamma density and the gamma function are
 
 $$
 \begin{gathered}
-f_{\sssig Y}(y)=\frac{\,\lambda^{\alpha}\,y^{\alpha-1}\,e^{-\lambda y}\,}{\Gamma(\alpha)},\ \alpha>0,\ \lambda>0\\[0.55em]
+f_{\sssig Y}(y)=\frac{\lambda^{\alpha}\,y^{\alpha-1}e^{-\lambda y}}{\Gamma(\alpha)},\ \alpha>0,\ \lambda>0\\[0.55em]
 \Gamma(\alpha)=\int_{0}^{\infty}t^{\alpha-1}e^{-t}\,dt,\ \alpha>0
 \end{gathered}
 $$
@@ -205,11 +205,11 @@ $$
 </ol>
 </div>
 
-(1) 由 $Y\sim\mathrm{Gamma}\bigl(\frac{\,k\,}{2},\frac{\,k\,}{2}\bigr)$ 可知
+(1) 由 $Y\sim\mathrm{Gamma}\bigl(\frac{k}{2},\frac{k}{2}\bigr)$ 可知
 {: .topic-paren-item}
 
 $$
-f_{\sssig Y}(y)=\frac{\,k^{\frac{\,k\,}{2}}\,y^{\frac{\,k\,}{2}-1}\,e^{-\frac{\,k\,}{2}y}\,}{\Gamma\bigl(\frac{\,k\,}{2}\bigr)2^{\frac{\,k\,}{2}}},\ y>0
+f_{\sssig Y}(y)=\frac{k^{\frac{k}{2}}\,y^{\frac{k}{2}-1}\,e^{-\frac{k}{2}y}}{\Gamma\bigl(\frac{k}{2}\bigr)2^{\frac{k}{2}}},\ y>0
 $$
 
 又由 $X\mid(Y=y)\sim\mathcal{N}\bigl(0,\frac{1}{y}\bigr)$ 可知
@@ -218,7 +218,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X\mid Y}(x\mid y)=\frac{\sqrt{y}}{\sqrt{2\pi}}\exp\left\lbrace\frac{\,-yx^{2}\,}{2}\right\rbrace,\ x\in\mathbb{R},\ y>0
+f_{\sssig X\mid Y}(x\mid y)=\frac{\sqrt{y}}{\sqrt{2\pi}}\,\exp\left\lbrace\frac{-yx^{2}}{2}\right\rbrace,\ x\in\mathbb{R},\ y>0
 $$
 
 </div>
@@ -226,7 +226,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X\mid Y}(x\mid y)&=\frac{\sqrt{y}}{\sqrt{2\pi}}\exp\left\lbrace\frac{\,-yx^{2}\,}{2}\right\rbrace,\\[0.45em]
+f_{\sssig X\mid Y}(x\mid y)&=\frac{\sqrt{y}}{\sqrt{2\pi}}\,\exp\left\lbrace\frac{-yx^{2}}{2}\right\rbrace,\\[0.45em]
 &\quad x\in\mathbb{R},\ y>0
 \end{aligned}
 $$
@@ -241,9 +241,9 @@ $$
 $$
 \begin{aligned}
 f_{\sssig XY}(x,y)&=f_{\sssig X\mid Y}(x\mid y)\,f_{\sssig Y}(y)\\[0.45em]
-&=\frac{\,k^{\frac{\,k\,}{2}}\,y^{\frac{\,k\,}{2}-1}\,e^{-\frac{\,k\,}{2}y}\,}{\Gamma\bigl(\frac{\,k\,}{2}\bigr)2^{\frac{\,k\,}{2}}}\times\frac{\sqrt{y}}{\sqrt{2\pi}}\exp\left\lbrace\frac{\,-yx^{2}\,}{2}\right\rbrace\\[0.45em]
+&=\frac{k^{\frac{k}{2}}\,y^{\frac{k}{2}-1}\,e^{-\frac{k}{2}y}}{\Gamma\bigl(\frac{k}{2}\bigr)2^{\frac{k}{2}}}\times\frac{\sqrt{y}}{\sqrt{2\pi}}\,\exp\left\lbrace\frac{-yx^{2}}{2}\right\rbrace\\[0.45em]
 &=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\,y^{\frac{k+1}{2}-1}\\[0.2em]
-&\qquad\times\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{\,x^{2}\,}{2}\Bigr)y\right\rbrace,\ x\in\mathbb{R},\ y>0
+&\qquad\times\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{x^{2}}{2}\Bigr)y\right\rbrace,\ x\in\mathbb{R},\ y>0
 \end{aligned}
 $$
 
@@ -253,10 +253,10 @@ $$
 $$
 \begin{aligned}
 f_{\sssig XY}(x,y)&=f_{\sssig X\mid Y}(x\mid y)\,f_{\sssig Y}(y)\\[0.45em]
-&=\frac{\,k^{\frac{\,k\,}{2}}\,y^{\frac{\,k\,}{2}-1}\,e^{-\frac{\,k\,}{2}y}\,}{\Gamma\bigl(\frac{\,k\,}{2}\bigr)2^{\frac{\,k\,}{2}}}\\[0.2em]
-&\qquad\times\frac{\sqrt{y}}{\sqrt{2\pi}}\exp\left\lbrace\frac{\,-yx^{2}\,}{2}\right\rbrace\\[0.45em]
+&=\frac{k^{\frac{k}{2}}\,y^{\frac{k}{2}-1}\,e^{-\frac{k}{2}y}}{\Gamma\bigl(\frac{k}{2}\bigr)2^{\frac{k}{2}}}\\[0.2em]
+&\qquad\times\frac{\sqrt{y}}{\sqrt{2\pi}}\,\exp\left\lbrace\frac{-yx^{2}}{2}\right\rbrace\\[0.45em]
 &=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\,y^{\frac{k+1}{2}-1}\\[0.2em]
-&\qquad\times\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{\,x^{2}\,}{2}\Bigr)y\right\rbrace,\\[0.2em]
+&\qquad\times\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{x^{2}}{2}\Bigr)y\right\rbrace,\\[0.2em]
 &\quad x\in\mathbb{R},\ y>0
 \end{aligned}
 $$
@@ -271,8 +271,8 @@ $$
 $$
 \begin{aligned}
 f_{\sssig X}(x)&=\int_{0}^{\infty}f_{\sssig XY}(x,y)\,dy\\[0.45em]
-&=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\int_{0}^{\infty}y^{\frac{k+1}{2}-1}\,\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{\,x^{2}\,}{2}\Bigr)y\right\rbrace\,dy\\[0.45em]
-&=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\,\frac{\Gamma\bigl(\frac{k+1}{2}\bigr)}{\bigl(\frac{k}{2}+\frac{\,x^{2}\,}{2}\bigr)^{\frac{k+1}{2}}}\\[0.45em]
+&=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\int_{0}^{\infty}y^{\frac{k+1}{2}-1}\,\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{x^{2}}{2}\Bigr)y\right\rbrace\,dy\\[0.45em]
+&=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\,\frac{\Gamma\bigl(\frac{k+1}{2}\bigr)}{\bigl(\frac{k}{2}+\frac{x^{2}}{2}\bigr)^{\frac{k+1}{2}}}\\[0.45em]
 &=\frac{\Gamma\bigl(\frac{k+1}{2}\bigr)}{\sqrt{\pi k}\,\Gamma\bigl(\frac{k}{2}\bigr)}\frac{1}{\bigl(1+\frac{x^{2}}{k}\bigr)^{\frac{k+1}{2}}},\ x\in\mathbb{R}
 \end{aligned}
 $$
@@ -284,8 +284,8 @@ $$
 \begin{aligned}
 f_{\sssig X}(x)&=\int_{0}^{\infty}f_{\sssig XY}(x,y)\,dy\\[0.45em]
 &=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\int_{0}^{\infty}y^{\frac{k+1}{2}-1}\\[0.2em]
-&\qquad\times\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{\,x^{2}\,}{2}\Bigr)y\right\rbrace\,dy\\[0.45em]
-&=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\,\frac{\Gamma\bigl(\frac{k+1}{2}\bigr)}{\bigl(\frac{k}{2}+\frac{\,x^{2}\,}{2}\bigr)^{\frac{k+1}{2}}}\\[0.45em]
+&\qquad\times\exp\left\lbrace-\Bigl(\frac{k}{2}+\frac{x^{2}}{2}\Bigr)y\right\rbrace\,dy\\[0.45em]
+&=\frac{k^{\frac{k}{2}}}{\Gamma\bigl(\frac{k}{2}\bigr)\sqrt{2\pi}\,2^{\frac{k}{2}}}\,\frac{\Gamma\bigl(\frac{k+1}{2}\bigr)}{\bigl(\frac{k}{2}+\frac{x^{2}}{2}\bigr)^{\frac{k+1}{2}}}\\[0.45em]
 &=\frac{\Gamma\bigl(\frac{k+1}{2}\bigr)}{\sqrt{\pi k}\,\Gamma\bigl(\frac{k}{2}\bigr)}\frac{1}{\bigl(1+\frac{x^{2}}{k}\bigr)^{\frac{k+1}{2}}},\ x\in\mathbb{R}
 \end{aligned}
 $$
@@ -298,7 +298,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\frac{1}{\sqrt{\pi}\,\Gamma\bigl(\frac{1}{2}\bigr)}\frac{1}{\,1+x^{2}\,}=\frac{1}{\,\pi\bigl(1+x^{2}\bigr)\,},\ x\in\mathbb{R}
+f_{\sssig X}(x)=\frac{1}{\sqrt{\pi}\,\Gamma\bigl(\frac{1}{2}\bigr)}\frac{1}{1+x^{2}}=\frac{1}{\pi\bigl(1+x^{2}\bigr)},\ x\in\mathbb{R}
 $$
 
 </div>
@@ -306,8 +306,8 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\frac{1}{\sqrt{\pi}\,\Gamma\bigl(\frac{1}{2}\bigr)}\frac{1}{\,1+x^{2}\,}\\[0.45em]
-&=\frac{1}{\,\pi\bigl(1+x^{2}\bigr)\,},\ x\in\mathbb{R}
+f_{\sssig X}(x)&=\frac{1}{\sqrt{\pi}\,\Gamma\bigl(\frac{1}{2}\bigr)}\frac{1}{1+x^{2}}\\[0.45em]
+&=\frac{1}{\pi\bigl(1+x^{2}\bigr)},\ x\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -448,7 +448,7 @@ Y=\left\lbrace
 \qquad\text{則}\qquad
 f_{\sssig Y}(y)=\left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{1}{\,3\,}, & y=1,2,3\\[0.8em]
+\dfrac{1}{3}, & y=1,2,3\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -468,7 +468,7 @@ Y=\left\lbrace
 \right.\\[0.9em]
 \text{則}\ f_{\sssig Y}(y)=\left\lbrace
 \begin{array}{c@{}l}
-\dfrac{1}{\,3\,}, & y=1,2,3\\[0.8em]
+\dfrac{1}{3}, & y=1,2,3\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -508,9 +508,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\mathbb{E}\bigl[\mathbb{E}(X\mid Y)\bigr]=\sum_{y=1}^{3}\mathbb{E}(X\mid Y=y)\times f_{\sssig Y}(y)\\[0.45em]
-&=2\times\frac{1}{\,3\,}+\mathbb{E}(X+3)\times\frac{1}{\,3\,}+\mathbb{E}(X+5)\times\frac{1}{\,3\,}\\[0.45em]
-&=\frac{2}{\,3\,}+\bigl[\mathbb{E}(X)+3\bigr]\times\frac{1}{\,3\,}+\bigl[\mathbb{E}(X)+5\bigr]\times\frac{1}{\,3\,}\\[0.45em]
-&=\frac{2}{\,3\,}\mathbb{E}(X)+\frac{\,10\,}{3}
+&=2\times\frac{1}{3}+\mathbb{E}(X+3)\times\frac{1}{3}+\mathbb{E}(X+5)\times\frac{1}{3}\\[0.45em]
+&=\frac{2}{3}+\bigl[\mathbb{E}(X)+3\bigr]\times\frac{1}{3}+\bigl[\mathbb{E}(X)+5\bigr]\times\frac{1}{3}\\[0.45em]
+&=\frac{2}{3}\mathbb{E}(X)+\frac{10}{3}
 \end{aligned}
 $$
 
@@ -521,11 +521,11 @@ $$
 \begin{aligned}
 \mathbb{E}(X)&=\mathbb{E}\bigl[\mathbb{E}(X\mid Y)\bigr]\\[0.45em]
 &=\sum_{y=1}^{3}\mathbb{E}(X\mid Y=y)\times f_{\sssig Y}(y)\\[0.45em]
-&=2\times\frac{1}{\,3\,}+\mathbb{E}(X+3)\times\frac{1}{\,3\,}\\[0.2em]
-&\qquad+\mathbb{E}(X+5)\times\frac{1}{\,3\,}\\[0.45em]
-&=\frac{2}{\,3\,}+\bigl[\mathbb{E}(X)+3\bigr]\times\frac{1}{\,3\,}\\[0.2em]
-&\qquad+\bigl[\mathbb{E}(X)+5\bigr]\times\frac{1}{\,3\,}\\[0.45em]
-&=\frac{2}{\,3\,}\mathbb{E}(X)+\frac{\,10\,}{3}
+&=2\times\frac{1}{3}+\mathbb{E}(X+3)\times\frac{1}{3}\\[0.2em]
+&\qquad+\mathbb{E}(X+5)\times\frac{1}{3}\\[0.45em]
+&=\frac{2}{3}+\bigl[\mathbb{E}(X)+3\bigr]\times\frac{1}{3}\\[0.2em]
+&\qquad+\bigl[\mathbb{E}(X)+5\bigr]\times\frac{1}{3}\\[0.45em]
+&=\frac{2}{3}\mathbb{E}(X)+\frac{10}{3}
 \end{aligned}
 $$
 
@@ -596,7 +596,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X=1)=\frac{1}{\,4\,},\ \mathbb{P}(X=2)=\frac{1}{\,8\,},\ \mathbb{P}(X=3)=\frac{1}{\,8\,},\ \mathbb{P}(X=4)=\frac{1}{\,2\,}
+\mathbb{P}(X=1)=\frac{1}{4},\ \mathbb{P}(X=2)=\frac{1}{8},\ \mathbb{P}(X=3)=\frac{1}{8},\ \mathbb{P}(X=4)=\frac{1}{2}
 $$
 
 </div>
@@ -604,8 +604,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}(X=1)=\frac{1}{\,4\,},\ \mathbb{P}(X=2)=\frac{1}{\,8\,},\\[0.45em]
-\mathbb{P}(X=3)=\frac{1}{\,8\,},\ \mathbb{P}(X=4)=\frac{1}{\,2\,}
+\mathbb{P}(X=1)=\frac{1}{4},\ \mathbb{P}(X=2)=\frac{1}{8},\\[0.45em]
+\mathbb{P}(X=3)=\frac{1}{8},\ \mathbb{P}(X=4)=\frac{1}{2}
 \end{gathered}
 $$
 
@@ -618,8 +618,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(N)&=\mathbb{E}\bigl[\mathbb{E}(N\mid X)\bigr]=\sum_{x=1}^{4}\mathbb{E}(N\mid X=x)\,\mathbb{P}(X=x)\\[0.45em]
-&=2\times\frac{1}{\,4\,}+3\times\frac{1}{\,8\,}+\bigl[\mathbb{E}(N)+3\bigr]\times\frac{1}{\,8\,}+\bigl[\mathbb{E}(N)+1\bigr]\times\frac{1}{\,2\,}\\[0.45em]
-&=\frac{5}{\,8\,}\mathbb{E}(N)+\frac{\,14\,}{8}
+&=2\times\frac{1}{4}+3\times\frac{1}{8}+\bigl[\mathbb{E}(N)+3\bigr]\times\frac{1}{8}+\bigl[\mathbb{E}(N)+1\bigr]\times\frac{1}{2}\\[0.45em]
+&=\frac{5}{8}\mathbb{E}(N)+\frac{14}{8}
 \end{aligned}
 $$
 
@@ -630,10 +630,10 @@ $$
 \begin{aligned}
 \mathbb{E}(N)&=\mathbb{E}\bigl[\mathbb{E}(N\mid X)\bigr]\\[0.45em]
 &=\sum_{x=1}^{4}\mathbb{E}(N\mid X=x)\,\mathbb{P}(X=x)\\[0.45em]
-&=2\times\frac{1}{\,4\,}+3\times\frac{1}{\,8\,}\\[0.2em]
-&\qquad+\bigl[\mathbb{E}(N)+3\bigr]\times\frac{1}{\,8\,}\\[0.2em]
-&\qquad+\bigl[\mathbb{E}(N)+1\bigr]\times\frac{1}{\,2\,}\\[0.45em]
-&=\frac{5}{\,8\,}\mathbb{E}(N)+\frac{\,14\,}{8}
+&=2\times\frac{1}{4}+3\times\frac{1}{8}\\[0.2em]
+&\qquad+\bigl[\mathbb{E}(N)+3\bigr]\times\frac{1}{8}\\[0.2em]
+&\qquad+\bigl[\mathbb{E}(N)+1\bigr]\times\frac{1}{2}\\[0.45em]
+&=\frac{5}{8}\mathbb{E}(N)+\frac{14}{8}
 \end{aligned}
 $$
 
@@ -642,7 +642,7 @@ $$
 則所求為
 
 $$
-\mathbb{E}(N)=\frac{\,14\,}{3}
+\mathbb{E}(N)=\frac{14}{3}
 $$
 
 </div>

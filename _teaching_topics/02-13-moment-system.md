@@ -96,7 +96,7 @@ $$
 p_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{1}{\,n\,}, & x=1, 2, \ldots, n\\[0.7em]
+\dfrac{1}{n}, & x=1, 2, \ldots, n\\[0.7em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -107,7 +107,7 @@ Prove that
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\Biggl[kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1\Biggr]=\frac{\,(n+1)^{k}-1\,}{n}
+\mathbb{E}\Biggl[kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1\Biggr]=\frac{(n+1)^{k}-1}{n}
 $$
 
 </div>
@@ -116,7 +116,7 @@ $$
 $$
 \begin{aligned}
 &\mathbb{E}\Biggl[kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1\Biggr]\\[0.45em]
-&=\frac{\,(n+1)^{k}-1\,}{n}
+&=\frac{(n+1)^{k}-1}{n}
 \end{aligned}
 $$
 
@@ -129,8 +129,8 @@ $$
 
 $$
 \begin{aligned}
-kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1&=\sum_{j=1}^{k}\binom{k}{j}1^{j}X^{k-j}\\[0.45em]
-&=\sum_{j=0}^{k}\binom{k}{j}1^{j}X^{k-j}-X^{k}\\[0.45em]
+kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1&=\sum_{j=1}^{k}\binom{k}{j}\,1^{j}X^{k-j}\\[0.45em]
+&=\sum_{j=0}^{k}\binom{k}{j}\,1^{j}X^{k-j}-X^{k}\\[0.45em]
 &=(1+X)^{k}-X^{k}
 \end{aligned}
 $$
@@ -141,8 +141,8 @@ $$
 $$
 \begin{aligned}
 &kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1\\[0.45em]
-&=\sum_{j=1}^{k}\binom{k}{j}1^{j}X^{k-j}\\[0.45em]
-&=\sum_{j=0}^{k}\binom{k}{j}1^{j}X^{k-j}-X^{k}\\[0.45em]
+&=\sum_{j=1}^{k}\binom{k}{j}\,1^{j}X^{k-j}\\[0.45em]
+&=\sum_{j=0}^{k}\binom{k}{j}\,1^{j}X^{k-j}-X^{k}\\[0.45em]
 &=(1+X)^{k}-X^{k}
 \end{aligned}
 $$
@@ -179,15 +179,15 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl[(1+X)^{k}\bigr]&=\sum_{x=1}^{n}(1+x)^{k}\cdot\frac{1}{\,n\,}\\[0.45em]
-&=\frac{1}{\,n\,}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]
+\mathbb{E}\bigl[(1+X)^{k}\bigr]&=\sum_{x=1}^{n}(1+x)^{k}\cdot\frac{1}{n}\\[0.45em]
+&=\frac{1}{n}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X^{k})&=\sum_{x=1}^{n}x^{k}\cdot\frac{1}{\,n\,}\\[0.45em]
-&=\frac{1}{\,n\,}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)
+\mathbb{E}(X^{k})&=\sum_{x=1}^{n}x^{k}\cdot\frac{1}{n}\\[0.45em]
+&=\frac{1}{n}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)
 \end{aligned}
 $$
 
@@ -197,15 +197,15 @@ $$
 $$
 \begin{aligned}
 &\mathbb{E}\bigl[(1+X)^{k}\bigr]\\[0.45em]
-&=\sum_{x=1}^{n}(1+x)^{k}\cdot\frac{1}{\,n\,}\\[0.45em]
-&=\frac{1}{\,n\,}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]
+&=\sum_{x=1}^{n}(1+x)^{k}\cdot\frac{1}{n}\\[0.45em]
+&=\frac{1}{n}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X^{k})&=\sum_{x=1}^{n}x^{k}\cdot\frac{1}{\,n\,}\\[0.45em]
-&=\frac{1}{\,n\,}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)
+\mathbb{E}(X^{k})&=\sum_{x=1}^{n}x^{k}\cdot\frac{1}{n}\\[0.45em]
+&=\frac{1}{n}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)
 \end{aligned}
 $$
 
@@ -218,9 +218,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\Biggl[kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1\Biggr]&=\mathbb{E}\bigl[(1+X)^{k}\bigr]-\mathbb{E}(X^{k})\\[0.45em]
-&=\frac{1}{\,n\,}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]\\[0.2em]
-&\qquad-\frac{1}{\,n\,}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)\\[0.45em]
-&=\frac{\,(n+1)^{k}-1\,}{n}
+&=\frac{1}{n}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]\\[0.2em]
+&\qquad-\frac{1}{n}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)\\[0.45em]
+&=\frac{(n+1)^{k}-1}{n}
 \end{aligned}
 $$
 
@@ -231,9 +231,9 @@ $$
 \begin{aligned}
 &\mathbb{E}\Biggl[kX^{k-1}+\binom{k}{2}X^{k-2}+\cdots+1\Biggr]\\[0.45em]
 &=\mathbb{E}\bigl[(1+X)^{k}\bigr]-\mathbb{E}(X^{k})\\[0.45em]
-&=\frac{1}{\,n\,}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]\\[0.2em]
-&\qquad\quad-\frac{1}{\,n\,}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)\\[0.45em]
-&=\frac{\,(n+1)^{k}-1\,}{n}
+&=\frac{1}{n}\bigl[2^{k}+3^{k}+\cdots+(1+n)^{k}\bigr]\\[0.2em]
+&\qquad\quad-\frac{1}{n}\bigl(1^{k}+2^{k}+\cdots+n^{k}\bigr)\\[0.45em]
+&=\frac{(n+1)^{k}-1}{n}
 \end{aligned}
 $$
 
@@ -302,7 +302,7 @@ $$
 $$
 \begin{aligned}
 \mu_{\sssig r}^{\prime}&=\mathbb{E}(X^{r})=\mathbb{E}\Bigl[\bigl[(X-\mu_{\sssig X})+\mu_{\sssig X}\bigr]^{r}\Bigr]\\[0.45em]
-&=\mathbb{E}\left[\sum_{k=0}^{r}\binom{r}{k}(X-\mu_{\sssig X})^{k}\,\mu_{\sssig X}^{r-k}\right]\\[0.45em]
+&=\mathbb{E}\left[\sum_{k=0}^{r}\binom{r}{k}\,(X-\mu_{\sssig X})^{k}\,\mu_{\sssig X}^{r-k}\right]\\[0.45em]
 &=\sum_{k=0}^{r}\binom{r}{k}\mathbb{E}\bigl[(X-\mu_{\sssig X})^{k}\bigr]\,\mu_{\sssig X}^{r-k}=\sum_{k=0}^{r}\binom{r}{k}\mu_{\sssig k}\,\mu_{\sssig X}^{r-k}
 \end{aligned}
 $$
@@ -314,7 +314,7 @@ $$
 \begin{aligned}
 \mu_{\sssig r}^{\prime}&=\mathbb{E}(X^{r})\\[0.45em]
 &=\mathbb{E}\Bigl[\bigl[(X-\mu_{\sssig X})+\mu_{\sssig X}\bigr]^{r}\Bigr]\\[0.45em]
-&=\mathbb{E}\left[\sum_{k=0}^{r}\binom{r}{k}(X-\mu_{\sssig X})^{k}\,\mu_{\sssig X}^{r-k}\right]\\[0.45em]
+&=\mathbb{E}\left[\sum_{k=0}^{r}\binom{r}{k}\,(X-\mu_{\sssig X})^{k}\,\mu_{\sssig X}^{r-k}\right]\\[0.45em]
 &=\sum_{k=0}^{r}\binom{r}{k}\mathbb{E}\bigl[(X-\mu_{\sssig X})^{k}\bigr]\,\mu_{\sssig X}^{r-k}\\[0.45em]
 &=\sum_{k=0}^{r}\binom{r}{k}\mu_{\sssig k}\,\mu_{\sssig X}^{r-k}
 \end{aligned}
@@ -396,7 +396,7 @@ $$
 f_{\sssig X}(x)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{2}{\,x^{3}\,}, & x\geqslant1\\[0.7em]
+\dfrac{2}{x^{3}}, & x\geqslant1\\[0.7em]
 0, & \text{otherwise}
 \end{array}
 \right.
@@ -409,7 +409,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\lvert X\rvert\bigr]&=\int_{1}^{\infty}\lvert x\rvert\,f_{\sssig X}(x)\,dx=\int_{1}^{\infty}x\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{1}^{\infty}x\cdot\frac{2}{\,x^{3}\,}\,dx=2<\infty
+&=\int_{1}^{\infty}x\cdot\frac{2}{x^{3}}\,dx=2<\infty
 \end{aligned}
 $$
 
@@ -420,7 +420,7 @@ $$
 \begin{aligned}
 \mathbb{E}\bigl[\lvert X\rvert\bigr]&=\int_{1}^{\infty}\lvert x\rvert\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=\int_{1}^{\infty}x\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{1}^{\infty}x\cdot\frac{2}{\,x^{3}\,}\,dx=2<\infty
+&=\int_{1}^{\infty}x\cdot\frac{2}{x^{3}}\,dx=2<\infty
 \end{aligned}
 $$
 
@@ -433,7 +433,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[\lvert X\rvert^{2}\bigr]&=\int_{1}^{\infty}\lvert x\rvert^{2}f_{\sssig X}(x)\,dx=\int_{1}^{\infty}x^{2}f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{1}^{\infty}x^{2}\cdot\frac{2}{\,x^{3}\,}\,dx=\infty
+&=\int_{1}^{\infty}x^{2}\cdot\frac{2}{x^{3}}\,dx=\infty
 \end{aligned}
 $$
 
@@ -444,7 +444,7 @@ $$
 \begin{aligned}
 \mathbb{E}\bigl[\lvert X\rvert^{2}\bigr]&=\int_{1}^{\infty}\lvert x\rvert^{2}f_{\sssig X}(x)\,dx\\[0.45em]
 &=\int_{1}^{\infty}x^{2}f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{1}^{\infty}x^{2}\cdot\frac{2}{\,x^{3}\,}\,dx=\infty
+&=\int_{1}^{\infty}x^{2}\cdot\frac{2}{x^{3}}\,dx=\infty
 \end{aligned}
 $$
 

@@ -13,7 +13,7 @@ author_profile: false
 For two random variables with finite second moments, [stochastic independence](/lecture-notes/independent-random-variables/#def-indep-r-v) implies [mean independence](/lecture-notes/covariance/#note-mean-independence) ($\mathbb{E}(Y\mid X=x)=\mathbb{E}(Y)$ and $\mathbb{E}(X\mid Y=y)=\mathbb{E}(X)$), which in turn implies zero [covariance](/lecture-notes/covariance/#def-covariance). To see why mean independence is strictly weaker than stochastic independence, consider the radially symmetric family indexed by crater depth $\lambda\in[0,1]$ and scale $\sigma>0$:
 
 $$
-f_{\sssig XY}(x,y)=(1-\lambda)\,\phi(x;0,\sigma)\,\phi(y;0,\sigma)+\lambda\,\frac{x^{2}+y^{2}}{4\pi\sigma^{4}}e^{-\frac{x^{2}+y^{2}}{2\sigma^{2}}}
+f_{\sssig XY}(x,y)=(1-\lambda)\,\phi(x;0,\sigma)\,\phi(y;0,\sigma)+\lambda\,\frac{x^{2}+y^{2}}{4\pi\sigma^{4}}\,e^{-\frac{x^{2}+y^{2}}{2\sigma^{2}}}
 $$
 
 At $\lambda=0$, $f_{\sssig XY}$ reduces to an independent bivariate normal bell. At $\lambda=1$ (the pure volcano crater), the density vanishes at the origin $(0,0)$ and rises to a circular rim of radius $\sqrt{2}\sigma$. Integrating over $y$ yields elementary closed forms for both the side-wall [marginal pdf](/lecture-notes/marginal-probability-density-functions/#def-marginal-pdf) and the renormalized [conditional pdf](/lecture-notes/conditional-distributions/#def-conditional-pdf):

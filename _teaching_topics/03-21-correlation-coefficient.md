@@ -504,7 +504,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}U_iV_i\biggr)^{2}\leqslant\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}U_i^{2}\biggr)\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}V_i^{2}\biggr)
+\biggl(\frac{1}{n}\sum_{i=1}^{n}U_iV_i\biggr)^{2}\leqslant\biggl(\frac{1}{n}\sum_{i=1}^{n}U_i^{2}\biggr)\biggl(\frac{1}{n}\sum_{i=1}^{n}V_i^{2}\biggr)
 $$
 
 </div>
@@ -512,8 +512,8 @@ $$
 
 $$
 \begin{aligned}
-\biggl(&\frac{1}{\,n\,}\sum_{i=1}^{n}U_iV_i\biggr)^{2}\\[0.45em]
-&\leqslant\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}U_i^{2}\biggr)\biggl(\frac{1}{\,n\,}\sum_{i=1}^{n}V_i^{2}\biggr)
+\biggl(&\frac{1}{n}\sum_{i=1}^{n}U_iV_i\biggr)^{2}\\[0.45em]
+&\leqslant\biggl(\frac{1}{n}\sum_{i=1}^{n}U_i^{2}\biggr)\biggl(\frac{1}{n}\sum_{i=1}^{n}V_i^{2}\biggr)
 \end{aligned}
 $$
 
@@ -551,7 +551,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}\bigl((X,Y)=(a_i,b_i)\bigr)=\frac{1}{\,n\,},\quad i=1,\ldots,n
+\mathbb{P}\bigl((X,Y)=(a_i,b_i)\bigr)=\frac{1}{n},\quad i=1,\ldots,n
 $$
 
 </div>
@@ -559,7 +559,7 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{P}\bigl((X,Y)=(a_i,b_i)\bigr)=\frac{1}{\,n\,},\\[0.45em]
+\mathbb{P}\bigl((X,Y)=(a_i,b_i)\bigr)=\frac{1}{n},\\[0.45em]
 i=1,\ldots,n
 \end{gathered}
 $$
@@ -570,9 +570,9 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}\bigl(X^{2}\bigr)=\frac{1}{\,n\,}\bigl(a_1^{2}+\cdots+a_n^{2}\bigr),\\[0.45em]
-\mathbb{E}\bigl(Y^{2}\bigr)=\frac{1}{\,n\,}\bigl(b_1^{2}+\cdots+b_n^{2}\bigr),\\[0.45em]
-\mathbb{E}(XY)=\frac{1}{\,n\,}\bigl(a_1b_1+\cdots+a_nb_n\bigr)
+\mathbb{E}\bigl(X^{2}\bigr)=\frac{1}{n}\bigl(a_1^{2}+\cdots+a_n^{2}\bigr),\\[0.45em]
+\mathbb{E}\bigl(Y^{2}\bigr)=\frac{1}{n}\bigl(b_1^{2}+\cdots+b_n^{2}\bigr),\\[0.45em]
+\mathbb{E}(XY)=\frac{1}{n}\bigl(a_1b_1+\cdots+a_nb_n\bigr)
 \end{gathered}
 $$
 
@@ -582,8 +582,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{2}\bigr)\mathbb{E}\bigl(Y^{2}\bigr)&=\frac{1}{\,n\,}\bigl(a_1^{2}+\cdots+a_n^{2}\bigr)\,\frac{1}{\,n\,}\bigl(b_1^{2}+\cdots+b_n^{2}\bigr)\\[0.45em]
-&\geqslant\Bigl[\frac{1}{\,n\,}\bigl(a_1b_1+\cdots+a_nb_n\bigr)\Bigr]^{2}=\bigl[\mathbb{E}(XY)\bigr]^{2}
+\mathbb{E}\bigl(X^{2}\bigr)\mathbb{E}\bigl(Y^{2}\bigr)&=\frac{1}{n}\bigl(a_1^{2}+\cdots+a_n^{2}\bigr)\,\frac{1}{n}\bigl(b_1^{2}+\cdots+b_n^{2}\bigr)\\[0.45em]
+&\geqslant\Bigl[\frac{1}{n}\bigl(a_1b_1+\cdots+a_nb_n\bigr)\Bigr]^{2}=\bigl[\mathbb{E}(XY)\bigr]^{2}
 \end{aligned}
 $$
 
@@ -592,9 +592,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{2}\bigr)\mathbb{E}\bigl(Y^{2}\bigr)&=\frac{1}{\,n\,}\bigl(a_1^{2}+\cdots+a_n^{2}\bigr)\\[0.2em]
-&\qquad \frac{1}{\,n\,}\bigl(b_1^{2}+\cdots+b_n^{2}\bigr)\\[0.45em]
-&\geqslant\Bigl[\frac{1}{\,n\,}\bigl(a_1b_1+\cdots+a_nb_n\bigr)\Bigr]^{2}\\[0.2em]
+\mathbb{E}\bigl(X^{2}\bigr)\mathbb{E}\bigl(Y^{2}\bigr)&=\frac{1}{n}\bigl(a_1^{2}+\cdots+a_n^{2}\bigr)\\[0.2em]
+&\qquad \frac{1}{n}\bigl(b_1^{2}+\cdots+b_n^{2}\bigr)\\[0.45em]
+&\geqslant\Bigl[\frac{1}{n}\bigl(a_1b_1+\cdots+a_nb_n\bigr)\Bigr]^{2}\\[0.2em]
 &=\bigl[\mathbb{E}(XY)\bigr]^{2}
 \end{aligned}
 $$

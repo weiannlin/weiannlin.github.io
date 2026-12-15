@@ -15,7 +15,7 @@ excerpt: "多元常態分配下，子向量獨立若且唯若跨區塊共變異�
 
 [上一篇](/lecture-notes/multivariate-normal-distribution/)給出[多元常態分配](/lecture-notes/multivariate-normal-distribution/#def-multivariate-normal)的定義，並依序列出邊際分配、條件分配、仿射變換與二次形式四項性質。本篇處理多元常態分配之中最常被引用的兩條結果，一是分塊之間零相關與獨立的等價關係，二是對稱冪等矩陣的二次形式所服從的分配。
 
-這兩條結果所補齊的，正是先前談[卡方分配](/lecture-notes/chi-squared-distribution/#def-chi-distribution)與 $t$ 分配時直接引用而沒有證明的兩個前提，即常態母體之下樣本平均數 $\overline{X}$ 與樣本變異數 $S^{2}$ 彼此獨立，以及 $\frac{\,(n-1)S^{2}\,}{\sigma^{2}}$ 服從自由度為 $n-1$ 的卡方分配。前者由分塊獨立的充要條件得到，後者由二次形式的定理得到，兩者的關鍵都在同一個對稱冪等矩陣 $\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 身上。本篇最後另以一道階層模型的例題收尾，說明條件分配為多元常態時，邊際分配仍為多元常態，只是變異結構多疊了一層。
+這兩條結果所補齊的，正是先前談[卡方分配](/lecture-notes/chi-squared-distribution/#def-chi-distribution)與 $t$ 分配時直接引用而沒有證明的兩個前提，即常態母體之下樣本平均數 $\overline{X}$ 與樣本變異數 $S^{2}$ 彼此獨立，以及 $\frac{(n-1)S^{2}}{\sigma^{2}}$ 服從自由度為 $n-1$ 的卡方分配。前者由分塊獨立的充要條件得到，後者由二次形式的定理得到，兩者的關鍵都在同一個對稱冪等矩陣 $\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 身上。本篇最後另以一道階層模型的例題收尾，說明條件分配為多元常態時，邊際分配仍為多元常態，只是變異結構多疊了一層。
 
 ## 多元常態分配的分塊獨立
 
@@ -61,7 +61,7 @@ Let $X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2})$ (<sp
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i\indep S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i\indep S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 $$
 
 </div>
@@ -69,8 +69,8 @@ $$
 
 $$
 \begin{gathered}
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i\\[0.3em]
-\indep S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i\\[0.3em]
+\indep S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 \end{gathered}
 $$
 
@@ -97,12 +97,12 @@ $$
 
 </div>
 
-由於 $\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i$ 且 $S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ 這兩條式子，故我們可令
+由於 $\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i$ 且 $S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}$ 這兩條式子，故我們可令
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\begin{bmatrix} \frac{1}{\,n\,} & \frac{1}{\,n\,} & \cdots & \frac{1}{\,n\,}\\ 1-\frac{1}{\,n\,} & -\frac{1}{\,n\,} & \cdots & -\frac{1}{\,n\,}\\ -\frac{1}{\,n\,} & 1-\frac{1}{\,n\,} & \cdots & -\frac{1}{\,n\,}\\ \vdots & \vdots & \ddots & \vdots\\ -\frac{1}{\,n\,} & -\frac{1}{\,n\,} & \cdots & 1-\frac{1}{\,n\,} \end{bmatrix}=\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}} \end{bmatrix}=\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}
+\begin{bmatrix} \frac{1}{n} & \frac{1}{n} & \cdots & \frac{1}{n}\\ 1-\frac{1}{n} & -\frac{1}{n} & \cdots & -\frac{1}{n}\\ -\frac{1}{n} & 1-\frac{1}{n} & \cdots & -\frac{1}{n}\\ \vdots & \vdots & \ddots & \vdots\\ -\frac{1}{n} & -\frac{1}{n} & \cdots & 1-\frac{1}{n} \end{bmatrix}=\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}} \end{bmatrix}=\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}
 $$
 
 </div>
@@ -110,8 +110,8 @@ $$
 
 $$
 \begin{aligned}
-&\begin{bmatrix} \frac{1}{\,n\,} & \frac{1}{\,n\,} & \cdots & \frac{1}{\,n\,}\\ 1-\frac{1}{\,n\,} & -\frac{1}{\,n\,} & \cdots & -\frac{1}{\,n\,}\\ -\frac{1}{\,n\,} & 1-\frac{1}{\,n\,} & \cdots & -\frac{1}{\,n\,}\\ \vdots & \vdots & \ddots & \vdots\\ -\frac{1}{\,n\,} & -\frac{1}{\,n\,} & \cdots & 1-\frac{1}{\,n\,} \end{bmatrix}\\[0.55em]
-&=\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}} \end{bmatrix}=\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}
+&\begin{bmatrix} \frac{1}{n} & \frac{1}{n} & \cdots & \frac{1}{n}\\ 1-\frac{1}{n} & -\frac{1}{n} & \cdots & -\frac{1}{n}\\ -\frac{1}{n} & 1-\frac{1}{n} & \cdots & -\frac{1}{n}\\ \vdots & \vdots & \ddots & \vdots\\ -\frac{1}{n} & -\frac{1}{n} & \cdots & 1-\frac{1}{n} \end{bmatrix}\\[0.55em]
+&=\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}} \end{bmatrix}=\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}
 \end{aligned}
 $$
 
@@ -120,13 +120,13 @@ $$
 則可知
 
 $$
-\begin{bmatrix} \overline{X}\\ X_1-\overline{X}\\ X_2-\overline{X}\\ \vdots\\ X_n-\overline{X} \end{bmatrix}=\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\boldsymbol{X}
+\begin{bmatrix} \overline{X}\\ X_1-\overline{X}\\ X_2-\overline{X}\\ \vdots\\ X_n-\overline{X} \end{bmatrix}=\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\boldsymbol{X}
 $$
 
 服從多元常態分配，且期望值為
 
 $$
-\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\boldsymbol{\mu}=\begin{bmatrix} \mu\\ 0\\ \vdots\\ 0 \end{bmatrix}_{(n+1)\times 1}
+\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\boldsymbol{\mu}=\begin{bmatrix} \mu\\ 0\\ \vdots\\ 0 \end{bmatrix}_{(n+1)\times 1}
 $$
 
 [共變異數矩陣](/lecture-notes/covariance-matrix/#def-covar-matrix)為
@@ -134,7 +134,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\mathbf{\Sigma}\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}^{\mathrm{T}}=\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}} & \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}\\ (\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}(\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}} & (\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}} \end{bmatrix}
+\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\mathbf{\Sigma}\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}^{\mathrm{T}}=\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\frac{1}{n}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}} & \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}\\ (\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}(\frac{1}{n}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}} & (\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}} \end{bmatrix}
 $$
 
 </div>
@@ -142,17 +142,17 @@ $$
 
 $$
 \begin{aligned}
-&\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\mathbf{\Sigma}\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}^{\mathrm{T}}\\[0.55em]
-&=\begin{bmatrix} \begin{array}{l}\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}\\[0.15em]\quad(\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}}\end{array} & \begin{array}{l}\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}\\[0.15em]\quad(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}\end{array}\\[1.1em] \begin{array}{l}(\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}\\[0.15em]\quad(\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}}\end{array} & \begin{array}{l}(\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}\\[0.15em]\quad(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}\end{array} \end{bmatrix}
+&\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\mathbf{\Sigma}\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}^{\mathrm{T}}\\[0.55em]
+&=\begin{bmatrix} \begin{array}{l}\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}\\[0.15em]\quad(\frac{1}{n}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}}\end{array} & \begin{array}{l}\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}\\[0.15em]\quad(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}\end{array}\\[1.1em] \begin{array}{l}(\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}\\[0.15em]\quad(\frac{1}{n}\boldsymbol{1}^{\mathrm{T}})^{\mathrm{T}}\end{array} & \begin{array}{l}(\mathbb{I}_n-\mathbf{H})\mathbf{\Sigma}\\[0.15em]\quad(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}\end{array} \end{bmatrix}
 \end{aligned}
 $$
 
 </div>
 
-其中 $\mathbb{I}\_{n}-\mathbf{H}=\mathbb{I}\_{n}-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 為對稱冪等矩陣 <span lang="en">(symmetric idempotent matrix)</span> (冪等矩陣又稱自乘不變矩陣，即滿足任意正整數次方皆等於自身的方陣)，故共變異數矩陣可化簡為
+其中 $\mathbb{I}\_{n}-\mathbf{H}=\mathbb{I}\_{n}-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 為對稱冪等矩陣 <span lang="en">(symmetric idempotent matrix)</span> (冪等矩陣又稱自乘不變矩陣，即滿足任意正整數次方皆等於自身的方陣)，故共變異數矩陣可化簡為
 
 $$
-\begin{bmatrix} \frac{\,\sigma^{2}\,}{n} & \boldsymbol{0}^{\mathrm{T}}\\ \boldsymbol{0} & \sigma^{2}(\mathbb{I}_n-\mathbf{H}) \end{bmatrix}
+\begin{bmatrix} \frac{\sigma^{2}}{n} & \boldsymbol{0}^{\mathrm{T}}\\ \boldsymbol{0} & \sigma^{2}(\mathbb{I}_n-\mathbf{H}) \end{bmatrix}
 $$
 
 此即說明
@@ -178,7 +178,7 @@ $$
 故當然
 
 $$
-\overline{X}\indep S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}\indep S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 $$
 
 </div>
@@ -191,7 +191,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Cov}\left(\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\boldsymbol{X},\ (\mathbb{I}_{n}-\mathbf{H})\boldsymbol{X}\right)=\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\mathbb{I}_{n}-\mathbf{H})^{\mathrm{T}}
+\mathrm{Cov}\left(\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\boldsymbol{X},\ (\mathbb{I}_{n}-\mathbf{H})\boldsymbol{X}\right)=\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\mathbb{I}_{n}-\mathbf{H})^{\mathrm{T}}
 $$
 
 </div>
@@ -199,14 +199,14 @@ $$
 
 $$
 \begin{aligned}
-&\mathrm{Cov}\left(\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\boldsymbol{X},\ (\mathbb{I}_{n}-\mathbf{H})\boldsymbol{X}\right)\\[0.55em]
-&=\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\mathbb{I}_{n}-\mathbf{H})^{\mathrm{T}}
+&\mathrm{Cov}\left(\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\boldsymbol{X},\ (\mathbb{I}_{n}-\mathbf{H})\boldsymbol{X}\right)\\[0.55em]
+&=\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\mathbf{\Sigma}(\mathbb{I}_{n}-\mathbf{H})^{\mathrm{T}}
 \end{aligned}
 $$
 
 </div>
 
-由 $\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}(\mathbb{I}_{n}-\mathbf{H})^{\mathrm{T}}=\boldsymbol{0}^{\mathrm{T}}$ 可知這兩個子向量零相關，而在多元常態分配之下即等價於彼此獨立。
+由 $\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}(\mathbb{I}_{n}-\mathbf{H})^{\mathrm{T}}=\boldsymbol{0}^{\mathrm{T}}$ 可知這兩個子向量零相關，而在多元常態分配之下即等價於彼此獨立。
 
 此結果可推廣為一般準則。設 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{\mu},\mathbf{\Sigma})$ 成立，且常數矩陣 $\mathbf{A}$ 與 $\mathbf{B}$ 皆可左乘 <span class="text-nowrap">$\boldsymbol{X}$，</span>由於
 
@@ -410,7 +410,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2}),\ \overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\ S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2}),\ \overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\ S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 $$
 
 </div>
@@ -419,8 +419,8 @@ $$
 $$
 \begin{gathered}
 X_1,\ldots,X_n\overset{\mathrm{iid}}{\sim}\mathcal{N}(\mu,\sigma^{2}),\\[0.45em]
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\\[0.45em]
-S^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\\[0.45em]
+S^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 \end{gathered}
 $$
 
@@ -429,20 +429,20 @@ $$
 則我們可以透過矩陣變換得知
 
 $$
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}=\boldsymbol{X}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{X}/\sigma^{2}
+\frac{(n-1)S^{2}}{\sigma^{2}}=\boldsymbol{X}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{X}/\sigma^{2}
 $$
 
-又 $\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 具有以下性質
+又 $\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 具有以下性質
 
 <ol class="topic-list-paren topic-list-paren--math">
   <li>
 $$
-\mathrm{tr}\left(\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)=n-1
+\mathrm{tr}\left(\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)=n-1
 $$
   </li>
   <li>
 $$
-\boldsymbol{\mu}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{\mu}=0
+\boldsymbol{\mu}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{\mu}=0
 $$
   </li>
 </ol>
@@ -452,7 +452,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}=\boldsymbol{X}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{X}/\sigma^{2}\sim\chi^{2}(n-1)
+\frac{(n-1)S^{2}}{\sigma^{2}}=\boldsymbol{X}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{X}/\sigma^{2}\sim\chi^{2}(n-1)
 $$
 
 </div>
@@ -460,7 +460,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,(n-1)S^{2}\,}{\sigma^{2}}&=\boldsymbol{X}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{X}/\sigma^{2}\\[0.45em]
+\frac{(n-1)S^{2}}{\sigma^{2}}&=\boldsymbol{X}^{\mathrm{T}}\left(\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}\right)\boldsymbol{X}/\sigma^{2}\\[0.45em]
 &\sim\chi^{2}(n-1)
 \end{aligned}
 $$
@@ -470,7 +470,7 @@ $$
 原式得證。 <span class="topic-qed">$\square$</span>
 </div>
 
-上述推導藉由對稱冪等矩陣 $\mathbb{I}_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 導出樣本變異數 $S^{2}$ 的卡方抽樣分配，與前文[科克蘭定理](/lecture-notes/chi-squared-distribution/#thm-cochran-theorem)的平方和拆解殊途同歸，在線性模型與變異數分析中應用極廣。
+上述推導藉由對稱冪等矩陣 $\mathbb{I}_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 導出樣本變異數 $S^{2}$ 的卡方抽樣分配，與前文[科克蘭定理](/lecture-notes/chi-squared-distribution/#thm-cochran-theorem)的平方和拆解殊途同歸，在線性模型與變異數分析中應用極廣。
 
 <div id="ex-multivariate-normal-ind-3" class="topic-box topic-box--example" markdown="1">
 <div class="topic-box__label">Example 4.67</div>
@@ -481,7 +481,7 @@ Let <span class="text-nowrap">$X_1, X_2, X_3, X_4\overset{\mathrm{iid}}{\sim}\ma
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Q=X_1^{2}+\frac{\,(X_2-X_3)^{2}\,}{2}+X_4^{2},\quad \boldsymbol{X}^{\mathrm{T}}=\bigl[\,X_1, X_2, X_3, X_4\,\bigr]
+Q=X_1^{2}+\frac{(X_2-X_3)^{2}}{2}+X_4^{2},\quad \boldsymbol{X}^{\mathrm{T}}=\bigl[\,X_1, X_2, X_3, X_4\,\bigr]
 $$
 
 </div>
@@ -489,7 +489,7 @@ $$
 
 $$
 \begin{gathered}
-Q=X_1^{2}+\frac{\,(X_2-X_3)^{2}\,}{2}+X_4^{2},\\[0.35em]
+Q=X_1^{2}+\frac{(X_2-X_3)^{2}}{2}+X_4^{2},\\[0.35em]
 \boldsymbol{X}^{\mathrm{T}}=\bigl[\,X_1, X_2, X_3, X_4\,\bigr]
 \end{gathered}
 $$
@@ -508,7 +508,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Q=X_1^{2}+\frac{\,(X_2-X_3)^{2}\,}{2}+X_4^{2}=X_1^{2}+\frac{1}{\,2\,}X_2^{2}+\frac{1}{\,2\,}X_3^{2}+X_4^{2}-X_2X_3
+Q=X_1^{2}+\frac{(X_2-X_3)^{2}}{2}+X_4^{2}=X_1^{2}+\frac{1}{2}X_2^{2}+\frac{1}{2}X_3^{2}+X_4^{2}-X_2X_3
 $$
 
 </div>
@@ -516,8 +516,8 @@ $$
 
 $$
 \begin{aligned}
-&Q=X_1^{2}+\frac{\,(X_2-X_3)^{2}\,}{2}+X_4^{2}\\[0.35em]
-&=X_1^{2}+\frac{1}{\,2\,}X_2^{2}+\frac{1}{\,2\,}X_3^{2}+X_4^{2}-X_2X_3
+&Q=X_1^{2}+\frac{(X_2-X_3)^{2}}{2}+X_4^{2}\\[0.35em]
+&=X_1^{2}+\frac{1}{2}X_2^{2}+\frac{1}{2}X_3^{2}+X_4^{2}-X_2X_3
 \end{aligned}
 $$
 
@@ -534,14 +534,14 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbf{A}=\begin{bmatrix} 1 & 0 & 0 & 0\\ 0 & \frac{1}{\,2\,} & -\frac{1}{\,2\,} & 0\\ 0 & -\frac{1}{\,2\,} & \frac{1}{\,2\,} & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}
+\mathbf{A}=\begin{bmatrix} 1 & 0 & 0 & 0\\ 0 & \frac{1}{2} & -\frac{1}{2} & 0\\ 0 & -\frac{1}{2} & \frac{1}{2} & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}
 $$
 
 (2) 由 (1) 可知
 {: .topic-paren-item}
 
 $$
-\mathbf{A}=\begin{bmatrix} 1 & 0 & 0 & 0\\ 0 & \frac{1}{\,2\,} & -\frac{1}{\,2\,} & 0\\ 0 & -\frac{1}{\,2\,} & \frac{1}{\,2\,} & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}
+\mathbf{A}=\begin{bmatrix} 1 & 0 & 0 & 0\\ 0 & \frac{1}{2} & -\frac{1}{2} & 0\\ 0 & -\frac{1}{2} & \frac{1}{2} & 0\\ 0 & 0 & 0 & 1 \end{bmatrix}
 $$
 
 且 $\mathbf{A}$ 為一對稱且冪等之矩陣，滿足 $\mathrm{tr}(\mathbf{A})=3$ 與 $\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$ 這兩項條件；又 $\bigl[\,X_1, X_2, X_3, X_4\,\bigr]^{\mathrm{T}}\sim\mathcal{MN}\bigl(\boldsymbol{0},\ \mathbb{I}_4\bigr)$ 成立，故由 [Theorem 4.30](#thm-idempotent-quadratic-form) 可知
@@ -632,11 +632,11 @@ $$
 
 [Theorem 4.29](#thm-block-independence) 把二元常態分配中「零相關等價於獨立」這件事推廣到分塊的層次。把 $\boldsymbol{X}$ 切成 $\boldsymbol{X}\_1$ 與 $\boldsymbol{X}\_2$ 兩塊之後，共變異數矩陣也跟著切成四塊，而非對角的那一塊 $\mathbf{\Sigma}\_{12}$ 是否為零矩陣，恰好就決定了兩塊之間獨立與否。這條性質為多元常態分配所獨有，一般的分配只有「獨立可推出零相關」這一個方向。
 
-[Example 4.65](#ex-multivariate-normal-ind-1) 是這條性質最重要的應用。作法是把 $\overline{X}$ 與 $n$ 個離差 $X_i-\overline{X}$ 併成一個 $(n+1)$ 維的隨機向量，並把它寫成 $\begin{bmatrix} \frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}\\\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\boldsymbol{X}$ 這個仿射變換，於是新向量仍為多元常態分配，其共變異數矩陣即 $\mathbf{A}\mathbf{\Sigma}\mathbf{A}^{\mathrm{T}}$ 這個式子。由於 $\frac{1}{\,n\,}\boldsymbol{1}^{\mathrm{T}}(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}=\boldsymbol{0}^{\mathrm{T}}$ 這條等式，非對角分塊為零，因此 $\overline{X}$ 與全部的離差獨立；$S^{2}$ 只是這些離差的函數，故 $\overline{X}$ 與 $S^{2}$ 獨立。同一段推導也給出了一條一般化的準則，即對一般多元常態向量 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{\mu},\mathbf{\Sigma})$ 而言，$\mathbf{A}\mathbf{\Sigma}\mathbf{B}^{\mathrm{T}}=\mathbf{0}$ 等價於 $\mathbf{A}\boldsymbol{X}$ 與 $\mathbf{B}\boldsymbol{X}$ 獨立；特別在 $\mathbf{\Sigma}=\sigma^{2}\mathbb{I}\_n$ (如獨立同分配常態樣本) 之下，只要滿足 <span class="text-nowrap">$\mathbf{A}\mathbf{B}^{\mathrm{T}}=\mathbf{0}$，</span>就有 $\mathbf{A}\boldsymbol{X}$ 與 $\mathbf{B}\boldsymbol{X}$ 獨立。
+[Example 4.65](#ex-multivariate-normal-ind-1) 是這條性質最重要的應用。作法是把 $\overline{X}$ 與 $n$ 個離差 $X_i-\overline{X}$ 併成一個 $(n+1)$ 維的隨機向量，並把它寫成 $\begin{bmatrix} \frac{1}{n}\boldsymbol{1}^{\mathrm{T}}\\\\ \mathbb{I}_n-\mathbf{H} \end{bmatrix}\boldsymbol{X}$ 這個仿射變換，於是新向量仍為多元常態分配，其共變異數矩陣即 $\mathbf{A}\mathbf{\Sigma}\mathbf{A}^{\mathrm{T}}$ 這個式子。由於 $\frac{1}{n}\boldsymbol{1}^{\mathrm{T}}(\mathbb{I}_n-\mathbf{H})^{\mathrm{T}}=\boldsymbol{0}^{\mathrm{T}}$ 這條等式，非對角分塊為零，因此 $\overline{X}$ 與全部的離差獨立；$S^{2}$ 只是這些離差的函數，故 $\overline{X}$ 與 $S^{2}$ 獨立。同一段推導也給出了一條一般化的準則，即對一般多元常態向量 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{\mu},\mathbf{\Sigma})$ 而言，$\mathbf{A}\mathbf{\Sigma}\mathbf{B}^{\mathrm{T}}=\mathbf{0}$ 等價於 $\mathbf{A}\boldsymbol{X}$ 與 $\mathbf{B}\boldsymbol{X}$ 獨立；特別在 $\mathbf{\Sigma}=\sigma^{2}\mathbb{I}\_n$ (如獨立同分配常態樣本) 之下，只要滿足 <span class="text-nowrap">$\mathbf{A}\mathbf{B}^{\mathrm{T}}=\mathbf{0}$，</span>就有 $\mathbf{A}\boldsymbol{X}$ 與 $\mathbf{B}\boldsymbol{X}$ 獨立。
 
 [Example 4.66](#ex-multivariate-normal-ind-2) 換一條路走同一件事。它不動矩陣，改由動差母函數下手。先算出 $Y=\sum_{i=1}^{n}a_iX_i$ 與 $Z=\sum_{i=1}^{n}b_iX_i$ 的聯合動差母函數，再比對它與兩個邊際動差母函數的乘積，兩者相等的充要條件恰好是 <span class="text-nowrap">$\sum_{i=1}^{n}a_ib_i=0$。</span>第三小題算出 $\mathrm{Cov}(Y,Z)=\sigma^{2}\sum_{i=1}^{n}a_ib_i$ 這個結果，與第二小題合起來看，正是零相關與獨立在二元常態分配中等價的又一個實例。若把兩組係數排成 $\mathbf{A}$ 與 $\mathbf{B}$ 兩個列向量，這個條件就寫成內積條件 <span class="text-nowrap">$\mathbf{A}\mathbf{B}^{\mathrm{T}}=0$，</span>與前一題的準則完全一致。
 
-[Theorem 4.30](#thm-idempotent-quadratic-form) 則把矩陣運算用在另一個方向。當 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{\mu},\sigma^{2}\mathbb{I}_n)$ 而 $\mathbf{A}$ 為對稱且冪等之矩陣時，若滿足 $\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$ 這一條件，二次形式 $\boldsymbol{X}^{\mathrm{T}}\mathbf{A}\boldsymbol{X}/\sigma^{2}$ 便服從卡方分配，自由度即 <span class="text-nowrap">$\mathrm{tr}(\mathbf{A})$。</span>把 $\mathbf{A}$ 取為 [Example 4.65](#ex-multivariate-normal-ind-1) 中的對稱冪等矩陣 $\mathbb{I}\_n-\frac{1}{\,n\,}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 這一式，其跡為 $n-1$ 而 $\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$ 成立，於是由這條定理即得 $\frac{\,(n-1)S^{2}\,}{\sigma^{2}}\sim\chi^{2}(n-1)$ 這個結果。[Example 4.67](#ex-multivariate-normal-ind-3) 是同一條定理的操作演練。先把 $Q$ 展開並整理成二次形式以求得對稱矩陣 <span class="text-nowrap">$\mathbf{A}$，</span>再驗證它冪等、跡為 $3$ 且滿足 <span class="text-nowrap">$\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$，</span>即得 <span class="text-nowrap">$Q\sim\chi^{2}(3)$。</span>
+[Theorem 4.30](#thm-idempotent-quadratic-form) 則把矩陣運算用在另一個方向。當 $\boldsymbol{X}\sim\mathcal{MN}(\boldsymbol{\mu},\sigma^{2}\mathbb{I}_n)$ 而 $\mathbf{A}$ 為對稱且冪等之矩陣時，若滿足 $\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$ 這一條件，二次形式 $\boldsymbol{X}^{\mathrm{T}}\mathbf{A}\boldsymbol{X}/\sigma^{2}$ 便服從卡方分配，自由度即 <span class="text-nowrap">$\mathrm{tr}(\mathbf{A})$。</span>把 $\mathbf{A}$ 取為 [Example 4.65](#ex-multivariate-normal-ind-1) 中的對稱冪等矩陣 $\mathbb{I}\_n-\frac{1}{n}\boldsymbol{1}\boldsymbol{1}^{\mathrm{T}}$ 這一式，其跡為 $n-1$ 而 $\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$ 成立，於是由這條定理即得 $\frac{(n-1)S^{2}}{\sigma^{2}}\sim\chi^{2}(n-1)$ 這個結果。[Example 4.67](#ex-multivariate-normal-ind-3) 是同一條定理的操作演練。先把 $Q$ 展開並整理成二次形式以求得對稱矩陣 <span class="text-nowrap">$\mathbf{A}$，</span>再驗證它冪等、跡為 $3$ 且滿足 <span class="text-nowrap">$\boldsymbol{\mu}^{\mathrm{T}}\mathbf{A}\boldsymbol{\mu}=0$，</span>即得 <span class="text-nowrap">$Q\sim\chi^{2}(3)$。</span>
 
 [Example 4.68](#ex-multivariate-normal-ind-4) 收在階層模型上。條件分配與邊際分配都是多元常態時，$\boldsymbol{X}$ 的邊際分配仍為多元常態，期望值取 $\boldsymbol{Y}$ 的期望值 <span class="text-nowrap">$\boldsymbol{\mu}$，</span>共變異數矩陣則是兩層變異相加的 <span class="text-nowrap">$\mathbf{\Sigma}+\mathbf{\Lambda}$。</span>推導只用到雙重期望值定理與動差母函數的唯一性，而 $e^{\boldsymbol{t}^{\mathrm{T}}\mathbf{\Sigma}\boldsymbol{t}/2}$ 與 $\boldsymbol{Y}$ 無關可以提到期望值之外，是整段計算的關鍵一步。
 

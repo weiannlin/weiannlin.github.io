@@ -58,7 +58,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-G^{(r)}_{\sssig X}(1)=\frac{d^{r}\,G_{\sssig X}(t)}{d\,t^{r}}\biggr\rvert_{t=1}=\mathbb{E}\bigl[X(X-1)\cdots(X-r+1)\bigr]
+G^{(r)}_{\sssig X}(1)=\frac{d^{r} G_{\sssig X}(t)}{dt^{r}}\biggr\rvert_{t=1}=\mathbb{E}\bigl[X(X-1)\cdots(X-r+1)\bigr]
 $$
 
 </div>
@@ -66,7 +66,7 @@ $$
 
 $$
 \begin{aligned}
-G^{(r)}_{\sssig X}(1)&=\frac{d^{r}\,G_{\sssig X}(t)}{d\,t^{r}}\biggr\rvert_{t=1}\\[0.45em]
+G^{(r)}_{\sssig X}(1)&=\frac{d^{r} G_{\sssig X}(t)}{dt^{r}}\biggr\rvert_{t=1}\\[0.45em]
 &=\mathbb{E}\bigl[X(X-1)\cdots(X-r+1)\bigr]
 \end{aligned}
 $$
@@ -83,8 +83,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{d^{r}\,G_{\sssig X}(t)}{d\,t^{r}}\biggr\rvert_{t=1}&=\frac{d^{r}}{d\,t^{r}}\int_{-\infty}^{\infty}t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
-&=\int_{-\infty}^{\infty}\frac{d^{r}}{d\,t^{r}}\,t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
+\frac{d^{r} G_{\sssig X}(t)}{dt^{r}}\biggr\rvert_{t=1}&=\frac{d^{r}}{dt^{r}}\int_{-\infty}^{\infty}t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
+&=\int_{-\infty}^{\infty}\frac{d^{r}}{dt^{r}}\,t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
 &=\int_{-\infty}^{\infty}x\,(x-1)\cdots(x-r+1)\,t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
 &=\int_{-\infty}^{\infty}x\,(x-1)\cdots(x-r+1)\,f_{\sssig X}(x)\,dx\\[0.45em]
 &=\mathbb{E}\bigl[X(X-1)\cdots(X-r+1)\bigr]
@@ -96,8 +96,8 @@ $$
 
 $$
 \begin{aligned}
-&\frac{d^{r}\,G_{\sssig X}(t)}{d\,t^{r}}\biggr\rvert_{t=1}=\frac{d^{r}}{d\,t^{r}}\int_{-\infty}^{\infty}t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
-&=\int_{-\infty}^{\infty}\frac{d^{r}}{d\,t^{r}}\,t^{x}f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
+&\frac{d^{r} G_{\sssig X}(t)}{dt^{r}}\biggr\rvert_{t=1}=\frac{d^{r}}{dt^{r}}\int_{-\infty}^{\infty}t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
+&=\int_{-\infty}^{\infty}\frac{d^{r}}{dt^{r}}\,t^{x}f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
 &=\int_{-\infty}^{\infty}x\,(x-1)\cdots(x-r+1)t^{x}\,f_{\sssig X}(x)\,dx\biggr\rvert_{t=1}\\[0.45em]
 &=\int_{-\infty}^{\infty}x\,(x-1)\cdots(x-r+1)f_{\sssig X}(x)\,dx\\[0.45em]
 &=\mathbb{E}\bigl[X(X-1)\cdots(X-r+1)\bigr]
@@ -158,7 +158,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X=k)=\Biggl[\frac{\,G^{(k)}_{\sssig X}(t)\,}{k!}\Biggr]_{t=0}=\frac{\,G^{(k)}_{\sssig X}(0)\,}{k!}
+\mathbb{P}(X=k)=\Biggl[\frac{G^{(k)}_{\sssig X}(t)}{k!}\Biggr]_{t=0}=\frac{G^{(k)}_{\sssig X}(0)}{k!}
 $$
 
 </div>
@@ -166,7 +166,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X=k)&=\Biggl[\frac{\,G^{(k)}_{\sssig X}(t)\,}{k!}\Biggr]_{t=0}=\frac{\,G^{(k)}_{\sssig X}(0)\,}{k!}
+\mathbb{P}(X=k)&=\Biggl[\frac{G^{(k)}_{\sssig X}(t)}{k!}\Biggr]_{t=0}=\frac{G^{(k)}_{\sssig X}(0)}{k!}
 \end{aligned}
 $$
 
@@ -182,7 +182,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{d^{k}\,G_{\sssig X}(t)}{d\,t^{k}}&=\frac{d^{k}}{d\,t^{k}}\sum_{x=0}^{\infty}t^{x}\,p_{\sssig X}(x)=\sum_{x=k}^{\infty}\biggl[\frac{d^{k}}{d\,t^{k}}\,t^{x}\biggr]\,p_{\sssig X}(x)\\[0.45em]
+\frac{d^{k} G_{\sssig X}(t)}{dt^{k}}&=\frac{d^{k}}{dt^{k}}\sum_{x=0}^{\infty}t^{x}\,p_{\sssig X}(x)=\sum_{x=k}^{\infty}\biggl[\frac{d^{k}}{dt^{k}}\,t^{x}\biggr]\,p_{\sssig X}(x)\\[0.45em]
 &=\sum_{x=k}^{\infty}\bigl[x\,(x-1)\cdots(x-k+1)\,t^{x-k}\bigr]\,p_{\sssig X}(x)\\[0.45em]
 &=k!\,p_{\sssig X}(k)+\sum_{x=k+1}^{\infty}\bigl[x\,(x-1)\cdots(x-k+1)\,t^{x-k}\bigr]\,p_{\sssig X}(x)
 \end{aligned}
@@ -193,8 +193,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{d^{k}\,G_{\sssig X}(t)}{d\,t^{k}}&=\frac{d^{k}}{d\,t^{k}}\sum_{x=0}^{\infty}t^{x}\,p_{\sssig X}(x)\\[0.45em]
-&=\sum_{x=k}^{\infty}\biggl[\frac{d^{k}}{d\,t^{k}}\,t^{x}\biggr]\,p_{\sssig X}(x)\\[0.45em]
+\frac{d^{k} G_{\sssig X}(t)}{dt^{k}}&=\frac{d^{k}}{dt^{k}}\sum_{x=0}^{\infty}t^{x}\,p_{\sssig X}(x)\\[0.45em]
+&=\sum_{x=k}^{\infty}\biggl[\frac{d^{k}}{dt^{k}}\,t^{x}\biggr]\,p_{\sssig X}(x)\\[0.45em]
 &=\sum_{x=k}^{\infty}\bigl[x(x\!-\!1)\!\cdots\!(x\!-\!k\!+\!1)t^{x-k}\bigr]\,p_{\sssig X}(x)\\[0.45em]
 &=k!\,p_{\sssig X}(k)\\[0.2em]
 &\qquad +\sum_{x=k+1}^{\infty}\bigl[x(x\!-\!1)\!\cdots\!(x\!-\!k\!+\!1)t^{x-k}\bigr]\,p_{\sssig X}(x)
@@ -209,7 +209,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,G^{(k)}_{\sssig X}(t)\,}{k!}&=p_{\sssig X}(k)+\frac{1}{\,k!\,}\sum_{x=k+1}^{\infty}\bigl[x\,(x-1)\cdots(x-k+1)\,t^{x-k}\bigr]\,p_{\sssig X}(x)\\[0.45em]
+\frac{G^{(k)}_{\sssig X}(t)}{k!}&=p_{\sssig X}(k)+\frac{1}{k!}\sum_{x=k+1}^{\infty}\bigl[x\,(x-1)\cdots(x-k+1)\,t^{x-k}\bigr]\,p_{\sssig X}(x)\\[0.45em]
 &=p_{\sssig X}(k)+\sum_{x=k+1}^{\infty}\binom{x}{k}\,t^{x-k}\,p_{\sssig X}(x)
 \end{aligned}
 $$
@@ -219,8 +219,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,G^{(k)}_{\sssig X}(t)\,}{k!}&=p_{\sssig X}(k)\\[.2em]
-&\qquad+\frac{1}{\,k!\,}\!\sum_{x=k+1}^{\infty}\bigl[x(x\!-\!1)\cdots\!(x\!-\!k\!+\!1)t^{x-k}\bigr]\,p_{\sssig X}(x)\\[0.45em]
+\frac{G^{(k)}_{\sssig X}(t)}{k!}&=p_{\sssig X}(k)\\[.2em]
+&\qquad+\frac{1}{k!}\!\sum_{x=k+1}^{\infty}\bigl[x(x\!-\!1)\cdots\!(x\!-\!k\!+\!1)t^{x-k}\bigr]\,p_{\sssig X}(x)\\[0.45em]
 &=p_{\sssig X}(k)\!+\!\sum_{x=k+1}^{\infty}\binom{x}{k}\,t^{x-k}\,p_{\sssig X}(x)
 \end{aligned}
 $$
@@ -232,7 +232,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\Biggl[\frac{\,G^{(k)}_{\sssig X}(t)\,}{k!}\Biggr]_{t=0}=p_{\sssig X}(k)+\sum_{x=k+1}^{\infty}\binom{x}{k}\,0^{x-k}\,p_{\sssig X}(x)=p_{\sssig X}(k)
+\Biggl[\frac{G^{(k)}_{\sssig X}(t)}{k!}\Biggr]_{t=0}=p_{\sssig X}(k)+\sum_{x=k+1}^{\infty}\binom{x}{k}\,0^{x-k}\,p_{\sssig X}(x)=p_{\sssig X}(k)
 $$
 
 </div>
@@ -240,7 +240,7 @@ $$
 
 $$
 \begin{aligned}
-&\Biggl[\frac{\,G^{(k)}_{\sssig X}(t)\,}{k!}\Biggr]_{t=0}\\[.45em]
+&\Biggl[\frac{G^{(k)}_{\sssig X}(t)}{k!}\Biggr]_{t=0}\\[.45em]
 &=p_{\sssig X}(k)+\sum_{x=k+1}^{\infty}\binom{x}{k}\,0^{x-k}\,p_{\sssig X}(x)\\[0.45em]
 &=p_{\sssig X}(k)
 \end{aligned}
@@ -284,8 +284,8 @@ $$
 
 $$
 \begin{aligned}
-G_{\sssig Y_1}(t)&=\mathbb{E}\bigl(t^{Y_1}\bigr)=\sum_{y=1}^{\infty}t^{y}\,p\,q^{y-1}=\frac{p}{\,q\,}\sum_{y=1}^{\infty}(q\,t)^{y}=\frac{p}{\,q\,}\biggl(\frac{q\,t}{\,1-q\,t\,}\biggr)\\[0.45em]
-&=\frac{p\,t}{\,1-q\,t\,}=\frac{p\,t}{\,1-(1-p)\,t\,},\quad-\frac{1}{\,q\,}<t<\frac{1}{\,q\,}
+G_{\sssig Y_1}(t)&=\mathbb{E}\bigl(t^{Y_1}\bigr)=\sum_{y=1}^{\infty}t^{y}\,p\,q^{y-1}=\frac{p}{q}\sum_{y=1}^{\infty}(q\,t)^{y}=\frac{p}{q}\biggl(\frac{q\,t}{1-q\,t}\biggr)\\[0.45em]
+&=\frac{p\,t}{1-q\,t}=\frac{p\,t}{1-(1-p)\,t},\quad-\frac{1}{q}<t<\frac{1}{q}
 \end{aligned}
 $$
 
@@ -295,9 +295,9 @@ $$
 $$
 \begin{aligned}
 &G_{\sssig Y_1}(t) =\mathbb{E}\bigl(t^{Y_1}\bigr)\\[.45em]
-&=\sum_{y=1}^{\infty}t^{y}\,p\,q^{y-1}=\frac{p}{\,q\,}\sum_{y=1}^{\infty}(q\,t)^{y}\\[0.45em]
-&=\frac{p}{\,q\,}\biggl(\frac{q\,t}{\,1-q\,t\,}\biggr)=\frac{p\,t}{\,1-q\,t\,}\\[0.45em]
-&=\frac{p\,t}{\,1-(1-p)\,t\,},~-\frac{1}{\,q\,}<t<\frac{1}{\,q\,}
+&=\sum_{y=1}^{\infty}t^{y}\,p\,q^{y-1}=\frac{p}{q}\sum_{y=1}^{\infty}(q\,t)^{y}\\[0.45em]
+&=\frac{p}{q}\biggl(\frac{q\,t}{1-q\,t}\biggr)=\frac{p\,t}{1-q\,t}\\[0.45em]
+&=\frac{p\,t}{1-(1-p)\,t},~-\frac{1}{q}<t<\frac{1}{q}
 \end{aligned}
 $$
 
@@ -314,7 +314,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y_{1})&=G^{\prime}_{\sssig Y_1}(t)\Bigr\rvert_{t=1}=\biggl[\frac{p\,(1-q\,t)-p\,t\,(-q)}{(1-q\,t)^{2}}\biggr]_{t=1}\\[0.45em]
-&=\biggl[\frac{p}{(1-q\,t)^{2}}\biggr]_{t=1}=\frac{p}{\,(1-q)^{2}\,}=\frac{1}{\,p\,}
+&=\biggl[\frac{p}{(1-q\,t)^{2}}\biggr]_{t=1}=\frac{p}{(1-q)^{2}}=\frac{1}{p}
 \end{aligned}
 $$
 
@@ -325,7 +325,7 @@ $$
 \begin{aligned}
 \mathbb{E}(Y_{1})&=G^{\prime}_{\sssig Y_1}(t)\Bigr\rvert_{t=1}\\[0.45em]
 &=\biggl[\frac{p\,(1-q\,t)-p\,t\,(-q)}{(1-q\,t)^{2}}\biggr]_{t=1}\\[0.45em]
-&=\biggl[\frac{p}{(1-q\,t)^{2}}\biggr]_{t=1}=\frac{p}{\,(1-q)^{2}\,}=\frac{1}{\,p\,}
+&=\biggl[\frac{p}{(1-q\,t)^{2}}\biggr]_{t=1}=\frac{p}{(1-q)^{2}}=\frac{1}{p}
 \end{aligned}
 $$
 
@@ -339,7 +339,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[Y_{1}(Y_{1}-1)\bigr]&=G^{\prime\prime}_{\sssig Y_1}(t)\Bigr\rvert_{t=1}=\biggl[\frac{-2p\,(-q)}{(1-q\,t)^{3}}\biggr]_{t=1}\\[0.45em]
-&=\frac{2q}{\,(1-q)^{2}\,}=\frac{\,2q\,}{p^{2}}
+&=\frac{2q}{(1-q)^{2}}=\frac{2q}{p^{2}}
 \end{aligned}
 $$
 
@@ -349,7 +349,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl[Y_{1}(Y_{1}-1)\bigr]&=G^{\prime\prime}_{\sssig Y_1}(t)\Bigr\rvert_{t=1}\\[0.45em]
-&=\biggl[\frac{-2p\,(-q)}{(1-q\,t)^{3}}\biggr]_{t=1}=\frac{2q}{\,(1-q)^{2}\,}=\frac{\,2q\,}{p^{2}}
+&=\biggl[\frac{-2p\,(-q)}{(1-q\,t)^{3}}\biggr]_{t=1}=\frac{2q}{(1-q)^{2}}=\frac{2q}{p^{2}}
 \end{aligned}
 $$
 
@@ -363,8 +363,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(Y_{1})&=\mathbb{E}\bigl[Y_{1}(Y_{1}-1)\bigr]+\mathbb{E}(Y_{1})-\bigl[\mathbb{E}(Y_{1})\bigr]^{2}\\[0.45em]
-&=\frac{\,2q\,}{p^{2}}+\frac{1}{\,p\,}-\biggl(\frac{1}{\,p\,}\biggr)^{2}\\[0.45em]
-&=\frac{\,2q+p-1\,}{p^{2}}=\frac{q}{\,p^{2}\,}=\frac{\,1-p\,}{p^{2}}
+&=\frac{2q}{p^{2}}+\frac{1}{p}-\biggl(\frac{1}{p}\biggr)^{2}\\[0.45em]
+&=\frac{2q+p-1}{p^{2}}=\frac{q}{p^{2}}=\frac{1-p}{p^{2}}
 \end{aligned}
 $$
 
@@ -375,8 +375,8 @@ $$
 \begin{aligned}
 &\mathrm{Var}(Y_{1})\\[.45em]
 &=\mathbb{E}\bigl[Y_{1}(Y_{1}-1)\bigr]+\mathbb{E}(Y_{1})-\bigl[\mathbb{E}(Y_{1})\bigr]^{2}\\[0.45em]
-&=\frac{\,2q\,}{p^{2}}+\frac{1}{\,p\,}-\biggl(\frac{1}{\,p\,}\biggr)^{2}\\[0.45em]
-&=\frac{\,2q+p-1\,}{p^{2}}=\frac{q}{\,p^{2}\,}=\frac{\,1-p\,}{p^{2}}
+&=\frac{2q}{p^{2}}+\frac{1}{p}-\biggl(\frac{1}{p}\biggr)^{2}\\[0.45em]
+&=\frac{2q+p-1}{p^{2}}=\frac{q}{p^{2}}=\frac{1-p}{p^{2}}
 \end{aligned}
 $$
 
@@ -412,7 +412,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 1}&=\frac{d\,K_{\sssig X}(t)}{d\,t}\biggr\rvert_{t=0}=\frac{d\ln M_{\sssig X}(t)}{d\,t}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 1}&=\frac{dK_{\sssig X}(t)}{dt}\biggr\rvert_{t=0}=\frac{d\ln M_{\sssig X}(t)}{dt}\biggr\rvert_{t=0}\\[0.45em]
 &=\frac{M^{\prime}_{\sssig X}(t)}{M_{\sssig X}(t)}\biggr\rvert_{t=0}=\frac{M^{\prime}_{\sssig X}(0)}{M_{\sssig X}(0)}=\frac{\mathbb{E}(X)}{1}=\mathbb{E}(X)
 \end{aligned}
 $$
@@ -422,7 +422,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 1}&=\frac{d\,K_{\sssig X}(t)}{d\,t}\biggr\rvert_{t=0}=\frac{d\ln M_{\sssig X}(t)}{d\,t}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 1}&=\frac{dK_{\sssig X}(t)}{dt}\biggr\rvert_{t=0}=\frac{d\ln M_{\sssig X}(t)}{dt}\biggr\rvert_{t=0}\\[0.45em]
 &=\frac{M^{\prime}_{\sssig X}(t)}{M_{\sssig X}(t)}\biggr\rvert_{t=0}=\frac{M^{\prime}_{\sssig X}(0)}{M_{\sssig X}(0)}\\[0.45em]
 &=\frac{\mathbb{E}(X)}{1}=\mathbb{E}(X)
 \end{aligned}
@@ -436,7 +436,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 2}&=\frac{d^{2}K_{\sssig X}(t)}{d\,t^{2}}\biggr\rvert_{t=0}=\frac{M^{\prime\prime}_{\sssig X}(t)M_{\sssig X}(t)-\bigl(M^{\prime}_{\sssig X}(t)\bigr)^{2}}{\bigl(M_{\sssig X}(t)\bigr)^{2}}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 2}&=\frac{d^{2}K_{\sssig X}(t)}{dt^{2}}\biggr\rvert_{t=0}=\frac{M^{\prime\prime}_{\sssig X}(t)M_{\sssig X}(t)-\bigl(M^{\prime}_{\sssig X}(t)\bigr)^{2}}{\bigl(M_{\sssig X}(t)\bigr)^{2}}\biggr\rvert_{t=0}\\[0.45em]
 &=\frac{M^{\prime\prime}_{\sssig X}(0)M_{\sssig X}(0)-\bigl(M^{\prime}_{\sssig X}(0)\bigr)^{2}}{\bigl(M_{\sssig X}(0)\bigr)^{2}}=\mathbb{E}(X^{2})-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
 &=\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]=\mathrm{Var}(X)=\sigma^{2}_{\sssig X}=\mu_{\sssig 2}
 \end{aligned}
@@ -447,7 +447,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 2}&=\frac{d^{2}K_{\sssig X}(t)}{d\,t^{2}}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 2}&=\frac{d^{2}K_{\sssig X}(t)}{dt^{2}}\biggr\rvert_{t=0}\\[0.45em]
 &=\frac{M^{\prime\prime}_{\sssig X}(t)M_{\sssig X}(t)-\bigl(M^{\prime}_{\sssig X}(t)\bigr)^{2}}{\bigl(M_{\sssig X}(t)\bigr)^{2}}\biggr\rvert_{t=0}\\[0.45em]
 &=\frac{M^{\prime\prime}_{\sssig X}(0)M_{\sssig X}(0)-\bigl(M^{\prime}_{\sssig X}(0)\bigr)^{2}}{\bigl(M_{\sssig X}(0)\bigr)^{2}}\\[0.45em]
 &=\mathbb{E}(X^{2})-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
@@ -464,7 +464,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 3}&=\frac{d^{3}K_{\sssig X}(t)}{d\,t^{3}}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 3}&=\frac{d^{3}K_{\sssig X}(t)}{dt^{3}}\biggr\rvert_{t=0}\\[0.45em]
 &=\Biggl[\frac{\bigl[M^{\prime\prime\prime}_{\sssig X}(t)M_{\sssig X}(t)+M^{\prime\prime}_{\sssig X}(t)M^{\prime}_{\sssig X}(t)-2M^{\prime}_{\sssig X}(t)M^{\prime\prime}_{\sssig X}(t)\bigr]\bigl(M_{\sssig X}(t)\bigr)^{2}}{\bigl(M_{\sssig X}(t)\bigr)^{4}}\\[0.45em]
 &\qquad -\frac{\bigl[M^{\prime\prime}_{\sssig X}(t)M_{\sssig X}(t)-\bigl(M^{\prime}_{\sssig X}(t)\bigr)^{2}\bigr]\cdot 2M_{\sssig X}(t)M^{\prime}_{\sssig X}(t)}{\bigl(M_{\sssig X}(t)\bigr)^{4}}\Biggr]_{t=0}\\[0.45em]
 &=\mathbb{E}(X^{3})-3\mathbb{E}(X^{2})\mathbb{E}(X)+2\bigl[\mathbb{E}(X)\bigr]^{3}=\mathbb{E}\bigl[(X-\mu_{\sssig X})^{3}\bigr]=\mu_{\sssig 3}
@@ -476,7 +476,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 3}&=\frac{d^{3}K_{\sssig X}(t)}{d\,t^{3}}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 3}&=\frac{d^{3}K_{\sssig X}(t)}{dt^{3}}\biggr\rvert_{t=0}\\[0.45em]
 &=\Biggl[\biggl(\bigl[M^{\prime\prime\prime}_{\sssig X}(t)M_{\sssig X}(t)+M^{\prime\prime}_{\sssig X}(t)M^{\prime}_{\sssig X}(t)\\[0.3em]
 &\qquad\quad -2M^{\prime}_{\sssig X}(t)M^{\prime\prime}_{\sssig X}(t)\bigr]\bigl(M_{\sssig X}(t)\bigr)^{2}\biggr)\\[0.25em]
 &\qquad\qquad \Big/\bigl(M_{\sssig X}(t)\bigr)^{4}\\[0.4em]
@@ -495,7 +495,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 4}&=\frac{d^{4}K_{\sssig X}(t)}{d\,t^{4}}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 4}&=\frac{d^{4}K_{\sssig X}(t)}{dt^{4}}\biggr\rvert_{t=0}\\[0.45em]
 &=\mathbb{E}\bigl[(X-\mu_{\sssig X})^{4}\bigr]-3\Bigl[\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]\Bigr]^{2}\\[0.45em]
 &=\mu_{\sssig 4}-3\mu^{2}_{\sssig 2}=\mu_{\sssig 4}-3\sigma^{4}_{\sssig X}
 \end{aligned}
@@ -506,7 +506,7 @@ $$
 
 $$
 \begin{aligned}
-\kappa_{\sssig 4}&=\frac{d^{4}K_{\sssig X}(t)}{d\,t^{4}}\biggr\rvert_{t=0}\\[0.45em]
+\kappa_{\sssig 4}&=\frac{d^{4}K_{\sssig X}(t)}{dt^{4}}\biggr\rvert_{t=0}\\[0.45em]
 &=\mathbb{E}\bigl[(X-\mu_{\sssig X})^{4}\bigr]-3\Bigl[\mathbb{E}\bigl[(X-\mu_{\sssig X})^{2}\bigr]\Bigr]^{2}\\[0.45em]
 &=\mu_{\sssig 4}-3\mu^{2}_{\sssig 2}=\mu_{\sssig 4}-3\sigma^{4}_{\sssig X}
 \end{aligned}

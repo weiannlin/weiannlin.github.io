@@ -38,7 +38,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X>x)=\int_{x}^{\infty}\frac{1}{\,\beta\,}e^{-\frac{\,t\,}{\beta}}\,dt=\Bigl[-e^{-\frac{\,t\,}{\beta}}\Bigr]^{\infty}_{x}=e^{-\frac{\,x\,}{\beta}}
+\mathbb{P}(X>x)=\int_{x}^{\infty}\frac{1}{\beta}\,e^{-\frac{t}{\beta}}\,dt=\Bigl[-e^{-\frac{t}{\beta}}\Bigr]^{\infty}_{x}=e^{-\frac{x}{\beta}}
 $$
 
 </div>
@@ -46,8 +46,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>x)&=\int_{x}^{\infty}\frac{1}{\,\beta\,}e^{-\frac{\,t\,}{\beta}}\,dt\\[0.45em]
-&=\Bigl[-e^{-\frac{\,t\,}{\beta}}\Bigr]^{\infty}_{x}=e^{-\frac{\,x\,}{\beta}}
+\mathbb{P}(X>x)&=\int_{x}^{\infty}\frac{1}{\beta}\,e^{-\frac{t}{\beta}}\,dt\\[0.45em]
+&=\Bigl[-e^{-\frac{t}{\beta}}\Bigr]^{\infty}_{x}=e^{-\frac{x}{\beta}}
 \end{aligned}
 $$
 
@@ -59,7 +59,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}\\[0.45em]
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}\\[0.45em]
 &=\frac{e^{-\frac{(a+b)}{\beta}}}{e^{-\frac{a}{\beta}}}=e^{-\frac{b}{\beta}}=\mathbb{P}(X>b)
 \end{aligned}
 $$
@@ -69,8 +69,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}\\[0.45em]
-&=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}=\frac{e^{-\frac{(a+b)}{\beta}}}{e^{-\frac{a}{\beta}}}\\[0.45em]
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}\\[0.45em]
+&=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}=\frac{e^{-\frac{(a+b)}{\beta}}}{e^{-\frac{a}{\beta}}}\\[0.45em]
 &=e^{-\frac{b}{\beta}}=\mathbb{P}(X>b)
 \end{aligned}
 $$
@@ -130,8 +130,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}\\[0.45em]
-&=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}=\mathbb{P}(X>b),\ \forall a,b>0
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}\\[0.45em]
+&=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}=\mathbb{P}(X>b),\ \forall a,b>0
 \end{aligned}
 $$
 
@@ -140,8 +140,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X>a+b\mid X>a)&=\frac{\,\mathbb{P}(X>a+b,\ X>a)\,}{\mathbb{P}(X>a)}\\[0.45em]
-&=\frac{\,\mathbb{P}(X>a+b)\,}{\mathbb{P}(X>a)}\\[0.45em]
+\mathbb{P}(X>a+b\mid X>a)&=\frac{\mathbb{P}(X>a+b,\ X>a)}{\mathbb{P}(X>a)}\\[0.45em]
+&=\frac{\mathbb{P}(X>a+b)}{\mathbb{P}(X>a)}\\[0.45em]
 &=\mathbb{P}(X>b),\ \forall a,b>0
 \end{aligned}
 $$
@@ -179,7 +179,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow-before" markdown="1">
 
 $$
-\frac{\,R(x+h)-R(x)\,}{h}=\frac{\,R(x)\,R(h)-R(x)\,}{h}=R(x)\frac{\,R(h)-1\,}{h}=R(x)\frac{\,R(h)-R(0)\,}{h}
+\frac{R(x+h)-R(x)}{h}=\frac{R(x)\,R(h)-R(x)}{h}=R(x)\frac{R(h)-1}{h}=R(x)\frac{R(h)-R(0)}{h}
 $$
 
 </div>
@@ -187,9 +187,9 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,R(x+h)-R(x)\,}{h}&=\frac{\,R(x)\,R(h)-R(x)\,}{h}\\[0.45em]
-&=R(x)\frac{\,R(h)-1\,}{h}\\[0.45em]
-&=R(x)\frac{\,R(h)-R(0)\,}{h}
+\frac{R(x+h)-R(x)}{h}&=\frac{R(x)\,R(h)-R(x)}{h}\\[0.45em]
+&=R(x)\frac{R(h)-1}{h}\\[0.45em]
+&=R(x)\frac{R(h)-R(0)}{h}
 \end{aligned}
 $$
 
@@ -198,7 +198,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ \lim_{h\to0^{+}}\frac{\,R(x+h)-R(x)\,}{h}=R(x)\lim_{h\to0^{+}}\frac{\,R(h)-R(0)\,}{h}=R(x)\,R^{\prime}(0)
+\Longrightarrow\ \lim_{h\to0^{+}}\frac{R(x+h)-R(x)}{h}=R(x)\lim_{h\to0^{+}}\frac{R(h)-R(0)}{h}=R(x)\,R^{\prime}(0)
 $$
 
 </div>
@@ -206,24 +206,24 @@ $$
 
 $$
 \begin{aligned}
-\Longrightarrow\ &\lim_{h\to0^{+}}\frac{\,R(x+h)-R(x)\,}{h}\\[0.45em]
-&=R(x)\lim_{h\to0^{+}}\frac{\,R(h)-R(0)\,}{h}\\[0.45em]
+\Longrightarrow\ &\lim_{h\to0^{+}}\frac{R(x+h)-R(x)}{h}\\[0.45em]
+&=R(x)\lim_{h\to0^{+}}\frac{R(h)-R(0)}{h}\\[0.45em]
 &=R(x)\,R^{\prime}(0)
 \end{aligned}
 $$
 
 </div>
 
-由於 $R(x)$ 非遞增且不恆為 <span class="text-nowrap">$1$，</span>可知 <span class="text-nowrap">$R^{\prime}(0)<0$；</span>若令 $R^{\prime}(0)=-\frac{1}{\,\beta\,}$ (其中 <span class="text-nowrap">$\beta>0$</span>)，則我們可以得到
+由於 $R(x)$ 非遞增且不恆為 <span class="text-nowrap">$1$，</span>可知 <span class="text-nowrap">$R^{\prime}(0)<0$；</span>若令 $R^{\prime}(0)=-\frac{1}{\beta}$ (其中 <span class="text-nowrap">$\beta>0$</span>)，則我們可以得到
 
 $$
-\frac{\,R^{\prime}(x)\,}{R(x)}=R^{\prime}(0)=-\frac{1}{\,\beta\,}
+\frac{R^{\prime}(x)}{R(x)}=R^{\prime}(0)=-\frac{1}{\beta}
 $$
 
 <div class="topic-math-follow" markdown="1">
 
 $$
-\Longrightarrow\ \ln R(x)=-\frac{1}{\,\beta\,}x+C
+\Longrightarrow\ \ln R(x)=-\frac{1}{\beta}x+C
 $$
 
 </div>
@@ -233,13 +233,13 @@ $$
 且由 $R(0)=\mathbb{P}(X>0)=1$ 代入上式可得 <span class="text-nowrap">$C=0$，</span>此即
 
 $$
-R(x)=\mathbb{P}(X>x)=e^{-\frac{x}{\,\beta\,}},\ x>0
+R(x)=\mathbb{P}(X>x)=e^{-\frac{x}{\beta}},\ x>0
 $$
 
 由此可知
 
 $$
-F_{\sssig X}(x)=1-R(x)=1-e^{-\frac{x}{\,\beta\,}},\ x>0
+F_{\sssig X}(x)=1-R(x)=1-e^{-\frac{x}{\beta}},\ x>0
 $$
 
 故可知
@@ -260,7 +260,7 @@ $$
 Let the pdf of $X$ be
 
 $$
-f(x)=\frac{1}{\,2\,}e^{-\frac{x}{2}},\ 0\leqslant x<\infty
+f(x)=\frac{1}{2}\,e^{-\frac{x}{2}},\ 0\leqslant x<\infty
 $$
 
 <ol class="topic-list-paren">
@@ -276,7 +276,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=2,\quad \mathrm{Var}(X)=2^{2}=4,\quad M_{\sssig X}(t)=(1-2t)^{-1},\ t<\frac{1}{\,2\,}
+\mathbb{E}(X)=2,\quad \mathrm{Var}(X)=2^{2}=4,\quad M_{\sssig X}(t)=(1-2t)^{-1},\ t<\frac{1}{2}
 $$
 
 </div>
@@ -285,7 +285,7 @@ $$
 $$
 \begin{gathered}
 \mathbb{E}(X)=2,\quad \mathrm{Var}(X)=2^{2}=4,\\[0.5em]
-M_{\sssig X}(t)=(1-2t)^{-1},\ t<\frac{1}{\,2\,}
+M_{\sssig X}(t)=(1-2t)^{-1},\ t<\frac{1}{2}
 \end{gathered}
 $$
 
@@ -297,7 +297,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F_{\sssig X}(x)=\int_{0}^{x}\frac{1}{\,2\,}e^{-\frac{t}{\,2\,}}\,dt=\biggl[-e^{-\frac{t}{\,2\,}}\biggr]^{x}_{0}=1-e^{-\frac{x}{2}}
+F_{\sssig X}(x)=\int_{0}^{x}\frac{1}{2}\,e^{-\frac{t}{2}}\,dt=\biggl[-e^{-\frac{t}{2}}\biggr]^{x}_{0}=1-e^{-\frac{x}{2}}
 $$
 
 </div>
@@ -305,8 +305,8 @@ $$
 
 $$
 \begin{aligned}
-F_{\sssig X}(x)&=\int_{0}^{x}\frac{1}{\,2\,}e^{-\frac{t}{\,2\,}}\,dt\\[0.45em]
-&=\biggl[-e^{-\frac{t}{\,2\,}}\biggr]^{x}_{0}=1-e^{-\frac{x}{2}}
+F_{\sssig X}(x)&=\int_{0}^{x}\frac{1}{2}\,e^{-\frac{t}{2}}\,dt\\[0.45em]
+&=\biggl[-e^{-\frac{t}{2}}\biggr]^{x}_{0}=1-e^{-\frac{x}{2}}
 \end{aligned}
 $$
 
@@ -387,7 +387,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Z}(z)=\frac{d\,F_{\sssig Z}(z)}{d\,z}=(\lambda_1+\lambda_2)e^{-(\lambda_1+\lambda_2)z},\ z>0
+f_{\sssig Z}(z)=\frac{dF_{\sssig Z}(z)}{dz}=(\lambda_1+\lambda_2)e^{-(\lambda_1+\lambda_2)z},\ z>0
 $$
 
 </div>
@@ -395,7 +395,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Z}(z)&=\frac{d\,F_{\sssig Z}(z)}{d\,z}\\[0.45em]
+f_{\sssig Z}(z)&=\frac{dF_{\sssig Z}(z)}{dz}\\[0.45em]
 &=(\lambda_1+\lambda_2)e^{-(\lambda_1+\lambda_2)z},\ z>0
 \end{aligned}
 $$
@@ -428,7 +428,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X>Y)=\mathbb{P}\bigl(\min\lbrace X,Y\rbrace=Y\bigr)=\frac{\lambda_2}{\,\lambda_1+\lambda_2\,}
+\mathbb{P}(X>Y)=\mathbb{P}\bigl(\min\lbrace X,Y\rbrace=Y\bigr)=\frac{\lambda_2}{\lambda_1+\lambda_2}
 $$
 
 </div>
@@ -437,7 +437,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X>Y)&=\mathbb{P}\bigl(\min\lbrace X,Y\rbrace=Y\bigr)\\[0.5em]
-&=\frac{\lambda_2}{\,\lambda_1+\lambda_2\,}
+&=\frac{\lambda_2}{\lambda_1+\lambda_2}
 \end{aligned}
 $$
 
@@ -454,7 +454,7 @@ $$
 \begin{aligned}
 \mathbb{P}(X>Y)&=\mathbb{E}\bigl[\mathbb{P}(X>Y\mid Y)\bigr]=\int_{0}^{\infty}\mathbb{P}(X>Y\mid Y=y)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=\int_{0}^{\infty}\mathbb{P}(X>y)\,f_{\sssig Y}(y)\,dy=\int_{0}^{\infty}e^{-\lambda_1 y}\,\lambda_2e^{-\lambda_2 y}\,dy\\[0.45em]
-&=\biggl[\frac{-\lambda_2}{\,\lambda_1+\lambda_2\,}e^{-(\lambda_1+\lambda_2)y}\biggr]_{0}^{\infty}=\frac{\lambda_2}{\,\lambda_1+\lambda_2\,}
+&=\biggl[\frac{-\lambda_2}{\lambda_1+\lambda_2}\,e^{-(\lambda_1+\lambda_2)y}\biggr]_{0}^{\infty}=\frac{\lambda_2}{\lambda_1+\lambda_2}
 \end{aligned}
 $$
 
@@ -467,8 +467,8 @@ $$
 &=\int_{0}^{\infty}\mathbb{P}(X>Y\mid Y=y)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=\int_{0}^{\infty}\mathbb{P}(X>y)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=\int_{0}^{\infty}e^{-\lambda_1 y}\,\lambda_2e^{-\lambda_2 y}\,dy\\[0.45em]
-&=\biggl[\frac{-\lambda_2}{\,\lambda_1+\lambda_2\,}e^{-(\lambda_1+\lambda_2)y}\biggr]_{0}^{\infty}\\[0.45em]
-&=\frac{\lambda_2}{\,\lambda_1+\lambda_2\,}
+&=\biggl[\frac{-\lambda_2}{\lambda_1+\lambda_2}\,e^{-(\lambda_1+\lambda_2)y}\biggr]_{0}^{\infty}\\[0.45em]
+&=\frac{\lambda_2}{\lambda_1+\lambda_2}
 \end{aligned}
 $$
 
@@ -480,14 +480,14 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-在兩個獨立卜瓦松過程的競爭詮釋下，事件 $X>Y$ 等價於「$Y$ 所對應的偶發事件先發生」；其發生機率恰等於 $Y$ 的發生率佔總發生率的比例 <span class="text-nowrap">$\frac{\lambda_2}{\,\lambda_1+\lambda_2\,}$，</span>當 $Y$ 的發生率相對越高時，此機率越接近 <span class="text-nowrap">$1$。</span>
+在兩個獨立卜瓦松過程的競爭詮釋下，事件 $X>Y$ 等價於「$Y$ 所對應的偶發事件先發生」；其發生機率恰等於 $Y$ 的發生率佔總發生率的比例 <span class="text-nowrap">$\frac{\lambda_2}{\lambda_1+\lambda_2}$，</span>當 $Y$ 的發生率相對越高時，此機率越接近 <span class="text-nowrap">$1$。</span>
 
 同理，我們亦有下列的結論
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X<Y)=\mathbb{P}(\min\lbrace X,Y\rbrace=X)=\frac{\lambda_1}{\,\lambda_1+\lambda_2\,}
+\mathbb{P}(X<Y)=\mathbb{P}(\min\lbrace X,Y\rbrace=X)=\frac{\lambda_1}{\lambda_1+\lambda_2}
 $$
 
 </div>
@@ -496,7 +496,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X<Y)&=\mathbb{P}(\min\lbrace X,Y\rbrace=X)\\[0.5em]
-&=\frac{\lambda_1}{\,\lambda_1+\lambda_2\,}
+&=\frac{\lambda_1}{\lambda_1+\lambda_2}
 \end{aligned}
 $$
 
@@ -509,7 +509,7 @@ $$
 $$
 \begin{gathered}
 \min\lbrace X_1,\ldots,X_n\rbrace\sim\mathrm{Exp}\Bigl(\lambda=\sum_{i=1}^{n}\lambda_i\Bigr)\\[0.7em]
-\text{與}\ \mathbb{P}\bigl(\min\lbrace X_1,\ldots,X_n\rbrace=X_k\bigr)=\frac{\lambda_k}{\,\sum_{i=1}^{n}\lambda_i\,}
+\text{與}\ \mathbb{P}\bigl(\min\lbrace X_1,\ldots,X_n\rbrace=X_k\bigr)=\frac{\lambda_k}{\sum_{i=1}^{n}\lambda_i}
 \end{gathered}
 $$
 
@@ -519,7 +519,7 @@ $$
 $$
 \begin{gathered}
 \min\lbrace X_1,\ldots,X_n\rbrace\sim\mathrm{Exp}\Bigl(\lambda=\sum_{i=1}^{n}\lambda_i\Bigr)\\[0.6em]
-\text{與}\ \mathbb{P}\bigl(\min\lbrace X_1,\ldots,X_n\rbrace=X_k\bigr)=\frac{\lambda_k}{\,\sum_{i=1}^{n}\lambda_i\,}
+\text{與}\ \mathbb{P}\bigl(\min\lbrace X_1,\ldots,X_n\rbrace=X_k\bigr)=\frac{\lambda_k}{\sum_{i=1}^{n}\lambda_i}
 \end{gathered}
 $$
 
@@ -548,7 +548,7 @@ $$
 \begin{aligned}
 \mathbb{P}(\delta=1)&=\mathbb{P}(X\leqslant Y)=1-\mathbb{P}(X>Y)=1-\mathbb{E}\bigl[\mathbb{P}(X>Y\mid Y)\bigr]\\[0.45em]
 &=1-\int_{0}^{\infty}\mathbb{P}(X>Y\mid Y=y)\,f_{\sssig Y}(y)\,dy=1-\int_{0}^{\infty}\mathbb{P}(X>y)\,f_{\sssig Y}(y)\,dy\\[0.45em]
-&=1-\int_{0}^{\infty}e^{-\lambda y}\,\theta e^{-\theta y}\,dy=1-\biggl[\frac{-\theta}{\,\lambda+\theta\,}e^{-(\lambda+\theta)y}\biggr]_{0}^{\infty}=\frac{\lambda}{\,\lambda+\theta\,}
+&=1-\int_{0}^{\infty}e^{-\lambda y}\,\theta e^{-\theta y}\,dy=1-\biggl[\frac{-\theta}{\lambda+\theta}\,e^{-(\lambda+\theta)y}\biggr]_{0}^{\infty}=\frac{\lambda}{\lambda+\theta}
 \end{aligned}
 $$
 
@@ -564,8 +564,8 @@ $$
 &\qquad\qquad  f_{\sssig Y}(y)\,dy\\[0.45em]
 &=1-\int_{0}^{\infty}\mathbb{P}(X>y)\,f_{\sssig Y}(y)\,dy\\[0.45em]
 &=1-\int_{0}^{\infty}e^{-\lambda y}\,\theta e^{-\theta y}\,dy\\[0.45em]
-&=1-\biggl[\frac{-\theta}{\,\lambda+\theta\,}e^{-(\lambda+\theta)y}\biggr]_{0}^{\infty}\\[0.45em]
-&=\frac{\lambda}{\,\lambda+\theta\,}
+&=1-\biggl[\frac{-\theta}{\lambda+\theta}\,e^{-(\lambda+\theta)y}\biggr]_{0}^{\infty}\\[0.45em]
+&=\frac{\lambda}{\lambda+\theta}
 \end{aligned}
 $$
 
@@ -601,8 +601,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(T\geqslant t\mid\delta=1)&=\frac{\,\mathbb{P}(T\geqslant t,\ \delta=1)\,}{\mathbb{P}(\delta=1)}=\frac{\,\mathbb{P}(Y\geqslant X\geqslant t)\,}{\mathbb{P}(\delta=1)}=\frac{\,\int_{t}^{\infty}\int_{t}^{y}f_{\sssig XY}(x,y)\,dx\,dy\,}{\mathbb{P}(\delta=1)}\\[0.45em]
-&=\frac{\,\int_{t}^{\infty}\int_{t}^{y}\lambda\theta e^{-(\lambda x+\theta y)}\,dx\,dy\,}{\frac{\lambda}{\,\lambda+\theta\,}}=\frac{\,\frac{\lambda}{\,\lambda+\theta\,}e^{-(\lambda+\theta)t}\,}{\frac{\lambda}{\,\lambda+\theta\,}}\\[0.45em]
+\mathbb{P}(T\geqslant t\mid\delta=1)&=\frac{\mathbb{P}(T\geqslant t,\ \delta=1)}{\mathbb{P}(\delta=1)}=\frac{\mathbb{P}(Y\geqslant X\geqslant t)}{\mathbb{P}(\delta=1)}=\frac{\int_{t}^{\infty}\int_{t}^{y}f_{\sssig XY}(x,y)\,dx\,dy}{\mathbb{P}(\delta=1)}\\[0.45em]
+&=\frac{\int_{t}^{\infty}\int_{t}^{y}\lambda\theta e^{-(\lambda x+\theta y)}\,dx\,dy}{\frac{\lambda}{\lambda+\theta}}=\frac{\frac{\lambda}{\lambda+\theta}e^{-(\lambda+\theta)t}}{\frac{\lambda}{\lambda+\theta}}\\[0.45em]
 &=e^{-(\lambda+\theta)t}=\mathbb{P}(T\geqslant t),\ \forall t>0
 \end{aligned}
 $$
@@ -612,11 +612,11 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(T\geqslant t\mid\delta=1)&=\frac{\,\mathbb{P}(T\geqslant t,\ \delta=1)\,}{\mathbb{P}(\delta=1)}\\[0.45em]
-&=\frac{\,\mathbb{P}(Y\geqslant X\geqslant t)\,}{\mathbb{P}(\delta=1)}\\[0.45em]
-&=\frac{\,\int_{t}^{\infty}\int_{t}^{y}f_{\sssig XY}(x,y)\,dx\,dy\,}{\mathbb{P}(\delta=1)}\\[0.45em]
-&=\frac{\,\int_{t}^{\infty}\int_{t}^{y}\lambda\theta e^{-(\lambda x+\theta y)}\,dx\,dy\,}{\frac{\lambda}{\,\lambda+\theta\,}}\\[0.45em]
-&=\frac{\,\frac{\lambda}{\,\lambda+\theta\,}e^{-(\lambda+\theta)t}\,}{\frac{\lambda}{\,\lambda+\theta\,}}\\[0.45em]
+\mathbb{P}(T\geqslant t\mid\delta=1)&=\frac{\mathbb{P}(T\geqslant t,\ \delta=1)}{\mathbb{P}(\delta=1)}\\[0.45em]
+&=\frac{\mathbb{P}(Y\geqslant X\geqslant t)}{\mathbb{P}(\delta=1)}\\[0.45em]
+&=\frac{\int_{t}^{\infty}\int_{t}^{y}f_{\sssig XY}(x,y)\,dx\,dy}{\mathbb{P}(\delta=1)}\\[0.45em]
+&=\frac{\int_{t}^{\infty}\int_{t}^{y}\lambda\theta e^{-(\lambda x+\theta y)}\,dx\,dy}{\frac{\lambda}{\lambda+\theta}}\\[0.45em]
+&=\frac{\frac{\lambda}{\lambda+\theta}e^{-(\lambda+\theta)t}}{\frac{\lambda}{\lambda+\theta}}\\[0.45em]
 &=e^{-(\lambda+\theta)t}=\mathbb{P}(T\geqslant t),\ \forall t>0
 \end{aligned}
 $$
@@ -639,7 +639,7 @@ $$
 Let <span class="text-nowrap">$X\sim\mathrm{Exp}(\theta)$,</span> where $\theta$ is the mean of <span class="text-nowrap">$X$,</span> with probability density function
 
 $$
-f_{\sssig X}(x;\theta)=\frac{1}{\,\theta\,}e^{-x/\theta},\ x>0
+f_{\sssig X}(x;\theta)=\frac{1}{\theta}\,e^{-x/\theta},\ x>0
 $$
 
 Find the value of $r$ such that $\theta$ is the $r$-th percentile of <span class="text-nowrap">$X$.</span>
@@ -650,7 +650,7 @@ Find the value of $r$ such that $\theta$ is the $r$-th percentile of <span class
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X\leqslant\theta)=\int_{0}^{\theta}\frac{1}{\,\theta\,}e^{-x/\theta}\,dx=1-e^{-1}
+\mathbb{P}(X\leqslant\theta)=\int_{0}^{\theta}\frac{1}{\theta}\,e^{-x/\theta}\,dx=1-e^{-1}
 $$
 
 </div>
@@ -658,7 +658,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\leqslant\theta)&=\int_{0}^{\theta}\frac{1}{\,\theta\,}e^{-x/\theta}\,dx\\[0.45em]
+\mathbb{P}(X\leqslant\theta)&=\int_{0}^{\theta}\frac{1}{\theta}\,e^{-x/\theta}\,dx\\[0.45em]
 &=1-e^{-1}
 \end{aligned}
 $$
@@ -677,7 +677,7 @@ $$
 
 [Theorem 4.14](#thm-min-of-exponentials) 指出兩個獨立指數分配取極小值之後仍為指數分配，頻率參數為 $\lambda_1+\lambda_2$ 這個和。證明由極小值的餘事件下手，利用 $\min\lbrace X,Y\rbrace>z$ 等價於 $X$ 與 $Y$ 都大於 <span class="text-nowrap">$z$，</span>兩個尾機率因獨立而相乘，指數上的頻率因而相加。其直觀意義與幾何分配的版本完全相同。兩種偶發事件只要任一者發生即視為發生，發生的頻率自然疊加。
 
-[Theorem 4.15](#thm-exponential-race) 則回答兩者之中哪一個先發生。以 $Y$ 為條件再取期望值，$\mathbb{P}(X>Y)$ 化為一個可直接積出的積分，結果為 $\frac{\lambda_2}{\,\lambda_1+\lambda_2\,}$ 這個比值，$Y$ 的頻率越高，這個機率越接近 <span class="text-nowrap">$1$。</span>同一組論證可以推廣到 $n$ 個獨立的指數分配，極小值的頻率為各頻率之和，而極小值恰好由第 $k$ 個變數取到的機率為 $\lambda_k$ 在總和之中所佔的比例。[Example 4.29](#ex-exponential-memoryless-2) 把這兩個結果放在一起。第一小題求的就是 <span class="text-nowrap">$\mathbb{P}(X\leqslant Y)$，</span>第二小題則把 $T$ 的尾機率與其在 $\delta=1$ 之下的條件尾機率算出來，兩者相同因而 $T$ 與 $\delta$ 獨立。[Example 4.30](#ex-exponential-memoryless-3) 換一個角度看參數 $\theta$ 這個量。它既是期望值，同時也是第 $100\times(1-e^{-1})$ 百分位數。
+[Theorem 4.15](#thm-exponential-race) 則回答兩者之中哪一個先發生。以 $Y$ 為條件再取期望值，$\mathbb{P}(X>Y)$ 化為一個可直接積出的積分，結果為 $\frac{\lambda_2}{\lambda_1+\lambda_2}$ 這個比值，$Y$ 的頻率越高，這個機率越接近 <span class="text-nowrap">$1$。</span>同一組論證可以推廣到 $n$ 個獨立的指數分配，極小值的頻率為各頻率之和，而極小值恰好由第 $k$ 個變數取到的機率為 $\lambda_k$ 在總和之中所佔的比例。[Example 4.29](#ex-exponential-memoryless-2) 把這兩個結果放在一起。第一小題求的就是 <span class="text-nowrap">$\mathbb{P}(X\leqslant Y)$，</span>第二小題則把 $T$ 的尾機率與其在 $\delta=1$ 之下的條件尾機率算出來，兩者相同因而 $T$ 與 $\delta$ 獨立。[Example 4.30](#ex-exponential-memoryless-3) 換一個角度看參數 $\theta$ 這個量。它既是期望值，同時也是第 $100\times(1-e^{-1})$ 百分位數。
 
 [下一篇](/lecture-notes/gamma-distribution/)把指數分配所描述的「等到一次偶發事件」推廣為「等到第 $\alpha$ 次偶發事件」，得到的即為伽瑪分配。
 

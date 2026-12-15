@@ -53,7 +53,7 @@ $$
 
 **參數與參數範圍**:
 
-$\alpha>0$ 為形狀參數；$\beta>0$ 為比例參數；$\lambda=\frac{1}{\,\beta\,}>0$ 為頻率參數。
+$\alpha>0$ 為形狀參數；$\beta>0$ 為比例參數；$\lambda=\frac{1}{\beta}>0$ 為頻率參數。
 
 **機率函數**:
 
@@ -61,8 +61,8 @@ $\alpha>0$ 為形狀參數；$\beta>0$ 為比例參數；$\lambda=\frac{1}{\,\be
 
 $$
 \begin{gathered}
-f_{\sssig X}(x)=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\,\beta\,}},\ x\geqslant0\\[0.5em]
-\text{或}\ \ f_{\sssig X}(x)=\frac{\lambda^{\alpha}}{\,\Gamma(\alpha)\,}x^{\alpha-1}e^{-\lambda x},\ x\geqslant0
+f_{\sssig X}(x)=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}},\ x\geqslant0\\[0.5em]
+\text{或}\ \ f_{\sssig X}(x)=\frac{\lambda^{\alpha}}{\Gamma(\alpha)}\,x^{\alpha-1}e^{-\lambda x},\ x\geqslant0
 \end{gathered}
 $$
 
@@ -71,9 +71,9 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig X}(x)=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\,\beta\,}},\ x\geqslant0\\[0.5em]
+f_{\sssig X}(x)=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}},\ x\geqslant0\\[0.5em]
 \text{或}\\[0.5em]
-f_{\sssig X}(x)=\frac{\lambda^{\alpha}}{\,\Gamma(\alpha)\,}x^{\alpha-1}e^{-\lambda x},\ x\geqslant0
+f_{\sssig X}(x)=\frac{\lambda^{\alpha}}{\Gamma(\alpha)}\,x^{\alpha-1}e^{-\lambda x},\ x\geqslant0
 \end{gathered}
 $$
 
@@ -85,8 +85,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\alpha\beta=\frac{\alpha}{\,\lambda\,},\quad \mathrm{Var}(X)=\alpha\beta^{2}=\frac{\alpha}{\,\lambda^{2}\,}\\[0.6em]
-M_{\sssig X}(t)=(1-\beta t)^{-\alpha},\ t<\frac{1}{\,\beta\,}\ \text{ 或 }\ M_{\sssig X}(t)=\biggl(\frac{\lambda}{\,\lambda-t\,}\biggr)^{\alpha},\ t<\lambda
+\mathbb{E}(X)=\alpha\beta=\frac{\alpha}{\lambda},\quad \mathrm{Var}(X)=\alpha\beta^{2}=\frac{\alpha}{\lambda^{2}}\\[0.6em]
+M_{\sssig X}(t)=(1-\beta t)^{-\alpha},\ t<\frac{1}{\beta}\ \text{ 或 }\ M_{\sssig X}(t)=\biggl(\frac{\lambda}{\lambda-t}\biggr)^{\alpha},\ t<\lambda
 \end{gathered}
 $$
 
@@ -95,11 +95,11 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\alpha\beta=\frac{\alpha}{\,\lambda\,},\\[0.5em]
-\mathrm{Var}(X)=\alpha\beta^{2}=\frac{\alpha}{\,\lambda^{2}\,}\\[0.5em]
-M_{\sssig X}(t)=(1-\beta t)^{-\alpha},\ t<\frac{1}{\,\beta\,}\\[0.5em]
+\mathbb{E}(X)=\alpha\beta=\frac{\alpha}{\lambda},\\[0.5em]
+\mathrm{Var}(X)=\alpha\beta^{2}=\frac{\alpha}{\lambda^{2}}\\[0.5em]
+M_{\sssig X}(t)=(1-\beta t)^{-\alpha},\ t<\frac{1}{\beta}\\[0.5em]
 \text{或}\\[0.5em]
-M_{\sssig X}(t)=\biggl(\frac{\lambda}{\,\lambda-t\,}\biggr)^{\alpha},\ t<\lambda
+M_{\sssig X}(t)=\biggl(\frac{\lambda}{\lambda-t}\biggr)^{\alpha},\ t<\lambda
 \end{gathered}
 $$
 
@@ -120,7 +120,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx=\int_{0}^{\infty}\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\,\beta\,}}\,dx=\frac{\,\beta^{\alpha}\Gamma(\alpha)\,}{\beta^{\alpha}\Gamma(\alpha)}=1
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx=\int_{0}^{\infty}\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx=\frac{\beta^{\alpha}\Gamma(\alpha)}{\beta^{\alpha}\Gamma(\alpha)}=1
 $$
 
 </div>
@@ -128,8 +128,8 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\,\beta\,}}\,dx\\[0.45em]
-&=\frac{\,\beta^{\alpha}\Gamma(\alpha)\,}{\beta^{\alpha}\Gamma(\alpha)}=1
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{0}^{\infty}\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{\beta^{\alpha}\Gamma(\alpha)}{\beta^{\alpha}\Gamma(\alpha)}=1
 \end{aligned}
 $$
 
@@ -140,7 +140,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\mathbb{E}\bigl(X^{1}\bigr)=\beta^{1}\frac{\,\Gamma(\alpha+1)\,}{\Gamma(\alpha)}=\beta\frac{\,\alpha\,\Gamma(\alpha)\,}{\,\Gamma(\alpha)\,}=\alpha\beta
+\mathbb{E}(X)=\mathbb{E}\bigl(X^{1}\bigr)=\beta^{1}\frac{\Gamma(\alpha+1)}{\Gamma(\alpha)}=\beta\frac{\alpha\,\Gamma(\alpha)}{\Gamma(\alpha)}=\alpha\beta
 $$
 
 </div>
@@ -148,8 +148,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\mathbb{E}\bigl(X^{1}\bigr)=\beta^{1}\frac{\,\Gamma(\alpha+1)\,}{\Gamma(\alpha)}\\[0.45em]
-&=\beta\frac{\,\alpha\,\Gamma(\alpha)\,}{\,\Gamma(\alpha)\,}=\alpha\beta
+\mathbb{E}(X)&=\mathbb{E}\bigl(X^{1}\bigr)=\beta^{1}\frac{\Gamma(\alpha+1)}{\Gamma(\alpha)}\\[0.45em]
+&=\beta\frac{\alpha\,\Gamma(\alpha)}{\Gamma(\alpha)}=\alpha\beta
 \end{aligned}
 $$
 
@@ -160,7 +160,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(X^{2}\bigr)=\beta^{2}\frac{\,\Gamma(\alpha+2)\,}{\Gamma(\alpha)}=\beta^{2}\frac{\,\Gamma(\alpha)\,\alpha(\alpha+1)\,}{\Gamma(\alpha)}=(\alpha+1)\alpha\beta^{2}
+\mathbb{E}\bigl(X^{2}\bigr)=\beta^{2}\frac{\Gamma(\alpha+2)}{\Gamma(\alpha)}=\beta^{2}\frac{\Gamma(\alpha)\,\alpha(\alpha+1)}{\Gamma(\alpha)}=(\alpha+1)\alpha\beta^{2}
 $$
 
 </div>
@@ -168,8 +168,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{2}\bigr)&=\beta^{2}\frac{\,\Gamma(\alpha+2)\,}{\Gamma(\alpha)}\\[0.45em]
-&=\beta^{2}\frac{\,\Gamma(\alpha)\,\alpha(\alpha+1)\,}{\Gamma(\alpha)}\\[0.45em]
+\mathbb{E}\bigl(X^{2}\bigr)&=\beta^{2}\frac{\Gamma(\alpha+2)}{\Gamma(\alpha)}\\[0.45em]
+&=\beta^{2}\frac{\Gamma(\alpha)\,\alpha(\alpha+1)}{\Gamma(\alpha)}\\[0.45em]
 &=(\alpha+1)\alpha\beta^{2}
 \end{aligned}
 $$
@@ -203,11 +203,11 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{0}^{\infty}e^{tx}\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\int_{0}^{\infty}\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\int_{0}^{\infty}x^{\alpha-1}e^{-\frac{x}{\bigl(\frac{\beta}{1-\beta t}\bigr)}}\,dx\qquad\Bigl(\text{當 }t<\frac{1}{\,\beta\,}\text{ 時此積分收斂}\Bigr)\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\biggl(\frac{\beta}{\,1-\beta t\,}\biggr)^{\alpha}\Gamma(\alpha)=\biggl(\frac{1}{\,1-\beta t\,}\biggr)^{\alpha}\\[0.45em]
-&=(1-\beta t)^{-\alpha},\ t<\frac{1}{\,\beta\,}
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{0}^{\infty}e^{tx}\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\int_{0}^{\infty}\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\int_{0}^{\infty}x^{\alpha-1}e^{-\frac{x}{\bigl(\frac{\beta}{1-\beta t}\bigr)}}\,dx\qquad\Bigl(\text{當 }t<\frac{1}{\beta}\text{ 時此積分收斂}\Bigr)\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\biggl(\frac{\beta}{1-\beta t}\biggr)^{\alpha}\Gamma(\alpha)=\biggl(\frac{1}{1-\beta t}\biggr)^{\alpha}\\[0.45em]
+&=(1-\beta t)^{-\alpha},\ t<\frac{1}{\beta}
 \end{aligned}
 $$
 
@@ -217,13 +217,13 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.45em]
-&=\int_{0}^{\infty}e^{tx}\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\int_{0}^{\infty}\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\int_{0}^{\infty}x^{\alpha-1}e^{-\frac{x}{\bigl(\frac{\beta}{1-\beta t}\bigr)}}\,dx\\[0.25em]
-&\qquad \Bigl(\text{當 }t<\frac{1}{\,\beta\,}\text{ 時此積分收斂}\Bigr)\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\biggl(\frac{\beta}{\,1-\beta t\,}\biggr)^{\alpha}\Gamma(\alpha)\\[0.45em]
-&=\biggl(\frac{1}{\,1-\beta t\,}\biggr)^{\alpha}\\[0.25em]
-&=(1-\beta t)^{-\alpha},\ t<\frac{1}{\,\beta\,}
+&=\int_{0}^{\infty}e^{tx}\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\int_{0}^{\infty}\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{\bigl(t-\frac{1}{\beta}\bigr)x}\,dx\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\int_{0}^{\infty}x^{\alpha-1}e^{-\frac{x}{\bigl(\frac{\beta}{1-\beta t}\bigr)}}\,dx\\[0.25em]
+&\qquad \Bigl(\text{當 }t<\frac{1}{\beta}\text{ 時此積分收斂}\Bigr)\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\biggl(\frac{\beta}{1-\beta t}\biggr)^{\alpha}\Gamma(\alpha)\\[0.45em]
+&=\biggl(\frac{1}{1-\beta t}\biggr)^{\alpha}\\[0.25em]
+&=(1-\beta t)^{-\alpha},\ t<\frac{1}{\beta}
 \end{aligned}
 $$
 
@@ -240,7 +240,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\boxed{\ \mathbb{E}\bigl(X^{k}\bigr)=\beta^{k}\frac{\,\Gamma(\alpha+k)\,}{\Gamma(\alpha)},\ \alpha,\beta>0,\ k\in\bigl(\lbrace0\rbrace\cup\mathbb{N}\bigr)\ }
+\boxed{\ \mathbb{E}\bigl(X^{k}\bigr)=\beta^{k}\frac{\Gamma(\alpha+k)}{\Gamma(\alpha)},\ \alpha,\beta>0,\ k\in\bigl(\lbrace0\rbrace\cup\mathbb{N}\bigr)\ }
 $$
 
 </div>
@@ -249,7 +249,7 @@ $$
 $$
 \boxed{
 \begin{aligned}
-\mathbb{E}\bigl(X^{k}\bigr)&=\beta^{k}\frac{\,\Gamma(\alpha+k)\,}{\Gamma(\alpha)},\\[0.35em]
+\mathbb{E}\bigl(X^{k}\bigr)&=\beta^{k}\frac{\Gamma(\alpha+k)}{\Gamma(\alpha)},\\[0.35em]
 &\qquad \alpha,\beta>0,\ k\in\bigl(\lbrace0\rbrace\cup\mathbb{N}\bigr)
 \end{aligned}
 }
@@ -264,9 +264,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{k}\bigr)&=\int_{0}^{\infty}x^{k}\cdot\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\int_{0}^{\infty}x^{\alpha+k-1}e^{-\frac{x}{\beta}}\,dx=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\beta^{\alpha+k}\Gamma(\alpha+k)\\[0.45em]
-&=\beta^{k}\frac{\,\Gamma(\alpha+k)\,}{\Gamma(\alpha)},\ \alpha,\beta>0,\ k\in\bigl(\lbrace0\rbrace\cup\mathbb{N}\bigr)
+\mathbb{E}\bigl(X^{k}\bigr)&=\int_{0}^{\infty}x^{k}\cdot\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\int_{0}^{\infty}x^{\alpha+k-1}e^{-\frac{x}{\beta}}\,dx=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\beta^{\alpha+k}\Gamma(\alpha+k)\\[0.45em]
+&=\beta^{k}\frac{\Gamma(\alpha+k)}{\Gamma(\alpha)},\ \alpha,\beta>0,\ k\in\bigl(\lbrace0\rbrace\cup\mathbb{N}\bigr)
 \end{aligned}
 $$
 
@@ -275,10 +275,10 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{k}\bigr)&=\int_{0}^{\infty}x^{k}\cdot\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\int_{0}^{\infty}x^{\alpha+k-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\beta^{\alpha+k}\Gamma(\alpha+k)\\[0.45em]
-&=\beta^{k}\frac{\,\Gamma(\alpha+k)\,}{\Gamma(\alpha)},\\[0.25em]
+\mathbb{E}\bigl(X^{k}\bigr)&=\int_{0}^{\infty}x^{k}\cdot\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\,x^{\alpha-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\int_{0}^{\infty}x^{\alpha+k-1}e^{-\frac{x}{\beta}}\,dx\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\beta^{\alpha+k}\Gamma(\alpha+k)\\[0.45em]
+&=\beta^{k}\frac{\Gamma(\alpha+k)}{\Gamma(\alpha)},\\[0.25em]
 &\qquad\ \ \alpha,\beta>0,\ k\in\bigl(\lbrace0\rbrace\cup\mathbb{N}\bigr)
 \end{aligned}
 $$
@@ -341,7 +341,7 @@ $$
 $$
 \begin{aligned}
 F_{\sssig T}(t)&=\mathbb{P}(T\leqslant t)=1-\mathbb{P}(T>t)=1-\mathbb{P}(Y<n)\\[0.45em]
-&=1-\sum_{y=0}^{n-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!},\ t>0
+&=1-\sum_{y=0}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!},\ t>0
 \end{aligned}
 $$
 
@@ -352,25 +352,25 @@ $$
 \begin{aligned}
 F_{\sssig T}(t)&=\mathbb{P}(T\leqslant t)=1-\mathbb{P}(T>t)\\[0.45em]
 &=1-\mathbb{P}(Y<n)\\[0.45em]
-&=1-\sum_{y=0}^{n-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!},\ t>0
+&=1-\sum_{y=0}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!},\ t>0
 \end{aligned}
 $$
 
 </div>
 
-當 $n=1$ 時，$F_{\sssig T}(t)=1-e^{-\lambda t}$ 這一式微分即得 $f_{\sssig T}(t)=\lambda e^{-\lambda t}$ (<span class="text-nowrap">$t>0$</span>)；當 $n\geqslant2$ 時，對 $t$ 微分可得
+當 $n=1$ 時，$F_{\sssig T}(t)=1-e^{-\lambda t}$ 這一式微分即得 $f_{\sssig T}(t)=\lambda\,e^{-\lambda t}$ (<span class="text-nowrap">$t>0$</span>)；當 $n\geqslant2$ 時，對 $t$ 微分可得
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-f_{\sssig T}(t)&=\frac{d\,F_{\sssig T}(t)}{d\,t}=\frac{d}{d\,t}\left[1-e^{-\lambda t}-\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}-\sum_{y=1}^{n-1}\left[\frac{d}{d\,t}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
-&=\lambda e^{-\lambda t}-\sum_{y=1}^{n-1}\left[\frac{\,-\lambda e^{-\lambda t}(\lambda t)^{y}\,}{y!}+\frac{\,e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda\,}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}-\lambda\sum_{y=1}^{n-1}\frac{\,e^{-\lambda t}\,(\lambda t)^{y-1}\,}{(y-1)!}\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}-\lambda\sum_{k=0}^{n-2}\frac{\,e^{-\lambda t}\,(\lambda t)^{k}\,}{k!}\\[0.25em]
+f_{\sssig T}(t)&=\frac{dF_{\sssig T}(t)}{dt}=\frac{d}{dt}\left[1-e^{-\lambda t}-\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}-\sum_{y=1}^{n-1}\left[\frac{d}{dt}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}-\sum_{y=1}^{n-1}\left[\frac{-\lambda\,e^{-\lambda t}(\lambda t)^{y}}{y!}+\frac{e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}-\lambda\sum_{y=1}^{n-1}\frac{e^{-\lambda t}\,(\lambda t)^{y-1}}{(y-1)!}\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}-\lambda\sum_{k=0}^{n-2}\frac{e^{-\lambda t}\,(\lambda t)^{k}}{k!}\\[0.25em]
 &\qquad\qquad\qquad\qquad\qquad\qquad (\,\text{令}\ k=y-1\,)\\[0.45em]
-&=\lambda\frac{\,e^{-\lambda t}(\lambda t)^{n-1}\,}{(n-1)!}=\frac{\lambda^{n}}{\,\Gamma(n)\,}t^{n-1}e^{-\lambda t},\ t>0
+&=\lambda\frac{e^{-\lambda t}(\lambda t)^{n-1}}{(n-1)!}=\frac{\lambda^{n}}{\Gamma(n)}\,t^{n-1}e^{-\lambda t},\ t>0
 \end{aligned}
 $$
 
@@ -379,20 +379,20 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig T}(t)&=\frac{d\,F_{\sssig T}(t)}{d\,t}\\[0.45em]
-&=\frac{d}{d\,t}\left[1-e^{-\lambda t}-\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}\\[0.25em]
-&\qquad-\sum_{y=1}^{n-1}\left[\frac{d}{d\,t}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
-&=\lambda e^{-\lambda t}\\[0.25em]
-&\qquad-\sum_{y=1}^{n-1}\left[\frac{\,-\lambda e^{-\lambda t}(\lambda t)^{y}\,}{y!}\right.\\[0.25em]
-&\qquad\qquad\left.+\frac{\,e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda\,}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}\\[0.25em]
-&\qquad-\lambda\sum_{y=1}^{n-1}\frac{\,e^{-\lambda t}\,(\lambda t)^{y-1}\,}{(y-1)!}\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}\\[0.25em]
-&\qquad-\lambda\sum_{k=0}^{n-2}\frac{\,e^{-\lambda t}\,(\lambda t)^{k}\,}{k!}\\[0.25em]
+f_{\sssig T}(t)&=\frac{dF_{\sssig T}(t)}{dt}\\[0.45em]
+&=\frac{d}{dt}\left[1-e^{-\lambda t}-\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}\\[0.25em]
+&\qquad-\sum_{y=1}^{n-1}\left[\frac{d}{dt}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}\\[0.25em]
+&\qquad-\sum_{y=1}^{n-1}\left[\frac{-\lambda\,e^{-\lambda t}(\lambda t)^{y}}{y!}\right.\\[0.25em]
+&\qquad\qquad\left.+\frac{e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\\[0.25em]
+&\qquad-\lambda\sum_{y=1}^{n-1}\frac{e^{-\lambda t}\,(\lambda t)^{y-1}}{(y-1)!}\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{n-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\\[0.25em]
+&\qquad-\lambda\sum_{k=0}^{n-2}\frac{e^{-\lambda t}\,(\lambda t)^{k}}{k!}\\[0.25em]
 &\qquad (\,\text{令}\ k=y-1\,)\\[0.45em]
-&=\lambda\frac{\,e^{-\lambda t}(\lambda t)^{n-1}\,}{(n-1)!}\\[0.25em]
-&=\frac{\lambda^{n}}{\,\Gamma(n)\,}t^{n-1}e^{-\lambda t},\ t>0
+&=\lambda\frac{e^{-\lambda t}(\lambda t)^{n-1}}{(n-1)!}\\[0.25em]
+&=\frac{\lambda^{n}}{\Gamma(n)}\,t^{n-1}e^{-\lambda t},\ t>0
 \end{aligned}
 $$
 
@@ -420,7 +420,7 @@ $$
 由 $X\sim\mathrm{Gamma}(\alpha,\ \beta)$ 可知
 
 $$
-M_{\sssig X}(t)=(1-\beta t)^{-\alpha},\ t<\frac{1}{\,\beta\,}
+M_{\sssig X}(t)=(1-\beta t)^{-\alpha},\ t<\frac{1}{\beta}
 $$
 
 若 <span class="text-nowrap">$\alpha=1$，</span>則
@@ -428,7 +428,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-M_{\sssig X}(t)=(1-\beta t)^{-1},\ t<\frac{1}{\,\beta\,}
+M_{\sssig X}(t)=(1-\beta t)^{-1},\ t<\frac{1}{\beta}
 $$
 
 </div>
@@ -510,7 +510,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{taX}\bigr)=M_{\sssig X}(at)=(1-a\beta t)^{-\alpha},\ t<\frac{1}{\,a\beta\,}
+M_{\sssig Y}(t)=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{taX}\bigr)=M_{\sssig X}(at)=(1-a\beta t)^{-\alpha},\ t<\frac{1}{a\beta}
 $$
 
 </div>
@@ -519,7 +519,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig Y}(t)&=\mathbb{E}\bigl(e^{tY}\bigr)=\mathbb{E}\bigl(e^{taX}\bigr)\\[0.45em]
-&=M_{\sssig X}(at)=(1-a\beta t)^{-\alpha},\ t<\frac{1}{\,a\beta\,}
+&=M_{\sssig X}(at)=(1-a\beta t)^{-\alpha},\ t<\frac{1}{a\beta}
 \end{aligned}
 $$
 
@@ -537,7 +537,7 @@ $$
 此即伽瑪分配的**比例伸縮性質**，與指數分配相同，乘上正常數 $a$ 僅改變比例參數為 <span class="text-nowrap">$a\beta$，</span>形狀參數 $\alpha$ 維持不變。
 {: .topic-paren-cont}
 
-(3) 與指數分配相同，比例參數 $\beta$ 與頻率參數 $\lambda=\frac{1}{\,\beta\,}$ 互為倒數，僅是同一參數的兩種寫法，不應視為兩個相異的參數。
+(3) 與指數分配相同，比例參數 $\beta$ 與頻率參數 $\lambda=\frac{1}{\beta}$ 互為倒數，僅是同一參數的兩種寫法，不應視為兩個相異的參數。
 {: .topic-paren-item}
 
 ## 伽瑪分配的例題
@@ -557,7 +557,7 @@ $$
 我們令
 
 $$
-h(\alpha)=\int_{0}^{x}\frac{\,t^{\alpha-1}e^{\frac{-t}{\beta}}\,}{\,\beta^{\alpha}\Gamma(\alpha)\,}\,dt
+h(\alpha)=\int_{0}^{x}\frac{t^{\alpha-1}e^{\frac{-t}{\beta}}}{\beta^{\alpha}\Gamma(\alpha)}\,dt
 $$
 
 則由分部積分可知
@@ -566,14 +566,14 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\leqslant x)&=h(\alpha)=\int_{0}^{x}\frac{\,t^{\alpha-1}e^{\frac{-t}{\beta}}\,}{\,\beta^{\alpha}\Gamma(\alpha)\,}\,dt=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\int_{0}^{x}t^{\alpha-1}e^{\frac{-t}{\beta}}\,dt\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\alpha\Gamma(\alpha)\,}\int_{0}^{x}e^{\frac{-t}{\beta}}\,d\bigl(t^{\alpha}\bigr)\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha+1)\,}\left[\Bigl(e^{\frac{-t}{\beta}}t^{\alpha}\Bigr)\Big|^{x}_{0}-\int_{0}^{x}t^{\alpha}\,d\bigl(e^{\frac{-t}{\beta}}\bigr)\right]\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}-\frac{1}{\,\beta^{\alpha}\Gamma(\alpha+1)\,}\int_{0}^{x}t^{\alpha}\Bigl(\frac{-1}{\beta}\Bigr)e^{\frac{-t}{\beta}}\,dt\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}+\int_{0}^{x}\frac{\,t^{(\alpha+1)-1}e^{\frac{-t}{\beta}}\,}{\,\beta^{\alpha+1}\Gamma\bigl(\alpha+1\bigr)\,}\,dt\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}+h(\alpha+1)\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}+\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha+1}\,}{\,(\alpha+1)!\,}+h(\alpha+2)=\ldots\\[0.45em]
-&=\sum_{y=\alpha}^{\infty}\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{y}\,}{\,y!\,}=\mathbb{P}(Y\geqslant\alpha)
+\mathbb{P}(X\leqslant x)&=h(\alpha)=\int_{0}^{x}\frac{t^{\alpha-1}e^{\frac{-t}{\beta}}}{\beta^{\alpha}\Gamma(\alpha)}\,dt=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\int_{0}^{x}t^{\alpha-1}e^{\frac{-t}{\beta}}\,dt\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\alpha\Gamma(\alpha)}\int_{0}^{x}e^{\frac{-t}{\beta}}\,d\bigl(t^{\alpha}\bigr)\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha+1)}\left[\Bigl(e^{\frac{-t}{\beta}}t^{\alpha}\Bigr)\Big|^{x}_{0}-\int_{0}^{x}t^{\alpha}\,d\bigl(e^{\frac{-t}{\beta}}\bigr)\right]\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}-\frac{1}{\beta^{\alpha}\Gamma(\alpha+1)}\int_{0}^{x}t^{\alpha}\Bigl(\frac{-1}{\beta}\Bigr)e^{\frac{-t}{\beta}}\,dt\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}+\int_{0}^{x}\frac{t^{(\alpha+1)-1}e^{\frac{-t}{\beta}}}{\beta^{\alpha+1}\Gamma\bigl(\alpha+1\bigr)}\,dt\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}+h(\alpha+1)\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}+\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha+1}}{(\alpha+1)!}+h(\alpha+2)=\ldots\\[0.45em]
+&=\sum_{y=\alpha}^{\infty}\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{y}}{y!}=\mathbb{P}(Y\geqslant\alpha)
 \end{aligned}
 $$
 
@@ -583,19 +583,19 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\leqslant x)&=h(\alpha)\\[0.35em]
-&=\int_{0}^{x}\frac{\,t^{\alpha-1}e^{\frac{-t}{\beta}}\,}{\,\beta^{\alpha}\Gamma(\alpha)\,}\,dt\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha)\,}\int_{0}^{x}t^{\alpha-1}e^{\frac{-t}{\beta}}\,dt\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\alpha\Gamma(\alpha)\,}\int_{0}^{x}e^{\frac{-t}{\beta}}\,d\bigl(t^{\alpha}\bigr)\\[0.45em]
-&=\frac{1}{\,\beta^{\alpha}\Gamma(\alpha+1)\,}\Bigl[\Bigl(e^{\frac{-t}{\beta}}t^{\alpha}\Bigr)\Big|^{x}_{0}\\[0.25em]
+&=\int_{0}^{x}\frac{t^{\alpha-1}e^{\frac{-t}{\beta}}}{\beta^{\alpha}\Gamma(\alpha)}\,dt\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha)}\int_{0}^{x}t^{\alpha-1}e^{\frac{-t}{\beta}}\,dt\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\alpha\Gamma(\alpha)}\int_{0}^{x}e^{\frac{-t}{\beta}}\,d\bigl(t^{\alpha}\bigr)\\[0.45em]
+&=\frac{1}{\beta^{\alpha}\Gamma(\alpha+1)}\Bigl[\Bigl(e^{\frac{-t}{\beta}}t^{\alpha}\Bigr)\Big|^{x}_{0}\\[0.25em]
 &\qquad\qquad -\int_{0}^{x}t^{\alpha}\,d\bigl(e^{\frac{-t}{\beta}}\bigr)\Bigr]\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}\\[0.25em]
-&\qquad -\frac{1}{\,\beta^{\alpha}\Gamma(\alpha+1)\,}\int_{0}^{x}t^{\alpha}\Bigl(\frac{-1}{\beta}\Bigr)e^{\frac{-t}{\beta}}\,dt\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}\\[0.25em]
-&\qquad +\int_{0}^{x}\frac{\,t^{(\alpha+1)-1}e^{\frac{-t}{\beta}}\,}{\,\beta^{\alpha+1}\Gamma\bigl(\alpha+1\bigr)\,}\,dt\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}+h(\alpha+1)\\[0.45em]
-&=\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}\,}{\,\alpha!\,}+\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha+1}\,}{\,(\alpha+1)!\,}\\[0.25em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}\\[0.25em]
+&\qquad -\frac{1}{\beta^{\alpha}\Gamma(\alpha+1)}\int_{0}^{x}t^{\alpha}\Bigl(\frac{-1}{\beta}\Bigr)e^{\frac{-t}{\beta}}\,dt\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}\\[0.25em]
+&\qquad +\int_{0}^{x}\frac{t^{(\alpha+1)-1}e^{\frac{-t}{\beta}}}{\beta^{\alpha+1}\Gamma\bigl(\alpha+1\bigr)}\,dt\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}+h(\alpha+1)\\[0.45em]
+&=\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha}}{\alpha!}+\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{\alpha+1}}{(\alpha+1)!}\\[0.25em]
 &\qquad +h(\alpha+2)=\ldots\\[0.45em]
-&=\sum_{y=\alpha}^{\infty}\frac{\,e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{y}\,}{\,y!\,}=\mathbb{P}(Y\geqslant\alpha)
+&=\sum_{y=\alpha}^{\infty}\frac{e^{\frac{-x}{\beta}}\bigl(\frac{x}{\beta}\bigr)^{y}}{y!}=\mathbb{P}(Y\geqslant\alpha)
 \end{aligned}
 $$
 
@@ -614,7 +614,7 @@ $$
 <div class="topic-box__label">Example 4.32</div>
 
 <div lang="en" markdown="1">
-Let $X_1$ and $X_2$ be independent random variables, each following an exponential distribution with parameter $\lambda$ (with probability density function $f(x)=\lambda e^{-\lambda x},$ <span class="text-nowrap">$x>0$</span>).
+Let $X_1$ and $X_2$ be independent random variables, each following an exponential distribution with parameter $\lambda$ (with probability density function $f(x)=\lambda\,e^{-\lambda x},$ <span class="text-nowrap">$x>0$</span>).
 
 <ol class="topic-list-paren">
   <li>Find <span class="text-nowrap">$\mathbb{P}(X_1\leqslant10)$.</span></li>
@@ -628,7 +628,7 @@ Let $X_1$ and $X_2$ be independent random variables, each following an exponenti
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_1\leqslant10)=\int_{0}^{10}\lambda e^{-\lambda x_1}\,dx_1=\biggl[-e^{-\lambda x_1}\biggr]^{10}_{0}=1-e^{-10\lambda}
+\mathbb{P}(X_1\leqslant10)=\int_{0}^{10}\lambda\,e^{-\lambda x_1}\,dx_1=\biggl[-e^{-\lambda x_1}\biggr]^{10}_{0}=1-e^{-10\lambda}
 $$
 
 </div>
@@ -636,7 +636,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X_1\leqslant10)&=\int_{0}^{10}\lambda e^{-\lambda x_1}\,dx_1\\[0.45em]
+\mathbb{P}(X_1\leqslant10)&=\int_{0}^{10}\lambda\,e^{-\lambda x_1}\,dx_1\\[0.45em]
 &=\biggl[-e^{-\lambda x_1}\biggr]^{10}_{0}=1-e^{-10\lambda}
 \end{aligned}
 $$
@@ -684,7 +684,7 @@ Let $\lbrace N_t\rbrace_{t>0}$ be a Poisson process with rate <span class="text-
 $$
 \begin{aligned}
 F_{\sssig T_k}(t)&=\mathbb{P}(T_k\leqslant t)=1-\mathbb{P}(T_k>t)=1-\mathbb{P}(N_t<k)\\[0.45em]
-&=1-\sum_{y=0}^{k-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!},\ t>0
+&=1-\sum_{y=0}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!},\ t>0
 \end{aligned}
 $$
 
@@ -695,25 +695,25 @@ $$
 \begin{aligned}
 F_{\sssig T_k}(t)&=\mathbb{P}(T_k\leqslant t)=1-\mathbb{P}(T_k>t)\\[0.45em]
 &=1-\mathbb{P}(N_t<k)\\[0.45em]
-&=1-\sum_{y=0}^{k-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!},\ t>0
+&=1-\sum_{y=0}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!},\ t>0
 \end{aligned}
 $$
 
 </div>
 
-當 $k=1$ 時，$F_{\sssig T_1}(t)=1-e^{-\lambda t}$ 這一式微分即得 $f_{\sssig T_1}(t)=\lambda e^{-\lambda t}$ (<span class="text-nowrap">$t>0$</span>)；當 $k\geqslant2$ 時，對 $t$ 微分可得
+當 $k=1$ 時，$F_{\sssig T_1}(t)=1-e^{-\lambda t}$ 這一式微分即得 $f_{\sssig T_1}(t)=\lambda\,e^{-\lambda t}$ (<span class="text-nowrap">$t>0$</span>)；當 $k\geqslant2$ 時，對 $t$ 微分可得
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
 \begin{aligned}
-f_{\sssig T_k}(t)&=\frac{d\,F_{\sssig T_k}(t)}{d\,t}=\frac{d}{d\,t}\left[1-e^{-\lambda t}-\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}-\sum_{y=1}^{k-1}\left[\frac{d}{d\,t}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
-&=\lambda e^{-\lambda t}-\sum_{y=1}^{k-1}\left[\frac{\,-\lambda e^{-\lambda t}(\lambda t)^{y}\,}{y!}+\frac{\,e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda\,}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}-\lambda\sum_{y=1}^{k-1}\frac{\,e^{-\lambda t}\,(\lambda t)^{y-1}\,}{(y-1)!}\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}-\lambda\sum_{j=0}^{k-2}\frac{\,e^{-\lambda t}\,(\lambda t)^{j}\,}{j!}\\[0.25em]
+f_{\sssig T_k}(t)&=\frac{dF_{\sssig T_k}(t)}{dt}=\frac{d}{dt}\left[1-e^{-\lambda t}-\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}-\sum_{y=1}^{k-1}\left[\frac{d}{dt}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}-\sum_{y=1}^{k-1}\left[\frac{-\lambda\,e^{-\lambda t}(\lambda t)^{y}}{y!}+\frac{e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}-\lambda\sum_{y=1}^{k-1}\frac{e^{-\lambda t}\,(\lambda t)^{y-1}}{(y-1)!}\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}-\lambda\sum_{j=0}^{k-2}\frac{e^{-\lambda t}\,(\lambda t)^{j}}{j!}\\[0.25em]
 &\qquad\qquad\qquad\qquad\qquad\qquad (\,\text{令}\ j=y-1\,)\\[0.45em]
-&=\lambda\frac{\,e^{-\lambda t}(\lambda t)^{k-1}\,}{(k-1)!}=\frac{\lambda^{k}}{\,\Gamma(k)\,}t^{k-1}e^{-\lambda t},\ t>0
+&=\lambda\frac{e^{-\lambda t}(\lambda t)^{k-1}}{(k-1)!}=\frac{\lambda^{k}}{\Gamma(k)}\,t^{k-1}e^{-\lambda t},\ t>0
 \end{aligned}
 $$
 
@@ -722,21 +722,21 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig T_k}(t)&=\frac{d\,F_{\sssig T_k}(t)}{d\,t}\\[0.45em]
-&=\frac{d}{d\,t}\left[1-e^{-\lambda t}\right.\\[0.25em]
+f_{\sssig T_k}(t)&=\frac{dF_{\sssig T_k}(t)}{dt}\\[0.45em]
+&=\frac{d}{dt}\left[1-e^{-\lambda t}\right.\\[0.25em]
 &\qquad\qquad\left.-\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}\\[0.25em]
-&\qquad-\sum_{y=1}^{k-1}\left[\frac{d}{d\,t}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
-&=\lambda e^{-\lambda t}\\[0.25em]
-&\qquad-\sum_{y=1}^{k-1}\left[\frac{\,-\lambda e^{-\lambda t}(\lambda t)^{y}\,}{y!}\right.\\[0.25em]
-&\qquad\qquad\left.+\frac{\,e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda\,}{y!}\right]\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}\\[0.25em]
-&\qquad-\lambda\sum_{y=1}^{k-1}\frac{\,e^{-\lambda t}\,(\lambda t)^{y-1}\,}{(y-1)!}\\[0.45em]
-&=\lambda e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{\,e^{-\lambda t}(\lambda t)^{y}\,}{y!}\\[0.25em]
-&\qquad-\lambda\sum_{j=0}^{k-2}\frac{\,e^{-\lambda t}\,(\lambda t)^{j}\,}{j!}\\[0.25em]
+&=\lambda\,e^{-\lambda t}\\[0.25em]
+&\qquad-\sum_{y=1}^{k-1}\left[\frac{d}{dt}\left(\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\right)\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}\\[0.25em]
+&\qquad-\sum_{y=1}^{k-1}\left[\frac{-\lambda\,e^{-\lambda t}(\lambda t)^{y}}{y!}\right.\\[0.25em]
+&\qquad\qquad\left.+\frac{e^{-\lambda t}\,y\,(\lambda t)^{y-1}\,\lambda}{y!}\right]\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\\[0.25em]
+&\qquad-\lambda\sum_{y=1}^{k-1}\frac{e^{-\lambda t}\,(\lambda t)^{y-1}}{(y-1)!}\\[0.45em]
+&=\lambda\,e^{-\lambda t}+\lambda\sum_{y=1}^{k-1}\frac{e^{-\lambda t}(\lambda t)^{y}}{y!}\\[0.25em]
+&\qquad-\lambda\sum_{j=0}^{k-2}\frac{e^{-\lambda t}\,(\lambda t)^{j}}{j!}\\[0.25em]
 &\qquad (\,\text{令}\ j=y-1\,)\\[0.45em]
-&=\lambda\frac{\,e^{-\lambda t}(\lambda t)^{k-1}\,}{(k-1)!}\\[0.25em]
-&=\frac{\lambda^{k}}{\,\Gamma(k)\,}t^{k-1}e^{-\lambda t},\ t>0
+&=\lambda\frac{e^{-\lambda t}(\lambda t)^{k-1}}{(k-1)!}\\[0.25em]
+&=\frac{\lambda^{k}}{\Gamma(k)}\,t^{k-1}e^{-\lambda t},\ t>0
 \end{aligned}
 $$
 
@@ -765,8 +765,8 @@ $$
 \begin{aligned}
 M_{S_{\sssig N}}(t)&=\mathbb{E}\Bigl(e^{tS_{\sssig N}}\Bigr)=\mathbb{E}\Bigl(e^{t\sum_{i=1}^{n}X_i}\Bigr)=\prod_{i=1}^{n}\mathbb{E}\bigl(e^{tX_i}\bigr)\\[0.45em]
 &=\mathbb{E}\bigl(e^{tX_1}\bigr)\cdots\mathbb{E}\bigl(e^{tX_n}\bigr)\\[0.45em]
-&=\underbrace{\biggl(\frac{1}{\,1-\theta t\,}\biggr)\cdots\biggl(\frac{1}{\,1-\theta t\,}\biggr)}_{n\ \text{個}}\\[0.45em]
-&=\biggl(\frac{1}{\,1-\theta t\,}\biggr)^{n}=(1-\theta t)^{-n},\ t<\frac{1}{\,\theta\,}
+&=\underbrace{\biggl(\frac{1}{1-\theta t}\biggr)\cdots\biggl(\frac{1}{1-\theta t}\biggr)}_{n\ \text{個}}\\[0.45em]
+&=\biggl(\frac{1}{1-\theta t}\biggr)^{n}=(1-\theta t)^{-n},\ t<\frac{1}{\theta}
 \end{aligned}
 $$
 
@@ -778,9 +778,9 @@ $$
 M_{S_{\sssig N}}(t)&=\mathbb{E}\Bigl(e^{tS_{\sssig N}}\Bigr)=\mathbb{E}\Bigl(e^{t\sum_{i=1}^{n}X_i}\Bigr)\\[0.45em]
 &=\prod_{i=1}^{n}\mathbb{E}\bigl(e^{tX_i}\bigr)\\[0.45em]
 &=\mathbb{E}\bigl(e^{tX_1}\bigr)\cdots\mathbb{E}\bigl(e^{tX_n}\bigr)\\[0.45em]
-&=\underbrace{\biggl(\frac{1}{\,1-\theta t\,}\biggr)\cdots\biggl(\frac{1}{\,1-\theta t\,}\biggr)}_{n\ \text{個}}\\[0.45em]
-&=\biggl(\frac{1}{\,1-\theta t\,}\biggr)^{n}\\[0.25em]
-&=(1-\theta t)^{-n},\ t<\frac{1}{\,\theta\,}
+&=\underbrace{\biggl(\frac{1}{1-\theta t}\biggr)\cdots\biggl(\frac{1}{1-\theta t}\biggr)}_{n\ \text{個}}\\[0.45em]
+&=\biggl(\frac{1}{1-\theta t}\biggr)^{n}\\[0.25em]
+&=(1-\theta t)^{-n},\ t<\frac{1}{\theta}
 \end{aligned}
 $$
 
@@ -801,9 +801,9 @@ $$
 $$
 \begin{aligned}
 M_{S_{\sssig N}}(t)&=\mathbb{E}\Bigl(e^{tS_{\sssig N}}\Bigr)=\mathbb{E}\Bigl[\mathbb{E}\bigl(e^{tS_{\sssig N}}\mid N\bigr)\Bigr]=\mathbb{E}\bigl[(1-\theta t)^{-N}\bigr]\\[0.45em]
-&=\sum_{n=1}^{\infty}(1-\theta t)^{-n}\,p(1-p)^{n-1}=\frac{p}{\,1-\theta t\,}\,\sum_{n=1}^{\infty}\left(\frac{1-p}{\,1-\theta t\,}\right)^{n-1}\\[0.45em]
-&=\frac{p}{\,1-\theta t\,}\times\frac{1}{\,1-\frac{1-p}{\,1-\theta t\,}\,}=\frac{p}{\,1-\theta t\,}\times\frac{1-\theta t}{\,p-\theta t\,}\\[0.45em]
-&=\frac{p}{\,p-\theta t\,}=\Bigl(1-\frac{\theta}{\,p\,}t\Bigr)^{-1},\ t<\frac{\,p\,}{\theta}
+&=\sum_{n=1}^{\infty}(1-\theta t)^{-n}\,p(1-p)^{n-1}=\frac{p}{1-\theta t}\,\sum_{n=1}^{\infty}\left(\frac{1-p}{1-\theta t}\right)^{n-1}\\[0.45em]
+&=\frac{p}{1-\theta t}\times\frac{1}{1-\frac{1-p}{1-\theta t}}=\frac{p}{1-\theta t}\times\frac{1-\theta t}{p-\theta t}\\[0.45em]
+&=\frac{p}{p-\theta t}=\Bigl(1-\frac{\theta}{p}t\Bigr)^{-1},\ t<\frac{p}{\theta}
 \end{aligned}
 $$
 
@@ -816,11 +816,11 @@ M_{S_{\sssig N}}(t)&=\mathbb{E}\Bigl(e^{tS_{\sssig N}}\Bigr)\\[0.45em]
 &=\mathbb{E}\Bigl[\mathbb{E}\bigl(e^{tS_{\sssig N}}\mid N\bigr)\Bigr]\\[0.45em]
 &=\mathbb{E}\bigl[(1-\theta t)^{-N}\bigr]\\[0.45em]
 &=\sum_{n=1}^{\infty}(1-\theta t)^{-n}\,p(1-p)^{n-1}\\[0.45em]
-&=\frac{p}{\,1-\theta t\,}\,\sum_{n=1}^{\infty}\left(\frac{1-p}{\,1-\theta t\,}\right)^{n-1}\\[0.45em]
-&=\frac{p}{\,1-\theta t\,}\times\frac{1}{\,1-\frac{1-p}{\,1-\theta t\,}\,}\\[0.45em]
-&=\frac{p}{\,1-\theta t\,}\times\frac{1-\theta t}{\,p-\theta t\,}\\[0.45em]
-&=\frac{p}{\,p-\theta t\,}\\[0.45em]
-&=\Bigl(1-\frac{\theta}{\,p\,}t\Bigr)^{-1},\ t<\frac{\,p\,}{\theta}
+&=\frac{p}{1-\theta t}\,\sum_{n=1}^{\infty}\left(\frac{1-p}{1-\theta t}\right)^{n-1}\\[0.45em]
+&=\frac{p}{1-\theta t}\times\frac{1}{1-\frac{1-p}{1-\theta t}}\\[0.45em]
+&=\frac{p}{1-\theta t}\times\frac{1-\theta t}{p-\theta t}\\[0.45em]
+&=\frac{p}{p-\theta t}\\[0.45em]
+&=\Bigl(1-\frac{\theta}{p}t\Bigr)^{-1},\ t<\frac{p}{\theta}
 \end{aligned}
 $$
 
@@ -838,7 +838,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-第 (2) 小題中動差母函數的收斂範圍 <span class="text-nowrap">$t<\frac{\,p\,}{\theta}$，</span>是由無窮等比級數公比滿足 $\Bigl\lvert\frac{1-p}{\,1-\theta t\,}\Bigr\rvert<1$ (配合個別指數分配 mgf 存在的條件 <span class="text-nowrap">$t<\frac{1}{\,\theta\,}$</span>) 整理而得。
+第 (2) 小題中動差母函數的收斂範圍 <span class="text-nowrap">$t<\frac{p}{\theta}$，</span>是由無窮等比級數公比滿足 $\Bigl\lvert\frac{1-p}{1-\theta t}\Bigr\rvert<1$ (配合個別指數分配 mgf 存在的條件 <span class="text-nowrap">$t<\frac{1}{\theta}$</span>) 整理而得。
 
 此外，題幹註明參數 $\theta$ 的單位為時間，代表 $\theta$ 為期望等待時間 (比例參數)。若改以頻率參數表述，結論可寫為 <span class="text-nowrap">$S_{\sssig N}\sim\mathrm{Exp}(\lambda=p/\theta)$；</span>此結果對應在頻率為 $1/\theta$ 的偶發事件流中，若每次事件各有獨立機率 $p$ 屬於特定類型，則等到首次出現該特定類型事件所需的總等待時間，不會因隨機個數加總而變為伽瑪分配，仍服從指數分配，僅發生頻率降低為 $p/\theta$ (平均等待時間拉長為 <span class="text-nowrap">$\theta/p$</span>)。
 

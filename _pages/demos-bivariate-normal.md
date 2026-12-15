@@ -13,7 +13,7 @@ author_profile: false
 In the [bivariate normal distribution](/lecture-notes/bivariate-normal-distribution/#def-bivariate-normal) centered at $(\mu_1,\mu_2)=(0,0)$ with standard deviations $\sigma_1,\sigma_2>0$ and [correlation](/lecture-notes/correlation-coefficient/#def-corr) $\rho\in(-1,1)$, the [joint pdf](/lecture-notes/joint-probability-density-functions/#def-joint-pdf) is
 
 $$
-f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\exp\!\left(-\frac{1}{2}Q(x,y)\right)
+f_{\sssig XY}(x,y)=\frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^{2}}}\,\exp\!\left(-\frac{1}{2}Q(x,y)\right)
 $$
 
 where the quadratic form in the exponent is

@@ -39,7 +39,7 @@ excerpt: "史拉斯基定理給出一序列機率收斂至常數 $c$ 與另一�
   </li>
   <li>
   $$
-  \frac{Y_n}{X_n}\dconv\frac{\,W\,}{c}
+  \frac{Y_n}{X_n}\dconv\frac{W}{c}
   $$
   </li>
 </ol>
@@ -85,7 +85,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X_i)=\frac{\,1\,}{2},\quad\mathrm{Var}(X_i)=\frac{\,1\,}{12},\quad\mathbb{E}(X_i^{2})=\Bigl(\frac{1}{\,2\,}\Bigr)^{2}+\frac{\,1\,}{12}=\frac{1}{\,3\,}
+\mathbb{E}(X_i)=\frac{1}{2},\quad\mathrm{Var}(X_i)=\frac{1}{12},\quad\mathbb{E}(X_i^{2})=\Bigl(\frac{1}{2}\Bigr)^{2}+\frac{1}{12}=\frac{1}{3}
 $$
 
 </div>
@@ -93,8 +93,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X_i)=\frac{\,1\,}{2},\quad\mathrm{Var}(X_i)=\frac{\,1\,}{12},\\[0.45em]
-\mathbb{E}(X_i^{2})=\Bigl(\frac{1}{\,2\,}\Bigr)^{2}+\frac{\,1\,}{12}=\frac{1}{\,3\,}
+\mathbb{E}(X_i)=\frac{1}{2},\quad\mathrm{Var}(X_i)=\frac{1}{12},\\[0.45em]
+\mathbb{E}(X_i^{2})=\Bigl(\frac{1}{2}\Bigr)^{2}+\frac{1}{12}=\frac{1}{3}
 \end{gathered}
 $$
 
@@ -106,7 +106,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,1\,}{n}\sum_{i=1}^{n}X_i\pconv\mathbb{E}(X_i)=\frac{\,1\,}{2},\quad\frac{\,1\,}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X^{2})=\frac{1}{\,3\,}
+\frac{1}{n}\sum_{i=1}^{n}X_i\pconv\mathbb{E}(X_i)=\frac{1}{2},\quad\frac{1}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X^{2})=\frac{1}{3}
 $$
 
 </div>
@@ -114,8 +114,8 @@ $$
 
 $$
 \begin{gathered}
-\frac{\,1\,}{n}\sum_{i=1}^{n}X_i\pconv\mathbb{E}(X_i)=\frac{\,1\,}{2},\\[0.45em]
-\frac{\,1\,}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X^{2})=\frac{1}{\,3\,}
+\frac{1}{n}\sum_{i=1}^{n}X_i\pconv\mathbb{E}(X_i)=\frac{1}{2},\\[0.45em]
+\frac{1}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X^{2})=\frac{1}{3}
 \end{gathered}
 $$
 
@@ -127,7 +127,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-Z_n=\frac{\sum_{i=1}^{n}X_i}{\sum_{i=1}^{n}X_i^{2}}=\frac{\,\sum_{i=1}^{n}X_i/n\,}{\sum_{i=1}^{n}X_i^{2}/n}\pconv\frac{\,1/2\,}{1/3}=\frac{\,3\,}{2}
+Z_n=\frac{\sum_{i=1}^{n}X_i}{\sum_{i=1}^{n}X_i^{2}}=\frac{\sum_{i=1}^{n}X_i/n}{\sum_{i=1}^{n}X_i^{2}/n}\pconv\frac{1/2}{1/3}=\frac{3}{2}
 $$
 
 </div>
@@ -135,8 +135,8 @@ $$
 
 $$
 \begin{aligned}
-Z_n&=\frac{\sum_{i=1}^{n}X_i}{\sum_{i=1}^{n}X_i^{2}}=\frac{\,\sum_{i=1}^{n}X_i/n\,}{\sum_{i=1}^{n}X_i^{2}/n}\\[0.45em]
-&\pconv\frac{\,1/2\,}{1/3}=\frac{\,3\,}{2}
+Z_n&=\frac{\sum_{i=1}^{n}X_i}{\sum_{i=1}^{n}X_i^{2}}=\frac{\sum_{i=1}^{n}X_i/n}{\sum_{i=1}^{n}X_i^{2}/n}\\[0.45em]
+&\pconv\frac{1/2}{1/3}=\frac{3}{2}
 \end{aligned}
 $$
 
@@ -146,14 +146,14 @@ $$
 {: .topic-paren-item}
 
 $$
-\frac{\,\sqrt{n}\,(\overline{Y}-0)\,}{1}=\sqrt{n}\,\overline{Y}\dconv Z\sim\mathcal{N}(0,\ 1)
+\frac{\sqrt{n}\,(\overline{Y}-0)}{1}=\sqrt{n}\,\overline{Y}\dconv Z\sim\mathcal{N}(0,\ 1)
 $$
 
 又由弱大數法則可知
 {: .topic-paren-cont}
 
 $$
-\frac{\,1\,}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X^{2})=\frac{1}{\,3\,}
+\frac{1}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X^{2})=\frac{1}{3}
 $$
 
 則由史拉斯基定理，我們有
@@ -163,8 +163,8 @@ $$
 
 $$
 \begin{aligned}
-W_n&=\frac{\sqrt{n}\,\sum_{i=1}^{n}Y_i}{\sum_{i=1}^{n}X_i^{2}}=\frac{\,\sqrt{n}\,\bigl(\sum_{i=1}^{n}Y_i/n\bigr)\,}{\sum_{i=1}^{n}X_i^{2}/n}=\frac{\,\sqrt{n}\,\overline{Y}\,}{\,\sum_{i=1}^{n}X_i^{2}/n\,}\\[0.45em]
-&\dconv\frac{\,Z\,}{\,1/3\,}=3Z\sim\mathcal{N}(0,\ 9)
+W_n&=\frac{\sqrt{n}\,\sum_{i=1}^{n}Y_i}{\sum_{i=1}^{n}X_i^{2}}=\frac{\sqrt{n}\,\bigl(\sum_{i=1}^{n}Y_i/n\bigr)}{\sum_{i=1}^{n}X_i^{2}/n}=\frac{\sqrt{n}\,\overline{Y}}{\sum_{i=1}^{n}X_i^{2}/n}\\[0.45em]
+&\dconv\frac{Z}{1/3}=3Z\sim\mathcal{N}(0,\ 9)
 \end{aligned}
 $$
 
@@ -174,9 +174,9 @@ $$
 $$
 \begin{aligned}
 W_n&=\frac{\sqrt{n}\,\sum_{i=1}^{n}Y_i}{\sum_{i=1}^{n}X_i^{2}}\\[0.45em]
-&=\frac{\,\sqrt{n}\,\bigl(\sum_{i=1}^{n}Y_i/n\bigr)\,}{\sum_{i=1}^{n}X_i^{2}/n}\\[0.45em]
-&=\frac{\,\sqrt{n}\,\overline{Y}\,}{\,\sum_{i=1}^{n}X_i^{2}/n\,}\\[0.45em]
-&\dconv\frac{\,Z\,}{\,1/3\,}=3Z\sim\mathcal{N}(0,\ 9)
+&=\frac{\sqrt{n}\,\bigl(\sum_{i=1}^{n}Y_i/n\bigr)}{\sum_{i=1}^{n}X_i^{2}/n}\\[0.45em]
+&=\frac{\sqrt{n}\,\overline{Y}}{\sum_{i=1}^{n}X_i^{2}/n}\\[0.45em]
+&\dconv\frac{Z}{1/3}=3Z\sim\mathcal{N}(0,\ 9)
 \end{aligned}
 $$
 
@@ -200,13 +200,13 @@ Show that $U_n$ converges in distribution to the standard normal distribution as
 由中央極限定理可知
 
 $$
-\frac{\,\sqrt{n}\,(\overline{X}-0)\,}{1}=\sqrt{n}\,\overline{X}\dconv Z\sim\mathcal{N}(0,\ 1)
+\frac{\sqrt{n}\,(\overline{X}-0)}{1}=\sqrt{n}\,\overline{X}\dconv Z\sim\mathcal{N}(0,\ 1)
 $$
 
 又由弱大數法則可知
 
 $$
-\frac{1}{\,n\,}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X_i^{2})=1
+\frac{1}{n}\sum_{i=1}^{n}X_i^{2}\pconv\mathbb{E}(X_i^{2})=1
 $$
 
 故由史拉斯基定理可知
@@ -215,8 +215,8 @@ $$
 
 $$
 \begin{aligned}
-U_n&=\frac{\sqrt{n}\,(X_1+X_2+\cdots+X_n)}{X_1^{2}+X_2^{2}+\cdots+X_n^{2}}=\frac{\,\sqrt{n}\,(X_1+X_2+\cdots+X_n)/n\,}{(X_1^{2}+X_2^{2}+\cdots+X_n^{2})/n}\\[0.45em]
-&\dconv\frac{\,Z\,}{1}\sim\mathcal{N}(0,\ 1)
+U_n&=\frac{\sqrt{n}\,(X_1+X_2+\cdots+X_n)}{X_1^{2}+X_2^{2}+\cdots+X_n^{2}}=\frac{\sqrt{n}\,(X_1+X_2+\cdots+X_n)/n}{(X_1^{2}+X_2^{2}+\cdots+X_n^{2})/n}\\[0.45em]
+&\dconv\frac{Z}{1}\sim\mathcal{N}(0,\ 1)
 \end{aligned}
 $$
 
@@ -226,8 +226,8 @@ $$
 $$
 \begin{aligned}
 U_n&=\frac{\sqrt{n}\,(X_1+X_2+\cdots+X_n)}{X_1^{2}+X_2^{2}+\cdots+X_n^{2}}\\[0.45em]
-&=\frac{\,\sqrt{n}\,(X_1+X_2+\cdots+X_n)/n\,}{(X_1^{2}+X_2^{2}+\cdots+X_n^{2})/n}\\[0.45em]
-&\dconv\frac{\,Z\,}{1}\sim\mathcal{N}(0,\ 1)
+&=\frac{\sqrt{n}\,(X_1+X_2+\cdots+X_n)/n}{(X_1^{2}+X_2^{2}+\cdots+X_n^{2})/n}\\[0.45em]
+&\dconv\frac{Z}{1}\sim\mathcal{N}(0,\ 1)
 \end{aligned}
 $$
 
@@ -244,7 +244,7 @@ Let $X_1,\ldots,X_n$ be a random sample from a normal distribution with mean $\m
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\qquad S_n^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\qquad S_n^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 $$
 
 </div>
@@ -252,20 +252,20 @@ $$
 
 $$
 \begin{gathered}
-\overline{X}=\frac{1}{\,n\,}\sum_{i=1}^{n}X_i,\\[0.45em]
-S_n^{2}=\frac{1}{\,n-1\,}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
+\overline{X}=\frac{1}{n}\sum_{i=1}^{n}X_i,\\[0.45em]
+S_n^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\overline{X})^{2}
 \end{gathered}
 $$
 
 </div>
 
-Show that $T=\frac{\,\overline{X}-\mu\,}{S_n/\sqrt{n}}$ converges in distribution to <span class="text-nowrap">$\mathcal{N}(0,1)$.</span>
+Show that $T=\frac{\overline{X}-\mu}{S_n/\sqrt{n}}$ converges in distribution to <span class="text-nowrap">$\mathcal{N}(0,1)$.</span>
 </div>
 
 令
 
 $$
-Z=\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}
+Z=\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}
 $$
 
 則由[常態分配的線性組合可加性](/lecture-notes/normal-distribution/#prop-normal-linear-combination)可知，不論 $n$ 多大，我們都有
@@ -277,13 +277,13 @@ $$
 又由於 <span class="text-nowrap">$S_n^{2}\pconv\sigma^{2}$，</span>由連續映射定理可知
 
 $$
-\frac{\sigma^{2}}{\,S_n^{2}\,}\pconv1
+\frac{\sigma^{2}}{S_n^{2}}\pconv1
 $$
 
 且可令 $g(x)=\sqrt{x}$ 在 $x>0$ 上連續，則
 
 $$
-g\Bigl(\frac{\sigma^{2}}{\,S_n^{2}\,}\Bigr)=\sqrt{\frac{\,\sigma^{2}\,}{\,S_n^{2}\,}}\pconv g(1)=1
+g\Bigl(\frac{\sigma^{2}}{S_n^{2}}\Bigr)=\sqrt{\frac{\sigma^{2}}{S_n^{2}}}\pconv g(1)=1
 $$
 
 則由史拉斯基定理，可知
@@ -291,7 +291,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-T=\frac{\,\overline{X}-\mu\,}{\frac{S_n}{\sqrt{n}}}=\sqrt{\frac{\sigma^{2}}{\,S_n^{2}\,}}\times\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\dconv1\times Z\sim\mathcal{N}(0,\ 1)
+T=\frac{\overline{X}-\mu}{\frac{S_n}{\sqrt{n}}}=\sqrt{\frac{\sigma^{2}}{S_n^{2}}}\times\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\dconv1\times Z\sim\mathcal{N}(0,\ 1)
 $$
 
 </div>
@@ -299,7 +299,7 @@ $$
 
 $$
 \begin{aligned}
-T&=\frac{\,\overline{X}-\mu\,}{\frac{S_n}{\sqrt{n}}}=\sqrt{\frac{\sigma^{2}}{\,S_n^{2}\,}}\times\frac{\,\overline{X}-\mu\,}{\frac{\sigma}{\sqrt{n}}}\\[0.45em]
+T&=\frac{\overline{X}-\mu}{\frac{S_n}{\sqrt{n}}}=\sqrt{\frac{\sigma^{2}}{S_n^{2}}}\times\frac{\overline{X}-\mu}{\frac{\sigma}{\sqrt{n}}}\\[0.45em]
 &\dconv1\times Z\sim\mathcal{N}(0,\ 1)
 \end{aligned}
 $$
@@ -376,7 +376,7 @@ $$
 接著處理泰勒展開的餘項。由於 $g$ 在 $\theta$ 上可微，令
 
 $$
-h(x)=\frac{\,g(x)-g(\theta)\,}{x-\theta}-g^{\prime}(\theta),\ x\neq\theta
+h(x)=\frac{g(x)-g(\theta)}{x-\theta}-g^{\prime}(\theta),\ x\neq\theta
 $$
 
 並補上 <span class="text-nowrap">$h(\theta)=0$，</span>則 $h$ 在 $\theta$ 上連續，且對每一個 $x$ 皆有
@@ -576,7 +576,7 @@ $$
 f(x)=(1-p)^{x-1}\,p,\ 0<p<1,\ x=1,2,3,\ldots
 $$
 
-Find the asymptotic distribution of $\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}}$.
+Find the asymptotic distribution of $\frac{\overline{X}_n-1}{\overline{X}_n^{2}}$.
 </div>
 
 由題意可知樣本抽自[幾何分配](/lecture-notes/geometric-distribution-memoryless/#def-geometric)，也就是
@@ -588,19 +588,19 @@ $$
 故可得
 
 $$
-\mathbb{E}(X_i)=\frac{1}{\,p\,},\quad\mathrm{Var}(X_i)=\frac{\,1-p\,}{p^{2}}
+\mathbb{E}(X_i)=\frac{1}{p},\quad\mathrm{Var}(X_i)=\frac{1-p}{p^{2}}
 $$
 
 由中央極限定理知道
 
 $$
-\sqrt{n}\Bigl(\overline{X}_n-\frac{1}{\,p\,}\Bigr)\dconv V\sim\mathcal{N}\Bigl(0,\ \frac{\,1-p\,}{p^{2}}\Bigr)
+\sqrt{n}\Bigl(\overline{X}_n-\frac{1}{p}\Bigr)\dconv V\sim\mathcal{N}\Bigl(0,\ \frac{1-p}{p^{2}}\Bigr)
 $$
 
-於 $x>0$ 上定義 $g(x)=\frac{\,x-1\,}{x^{2}}$ 這個函數，其導函數為
+於 $x>0$ 上定義 $g(x)=\frac{x-1}{x^{2}}$ 這個函數，其導函數為
 
 $$
-g^{\prime}(x)=\frac{\,-1\,}{x^{2}}+\frac{2}{\,x^{3}\,},\ x>0
+g^{\prime}(x)=\frac{-1}{x^{2}}+\frac{2}{x^{3}},\ x>0
 $$
 
 由 Delta 法可知
@@ -608,7 +608,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\sqrt{n}\Bigl[g(\overline{X}_n)-g\Bigl(\frac{1}{\,p\,}\Bigr)\Bigr]\dconv W\sim\mathcal{N}\biggl(0,\ \Bigl[g^{\prime}\Bigl(\frac{1}{\,p\,}\Bigr)\Bigr]^{2}\frac{\,1-p\,}{p^{2}}\biggr)
+\sqrt{n}\Bigl[g(\overline{X}_n)-g\Bigl(\frac{1}{p}\Bigr)\Bigr]\dconv W\sim\mathcal{N}\biggl(0,\ \Bigl[g^{\prime}\Bigl(\frac{1}{p}\Bigr)\Bigr]^{2}\frac{1-p}{p^{2}}\biggr)
 $$
 
 </div>
@@ -616,8 +616,8 @@ $$
 
 $$
 \begin{aligned}
-\sqrt{n}\Bigl[g(\overline{X}_n)-g\Bigl(\frac{1}{\,p\,}\Bigr)\Bigr]&\dconv W\\[0.45em]
-&\sim\mathcal{N}\biggl(0,\ \Bigl[g^{\prime}\Bigl(\frac{1}{\,p\,}\Bigr)\Bigr]^{2}\frac{\,1-p\,}{p^{2}}\biggr)
+\sqrt{n}\Bigl[g(\overline{X}_n)-g\Bigl(\frac{1}{p}\Bigr)\Bigr]&\dconv W\\[0.45em]
+&\sim\mathcal{N}\biggl(0,\ \Bigl[g^{\prime}\Bigl(\frac{1}{p}\Bigr)\Bigr]^{2}\frac{1-p}{p^{2}}\biggr)
 \end{aligned}
 $$
 
@@ -628,7 +628,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-g(\overline{X}_n)=\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}},\quad g\Bigl(\frac{1}{\,p\,}\Bigr)=\frac{\,\frac{1}{p}-1\,}{\bigl(\frac{1}{p}\bigr)^{2}}=p(1-p),\quad\Bigl[g^{\prime}\Bigl(\frac{1}{\,p\,}\Bigr)\Bigr]^{2}=p^{4}(1-2p)^{2}
+g(\overline{X}_n)=\frac{\overline{X}_n-1}{\overline{X}_n^{2}},\quad g\Bigl(\frac{1}{p}\Bigr)=\frac{\frac{1}{p}-1}{\bigl(\frac{1}{p}\bigr)^{2}}=p(1-p),\quad\Bigl[g^{\prime}\Bigl(\frac{1}{p}\Bigr)\Bigr]^{2}=p^{4}(1-2p)^{2}
 $$
 
 </div>
@@ -636,9 +636,9 @@ $$
 
 $$
 \begin{gathered}
-g(\overline{X}_n)=\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}},\\[0.45em]
-g\Bigl(\frac{1}{\,p\,}\Bigr)=\frac{\,\frac{1}{p}-1\,}{\bigl(\frac{1}{p}\bigr)^{2}}=p(1-p),\\[0.45em]
-\Bigl[g^{\prime}\Bigl(\frac{1}{\,p\,}\Bigr)\Bigr]^{2}=p^{4}(1-2p)^{2}
+g(\overline{X}_n)=\frac{\overline{X}_n-1}{\overline{X}_n^{2}},\\[0.45em]
+g\Bigl(\frac{1}{p}\Bigr)=\frac{\frac{1}{p}-1}{\bigl(\frac{1}{p}\bigr)^{2}}=p(1-p),\\[0.45em]
+\Bigl[g^{\prime}\Bigl(\frac{1}{p}\Bigr)\Bigr]^{2}=p^{4}(1-2p)^{2}
 \end{gathered}
 $$
 
@@ -649,7 +649,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\sqrt{n}\biggl[\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}}-p(1-p)\biggr]\dconv W\sim\mathcal{N}\bigl(0,\ p^{2}(1-2p)^{2}(1-p)\bigr)
+\sqrt{n}\biggl[\frac{\overline{X}_n-1}{\overline{X}_n^{2}}-p(1-p)\biggr]\dconv W\sim\mathcal{N}\bigl(0,\ p^{2}(1-2p)^{2}(1-p)\bigr)
 $$
 
 </div>
@@ -657,19 +657,19 @@ $$
 
 $$
 \begin{aligned}
-\sqrt{n}\biggl[\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}}-p(1-p)\biggr]&\dconv W\\[0.45em]
+\sqrt{n}\biggl[\frac{\overline{X}_n-1}{\overline{X}_n^{2}}-p(1-p)\biggr]&\dconv W\\[0.45em]
 &\sim\mathcal{N}\bigl(0,\ p^{2}(1-2p)^{2}(1-p)\bigr)
 \end{aligned}
 $$
 
 </div>
 
-在 $n$ 足夠大但仍有限時，我們有 $\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}}$ 的**漸近分配 <span lang="en">(asymptotic distribution)</span>**
+在 $n$ 足夠大但仍有限時，我們有 $\frac{\overline{X}_n-1}{\overline{X}_n^{2}}$ 的**漸近分配 <span lang="en">(asymptotic distribution)</span>**
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}}\aconv\mathcal{N}\biggl(p(1-p),\ \frac{\,p^{2}(1-2p)^{2}(1-p)\,}{n}\biggr)
+\frac{\overline{X}_n-1}{\overline{X}_n^{2}}\aconv\mathcal{N}\biggl(p(1-p),\ \frac{p^{2}(1-2p)^{2}(1-p)}{n}\biggr)
 $$
 
 </div>
@@ -677,8 +677,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{\,\overline{X}_n-1\,}{\overline{X}_n^{2}}&\aconv\mathcal{N}\biggl(p(1-p),\\[0.45em]
-&\qquad\qquad\frac{\,p^{2}(1-2p)^{2}(1-p)\,}{n}\biggr)
+\frac{\overline{X}_n-1}{\overline{X}_n^{2}}&\aconv\mathcal{N}\biggl(p(1-p),\\[0.45em]
+&\qquad\qquad\frac{p^{2}(1-2p)^{2}(1-p)}{n}\biggr)
 \end{aligned}
 $$
 
@@ -711,7 +711,7 @@ $$
 \sqrt{n}\,(\overline{X}-1)\dconv W\sim\mathcal{N}(0,\ 2)
 $$
 
-取函數 <span class="text-nowrap">$g(x)=\sqrt{x}$，</span>則有 <span class="text-nowrap">$g^{\prime}(1)=\frac{1}{\,2\,}$，</span>由 Delta 法可知
+取函數 <span class="text-nowrap">$g(x)=\sqrt{x}$，</span>則有 <span class="text-nowrap">$g^{\prime}(1)=\frac{1}{2}$，</span>由 Delta 法可知
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
@@ -734,20 +734,20 @@ $$
 此即
 
 $$
-\sqrt{Y}-\sqrt{n}\dconv V\sim\mathcal{N}\Bigl(0,\ \frac{1}{\,2\,}\Bigr)
+\sqrt{Y}-\sqrt{n}\dconv V\sim\mathcal{N}\Bigl(0,\ \frac{1}{2}\Bigr)
 $$
 
 </div>
 
 ## 本篇小結
 
-[Theorem 5.11](#thm-slutsky) 的前提是一個序列機率收斂到常數、另一個序列分配收斂到隨機變數，結論則是兩者的和、積與商各自分配收斂到 <span class="text-nowrap">$c+W$、</span>$cW$ 與 <span class="text-nowrap">$\frac{\,W\,}{c}$，</span>其中商的部分另外要求 <span class="text-nowrap">$c\neq0$。</span>這與 [Theorem 5.10](/lecture-notes/continuous-mapping-theorem/#thm-pconv-related) 的各條相呼應，差別只在結論由機率收斂改為分配收斂。
+[Theorem 5.11](#thm-slutsky) 的前提是一個序列機率收斂到常數、另一個序列分配收斂到隨機變數，結論則是兩者的和、積與商各自分配收斂到 <span class="text-nowrap">$c+W$、</span>$cW$ 與 <span class="text-nowrap">$\frac{W}{c}$，</span>其中商的部分另外要求 <span class="text-nowrap">$c\neq0$。</span>這與 [Theorem 5.10](/lecture-notes/continuous-mapping-theorem/#thm-pconv-related) 的各條相呼應，差別只在結論由機率收斂改為分配收斂。
 
-三道例題都是先把整個統計量拆成「分配收斂的部分」與「機率收斂到常數的部分」，再各自處理。[Example 5.30](#ex-slutsky-uniform-ratio) 的兩小題都靠這一步，第一小題把 $Z_n$ 的分子分母同除以 <span class="text-nowrap">$n$，</span>兩者各自由弱大數法則得到機率極限 $\frac{\,1\,}{2}$ 與 <span class="text-nowrap">$\frac{1}{\,3\,}$；</span>第二小題的分子由中央極限定理得到 <span class="text-nowrap">$\sqrt{n}\,\overline{Y}\dconv Z$，</span>分母機率收斂到 <span class="text-nowrap">$\frac{1}{\,3\,}$，</span>兩者相除得到 <span class="text-nowrap">$3Z\sim\mathcal{N}(0,9)$。</span>[Example 5.31](#ex-slutsky-normal-ratio) 是同一個作法，分母的機率極限為 <span class="text-nowrap">$1$，</span>因此極限分配就是標準常態分配本身。
+三道例題都是先把整個統計量拆成「分配收斂的部分」與「機率收斂到常數的部分」，再各自處理。[Example 5.30](#ex-slutsky-uniform-ratio) 的兩小題都靠這一步，第一小題把 $Z_n$ 的分子分母同除以 <span class="text-nowrap">$n$，</span>兩者各自由弱大數法則得到機率極限 $\frac{1}{2}$ 與 <span class="text-nowrap">$\frac{1}{3}$；</span>第二小題的分子由中央極限定理得到 <span class="text-nowrap">$\sqrt{n}\,\overline{Y}\dconv Z$，</span>分母機率收斂到 <span class="text-nowrap">$\frac{1}{3}$，</span>兩者相除得到 <span class="text-nowrap">$3Z\sim\mathcal{N}(0,9)$。</span>[Example 5.31](#ex-slutsky-normal-ratio) 是同一個作法，分母的機率極限為 <span class="text-nowrap">$1$，</span>因此極限分配就是標準常態分配本身。
 
-[Example 5.32](#ex-t-statistic-to-standard-normal) 把 $t$ 統計量寫成 $\sqrt{\frac{\sigma^{2}}{\,S_n^{2}\,}}$ 與 $\frac{\,\overline{X}-\mu\,}{\sigma/\sqrt{n}}$ 之積，前者由連續映射定理機率收斂到 <span class="text-nowrap">$1$，</span>後者不論 $n$ 多大都是標準常態分配，故 $T$ 分配收斂至標準常態分配。換言之，自由度趨於無窮時，$t$ 分配的極限分配即標準常態分配。
+[Example 5.32](#ex-t-statistic-to-standard-normal) 把 $t$ 統計量寫成 $\sqrt{\frac{\sigma^{2}}{S_n^{2}}}$ 與 $\frac{\overline{X}-\mu}{\sigma/\sqrt{n}}$ 之積，前者由連續映射定理機率收斂到 <span class="text-nowrap">$1$，</span>後者不論 $n$ 多大都是標準常態分配，故 $T$ 分配收斂至標準常態分配。換言之，自由度趨於無窮時，$t$ 分配的極限分配即標準常態分配。
 
-[Theorem 5.12](#thm-delta-method) 處理的是史拉斯基定理沒有涵蓋的一般化函數轉換，只要已知 $\sqrt{n}\,(X_n-\theta)\dconv W\sim\mathcal{N}(0,\sigma^{2})$ 這個前提，則 $\sqrt{n}\,[g(X_n)-g(\theta)]$ 的極限分配仍是常態分配，變異數多乘一個 <span class="text-nowrap">$[g^{\prime}(\theta)]^{2}$。</span>四道例題的差別只在 $g$ 的選取。[Example 5.33](#ex-delta-method-squared-mean) 取 <span class="text-nowrap">$g(x)=x^{2}$，</span>得到 $\mathcal{N}(0,4\mu^{2}\sigma^{2})$ 這個分配；[Example 5.34](#ex-delta-method-product-of-uniforms) 先令 $W_i=-\ln X_i$ 把均勻樣本的乘積化為指數樣本的平均數，再取 <span class="text-nowrap">$g(x)=e^{x}$；</span>[Example 5.35](#ex-delta-method-geometric-distribution) 取 <span class="text-nowrap">$g(x)=\frac{\,x-1\,}{x^{2}}$，</span>並在最後把極限分配改寫為 $n$ 有限時的漸近分配；[Example 5.36](#ex-delta-method-chi-square-root) 取 <span class="text-nowrap">$g(x)=\sqrt{x}$，</span>並把自由度為 $n$ 的卡方變數看成 $n$ 個自由度為 $1$ 的卡方變數之和，才有辦法套用中央極限定理。
+[Theorem 5.12](#thm-delta-method) 處理的是史拉斯基定理沒有涵蓋的一般化函數轉換，只要已知 $\sqrt{n}\,(X_n-\theta)\dconv W\sim\mathcal{N}(0,\sigma^{2})$ 這個前提，則 $\sqrt{n}\,[g(X_n)-g(\theta)]$ 的極限分配仍是常態分配，變異數多乘一個 <span class="text-nowrap">$[g^{\prime}(\theta)]^{2}$。</span>四道例題的差別只在 $g$ 的選取。[Example 5.33](#ex-delta-method-squared-mean) 取 <span class="text-nowrap">$g(x)=x^{2}$，</span>得到 $\mathcal{N}(0,4\mu^{2}\sigma^{2})$ 這個分配；[Example 5.34](#ex-delta-method-product-of-uniforms) 先令 $W_i=-\ln X_i$ 把均勻樣本的乘積化為指數樣本的平均數，再取 <span class="text-nowrap">$g(x)=e^{x}$；</span>[Example 5.35](#ex-delta-method-geometric-distribution) 取 <span class="text-nowrap">$g(x)=\frac{x-1}{x^{2}}$，</span>並在最後把極限分配改寫為 $n$ 有限時的漸近分配；[Example 5.36](#ex-delta-method-chi-square-root) 取 <span class="text-nowrap">$g(x)=\sqrt{x}$，</span>並把自由度為 $n$ 的卡方變數看成 $n$ 個自由度為 $1$ 的卡方變數之和，才有辦法套用中央極限定理。
 
 機率論部分的內容至此全部結束，讀者已具備完整的機率模型與極限分配基礎，可進一步銜接後續數理統計的課題。
 

@@ -403,7 +403,7 @@ $$
 f_{\sssig XY}(x,y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-c\,y, & 0<y<x<2\\[0.5em]
+cy, & 0<y<x<2\\[0.5em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -444,7 +444,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-c=\frac{3}{\,4\,}
+c=\frac{3}{4}
 $$
 
 且
@@ -454,7 +454,7 @@ $$
 f_{\sssig XY}(x,y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{3}{\,4\,}y, & 0<y<x<2\\[0.8em]
+\dfrac{3}{4}y, & 0<y<x<2\\[0.8em]
 0, & \text{o.w.}
 \end{array}
 \right.
@@ -470,8 +470,8 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig X}(x)=\int_{0}^{x}\frac{3}{\,4\,}y\,dy=\Bigl[\frac{3}{\,8\,}y^{2}\Bigr]_{0}^{x}=\frac{3}{\,8\,}x^{2},\ 0<x<2\\[0.55em]
-f_{\sssig Y}(y)=\int_{y}^{2}\frac{3}{\,4\,}y\,dx=\Bigl[\frac{3}{\,4\,}xy\Bigr]_{y}^{2}=\frac{3}{\,2\,}y-\frac{3}{\,4\,}y^{2},\ 0<y<2
+f_{\sssig X}(x)=\int_{0}^{x}\frac{3}{4}y\,dy=\Bigl[\frac{3}{8}y^{2}\Bigr]_{0}^{x}=\frac{3}{8}x^{2},\ 0<x<2\\[0.55em]
+f_{\sssig Y}(y)=\int_{y}^{2}\frac{3}{4}y\,dx=\Bigl[\frac{3}{4}xy\Bigr]_{y}^{2}=\frac{3}{2}y-\frac{3}{4}y^{2},\ 0<y<2
 \end{gathered}
 $$
 
@@ -480,15 +480,15 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}(x)&=\int_{0}^{x}\frac{3}{\,4\,}y\,dy=\Bigl[\frac{3}{\,8\,}y^{2}\Bigr]_{0}^{x}\\[0.45em]
-&=\frac{3}{\,8\,}x^{2},\ 0<x<2
+f_{\sssig X}(x)&=\int_{0}^{x}\frac{3}{4}y\,dy=\Bigl[\frac{3}{8}y^{2}\Bigr]_{0}^{x}\\[0.45em]
+&=\frac{3}{8}x^{2},\ 0<x<2
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-f_{\sssig Y}(y)&=\int_{y}^{2}\frac{3}{\,4\,}y\,dx=\Bigl[\frac{3}{\,4\,}xy\Bigr]_{y}^{2}\\[0.45em]
-&=\frac{3}{\,2\,}y-\frac{3}{\,4\,}y^{2},\ 0<y<2
+f_{\sssig Y}(y)&=\int_{y}^{2}\frac{3}{4}y\,dx=\Bigl[\frac{3}{4}xy\Bigr]_{y}^{2}\\[0.45em]
+&=\frac{3}{2}y-\frac{3}{4}y^{2},\ 0<y<2
 \end{aligned}
 $$
 
@@ -501,8 +501,8 @@ $$
 
 $$
 \begin{gathered}
-f_{\sssig X\mid Y}(x\mid y)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}=\frac{\frac{3}{\,4\,}y}{\,\frac{3}{\,2\,}y-\frac{3}{4}y^{2}\,}=\frac{1}{\,2-y\,},\ 0<y<x<2\\[0.55em]
-f_{\sssig Y\mid X}(y\mid x)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig X}(x)}=\frac{\frac{3}{\,4\,}y}{\,\frac{3}{\,8\,}x^{2}\,}=\frac{2y}{\,x^{2}\,},\ 0<y<x<2
+f_{\sssig X\mid Y}(x\mid y)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}=\frac{\frac{3}{4}y}{\frac{3}{2}y-\frac{3}{4}y^{2}}=\frac{1}{2-y},\ 0<y<x<2\\[0.55em]
+f_{\sssig Y\mid X}(y\mid x)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig X}(x)}=\frac{\frac{3}{4}y}{\frac{3}{8}x^{2}}=\frac{2y}{x^{2}},\ 0<y<x<2
 \end{gathered}
 $$
 
@@ -511,15 +511,15 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X\mid Y}(x\mid y)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig Y}(y)}=\frac{\frac{3}{\,4\,}y}{\,\frac{3}{\,2\,}y-\frac{3}{4}y^{2}\,}\\[0.45em]
-&=\frac{1}{\,2-y\,},\ 0<y<x<2
+f_{\sssig X\mid Y}(x\mid y)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig Y}(y)}=\frac{\frac{3}{4}y}{\frac{3}{2}y-\frac{3}{4}y^{2}}\\[0.45em]
+&=\frac{1}{2-y},\ 0<y<x<2
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-f_{\sssig Y\mid X}(y\mid x)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig X}(x)}=\frac{\frac{3}{\,4\,}y}{\,\frac{3}{\,8\,}x^{2}\,}\\[0.45em]
-&=\frac{2y}{\,x^{2}\,},\ 0<y<x<2
+f_{\sssig Y\mid X}(y\mid x)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig X}(x)}=\frac{\frac{3}{4}y}{\frac{3}{8}x^{2}}\\[0.45em]
+&=\frac{2y}{x^{2}},\ 0<y<x<2
 \end{aligned}
 $$
 
@@ -532,8 +532,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(Y\mid X=1)=\int_{0}^{1}y\,\frac{2y}{1^{2}}\,dy=\Bigl[\frac{2}{3}y^{3}\Bigr]_{0}^{1}=\frac{2}{\,3\,}\\[0.55em]
-\mathbb{E}(X\mid Y=1)=\int_{1}^{2}x\,\frac{1}{2-1}\,dx=\Bigl[\frac{1}{2}x^{2}\Bigr]_{1}^{2}=\frac{3}{\,2\,}
+\mathbb{E}(Y\mid X=1)=\int_{0}^{1}y\,\frac{2y}{1^{2}}\,dy=\Bigl[\frac{2}{3}y^{3}\Bigr]_{0}^{1}=\frac{2}{3}\\[0.55em]
+\mathbb{E}(X\mid Y=1)=\int_{1}^{2}x\,\frac{1}{2-1}\,dx=\Bigl[\frac{1}{2}x^{2}\Bigr]_{1}^{2}=\frac{3}{2}
 \end{gathered}
 $$
 
@@ -543,14 +543,14 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(Y\mid X=1)&=\int_{0}^{1}y\,\frac{2y}{1^{2}}\,dy\\[0.45em]
-&=\Bigl[\frac{2}{3}y^{3}\Bigr]_{0}^{1}=\frac{2}{\,3\,}
+&=\Bigl[\frac{2}{3}y^{3}\Bigr]_{0}^{1}=\frac{2}{3}
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
 \mathbb{E}(X\mid Y=1)&=\int_{1}^{2}x\,\frac{1}{2-1}\,dx\\[0.45em]
-&=\Bigl[\frac{1}{2}x^{2}\Bigr]_{1}^{2}=\frac{3}{\,2\,}
+&=\Bigl[\frac{1}{2}x^{2}\Bigr]_{1}^{2}=\frac{3}{2}
 \end{aligned}
 $$
 
@@ -610,7 +610,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig X}(x)=\int_{0}^{1}(x+y)\,dy=x+\frac{1}{\,2\,},\ 0\leqslant x\leqslant 1
+f_{\sssig X}(x)=\int_{0}^{1}(x+y)\,dy=x+\frac{1}{2},\ 0\leqslant x\leqslant 1
 $$
 
 </div>
@@ -619,7 +619,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig X}(x)&=\int_{0}^{1}(x+y)\,dy\\[0.45em]
-&=x+\frac{1}{\,2\,},\ 0\leqslant x\leqslant 1
+&=x+\frac{1}{2},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 
@@ -631,7 +631,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Y\mid X}(y\mid x)=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig X}(x)}=\frac{x+y}{\,x+\frac{1}{2}\,},\ 0\leqslant x\leqslant 1,\ 0\leqslant y\leqslant 1
+f_{\sssig Y\mid X}(y\mid x)=\frac{f_{\sssig XY}(x,y)}{f_{\sssig X}(x)}=\frac{x+y}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1,\ 0\leqslant y\leqslant 1
 $$
 
 </div>
@@ -639,7 +639,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y\mid X}(y\mid x)&=\frac{\,f_{\sssig XY}(x,y)\,}{f_{\sssig X}(x)}=\frac{x+y}{\,x+\frac{1}{2}\,},\\[0.45em]
+f_{\sssig Y\mid X}(y\mid x)&=\frac{f_{\sssig XY}(x,y)}{f_{\sssig X}(x)}=\frac{x+y}{x+\frac{1}{2}},\\[0.45em]
 &\quad 0\leqslant x\leqslant 1,\ 0\leqslant y\leqslant 1
 \end{aligned}
 $$
@@ -653,8 +653,8 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(Y\mid X=x)=\int_{0}^{1}y\,\frac{x+y}{\,x+\frac{1}{2}\,}\,dy=\frac{\,\frac{x}{2}+\frac{1}{3}\,}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1\\[0.55em]
-\mathbb{E}\bigl(Y^{2}\mid X=x\bigr)=\int_{0}^{1}y^{2}\,\frac{x+y}{\,x+\frac{1}{2}\,}\,dy=\frac{\,\frac{x}{3}+\frac{1}{4}\,}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1
+\mathbb{E}(Y\mid X=x)=\int_{0}^{1}y\,\frac{x+y}{x+\frac{1}{2}}\,dy=\frac{\frac{x}{2}+\frac{1}{3}}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1\\[0.55em]
+\mathbb{E}\bigl(Y^{2}\mid X=x\bigr)=\int_{0}^{1}y^{2}\,\frac{x+y}{x+\frac{1}{2}}\,dy=\frac{\frac{x}{3}+\frac{1}{4}}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1
 \end{gathered}
 $$
 
@@ -663,15 +663,15 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(Y\mid X=x)&=\int_{0}^{1}y\,\frac{x+y}{\,x+\frac{1}{2}\,}\,dy\\[0.45em]
-&=\frac{\,\frac{x}{2}+\frac{1}{3}\,}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1
+\mathbb{E}(Y\mid X=x)&=\int_{0}^{1}y\,\frac{x+y}{x+\frac{1}{2}}\,dy\\[0.45em]
+&=\frac{\frac{x}{2}+\frac{1}{3}}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(Y^{2}\mid X=x\bigr)&=\int_{0}^{1}y^{2}\,\frac{x+y}{\,x+\frac{1}{2}\,}\,dy\\[0.45em]
-&=\frac{\,\frac{x}{3}+\frac{1}{4}\,}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1
+\mathbb{E}\bigl(Y^{2}\mid X=x\bigr)&=\int_{0}^{1}y^{2}\,\frac{x+y}{x+\frac{1}{2}}\,dy\\[0.45em]
+&=\frac{\frac{x}{3}+\frac{1}{4}}{x+\frac{1}{2}},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 
@@ -685,7 +685,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(Y\mid X=x)&=\mathbb{E}\bigl(Y^{2}\mid X=x\bigr)-\bigl[\mathbb{E}(Y\mid X=x)\bigr]^{2}\\[0.45em]
-&=\frac{\,6x^{2}+6x+1\,}{18(2x+1)^{2}},\ 0\leqslant x\leqslant 1
+&=\frac{6x^{2}+6x+1}{18(2x+1)^{2}},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 
@@ -695,7 +695,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(Y\mid X=x)&=\mathbb{E}\bigl(Y^{2}\mid X=x\bigr)-\bigl[\mathbb{E}(Y\mid X=x)\bigr]^{2}\\[0.45em]
-&=\frac{\,6x^{2}+6x+1\,}{18(2x+1)^{2}},\ 0\leqslant x\leqslant 1
+&=\frac{6x^{2}+6x+1}{18(2x+1)^{2}},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 
@@ -709,7 +709,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(2Y+3X+4\mid X=x)&=4\,\mathrm{Var}(Y\mid X=x)\\[0.45em]
-&=\frac{\,12x^{2}+12x+2\,}{9(2x+1)^{2}},\ 0\leqslant x\leqslant 1
+&=\frac{12x^{2}+12x+2}{9(2x+1)^{2}},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 
@@ -719,7 +719,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(2Y+3X+4\mid X=x)&=4\,\mathrm{Var}(Y\mid X=x)\\[0.45em]
-&=\frac{\,12x^{2}+12x+2\,}{9(2x+1)^{2}},\ 0\leqslant x\leqslant 1
+&=\frac{12x^{2}+12x+2}{9(2x+1)^{2}},\ 0\leqslant x\leqslant 1
 \end{aligned}
 $$
 

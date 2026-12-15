@@ -392,7 +392,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X_i)=1\,\mathbb{P}(X_i=1)+0\,\mathbb{P}(X_i=0)=\mathbb{P}(X_i=1)=\frac{\,(r-1)^n\,}{r^n}
+\mathbb{E}(X_i)=1\,\mathbb{P}(X_i=1)+0\,\mathbb{P}(X_i=0)=\mathbb{P}(X_i=1)=\frac{(r-1)^n}{r^n}
 $$
 
 </div>
@@ -401,7 +401,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X_i)&=1\,\mathbb{P}(X_i=1)+0\,\mathbb{P}(X_i=0)\\[0.45em]
-&=\mathbb{P}(X_i=1)=\frac{\,(r-1)^n\,}{r^n}
+&=\mathbb{P}(X_i=1)=\frac{(r-1)^n}{r^n}
 \end{aligned}
 $$
 
@@ -413,7 +413,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X_i\,X_j)=\mathbb{P}(X_i\,X_j=1)=\mathbb{P}(X_i=1,X_j=1)=\frac{\,(r-2)^n\,}{r^n}
+\mathbb{E}(X_i\,X_j)=\mathbb{P}(X_i\,X_j=1)=\mathbb{P}(X_i=1,X_j=1)=\frac{(r-2)^n}{r^n}
 $$
 
 </div>
@@ -422,7 +422,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X_i\,X_j)&=\mathbb{P}(X_i\,X_j=1)\\[0.45em]
-&=\mathbb{P}(X_i=1,X_j=1)=\frac{\,(r-2)^n\,}{r^n}
+&=\mathbb{P}(X_i=1,X_j=1)=\frac{(r-2)^n}{r^n}
 \end{aligned}
 $$
 
@@ -434,7 +434,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(S_r)=\mathbb{E}(X_1+\cdots+X_r)=r\,\mathbb{E}(X_1)=r\left[\frac{\,(r-1)^n\,}{r^n}\right]=\frac{\,(r-1)^n\,}{r^{n-1}}
+\mathbb{E}(S_r)=\mathbb{E}(X_1+\cdots+X_r)=r\,\mathbb{E}(X_1)=r\left[\frac{(r-1)^n}{r^n}\right]=\frac{(r-1)^n}{r^{n-1}}
 $$
 
 </div>
@@ -443,7 +443,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(S_r)&=\mathbb{E}(X_1+\cdots+X_r)=r\,\mathbb{E}(X_1)\\[0.45em]
-&=r\left[\frac{\,(r-1)^n\,}{r^n}\right]=\frac{\,(r-1)^n\,}{r^{n-1}}
+&=r\left[\frac{(r-1)^n}{r^n}\right]=\frac{(r-1)^n}{r^{n-1}}
 \end{aligned}
 $$
 
@@ -458,7 +458,7 @@ $$
 \begin{aligned}
 \mathbb{E}(S_r^2)&=\mathbb{E}\bigl[(X_1+\cdots+X_r)^2\bigr]=\mathbb{E}\!\left(\sum_{i=1}^{r}X_i^2+\mathop{\sum\sum}\limits_{i\neq j}X_i\,X_j\right)\\[0.45em]
 &=\sum_{i=1}^{r}\mathbb{E}(X_i^2)+2\mathop{\sum\sum}\limits_{i<j}\mathbb{E}(X_i\,X_j)\\[0.45em]
-&=r\left[\frac{\,(r-1)^n\,}{r^n}\right]+r(r-1)\left[\frac{\,(r-2)^n\,}{r^n}\right]
+&=r\left[\frac{(r-1)^n}{r^n}\right]+r(r-1)\left[\frac{(r-2)^n}{r^n}\right]
 \end{aligned}
 $$
 
@@ -470,8 +470,8 @@ $$
 \mathbb{E}(S_r^2)&=\mathbb{E}\bigl[(X_1+\cdots+X_r)^2\bigr]\\[0.45em]
 &=\mathbb{E}\!\left(\sum_{i=1}^{r}X_i^2+\mathop{\sum\sum}\limits_{i\neq j}X_i\,X_j\right)\\[0.45em]
 &=\sum_{i=1}^{r}\mathbb{E}(X_i^2)+2\mathop{\sum\sum}\limits_{i<j}\mathbb{E}(X_i\,X_j)\\[0.45em]
-&=r\left[\frac{\,(r-1)^n\,}{r^n}\right]\\[0.45em]
-&\qquad +r(r-1)\left[\frac{\,(r-2)^n\,}{r^n}\right]
+&=r\left[\frac{(r-1)^n}{r^n}\right]\\[0.45em]
+&\qquad +r(r-1)\left[\frac{(r-2)^n}{r^n}\right]
 \end{aligned}
 $$
 
@@ -485,7 +485,7 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(S_r)&=\mathbb{E}(S_r^2)-\bigl[\mathbb{E}(S_r)\bigr]^{2}\\[0.45em]
-&=r\left[\frac{\,(r-1)^n\,}{r^n}\right]+r(r-1)\left[\frac{\,(r-2)^n\,}{r^n}\right]-\left[\frac{\,(r-1)^n\,}{r^{n-1}}\right]^{2}
+&=r\left[\frac{(r-1)^n}{r^n}\right]+r(r-1)\left[\frac{(r-2)^n}{r^n}\right]-\left[\frac{(r-1)^n}{r^{n-1}}\right]^{2}
 \end{aligned}
 $$
 
@@ -495,9 +495,9 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(S_r)&=\mathbb{E}(S_r^2)-\bigl[\mathbb{E}(S_r)\bigr]^{2}\\[0.45em]
-&=r\left[\frac{\,(r-1)^n\,}{r^n}\right]\\[0.45em]
-&\qquad+r(r-1)\left[\frac{\,(r-2)^n\,}{r^n}\right]\\[0.45em]
-&\qquad-\left[\frac{\,(r-1)^n\,}{r^{n-1}}\right]^{2}
+&=r\left[\frac{(r-1)^n}{r^n}\right]\\[0.45em]
+&\qquad+r(r-1)\left[\frac{(r-2)^n}{r^n}\right]\\[0.45em]
+&\qquad-\left[\frac{(r-1)^n}{r^{n-1}}\right]^{2}
 \end{aligned}
 $$
 
@@ -523,7 +523,7 @@ Let $F=f(X_1,X_2,X_3,X_4)$ denote the load-bearing capacity of a structure, wher
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-F\fallingdotseq f(\boldsymbol{\mu})+\sum_{i=1}^{4}\frac{\partial}{\,\partial X_i\,}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})
+F\fallingdotseq f(\boldsymbol{\mu})+\sum_{i=1}^{4}\frac{\partial}{\partial X_i}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})
 $$
 
 </div>
@@ -532,7 +532,7 @@ $$
 $$
 \begin{aligned}
 F&\fallingdotseq f(\boldsymbol{\mu})\\[0.45em]
-&\qquad+\sum_{i=1}^{4}\frac{\partial}{\,\partial X_i\,}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})
+&\qquad+\sum_{i=1}^{4}\frac{\partial}{\partial X_i}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})
 \end{aligned}
 $$
 
@@ -545,8 +545,8 @@ $$
 
 $$
 \begin{aligned}
-\mathrm{Var}(F)&\fallingdotseq\mathrm{Var}\Biggl[f(\boldsymbol{\mu})+\sum_{i=1}^{4}\frac{\partial}{\,\partial X_i\,}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})\Biggr]\\[0.45em]
-&=\sum_{i=1}^{4}\Biggl[\frac{\partial}{\,\partial X_i\,}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}\Biggr]^{2}\sigma_{\sssig X_i}^{2}
+\mathrm{Var}(F)&\fallingdotseq\mathrm{Var}\Biggl[f(\boldsymbol{\mu})+\sum_{i=1}^{4}\frac{\partial}{\partial X_i}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})\Biggr]\\[0.45em]
+&=\sum_{i=1}^{4}\Biggl[\frac{\partial}{\partial X_i}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}\Biggr]^{2}\sigma_{\sssig X_i}^{2}
 \end{aligned}
 $$
 
@@ -556,8 +556,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(F)&\fallingdotseq\mathrm{Var}\Biggl[f(\boldsymbol{\mu})\\[0.2em]
-&\qquad+\sum_{i=1}^{4}\frac{\partial}{\,\partial X_i\,}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})\Biggr]\\[0.45em]
-&=\sum_{i=1}^{4}\Biggl[\frac{\partial}{\,\partial X_i\,}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}\Biggr]^{2}\sigma_{\sssig X_i}^{2}
+&\qquad+\sum_{i=1}^{4}\frac{\partial}{\partial X_i}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}(X_i-\mu_{\sssig X_i})\Biggr]\\[0.45em]
+&=\sum_{i=1}^{4}\Biggl[\frac{\partial}{\partial X_i}f(\boldsymbol{X})\biggr\rvert_{\boldsymbol{X}=\boldsymbol{\mu}}\Biggr]^{2}\sigma_{\sssig X_i}^{2}
 \end{aligned}
 $$
 
@@ -568,10 +568,10 @@ $$
 
 $$
 \begin{gathered}
-\frac{\partial}{\,\partial X_1\,}f(\boldsymbol{X})=\frac{1}{4}X_2X_3^3X_4^{-3}\\[0.45em]
-\frac{\partial}{\,\partial X_2\,}f(\boldsymbol{X})=\frac{1}{4}X_1X_3^3X_4^{-3}\\[0.45em]
-\frac{\partial}{\,\partial X_3\,}f(\boldsymbol{X})=\frac{3}{4}X_1X_2X_3^2X_4^{-3}\\[0.45em]
-\frac{\partial}{\,\partial X_4\,}f(\boldsymbol{X})=\frac{-3}{4}X_1X_2X_3^3X_4^{-4}
+\frac{\partial}{\partial X_1}f(\boldsymbol{X})=\frac{1}{4}X_2X_3^3X_4^{-3}\\[0.45em]
+\frac{\partial}{\partial X_2}f(\boldsymbol{X})=\frac{1}{4}X_1X_3^3X_4^{-3}\\[0.45em]
+\frac{\partial}{\partial X_3}f(\boldsymbol{X})=\frac{3}{4}X_1X_2X_3^2X_4^{-3}\\[0.45em]
+\frac{\partial}{\partial X_4}f(\boldsymbol{X})=\frac{-3}{4}X_1X_2X_3^3X_4^{-4}
 \end{gathered}
 $$
 

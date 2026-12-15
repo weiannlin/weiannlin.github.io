@@ -324,7 +324,7 @@ Let $X$ and $Y$ be two random variables with joint moment generating function
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-M_{\sssig XY}(t_1, t_2)=\mathbb{E}\Bigl(e^{t_1X+t_2Y}\Bigr)=\biggl[\frac{1}{\,3\,}(e^{t_1+t_2}+1)+\frac{1}{\,6\,}(e^{t_1}+e^{t_2})\biggr]^{2}
+M_{\sssig XY}(t_1, t_2)=\mathbb{E}\Bigl(e^{t_1X+t_2Y}\Bigr)=\biggl[\frac{1}{3}(e^{t_1+t_2}+1)+\frac{1}{6}(e^{t_1}+e^{t_2})\biggr]^{2}
 $$
 
 </div>
@@ -333,7 +333,7 @@ $$
 $$
 \begin{aligned}
 M_{\sssig XY}(t_1, t_2)&=\mathbb{E}\Bigl(e^{t_1X+t_2Y}\Bigr)\\[0.3em]
-&=\biggl[\frac{1}{\,3\,}(e^{t_1+t_2}+1)+\frac{1}{\,6\,}(e^{t_1}+e^{t_2})\biggr]^{2}
+&=\biggl[\frac{1}{3}(e^{t_1+t_2}+1)+\frac{1}{6}(e^{t_1}+e^{t_2})\biggr]^{2}
 \end{aligned}
 $$
 
@@ -346,9 +346,9 @@ Find the joint and marginal probability mass functions of $X$ and <span class="t
 
 $$
 \begin{aligned}
-M_{\sssig XY}(t_1, t_2)&=\mathbb{E}\Bigl(e^{t_1X+t_2Y}\Bigr)=\biggl[\frac{1}{\,3\,}(e^{t_1+t_2}+1)+\frac{1}{\,6\,}(e^{t_1}+e^{t_2})\biggr]^{2}\\[0.45em]
-&=\frac{1}{\,9\,}e^{2t_1+2t_2}+\frac{1}{\,9\,}e^{2t_1+t_2}+\frac{1}{\,9\,}e^{t_1+2t_2}+\frac{5}{\,18\,}e^{t_1+t_2}\\[0.45em]
-&\qquad +\frac{1}{\,36\,}e^{2t_1}+\frac{1}{\,36\,}e^{2t_2}+\frac{1}{\,9\,}e^{t_1}+\frac{1}{\,9\,}e^{t_2}+\frac{1}{\,9\,}
+M_{\sssig XY}(t_1, t_2)&=\mathbb{E}\Bigl(e^{t_1X+t_2Y}\Bigr)=\biggl[\frac{1}{3}(e^{t_1+t_2}+1)+\frac{1}{6}(e^{t_1}+e^{t_2})\biggr]^{2}\\[0.45em]
+&=\frac{1}{9}\,e^{2t_1+2t_2}+\frac{1}{9}\,e^{2t_1+t_2}+\frac{1}{9}\,e^{t_1+2t_2}+\frac{5}{18}\,e^{t_1+t_2}\\[0.45em]
+&\qquad +\frac{1}{36}\,e^{2t_1}+\frac{1}{36}\,e^{2t_2}+\frac{1}{9}\,e^{t_1}+\frac{1}{9}\,e^{t_2}+\frac{1}{9}
 \end{aligned}
 $$
 
@@ -358,11 +358,11 @@ $$
 $$
 \begin{aligned}
 M_{\sssig XY}(t_1, t_2)&=\mathbb{E}\Bigl(e^{t_1X+t_2Y}\Bigr)\\[0.45em]
-&=\biggl[\frac{1}{\,3\,}(e^{t_1+t_2}+1)+\frac{1}{\,6\,}(e^{t_1}+e^{t_2})\biggr]^{2}\\[0.45em]
-&=\frac{1}{\,9\,}e^{2t_1+2t_2}+\frac{1}{\,9\,}e^{2t_1+t_2}\\[0.3em]
-&\qquad+\frac{1}{\,9\,}e^{t_1+2t_2}+\frac{5}{\,18\,}e^{t_1+t_2}\\[0.3em]
-&\qquad+\frac{1}{\,36\,}e^{2t_1}+\frac{1}{\,36\,}e^{2t_2}\\[0.3em]
-&\qquad+\frac{1}{\,9\,}e^{t_1}+\frac{1}{\,9\,}e^{t_2}+\frac{1}{\,9\,}
+&=\biggl[\frac{1}{3}(e^{t_1+t_2}+1)+\frac{1}{6}(e^{t_1}+e^{t_2})\biggr]^{2}\\[0.45em]
+&=\frac{1}{9}\,e^{2t_1+2t_2}+\frac{1}{9}\,e^{2t_1+t_2}\\[0.3em]
+&\qquad+\frac{1}{9}\,e^{t_1+2t_2}+\frac{5}{18}\,e^{t_1+t_2}\\[0.3em]
+&\qquad+\frac{1}{36}\,e^{2t_1}+\frac{1}{36}\,e^{2t_2}\\[0.3em]
+&\qquad+\frac{1}{9}\,e^{t_1}+\frac{1}{9}\,e^{t_2}+\frac{1}{9}
 \end{aligned}
 $$
 
@@ -372,10 +372,10 @@ $$
 
 | $Y\backslash X$ | $0$ | $1$ | $2$ | $p_{\sssig Y}(y)$ |
 | :---: | :---: | :---: | :---: | :---: |
-| $2$ | $\frac{1}{\,36\,}$ | $\frac{1}{\,9\,}$ | $\frac{1}{\,9\,}$ | $\frac{1}{\,4\,}$ |
-| $1$ | $\frac{1}{\,9\,}$ | $\frac{5}{\,18\,}$ | $\frac{1}{\,9\,}$ | $\frac{1}{\,2\,}$ |
-| $0$ | $\frac{1}{\,9\,}$ | $\frac{1}{\,9\,}$ | $\frac{1}{\,36\,}$ | $\frac{1}{\,4\,}$ |
-| $p_{\sssig X}(x)$ | $\frac{1}{\,4\,}$ | $\frac{1}{\,2\,}$ | $\frac{1}{\,4\,}$ | $1$ |
+| $2$ | $\frac{1}{36}$ | $\frac{1}{9}$ | $\frac{1}{9}$ | $\frac{1}{4}$ |
+| $1$ | $\frac{1}{9}$ | $\frac{5}{18}$ | $\frac{1}{9}$ | $\frac{1}{2}$ |
+| $0$ | $\frac{1}{9}$ | $\frac{1}{9}$ | $\frac{1}{36}$ | $\frac{1}{4}$ |
+| $p_{\sssig X}(x)$ | $\frac{1}{4}$ | $\frac{1}{2}$ | $\frac{1}{4}$ | $1$ |
 {: .topic-table--joint-pmf}
 
 </div>

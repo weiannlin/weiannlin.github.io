@@ -80,8 +80,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(X)&=\int_{-\infty}^{\infty}x\,f_{\sssig X}(x)\,dx=\int_{0}^{1}x\cdot x\,dx+\int_{1}^{2}x\cdot\frac{1}{\,2\,}\,dx\\[0.45em]
-&=\left[\frac{x^{3}}{3}\right]_{0}^{1}+\left[\frac{x^{2}}{4}\right]_{1}^{2}=\left[\frac{1^{3}}{3}-\frac{0^{3}}{3}\right]+\left[\frac{2^{2}}{4}-\frac{1^{2}}{4}\right]=\frac{\,13\,}{12}\fallingdotseq1.083
+\mathbb{E}(X)&=\int_{-\infty}^{\infty}x\,f_{\sssig X}(x)\,dx=\int_{0}^{1}x\cdot x\,dx+\int_{1}^{2}x\cdot\frac{1}{2}\,dx\\[0.45em]
+&=\left[\frac{x^{3}}{3}\right]_{0}^{1}+\left[\frac{x^{2}}{4}\right]_{1}^{2}=\left[\frac{1^{3}}{3}-\frac{0^{3}}{3}\right]+\left[\frac{2^{2}}{4}-\frac{1^{2}}{4}\right]=\frac{13}{12}\fallingdotseq1.083
 \end{aligned}
 $$
 
@@ -91,10 +91,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}&(X)=\int_{-\infty}^{\infty}x\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{0}^{1}x\cdot x\,dx+\int_{1}^{2}x\cdot\frac{1}{\,2\,}\,dx\\[0.45em]
+&=\int_{0}^{1}x\cdot x\,dx+\int_{1}^{2}x\cdot\frac{1}{2}\,dx\\[0.45em]
 &=\left[\frac{x^{3}}{3}\right]_{0}^{1}+\left[\frac{x^{2}}{4}\right]_{1}^{2}\\[0.45em]
 &=\left[\frac{1^{3}}{3}-\frac{0^{3}}{3}\right]+\left[\frac{2^{2}}{4}-\frac{1^{2}}{4}\right]\\[0.45em]
-&=\frac{\,13\,}{12}\fallingdotseq1.083
+&=\frac{13}{12}\fallingdotseq1.083
 \end{aligned}
 $$
 
@@ -106,8 +106,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(X^{2}\bigr)&=\int_{-\infty}^{\infty}x^{2}\,f_{\sssig X}(x)\,dx=\int_{0}^{1}x^{2}\cdot x\,dx+\int_{1}^{2}x^{2}\cdot\frac{1}{\,2\,}\,dx\\[0.45em]
-&=\left[\frac{x^{4}}{4}\right]_{0}^{1}+\left[\frac{x^{3}}{6}\right]_{1}^{2}=\left[\frac{1^{4}}{4}-\frac{0^{4}}{4}\right]+\left[\frac{2^{3}}{6}-\frac{1^{3}}{6}\right]=\frac{\,17\,}{12}\fallingdotseq1.417
+\mathbb{E}\bigl(X^{2}\bigr)&=\int_{-\infty}^{\infty}x^{2}\,f_{\sssig X}(x)\,dx=\int_{0}^{1}x^{2}\cdot x\,dx+\int_{1}^{2}x^{2}\cdot\frac{1}{2}\,dx\\[0.45em]
+&=\left[\frac{x^{4}}{4}\right]_{0}^{1}+\left[\frac{x^{3}}{6}\right]_{1}^{2}=\left[\frac{1^{4}}{4}-\frac{0^{4}}{4}\right]+\left[\frac{2^{3}}{6}-\frac{1^{3}}{6}\right]=\frac{17}{12}\fallingdotseq1.417
 \end{aligned}
 $$
 
@@ -117,10 +117,10 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}&\bigl(X^{2}\bigr)=\int_{-\infty}^{\infty}x^{2}\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\int_{0}^{1}x^{2}\cdot x\,dx+\int_{1}^{2}x^{2}\cdot\frac{1}{\,2\,}\,dx\\[0.45em]
+&=\int_{0}^{1}x^{2}\cdot x\,dx+\int_{1}^{2}x^{2}\cdot\frac{1}{2}\,dx\\[0.45em]
 &=\left[\frac{x^{4}}{4}\right]_{0}^{1}+\left[\frac{x^{3}}{6}\right]_{1}^{2}\\[0.45em]
 &=\left[\frac{1^{4}}{4}-\frac{0^{4}}{4}\right]+\left[\frac{2^{3}}{6}-\frac{1^{3}}{6}\right]\\[0.45em]
-&=\frac{\,17\,}{12}\fallingdotseq1.417
+&=\frac{17}{12}\fallingdotseq1.417
 \end{aligned}
 $$
 
@@ -131,7 +131,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{\,17\,}{12}-\left(\frac{13}{12}\right)^{2}=\frac{\,35\,}{144}\fallingdotseq0.2431
+\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{17}{12}-\left(\frac{13}{12}\right)^{2}=\frac{35}{144}\fallingdotseq0.2431
 $$
 
 </div>
@@ -140,8 +140,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(X)&=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
-&=\frac{\,17\,}{12}-\left(\frac{13}{12}\right)^{2}\\[0.45em]
-&=\frac{\,35\,}{144}\fallingdotseq0.2431
+&=\frac{17}{12}-\left(\frac{13}{12}\right)^{2}\\[0.45em]
+&=\frac{35}{144}\fallingdotseq0.2431
 \end{aligned}
 $$
 
@@ -178,7 +178,7 @@ f_{\sssig Y}(y)=
 \left\lbrace
 \begin{array}{c@{\quad}l}
 \dfrac{1}{4}, & y=0\\[0.6em]
-\dfrac{3}{4}e^{-y}, & y>0\\[0.6em]
+\dfrac{3}{4}\,e^{-y}, & y>0\\[0.6em]
 0, & \text{elsewhere}
 \end{array}
 \right.
@@ -191,7 +191,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}e^{-y}\,dy=\frac{3}{4}\int_{0}^{\infty}y^{2-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
+\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}\,e^{-y}\,dy=\frac{3}{4}\int_{0}^{\infty}y^{2-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
 &=\frac{3}{4}\times1^{2}\times\Gamma(2)=\frac{3}{4}\times(2-1)!=\frac{3}{4}
 \end{aligned}
 $$
@@ -201,7 +201,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}e^{-y}\,dy\\[0.45em]
+\mathbb{E}(Y)&=0\times\frac{1}{4}+\int_{0}^{\infty}y\,\frac{3}{4}\,e^{-y}\,dy\\[0.45em]
 &=\frac{3}{4}\int_{0}^{\infty}y^{2-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
 &=\frac{3}{4}\times1^{2}\times\Gamma(2)\\[0.45em]
 &=\frac{3}{4}\times(2-1)!=\frac{3}{4}
@@ -217,7 +217,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(Y^{2}\bigr)&=0^{2}\times\frac{1}{4}+\int_{0}^{\infty}y^{2}\,\frac{3}{4}e^{-y}\,dy=\frac{3}{4}\int_{0}^{\infty}y^{3-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
+\mathbb{E}\bigl(Y^{2}\bigr)&=0^{2}\times\frac{1}{4}+\int_{0}^{\infty}y^{2}\,\frac{3}{4}\,e^{-y}\,dy=\frac{3}{4}\int_{0}^{\infty}y^{3-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
 &=\frac{3}{4}\times1^{3}\times\Gamma(3)=\frac{3}{4}\times(3-1)!=\frac{3}{2}
 \end{aligned}
 $$
@@ -227,7 +227,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\bigl(Y^{2}\bigr)&=0^{2}\times\frac{1}{4}+\int_{0}^{\infty}y^{2}\,\frac{3}{4}e^{-y}\,dy\\[0.45em]
+\mathbb{E}\bigl(Y^{2}\bigr)&=0^{2}\times\frac{1}{4}+\int_{0}^{\infty}y^{2}\,\frac{3}{4}\,e^{-y}\,dy\\[0.45em]
 &=\frac{3}{4}\int_{0}^{\infty}y^{3-1}e^{-\frac{y}{1}}\,dy\\[0.45em]
 &=\frac{3}{4}\times1^{3}\times\Gamma(3)\\[0.45em]
 &=\frac{3}{4}\times(3-1)!=\frac{3}{2}
@@ -332,7 +332,7 @@ $$
 <ol class="topic-list-paren topic-list-paren--math">
   <li>
   $$
-  \mathbb{E}\bigl[g(X)\bigr]\fallingdotseq g(\mu_{\sssig X})+\frac{\,g^{\prime\prime}(\mu_{\sssig X})\,}{2}\,\sigma_{\sssig X}^{2}
+  \mathbb{E}\bigl[g(X)\bigr]\fallingdotseq g(\mu_{\sssig X})+\frac{g^{\prime\prime}(\mu_{\sssig X})}{2}\,\sigma_{\sssig X}^{2}
   $$
   </li>
   <li>
@@ -531,7 +531,7 @@ $$
 {: .topic-paren-item}
 
 $$
-S=\sqrt{\frac{1}{\,n-1\,}\sum_{i=1}^{n}\bigl(X_{i}-\overline{X}\bigr)^{2}}
+S=\sqrt{\frac{1}{n-1}\sum_{i=1}^{n}\bigl(X_{i}-\overline{X}\bigr)^{2}}
 $$
 
 (3) $X$ 的函數標準差為

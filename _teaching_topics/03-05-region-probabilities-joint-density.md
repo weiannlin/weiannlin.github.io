@@ -113,7 +113,7 @@ Suppose $X$ and $Y$ are independent random variables each having the standard no
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)=\frac{1}{\,\sqrt{2\pi}\,}e^{\frac{\,-x^{2}\,}{2}},\quad -\infty<x<\infty
+X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)=\frac{1}{\sqrt{2\pi}}\,e^{\frac{-x^{2}}{2}},\quad -\infty<x<\infty
 $$
 
 </div>
@@ -121,7 +121,7 @@ $$
 
 $$
 \begin{aligned}
-X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)&=\frac{1}{\,\sqrt{2\pi}\,}e^{\frac{\,-x^{2}\,}{2}},\\[0.45em]
+X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)&=\frac{1}{\sqrt{2\pi}}\,e^{\frac{-x^{2}}{2}},\\[0.45em]
 &\qquad-\infty<x<\infty
 \end{aligned}
 $$
@@ -140,7 +140,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)=\frac{1}{\,\sqrt{2\pi}\,}e^{\frac{\,-x^{2}\,}{2}},\quad -\infty<x<\infty
+X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)=\frac{1}{\sqrt{2\pi}}\,e^{\frac{-x^{2}}{2}},\quad -\infty<x<\infty
 $$
 
 </div>
@@ -148,7 +148,7 @@ $$
 
 $$
 \begin{aligned}
-X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)&=\frac{1}{\,\sqrt{2\pi}\,}e^{\frac{\,-x^{2}\,}{2}},\\[0.45em]
+X,Y\overset{\mathrm{iid}}{\sim}f_{\sssig X}(x)&=\frac{1}{\sqrt{2\pi}}\,e^{\frac{-x^{2}}{2}},\\[0.45em]
 &\qquad-\infty<x<\infty
 \end{aligned}
 $$
@@ -161,7 +161,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig XY}(x,y)=f_{\sssig X}(x)\,f_{\sssig Y}(y)=\frac{1}{\,2\pi\,}e^{\frac{\,-(x^{2}+y^{2})\,}{2}},\quad x,y\in\mathbb{R}
+f_{\sssig XY}(x,y)=f_{\sssig X}(x)\,f_{\sssig Y}(y)=\frac{1}{2\pi}\,e^{\frac{-(x^{2}+y^{2})}{2}},\quad x,y\in\mathbb{R}
 $$
 
 </div>
@@ -170,7 +170,7 @@ $$
 $$
 \begin{aligned}
 f_{\sssig XY}(x,y)&=f_{\sssig X}(x)\,f_{\sssig Y}(y)\\[0.45em]
-&=\frac{1}{\,2\pi\,}e^{\frac{\,-(x^{2}+y^{2})\,}{2}},\quad x,y\in\mathbb{R}
+&=\frac{1}{2\pi}\,e^{\frac{-(x^{2}+y^{2})}{2}},\quad x,y\in\mathbb{R}
 \end{aligned}
 $$
 
@@ -237,8 +237,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X^{2}+Y^{2}\leqslant 1)&=\iint_{A}f_{\sssig XY}(x,y)\,dx\,dy=\int_{0}^{2\pi}\!\!\int_{0}^{1}\frac{1}{\,2\pi\,}e^{\frac{\,-r^{2}\,}{2}}\,r\,dr\,d\theta\\[0.45em]
-&=\frac{1}{\,2\pi\,}\left(\int_{0}^{2\pi}d\theta\right)\left(\int_{0}^{1}e^{\frac{\,-r^{2}\,}{2}}\,d\frac{\,r^{2}\,}{2}\right)=1-e^{\frac{\,-1\,}{2}}
+\mathbb{P}(X^{2}+Y^{2}\leqslant 1)&=\iint_{A}f_{\sssig XY}(x,y)\,dx\,dy=\int_{0}^{2\pi}\!\!\int_{0}^{1}\frac{1}{2\pi}\,e^{\frac{-r^{2}}{2}}\,r\,dr\,d\theta\\[0.45em]
+&=\frac{1}{2\pi}\left(\int_{0}^{2\pi}d\theta\right)\left(\int_{0}^{1}e^{\frac{-r^{2}}{2}}\,d\frac{r^{2}}{2}\right)=1-e^{\frac{-1}{2}}
 \end{aligned}
 $$
 
@@ -248,9 +248,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X^{2}+Y^{2}\leqslant 1)&=\iint_{A}f_{\sssig XY}(x,y)\,dx\,dy\\[0.45em]
-&=\int_{0}^{2\pi}\!\!\int_{0}^{1}\frac{1}{\,2\pi\,}e^{\frac{\,-r^{2}\,}{2}}\,r\,dr\,d\theta\\[0.45em]
-&=\frac{1}{\,2\pi\,}\left(\int_{0}^{2\pi}d\theta\right)\left(\int_{0}^{1}e^{\frac{\,-r^{2}\,}{2}}\,d\frac{\,r^{2}\,}{2}\right)\\[0.45em]
-&=1-e^{\frac{\,-1\,}{2}}
+&=\int_{0}^{2\pi}\!\!\int_{0}^{1}\frac{1}{2\pi}\,e^{\frac{-r^{2}}{2}}\,r\,dr\,d\theta\\[0.45em]
+&=\frac{1}{2\pi}\left(\int_{0}^{2\pi}d\theta\right)\left(\int_{0}^{1}e^{\frac{-r^{2}}{2}}\,d\frac{r^{2}}{2}\right)\\[0.45em]
+&=1-e^{\frac{-1}{2}}
 \end{aligned}
 $$
 
@@ -317,8 +317,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X\geqslant Y)&=\iint_{B}f_{\sssig XY}(x,y)\,dx\,dy=\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}\!\!\int_{0}^{\infty}\frac{1}{\,2\pi\,}e^{\frac{\,-r^{2}\,}{2}}\,r\,dr\,d\theta\\[0.45em]
-&=\frac{1}{\,2\pi\,}\left(\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}d\theta\right)\left(\int_{0}^{\infty}e^{\frac{\,-r^{2}\,}{2}}\,d\frac{\,r^{2}\,}{2}\right)=\frac{1}{\,2\,}
+\mathbb{P}(X\geqslant Y)&=\iint_{B}f_{\sssig XY}(x,y)\,dx\,dy=\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}\!\!\int_{0}^{\infty}\frac{1}{2\pi}\,e^{\frac{-r^{2}}{2}}\,r\,dr\,d\theta\\[0.45em]
+&=\frac{1}{2\pi}\left(\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}d\theta\right)\left(\int_{0}^{\infty}e^{\frac{-r^{2}}{2}}\,d\frac{r^{2}}{2}\right)=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -328,9 +328,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X\geqslant Y)&=\iint_{B}f_{\sssig XY}(x,y)\,dx\,dy\\[0.45em]
-&=\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}\!\!\int_{0}^{\infty}\frac{1}{\,2\pi\,}e^{\frac{\,-r^{2}\,}{2}}\,r\,dr\,d\theta\\[0.45em]
-&=\frac{1}{\,2\pi\,}\left(\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}d\theta\right)\left(\int_{0}^{\infty}e^{\frac{\,-r^{2}\,}{2}}\,d\frac{\,r^{2}\,}{2}\right)\\[0.45em]
-&=\frac{1}{\,2\,}
+&=\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}\!\!\int_{0}^{\infty}\frac{1}{2\pi}\,e^{\frac{-r^{2}}{2}}\,r\,dr\,d\theta\\[0.45em]
+&=\frac{1}{2\pi}\left(\int_{-\frac{3}{4}\pi}^{\frac{1}{4}\pi}d\theta\right)\left(\int_{0}^{\infty}e^{\frac{-r^{2}}{2}}\,d\frac{r^{2}}{2}\right)\\[0.45em]
+&=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -379,7 +379,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_1<X_2)=\int_{0}^{1}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2}(x_1,x_2)\,dx_1\,dx_2=\int_{0}^{1}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2=\Bigl[\frac{1}{\,2\,}x_2^{2}\Bigr]_{0}^{1}=\frac{1}{\,2\,}
+\mathbb{P}(X_1<X_2)=\int_{0}^{1}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2}(x_1,x_2)\,dx_1\,dx_2=\int_{0}^{1}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2=\Bigl[\frac{1}{2}x_2^{2}\Bigr]_{0}^{1}=\frac{1}{2}
 $$
 
 </div>
@@ -389,7 +389,7 @@ $$
 \begin{aligned}
 \mathbb{P}(X_1<X_2)&=\int_{0}^{1}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2}(x_1,x_2)\,dx_1\,dx_2\\[0.45em]
 &=\int_{0}^{1}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\\[0.45em]
-&=\Bigl[\frac{1}{\,2\,}x_2^{2}\Bigr]_{0}^{1}=\frac{1}{\,2\,}
+&=\Bigl[\frac{1}{2}x_2^{2}\Bigr]_{0}^{1}=\frac{1}{2}
 \end{aligned}
 $$
 
@@ -410,7 +410,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(X_1<X_2)=1\times 1\times\frac{1}{\,2\,}=\frac{1}{\,2\,}
+\mathbb{P}(X_1<X_2)=1\times 1\times\frac{1}{2}=\frac{1}{2}
 $$
 
 (2) **[ 法一 ]**
@@ -445,7 +445,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X_1<X_2<X_3)&=\int_{0}^{1}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2X_3}(x_1,x_2,x_3)\,dx_1\,dx_2\,dx_3\\[0.45em]
-&=\int_{0}^{1}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\,dx_3=\Bigl[\frac{1}{\,6\,}x_3^{3}\Bigr]_{0}^{1}=\frac{1}{\,6\,}
+&=\int_{0}^{1}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\,dx_3=\Bigl[\frac{1}{6}x_3^{3}\Bigr]_{0}^{1}=\frac{1}{6}
 \end{aligned}
 $$
 
@@ -457,7 +457,7 @@ $$
 &\mathbb{P}(X_1<X_2<X_3)\\[0.45em]
 &\ =\int_{0}^{1}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2X_3}(x_1,x_2,x_3)\,dx_1\,dx_2\,dx_3\\[0.45em]
 &\ =\int_{0}^{1}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\,dx_3\\[0.45em]
-&\ =\Bigl[\frac{1}{\,6\,}x_3^{3}\Bigr]_{0}^{1}=\frac{1}{\,6\,}
+&\ =\Bigl[\frac{1}{6}x_3^{3}\Bigr]_{0}^{1}=\frac{1}{6}
 \end{aligned}
 $$
 
@@ -478,7 +478,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-\mathbb{P}(X_1<X_2<X_3)=1\times 1\times\frac{1}{\,2\,}\times 1\times\frac{1}{\,3\,}=\frac{1}{\,6\,}
+\mathbb{P}(X_1<X_2<X_3)=1\times 1\times\frac{1}{2}\times 1\times\frac{1}{3}=\frac{1}{6}
 $$
 
 (3) **[ 法一 ]**
@@ -513,7 +513,7 @@ $$
 $$
 \begin{aligned}
 \mathbb{P}(X_1<X_2<X_3<u)&=\int_{0}^{u}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2X_3}(x_1,x_2,x_3)\,dx_1\,dx_2\,dx_3\\[0.45em]
-&=\int_{0}^{u}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\,dx_3=\Bigl[\frac{1}{\,6\,}x_3^{3}\Bigr]_{0}^{u}=\frac{\,u^{3}\,}{\,6\,},\quad 0<u<1
+&=\int_{0}^{u}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\,dx_3=\Bigl[\frac{1}{6}x_3^{3}\Bigr]_{0}^{u}=\frac{u^{3}}{6},\quad 0<u<1
 \end{aligned}
 $$
 
@@ -525,7 +525,7 @@ $$
 &\mathbb{P}(X_1<X_2<X_3<u)\\[0.45em]
 &\ =\int_{0}^{u}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}f_{\sssig X_1X_2X_3}(x_1,x_2,x_3)\,dx_1\,dx_2\,dx_3\\[0.45em]
 &\ =\int_{0}^{u}\!\!\int_{0}^{x_3}\!\!\int_{0}^{x_2}1\,dx_1\,dx_2\,dx_3\\[0.45em]
-&\ =\Bigl[\frac{1}{\,6\,}x_3^{3}\Bigr]_{0}^{u}=\frac{\,u^{3}\,}{\,6\,},\quad 0<u<1
+&\ =\Bigl[\frac{1}{6}x_3^{3}\Bigr]_{0}^{u}=\frac{u^{3}}{6},\quad 0<u<1
 \end{aligned}
 $$
 
@@ -548,7 +548,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{P}(X_1<X_2<X_3<u)=u\times u\times\frac{1}{\,2\,}\times u\times\frac{1}{\,3\,}=\frac{\,u^{3}\,}{\,6\,},\quad 0<u<1
+\mathbb{P}(X_1<X_2<X_3<u)=u\times u\times\frac{1}{2}\times u\times\frac{1}{3}=\frac{u^{3}}{6},\quad 0<u<1
 $$
 
 </div>
@@ -556,8 +556,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{P}(X_1<X_2<X_3<u)&=u\times u\times\frac{1}{\,2\,}\times u\times\frac{1}{\,3\,}\\[0.45em]
-&=\frac{\,u^{3}\,}{\,6\,},\quad 0<u<1
+\mathbb{P}(X_1<X_2<X_3<u)&=u\times u\times\frac{1}{2}\times u\times\frac{1}{3}\\[0.45em]
+&=\frac{u^{3}}{6},\quad 0<u<1
 \end{aligned}
 $$
 

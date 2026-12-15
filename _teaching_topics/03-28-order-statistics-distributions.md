@@ -125,7 +125,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_1}(y_1) &= \frac{\,d\,F_{\sssig Y_1}(y_1)\,}{d\,y_1} = \frac{d\Bigl(1-\bigl[1-F_{\sssig X}(y_1)\bigr]^{n}\Bigr)}{dy_1}\\[0.45em]
+f_{\sssig Y_1}(y_1) &= \frac{dF_{\sssig Y_1}(y_1)}{dy_1} = \frac{d\Bigl(1-\bigl[1-F_{\sssig X}(y_1)\bigr]^{n}\Bigr)}{dy_1}\\[0.45em]
 &= -n\bigl[1-F_{\sssig X}(y_1)\bigr]^{n-1}\times\bigl[-f_{\sssig X}(y_1)\bigr] = n\,f_{\sssig X}(y_1)\bigl[1-F_{\sssig X}(y_1)\bigr]^{n-1},\ y_1\in \mathcal{R}_{\sssig X}
 \end{aligned}
 $$
@@ -135,7 +135,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_1}(y_1) &= \frac{\,d\,F_{\sssig Y_1}(y_1)\,}{d\,y_1} = \frac{d\Bigl(1-\bigl[1-F_{\sssig X}(y_1)\bigr]^{n}\Bigr)}{dy_1}\\[0.45em]
+f_{\sssig Y_1}(y_1) &= \frac{dF_{\sssig Y_1}(y_1)}{dy_1} = \frac{d\Bigl(1-\bigl[1-F_{\sssig X}(y_1)\bigr]^{n}\Bigr)}{dy_1}\\[0.45em]
 &= -n\bigl[1-F_{\sssig X}(y_1)\bigr]^{n-1}\times\bigl[-f_{\sssig X}(y_1)\bigr]\\[0.45em]
 &= n\,f_{\sssig X}(y_1)\bigl[1-F_{\sssig X}(y_1)\bigr]^{n-1},\ y_1\in \mathcal{R}_{\sssig X}
 \end{aligned}
@@ -173,7 +173,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_n}(y_n) &= \frac{\,d\,F_{\sssig Y_n}(y_n)\,}{d\,y_n} = \frac{\,d\bigl[F_{\sssig X}(y_n)\bigr]^{n}\,}{d\,y_n} = n\bigl[F_{\sssig X}(y_n)\bigr]^{n-1}\times f_{\sssig X}(y_n)\\[0.45em]
+f_{\sssig Y_n}(y_n) &= \frac{dF_{\sssig Y_n}(y_n)}{dy_n} = \frac{d\bigl[F_{\sssig X}(y_n)\bigr]^{n}}{dy_n} = n\bigl[F_{\sssig X}(y_n)\bigr]^{n-1}\times f_{\sssig X}(y_n)\\[0.45em]
 &= n\,f_{\sssig X}(y_n)\bigl[F_{\sssig X}(y_n)\bigr]^{n-1},\ y_n\in\mathcal{R}_{\sssig X}
 \end{aligned}
 $$
@@ -183,7 +183,7 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_n}(y_n) &= \frac{\,d\,F_{\sssig Y_n}(y_n)\,}{d\,y_n} = \frac{\,d\bigl[F_{\sssig X}(y_n)\bigr]^{n}\,}{d\,y_n}\\[0.45em]
+f_{\sssig Y_n}(y_n) &= \frac{dF_{\sssig Y_n}(y_n)}{dy_n} = \frac{d\bigl[F_{\sssig X}(y_n)\bigr]^{n}}{dy_n}\\[0.45em]
 &= n\bigl[F_{\sssig X}(y_n)\bigr]^{n-1}\times f_{\sssig X}(y_n)\\[0.45em]
 &= n\,f_{\sssig X}(y_n)\bigl[F_{\sssig X}(y_n)\bigr]^{n-1},\ y_n\in\mathcal{R}_{\sssig X}
 \end{aligned}
@@ -223,12 +223,12 @@ $$
   <figcaption><span class="topic-figure__label">Fig. 3.26.</span> 切點 $y_i$ 把數線分成兩段，左段有 $i-1$ 個樣本、右段有 $n-i$ 個，線下方的兩條虛線則各標出一個樣本落在該段的機率。</figcaption>
 </figure>
 
-在全部 $n$ 個樣本共有 $n!$ 種可能順序之中，消去 $y\_i$ 左側 $i-1$ 個樣本彼此間的排列數 $(i-1)!$ 以及右側 $n-i$ 個樣本彼此間的排列數 <span class="text-nowrap">$(n-i)!$，</span>可得區段分配的組合數為 <span class="text-nowrap">$\frac{n!}{\,(i-1)!(n-i)!\,}$。</span>將此組合數乘上單一樣本落在 $y\_i$ 的密度 $f\_{\sssig X}(y\_i)$ 與左右兩段機率的乘冪 $\bigl[F\_{\sssig X}(y\_i)\bigr]^{i-1}$ 及 <span class="text-nowrap">$\bigl[1-F_{\sssig X}(y_i)\bigr]^{n-i}$，</span>即得
+在全部 $n$ 個樣本共有 $n!$ 種可能順序之中，消去 $y\_i$ 左側 $i-1$ 個樣本彼此間的排列數 $(i-1)!$ 以及右側 $n-i$ 個樣本彼此間的排列數 <span class="text-nowrap">$(n-i)!$，</span>可得區段分配的組合數為 <span class="text-nowrap">$\frac{n!}{(i-1)!(n-i)!}$。</span>將此組合數乘上單一樣本落在 $y\_i$ 的密度 $f\_{\sssig X}(y\_i)$ 與左右兩段機率的乘冪 $\bigl[F\_{\sssig X}(y\_i)\bigr]^{i-1}$ 及 <span class="text-nowrap">$\bigl[1-F_{\sssig X}(y_i)\bigr]^{n-i}$，</span>即得
 
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-f_{\sssig Y_i}(y_i) = \frac{n!}{\,(i-1)!(n-i)!\,}f_{\sssig X}(y_i)\bigl[F_{\sssig X}(y_i)\bigr]^{i-1}\bigl[1-F_{\sssig X}(y_i)\bigr]^{n-i},\ y_i\in \mathcal{R}_{\sssig X}
+f_{\sssig Y_i}(y_i) = \frac{n!}{(i-1)!(n-i)!}f_{\sssig X}(y_i)\bigl[F_{\sssig X}(y_i)\bigr]^{i-1}\bigl[1-F_{\sssig X}(y_i)\bigr]^{n-i},\ y_i\in \mathcal{R}_{\sssig X}
 $$
 
 </div>
@@ -236,14 +236,14 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig Y_i}(y_i) &= \frac{n!}{\,(i-1)!(n-i)!\,}f_{\sssig X}(y_i)\\[0.45em]
+f_{\sssig Y_i}(y_i) &= \frac{n!}{(i-1)!(n-i)!}f_{\sssig X}(y_i)\\[0.45em]
 &\quad \bigl[F_{\sssig X}(y_i)\bigr]^{i-1}\bigl[1-F_{\sssig X}(y_i)\bigr]^{n-i},\ y_i\in \mathcal{R}_{\sssig X}
 \end{aligned}
 $$
 
 </div>
 
-以此觀點重新審視第 (1) 與第 (2) 式，結構完全一致。以第 (1) 式為例，固定最小值 <span class="text-nowrap">$Y_1 = y_1$</span> 後，比 $Y\_1$ 大的 $n-1$ 個樣本彼此間的順序須除掉，組合數為 <span class="text-nowrap">$\frac{n!}{\,(n-1)!\,} = n$，</span>再乘上 $f\_{\sssig X}(y\_1)$ 與 $\bigl[1-F\_{\sssig X}(y\_1)\bigr]^{n-1}$ 即得原式；第 (2) 式的最大值 $Y\_n$ 作法亦同。
+以此觀點重新審視第 (1) 與第 (2) 式，結構完全一致。以第 (1) 式為例，固定最小值 <span class="text-nowrap">$Y_1 = y_1$</span> 後，比 $Y\_1$ 大的 $n-1$ 個樣本彼此間的順序須除掉，組合數為 <span class="text-nowrap">$\frac{n!}{(n-1)!} = n$，</span>再乘上 $f\_{\sssig X}(y\_1)$ 與 $\bigl[1-F\_{\sssig X}(y\_1)\bigr]^{n-1}$ 即得原式；第 (2) 式的最大值 $Y\_n$ 作法亦同。
 
 依同一邏輯處理第 (4) 式的雙變數聯合 pdf，對應的分段示意圖如下:
 
@@ -254,7 +254,7 @@ $$
 
 關鍵仍在於**決定好 $Y\_i$ 與 $Y\_j$ 後，將同一區段內的樣本順序全數除掉**；因此 $n!$ 須除以 <span class="text-nowrap">$(i-1)!$、</span>$(j-i-1)!$ 與 $(n-j)!$ 的乘積，再乘上兩切點的密度與三段機率的乘冪，即得第 (4) 式。
 
-至於第 (5) 式中整組順序統計量的聯合 pdf 為何恰為 $f\_{\sssig X}(y\_1)\cdots f\_{\sssig X}(y\_n)$ 乘上 $n!$ 倍，亦可由同一原則解釋。整組樣本落在 $y\_1<\cdots<y\_n$ 這 $n$ 個位置上的對應排列共有 $n!$ 種，而各分界點之間的開區段內均已無剩餘樣本，分母除去的皆為 <span class="text-nowrap">$0!=1$，</span>組合數遂為 <span class="text-nowrap">$\frac{n!}{\,0!\cdots 0!\,}=n!$。</span>
+至於第 (5) 式中整組順序統計量的聯合 pdf 為何恰為 $f\_{\sssig X}(y\_1)\cdots f\_{\sssig X}(y\_n)$ 乘上 $n!$ 倍，亦可由同一原則解釋。整組樣本落在 $y\_1<\cdots<y\_n$ 這 $n$ 個位置上的對應排列共有 $n!$ 種，而各分界點之間的開區段內均已無剩餘樣本，分母除去的皆為 <span class="text-nowrap">$0!=1$，</span>組合數遂為 <span class="text-nowrap">$\frac{n!}{0!\cdots 0!}=n!$。</span>
 
 ## 標準均勻分配的順序統計量與貝塔分配
 
@@ -280,17 +280,17 @@ $$
   <figcaption><span class="topic-figure__label">Fig. 3.28.</span> 順序統計量的機率密度集中在它的排序所在的位置，兩端則相對較低。</figcaption>
 </figure>
 
-由於標準均勻分配在 $0$ 到 $1$ 之間的機率密度處處相等，抽取 $n$ 個獨立樣本平均而言會將 $[0, 1]$ 等距切成 $n+1$ 等分，其中第 $i$ 個分點恰落在 <span class="text-nowrap">$\frac{i}{\,n+1\,}$，</span>正好是 $\mathrm{Beta}(i, n-i+1)$ 的[期望值](/lecture-notes/expectation/#def-expectation)所在；對照貝塔分配的圖形可見機率密度在 $\frac{i}{\,n+1\,}$ 附近特別高，往兩端逐漸降低。
+由於標準均勻分配在 $0$ 到 $1$ 之間的機率密度處處相等，抽取 $n$ 個獨立樣本平均而言會將 $[0, 1]$ 等距切成 $n+1$ 等分，其中第 $i$ 個分點恰落在 <span class="text-nowrap">$\frac{i}{n+1}$，</span>正好是 $\mathrm{Beta}(i, n-i+1)$ 的[期望值](/lecture-notes/expectation/#def-expectation)所在；對照貝塔分配的圖形可見機率密度在 $\frac{i}{n+1}$ 附近特別高，往兩端逐漸降低。
 
 ## 本篇小結
 
-[Theorem 3.24](#thm-order-stat-samp-dist-pdf) 把隨機樣本的順序統計量所具有的抽樣分配一次列齊。最小的 $Y_1$ 與最大的 $Y_n$ 各有一條含 $n$ 這個倍數的 pdf，第 $i$ 個的 $Y_i$ 多了 $\frac{n!}{\,(i-1)!(n-i)!\,}$ 這個組合數，任意兩個 $Y_i$ 與 $Y_j$ 的聯合 pdf 把值域切成三段、各段各有一個組合數與一個機率的乘冪，整組 $Y_1$ 到 $Y_n$ 的聯合 pdf 則只是原本的 pdf 逐點相乘之後再乘上 $n!$ 這個倍數。五式全部只用原始分配的 pdf 與 cdf 寫成，而且每個順序統計量的值域都與原本的分配相同。
+[Theorem 3.24](#thm-order-stat-samp-dist-pdf) 把隨機樣本的順序統計量所具有的抽樣分配一次列齊。最小的 $Y_1$ 與最大的 $Y_n$ 各有一條含 $n$ 這個倍數的 pdf，第 $i$ 個的 $Y_i$ 多了 $\frac{n!}{(i-1)!(n-i)!}$ 這個組合數，任意兩個 $Y_i$ 與 $Y_j$ 的聯合 pdf 把值域切成三段、各段各有一個組合數與一個機率的乘冪，整組 $Y_1$ 到 $Y_n$ 的聯合 pdf 則只是原本的 pdf 逐點相乘之後再乘上 $n!$ 這個倍數。五式全部只用原始分配的 pdf 與 cdf 寫成，而且每個順序統計量的值域都與原本的分配相同。
 
 證明只作了前兩式，作法都是先求 cdf 再微分。$Y_1$ 是所有樣本中最小者，故 $Y_1>y_1$ 等於所有樣本都大於 <span class="text-nowrap">$y_1$，</span>由獨立可得 $\mathbb{P}(Y_1>y_1)$ $=$ <span class="text-nowrap">$\bigl[1-F_{\sssig X}(y_1)\bigr]^{n}$，</span>取餘事件即為 cdf；$Y_n$ 是所有樣本中最大者，故 $Y_n\leqslant y_n$ 等於所有樣本都小於等於 <span class="text-nowrap">$y_n$，</span>由獨立可得 cdf 為 <span class="text-nowrap">$\bigl[F_{\sssig X}(y_n)\bigr]^{n}$。</span>兩式各自對 $y_1$ 與 $y_n$ 微分之後，就得到 (1) 式與 (2) 式的 pdf。
 
 四張示意圖則改由排列組合的觀點重新理解這五式。一旦決定了某個順序統計量的值，落在它左側的樣本個數與落在它右側的樣本個數就被固定下來，而「一個樣本落在其左側」的機率是 $F_{\sssig X}$ 在該點的值、「落在其右側」的機率是 $1-F_{\sssig X}$ 在該點的值，這正是各段機率的乘冪的來源。至於前面的係數，則是把 $n!$ 種可能的順序之中、同一段之內的順序都除掉所剩下的組合數，例如 $Y_i$ 除掉 $(i-1)!$ 與 <span class="text-nowrap">$(n-i)!$，</span>$Y_1$ 只除掉 <span class="text-nowrap">$(n-1)!$，</span>剩下 $n$ 這個倍數；而 (5) 式的每一段之內都沒有樣本，除掉的全是 <span class="text-nowrap">$0!$，</span>因此係數就是 $n!$ 本身。
 
-最後以標準均勻分配為例。它的 cdf 是 $F_{\sssig X}(x)$ $=$ <span class="text-nowrap">$x$，</span>代回上述各式即可得到 $Y_1$ 為 <span class="text-nowrap">$\mathrm{Beta}(1, n)$、</span>$Y_n$ 為 <span class="text-nowrap">$\mathrm{Beta}(n, 1)$、</span>$Y_i$ 為 <span class="text-nowrap">$\mathrm{Beta}(i, n-i+1)$，</span>以及 $Y_j - Y_i$ 為 $\mathrm{Beta}(j-i, n+i-j+1)$ 這幾個結果。這件事在直觀上也說得通，順序統計量是在觀察到值之前就先排好序的，因此其機率密度會集中在它的排序所在的位置；而標準均勻分配的密度處處相同，$n$ 個樣本粗淺的平均而言會把 $[0, 1]$ 等距切成 $n+1$ 等分，第 $i$ 個等分點落在 $\frac{i}{\,n+1\,}$ 的位置，這恰好就是 $\mathrm{Beta}(i, n-i+1)$ 的期望值所在。
+最後以標準均勻分配為例。它的 cdf 是 $F_{\sssig X}(x)$ $=$ <span class="text-nowrap">$x$，</span>代回上述各式即可得到 $Y_1$ 為 <span class="text-nowrap">$\mathrm{Beta}(1, n)$、</span>$Y_n$ 為 <span class="text-nowrap">$\mathrm{Beta}(n, 1)$、</span>$Y_i$ 為 <span class="text-nowrap">$\mathrm{Beta}(i, n-i+1)$，</span>以及 $Y_j - Y_i$ 為 $\mathrm{Beta}(j-i, n+i-j+1)$ 這幾個結果。這件事在直觀上也說得通，順序統計量是在觀察到值之前就先排好序的，因此其機率密度會集中在它的排序所在的位置；而標準均勻分配的密度處處相同，$n$ 個樣本粗淺的平均而言會把 $[0, 1]$ 等距切成 $n+1$ 等分，第 $i$ 個等分點落在 $\frac{i}{n+1}$ 的位置，這恰好就是 $\mathrm{Beta}(i, n-i+1)$ 的期望值所在。
 
 [下一篇](/lecture-notes/order-statistics-examples/)先以一道例題把本篇的五款 pdf 公式在標準均勻分配上實際用過一遍，一併求出全距的分配，並說明順序統計量還可以定義出樣本全距與樣本[中位數](/lecture-notes/median/#def-median)這一類的統計量，接著由指數分配的隨機樣本求最小值與最大值的分配；其後給出順序統計量的抽樣分配 cdf，最後以兩道離散型的例題作結。
 

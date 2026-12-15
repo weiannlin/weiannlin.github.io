@@ -45,7 +45,7 @@ $a,b\in\mathbb{R}$ 為位置參數，同時 $a$ 為值域下界、$b$ 為值域�
 **機率函數**:
 
 $$
-f_{\sssig X}(x)=\frac{1}{\,b-a\,},\ a\leqslant x\leqslant b
+f_{\sssig X}(x)=\frac{1}{b-a},\ a\leqslant x\leqslant b
 $$
 
 **期望值、變異數、動差母函數**:
@@ -54,10 +54,10 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{\,a+b\,}{2},\qquad \mathrm{Var}(X)=\frac{\,(b-a)^{2}\,}{12}\\[0.7em]
+\mathbb{E}(X)=\frac{a+b}{2},\qquad \mathrm{Var}(X)=\frac{(b-a)^{2}}{12}\\[0.7em]
 M_{\sssig X}(t)=\left\lbrace
 \begin{array}{c@{\quad}l}
-\dfrac{\,e^{bt}-e^{at}\,}{(b-a)t}, & t\neq0\\[0.9em]
+\dfrac{e^{bt}-e^{at}}{(b-a)t}, & t\neq0\\[0.9em]
 1, & t=0
 \end{array}
 \right.
@@ -69,11 +69,11 @@ $$
 
 $$
 \begin{gathered}
-\mathbb{E}(X)=\frac{\,a+b\,}{2},\\[0.5em]
-\mathrm{Var}(X)=\frac{\,(b-a)^{2}\,}{12}\\[0.5em]
+\mathbb{E}(X)=\frac{a+b}{2},\\[0.5em]
+\mathrm{Var}(X)=\frac{(b-a)^{2}}{12}\\[0.5em]
 M_{\sssig X}(t)=\left\lbrace
 \begin{array}{c@{}l}
-\dfrac{\,e^{bt}-e^{at}\,}{(b-a)t}, & t\neq0\\[0.9em]
+\dfrac{e^{bt}-e^{at}}{(b-a)t}, & t\neq0\\[0.9em]
 1, & t=0
 \end{array}
 \right.
@@ -97,7 +97,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx=\int_{a}^{b}\frac{1}{\,b-a\,}dx=\frac{1}{\,b-a\,}\int_{a}^{b}1\,dx=\frac{b-a}{\,b-a\,}=1
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx=\int_{a}^{b}\frac{1}{b-a}dx=\frac{1}{b-a}\int_{a}^{b}1\,dx=\frac{b-a}{b-a}=1
 $$
 
 </div>
@@ -105,8 +105,8 @@ $$
 
 $$
 \begin{aligned}
-\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{a}^{b}\frac{1}{\,b-a\,}dx=\frac{1}{\,b-a\,}\int_{a}^{b}1\,dx\\[0.45em]
-&=\frac{b-a}{\,b-a\,}=1
+\int_{x\in\mathcal{R}_{\sssig X}}f_{\sssig X}(x)\,dx&=\int_{a}^{b}\frac{1}{b-a}dx=\frac{1}{b-a}\int_{a}^{b}1\,dx\\[0.45em]
+&=\frac{b-a}{b-a}=1
 \end{aligned}
 $$
 
@@ -117,7 +117,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}(X)=\int_{x\in\mathcal{R}_{\sssig X}}x\,f_{\sssig X}(x)\,dx=\frac{1}{\,b-a\,}\int_{a}^{b}x\,dx=\left[\frac{x^{2}}{\,2(b-a)\,}\right]^{b}_{a}=\frac{\,a+b\,}{2}
+\mathbb{E}(X)=\int_{x\in\mathcal{R}_{\sssig X}}x\,f_{\sssig X}(x)\,dx=\frac{1}{b-a}\int_{a}^{b}x\,dx=\left[\frac{x^{2}}{2(b-a)}\right]^{b}_{a}=\frac{a+b}{2}
 $$
 
 </div>
@@ -126,8 +126,8 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}(X)&=\int_{x\in\mathcal{R}_{\sssig X}}x\,f_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{1}{\,b-a\,}\int_{a}^{b}x\,dx\\[0.45em]
-&=\left[\frac{x^{2}}{\,2(b-a)\,}\right]^{b}_{a}=\frac{\,a+b\,}{2}
+&=\frac{1}{b-a}\int_{a}^{b}x\,dx\\[0.45em]
+&=\left[\frac{x^{2}}{2(b-a)}\right]^{b}_{a}=\frac{a+b}{2}
 \end{aligned}
 $$
 
@@ -138,7 +138,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathbb{E}\bigl(X^{2}\bigr)=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}f_{\sssig X}(x)\,dx=\frac{1}{\,b-a\,}\int_{a}^{b}x^{2}\,dx=\left[\frac{x^{3}}{\,3(b-a)\,}\right]^{b}_{a}=\frac{\,a^{2}+ab+b^{2}\,}{3}
+\mathbb{E}\bigl(X^{2}\bigr)=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}f_{\sssig X}(x)\,dx=\frac{1}{b-a}\int_{a}^{b}x^{2}\,dx=\left[\frac{x^{3}}{3(b-a)}\right]^{b}_{a}=\frac{a^{2}+ab+b^{2}}{3}
 $$
 
 </div>
@@ -147,9 +147,9 @@ $$
 $$
 \begin{aligned}
 \mathbb{E}\bigl(X^{2}\bigr)&=\int_{x\in\mathcal{R}_{\sssig X}}x^{2}f_{\sssig X}(x)\,dx\\[0.45em]
-&=\frac{1}{\,b-a\,}\int_{a}^{b}x^{2}\,dx\\[0.45em]
-&=\left[\frac{x^{3}}{\,3(b-a)\,}\right]^{b}_{a}\\[0.45em]
-&=\frac{\,a^{2}+ab+b^{2}\,}{3}
+&=\frac{1}{b-a}\int_{a}^{b}x^{2}\,dx\\[0.45em]
+&=\left[\frac{x^{3}}{3(b-a)}\right]^{b}_{a}\\[0.45em]
+&=\frac{a^{2}+ab+b^{2}}{3}
 \end{aligned}
 $$
 
@@ -160,7 +160,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{\,a^{2}+ab+b^{2}\,}{3}-\left(\frac{\,a+b\,}{2}\right)^{2}=\frac{\,(b-a)^{2}\,}{12}
+\mathrm{Var}(X)=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}=\frac{a^{2}+ab+b^{2}}{3}-\left(\frac{a+b}{2}\right)^{2}=\frac{(b-a)^{2}}{12}
 $$
 
 </div>
@@ -169,8 +169,8 @@ $$
 $$
 \begin{aligned}
 \mathrm{Var}(X)&=\mathbb{E}\bigl(X^{2}\bigr)-\bigl[\mathbb{E}(X)\bigr]^{2}\\[0.45em]
-&=\frac{\,a^{2}+ab+b^{2}\,}{3}-\left(\frac{\,a+b\,}{2}\right)^{2}\\[0.45em]
-&=\frac{\,(b-a)^{2}\,}{12}
+&=\frac{a^{2}+ab+b^{2}}{3}-\left(\frac{a+b}{2}\right)^{2}\\[0.45em]
+&=\frac{(b-a)^{2}}{12}
 \end{aligned}
 $$
 
@@ -182,10 +182,10 @@ $$
 
 $$
 \begin{aligned}
-M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{a}^{b}e^{tx}\frac{1}{\,b-a\,}dx=\frac{1}{\,b-a\,}\int_{a}^{b}e^{tx}\,dx\\[0.45em]
+M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)=\int_{a}^{b}e^{tx}\frac{1}{b-a}dx=\frac{1}{b-a}\int_{a}^{b}e^{tx}\,dx\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{\quad}l}
-\left[\dfrac{e^{tx}}{\,(b-a)t\,}\right]^{b}_{a}=\dfrac{\,e^{bt}-e^{at}\,}{(b-a)t}, & t\neq0\\[0.9em]
+\left[\dfrac{e^{tx}}{(b-a)t}\right]^{b}_{a}=\dfrac{e^{bt}-e^{at}}{(b-a)t}, & t\neq0\\[0.9em]
 1, & t=0
 \end{array}
 \right.
@@ -198,16 +198,16 @@ $$
 $$
 \begin{aligned}
 M_{\sssig X}(t)&=\mathbb{E}\bigl(e^{tX}\bigr)\\[0.45em]
-&=\int_{a}^{b}e^{tx}\frac{1}{\,b-a\,}dx=\frac{1}{\,b-a\,}\int_{a}^{b}e^{tx}\,dx\\[0.45em]
+&=\int_{a}^{b}e^{tx}\frac{1}{b-a}dx=\frac{1}{b-a}\int_{a}^{b}e^{tx}\,dx\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{}l}
-\left[\dfrac{e^{tx}}{\,(b-a)t\,}\right]^{b}_{a}, & t\neq0\\[0.8em]
+\left[\dfrac{e^{tx}}{(b-a)t}\right]^{b}_{a}, & t\neq0\\[0.8em]
 1, & t=0
 \end{array}
 \right.\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{}l}
-\dfrac{\,e^{bt}-e^{at}\,}{(b-a)t}, & t\neq0\\[0.8em]
+\dfrac{e^{bt}-e^{at}}{(b-a)t}, & t\neq0\\[0.8em]
 1, & t=0
 \end{array}
 \right.
@@ -222,7 +222,7 @@ $$
 <div class="topic-box topic-box--note" markdown="1">
 <div class="topic-box__label">Note</div>
 
-當 $t=0$ 時，分式 $\frac{e^{bt}-e^{at}}{\,(b-a)t\,}$ 呈 $\frac{0}{\,0\,}$ 不定型，但直接由定義有 <span class="text-nowrap">$M\_{\sssig X}(0)=\mathbb{E}(e^{0})=1$，</span>且與該分式在 $t\to0$ 時的極限一致；如此分段補齊 $t=0$ 處的函數值後，$M\_{\sssig X}(t)$ 在原點鄰域 $-h<t<h$ (<span class="text-nowrap">$h>0$</span>) 內處處連續且可微分。
+當 $t=0$ 時，分式 $\frac{e^{bt}-e^{at}}{(b-a)t}$ 呈 $\frac{0}{0}$ 不定型，但直接由定義有 <span class="text-nowrap">$M\_{\sssig X}(0)=\mathbb{E}(e^{0})=1$，</span>且與該分式在 $t\to0$ 時的極限一致；如此分段補齊 $t=0$ 處的函數值後，$M\_{\sssig X}(t)$ 在原點鄰域 $-h<t<h$ (<span class="text-nowrap">$h>0$</span>) 內處處連續且可微分。
 
 </div>
 
@@ -233,7 +233,7 @@ $$
 F_{\sssig Y}(y)=\left\lbrace
 \begin{array}{c@{\quad}l}
 0, & y<a\\[0.5em]
-\dfrac{\,y-a\,}{b-a}, & a\leqslant y\leqslant b\\[0.7em]
+\dfrac{y-a}{b-a}, & a\leqslant y\leqslant b\\[0.7em]
 1, & y>b
 \end{array}
 \right.
@@ -293,11 +293,11 @@ $$
 
 $$
 \begin{aligned}
-F_{\sssig Y}(y)&=\mathbb{P}(Y\leqslant y)=\mathbb{P}\bigl((b-a)U+a\leqslant y\bigr)=\mathbb{P}\left(U\leqslant\frac{\,y-a\,}{b-a}\right)\\[0.45em]
+F_{\sssig Y}(y)&=\mathbb{P}(Y\leqslant y)=\mathbb{P}\bigl((b-a)U+a\leqslant y\bigr)=\mathbb{P}\left(U\leqslant\frac{y-a}{b-a}\right)\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{\quad}l}
 0, & y<a\\[0.5em]
-\dfrac{\,y-a\,}{b-a}, & a\leqslant y\leqslant b\\[0.7em]
+\dfrac{y-a}{b-a}, & a\leqslant y\leqslant b\\[0.7em]
 1, & y>b
 \end{array}
 \right.
@@ -311,11 +311,11 @@ $$
 \begin{aligned}
 F_{\sssig Y}(y)&=\mathbb{P}(Y\leqslant y)\\[0.45em]
 &=\mathbb{P}\bigl((b-a)U+a\leqslant y\bigr)\\[0.45em]
-&=\mathbb{P}\left(U\leqslant\frac{\,y-a\,}{b-a}\right)\\[0.45em]
+&=\mathbb{P}\left(U\leqslant\frac{y-a}{b-a}\right)\\[0.45em]
 &=\left\lbrace
 \begin{array}{c@{}l}
 0, & y<a\\[0.5em]
-\dfrac{\,y-a\,}{b-a}, & a\leqslant y\leqslant b\\[0.7em]
+\dfrac{y-a}{b-a}, & a\leqslant y\leqslant b\\[0.7em]
 1, & y>b
 \end{array}
 \right.
@@ -336,10 +336,10 @@ $$
 反之，對任意均勻分配變數 $Y\sim\mathcal{U}(a,\ b)$ 作反向的平移與伸縮轉換
 
 $$
-U=\frac{\,Y-a\,}{b-a}
+U=\frac{Y-a}{b-a}
 $$
 
-同樣可由 cdf 法驗證 <span class="text-nowrap">$U\sim\mathcal{U}(0,\ 1)$。</span>值得注意的是，上式將 $Y$ 轉為標準均勻分配所使用的函數 $\frac{\,y-a\,}{b-a}$ 恰為 $Y$ 自身的 cdf；此一關係並非均勻分配特有的巧合，對任意連續分配同樣可藉自身的 cdf 與標準均勻分配互相轉換，見[下列定理](#thm-p-i-t)。
+同樣可由 cdf 法驗證 <span class="text-nowrap">$U\sim\mathcal{U}(0,\ 1)$。</span>值得注意的是，上式將 $Y$ 轉為標準均勻分配所使用的函數 $\frac{y-a}{b-a}$ 恰為 $Y$ 自身的 cdf；此一關係並非均勻分配特有的巧合，對任意連續分配同樣可藉自身的 cdf 與標準均勻分配互相轉換，見[下列定理](#thm-p-i-t)。
 
 </div>
 
@@ -484,7 +484,7 @@ $$
 <div class="topic-box__label">Example 4.38</div>
 
 <div lang="en" markdown="1">
-Let $X$ be uniformly distributed on <span class="text-nowrap">$(0,1)$.</span> Find $\mathbb{E}\left[X\,\middle\vert\,X<\frac{1}{\,4\,}\right]$.
+Let $X$ be uniformly distributed on <span class="text-nowrap">$(0,1)$.</span> Find $\mathbb{E}\left[X\,\middle\vert\,X<\frac{1}{4}\right]$.
 </div>
 
 由[截尾分配的定義](/lecture-notes/conditional-distributions-examples/#def-truncated-distribution)可知
@@ -493,8 +493,8 @@ Let $X$ be uniformly distributed on <span class="text-nowrap">$(0,1)$.</span> Fi
 
 $$
 \begin{aligned}
-f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{\,4\,}\right)&=\frac{f_{\sssig X}(x)}{\,\mathbb{P}\left(X<\frac{1}{\,4\,}\right)\,}=\frac{1}{\int_{0}^{1/4}f_{\sssig X}(x)\,dx}\\[0.45em]
-&=\frac{1}{\,1/4\,}=4,\ 0<x<\frac{1}{\,4\,}
+f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{4}\right)&=\frac{f_{\sssig X}(x)}{\mathbb{P}\left(X<\frac{1}{4}\right)}=\frac{1}{\int_{0}^{1/4}f_{\sssig X}(x)\,dx}\\[0.45em]
+&=\frac{1}{1/4}=4,\ 0<x<\frac{1}{4}
 \end{aligned}
 $$
 
@@ -503,9 +503,9 @@ $$
 
 $$
 \begin{aligned}
-f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{\,4\,}\right)&=\frac{f_{\sssig X}(x)}{\,\mathbb{P}\left(X<\frac{1}{\,4\,}\right)\,}\\[0.35em]
+f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{4}\right)&=\frac{f_{\sssig X}(x)}{\mathbb{P}\left(X<\frac{1}{4}\right)}\\[0.35em]
 &=\frac{1}{\int_{0}^{1/4}f_{\sssig X}(x)\,dx}\\[0.35em]
-&=\frac{1}{\,1/4\,}=4,\ 0<x<\frac{1}{\,4\,}
+&=\frac{1}{1/4}=4,\ 0<x<\frac{1}{4}
 \end{aligned}
 $$
 
@@ -517,8 +517,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\left[X\,\middle\vert\,X<\frac{1}{\,4\,}\right]&=\int_{0}^{1/4}x\,f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{\,4\,}\right)\,dx\\[0.45em]
-&=\int_{0}^{1/4}4x\,dx=\Bigl[2x^{2}\Bigr]^{\frac{1}{4}}_{0}=\frac{1}{\,8\,}
+\mathbb{E}\left[X\,\middle\vert\,X<\frac{1}{4}\right]&=\int_{0}^{1/4}x\,f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{4}\right)\,dx\\[0.45em]
+&=\int_{0}^{1/4}4x\,dx=\Bigl[2x^{2}\Bigr]^{\frac{1}{4}}_{0}=\frac{1}{8}
 \end{aligned}
 $$
 
@@ -527,8 +527,8 @@ $$
 
 $$
 \begin{aligned}
-\mathbb{E}\left[X\,\middle\vert\,X<\frac{1}{\,4\,}\right]&=\int_{0}^{1/4}x\,f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{\,4\,}\right)\,dx\\[0.35em]
-&=\int_{0}^{1/4}4x\,dx=\Bigl[2x^{2}\Bigr]^{\frac{1}{4}}_{0}=\frac{1}{\,8\,}
+\mathbb{E}\left[X\,\middle\vert\,X<\frac{1}{4}\right]&=\int_{0}^{1/4}x\,f_{\sssig X}\left(x\,\middle\vert\,X<\frac{1}{4}\right)\,dx\\[0.35em]
+&=\int_{0}^{1/4}4x\,dx=\Bigl[2x^{2}\Bigr]^{\frac{1}{4}}_{0}=\frac{1}{8}
 \end{aligned}
 $$
 
@@ -586,7 +586,7 @@ Y\sim\mathcal{U}(0,\ 1),\qquad f_{\sssig Y}(y)=\left\lbrace
 1, & 0<y<1\\[0.35em]
 0, & \text{o.w.}
 \end{array}
-\right.,\qquad \sigma^{2}_{\sssig Y}=\frac{\,(1-0)^{2}\,}{12}=\frac{1}{\,12\,}
+\right.,\qquad \sigma^{2}_{\sssig Y}=\frac{(1-0)^{2}}{12}=\frac{1}{12}
 $$
 
 </div>
@@ -601,7 +601,7 @@ f_{\sssig Y}(y)=\left\lbrace
 0, & \text{o.w.}
 \end{array}
 \right.,\\[0.6em]
-\sigma^{2}_{\sssig Y}=\frac{\,(1-0)^{2}\,}{12}=\frac{1}{\,12\,}
+\sigma^{2}_{\sssig Y}=\frac{(1-0)^{2}}{12}=\frac{1}{12}
 \end{gathered}
 $$
 
@@ -613,11 +613,11 @@ $$
 <div class="topic-box__label">Example 4.40</div>
 
 <div lang="en" markdown="1">
-Let $X$ follow an exponential distribution with pdf $f(x)=\frac{1}{\,\lambda\,}e^{-\frac{x}{\lambda}}$ for <span class="text-nowrap">$x\geqslant0$.</span>
+Let $X$ follow an exponential distribution with pdf $f(x)=\frac{1}{\lambda}\,e^{-\frac{x}{\lambda}}$ for <span class="text-nowrap">$x\geqslant0$.</span>
 
 <ol class="topic-list-paren">
   <li>Find a function $g(x)$ such that $Y=g(X)$ is uniformly distributed on <span class="text-nowrap">$(0,1)$.</span></li>
-  <li>Find a function $h(u)$ such that if $U$ is uniformly distributed on <span class="text-nowrap">$(0,1)$,</span> then $X=h(U)$ has pdf $f(x)=\frac{1}{\,\lambda\,}e^{-\frac{x}{\lambda}}$ for <span class="text-nowrap">$x\geqslant0$.</span></li>
+  <li>Find a function $h(u)$ such that if $U$ is uniformly distributed on <span class="text-nowrap">$(0,1)$,</span> then $X=h(U)$ has pdf $f(x)=\frac{1}{\lambda}\,e^{-\frac{x}{\lambda}}$ for <span class="text-nowrap">$x\geqslant0$.</span></li>
 </ol>
 </div>
 
@@ -698,13 +698,13 @@ $$
 
 ## 本篇小結
 
-[Definition 4.18](#def-uniform-distribution) 的均勻分配由「值域中的所有點皆具有相同機率密度」界定，值域為閉區間 <span class="text-nowrap">$[a,b]$</span> (即 $\lbrace\,x\mid a\leqslant x\leqslant b\,\rbrace$)，機率函數因而是常數 <span class="text-nowrap">$\frac{1}{\,b-a\,}$，</span>兩個參數 $a$ 與 $b$ 都是位置參數，分別是值域的下界與上界。證明的四個步驟依序為直接積分驗證機率函數的積分為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=\frac{\,a+b\,}{2}$、</span>再由 $\mathbb{E}\bigl(X^{2}\bigr)=\frac{\,a^{2}+ab+b^{2}\,}{3}$ 相減得到變異數 <span class="text-nowrap">$\frac{\,(b-a)^{2}\,}{12}$，</span>最後由定義求得動差母函數。動差母函數在 $t=0$ 處另行定義為 <span class="text-nowrap">$1$，</span>是為了讓它在原點鄰域內可微分。
+[Definition 4.18](#def-uniform-distribution) 的均勻分配由「值域中的所有點皆具有相同機率密度」界定，值域為閉區間 <span class="text-nowrap">$[a,b]$</span> (即 $\lbrace\,x\mid a\leqslant x\leqslant b\,\rbrace$)，機率函數因而是常數 <span class="text-nowrap">$\frac{1}{b-a}$，</span>兩個參數 $a$ 與 $b$ 都是位置參數，分別是值域的下界與上界。證明的四個步驟依序為直接積分驗證機率函數的積分為 <span class="text-nowrap">$1$、</span>求得 <span class="text-nowrap">$\mathbb{E}(X)=\frac{a+b}{2}$、</span>再由 $\mathbb{E}\bigl(X^{2}\bigr)=\frac{a^{2}+ab+b^{2}}{3}$ 相減得到變異數 <span class="text-nowrap">$\frac{(b-a)^{2}}{12}$，</span>最後由定義求得動差母函數。動差母函數在 $t=0$ 處另行定義為 <span class="text-nowrap">$1$，</span>是為了讓它在原點鄰域內可微分。
 
-均勻分配的 cdf 在 $a$ 與 $b$ 之間是一次式，這是唯一一個線性的 cdf；其中 $a=0$ 且 $b=1$ 的特例即標準均勻分配，它的 cdf 在 $[0,1]$ 上是恆等函數，變數值本身就是累積機率。由 $Y=(b-a)U+a$ 這個先伸縮再平移的轉換，可以由標準均勻分配得到任何一個均勻分配；反過來走則是 <span class="text-nowrap">$U=\frac{\,Y-a\,}{b-a}$，</span>而這個反向的函數恰好就是 $Y$ 自己的 cdf。
+均勻分配的 cdf 在 $a$ 與 $b$ 之間是一次式，這是唯一一個線性的 cdf；其中 $a=0$ 且 $b=1$ 的特例即標準均勻分配，它的 cdf 在 $[0,1]$ 上是恆等函數，變數值本身就是累積機率。由 $Y=(b-a)U+a$ 這個先伸縮再平移的轉換，可以由標準均勻分配得到任何一個均勻分配；反過來走則是 <span class="text-nowrap">$U=\frac{Y-a}{b-a}$，</span>而這個反向的函數恰好就是 $Y$ 自己的 cdf。
 
 把上一段最後這件事推廣到任意的連續分配，就是 [Theorem 4.17](#thm-p-i-t) 與 [Theorem 4.18](#thm-i-p-i-t)。前者說明以 $X$ 自己的 cdf 作轉換所得的 $U=F_{\sssig X}(X)$ 服從標準均勻分配，證明只用到 cdf 非遞減、以及標準均勻分配是唯一一個 cdf 在 $[0,1]$ 上為恆等函數的分配這兩點；後者是它的反敘述，以非遞減函數 $g(\cdot)$ 的反函數轉換標準均勻分配，所得變數的 cdf 就是 $g(\cdot)$ 這個函數。兩者其實是同一組關係式的兩個方向，也就是 $U=F\_{\sssig X}(X)$ 與 $X=F^{-1}\_{\sssig X}(U)$ 這兩個寫法；之所以能夠以 cdf 當作橋樑，是因為把一般的 cdf「拉伸」回恆等函數所需要的資訊，本來就完整地記錄在 cdf 之中。逆機率積分轉換在實務上的用途極廣，因為運算系統所能提供的隨機來源只有 $0$ 到 $1$ 之間的亂數，各式分配的隨機變數都要靠它生出來。
 
-三道例題各練一種用法。[Example 4.38](#ex-uniform-1) 先由截尾分配的定義求出條件密度為常數 <span class="text-nowrap">$4$，</span>再積分得到 <span class="text-nowrap">$\frac{1}{\,8\,}$；</span>由於限制範圍並不改變密度在該範圍內的形狀，均勻分配的截尾分配必定還是均勻分配。[Example 4.39](#ex-uniform-2) 正是機率積分轉換的直接應用，$Y=F_{\sssig X}(X)$ 服從 <span class="text-nowrap">$\mathcal{U}(0,\ 1)$，</span>密度在 $(0,1)$ 上恆為 <span class="text-nowrap">$1$，</span>變異數為 <span class="text-nowrap">$\frac{1}{\,12\,}$。</span>[Example 4.40](#ex-uniform-3) 則把兩個方向各走一次。先取 $g$ 為[指數分配](/lecture-notes/gamma-function-exponential-distribution/#def-exponential-distribution)自己的 cdf 而得到標準均勻分配，再反解出 $X=-\lambda\ln(1-U)$ 這個式子，由標準均勻分配生回指數分配；操作逆機率積分轉換時，一定要先求出目標分配的 cdf，才知道該用哪一個反函數。
+三道例題各練一種用法。[Example 4.38](#ex-uniform-1) 先由截尾分配的定義求出條件密度為常數 <span class="text-nowrap">$4$，</span>再積分得到 <span class="text-nowrap">$\frac{1}{8}$；</span>由於限制範圍並不改變密度在該範圍內的形狀，均勻分配的截尾分配必定還是均勻分配。[Example 4.39](#ex-uniform-2) 正是機率積分轉換的直接應用，$Y=F_{\sssig X}(X)$ 服從 <span class="text-nowrap">$\mathcal{U}(0,\ 1)$，</span>密度在 $(0,1)$ 上恆為 <span class="text-nowrap">$1$，</span>變異數為 <span class="text-nowrap">$\frac{1}{12}$。</span>[Example 4.40](#ex-uniform-3) 則把兩個方向各走一次。先取 $g$ 為[指數分配](/lecture-notes/gamma-function-exponential-distribution/#def-exponential-distribution)自己的 cdf 而得到標準均勻分配，再反解出 $X=-\lambda\ln(1-U)$ 這個式子，由標準均勻分配生回指數分配；操作逆機率積分轉換時，一定要先求出目標分配的 cdf，才知道該用哪一個反函數。
 
 [下一篇](/lecture-notes/beta-function-and-distribution/)介紹貝塔函數與貝塔分配，貝塔分配的值域同樣落在 $0$ 與 $1$ 之間，而標準均勻分配正是它的一個特例。
 

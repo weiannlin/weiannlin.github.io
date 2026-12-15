@@ -51,7 +51,7 @@ $$
 {: .topic-paren-item}
 
 $$
-\mathcal{F}_{\alpha}(\nu_1,\nu_2)=\frac{1}{\,\mathcal{F}_{1-\alpha}(\nu_2,\nu_1)\,}
+\mathcal{F}_{\alpha}(\nu_1,\nu_2)=\frac{1}{\mathcal{F}_{1-\alpha}(\nu_2,\nu_1)}
 $$
 
 (5)
@@ -65,7 +65,7 @@ $$
 {: .topic-paren-item}
 
 $$
-t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2),\ \forall\,0<\nu_1<\nu_2,\ 0<\alpha<\frac{1}{\,2\,}
+t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2),\ \forall\,0<\nu_1<\nu_2,\ 0<\alpha<\frac{1}{2}
 $$
 
 </div>
@@ -113,7 +113,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\mathbb{P}\bigl(T>\sqrt{\mathcal{F}_{\alpha}(1,\nu)}\bigr)=\frac{\,\alpha\,}{2}
+\mathbb{P}\bigl(T>\sqrt{\mathcal{F}_{\alpha}(1,\nu)}\bigr)=\frac{\alpha}{2}
 $$
 
 </div>
@@ -190,7 +190,7 @@ $$
 <div class="topic-math-follow-before" markdown="1">
 
 $$
-\mathbb{P}\bigl(Z>\sqrt{\chi^{2}_{\alpha}(1)}\bigr)=\frac{\,\alpha\,}{2}
+\mathbb{P}\bigl(Z>\sqrt{\chi^{2}_{\alpha}(1)}\bigr)=\frac{\alpha}{2}
 $$
 
 </div>
@@ -252,7 +252,7 @@ $$
 {: .topic-paren-item}
 
 $$
-F\sim\mathcal{F}(\nu_1,\nu_2)\qquad\Longrightarrow\ \frac{1}{\,F\,}\sim\mathcal{F}(\nu_2,\nu_1)
+F\sim\mathcal{F}(\nu_1,\nu_2)\qquad\Longrightarrow\ \frac{1}{F}\sim\mathcal{F}(\nu_2,\nu_1)
 $$
 
 則可知道
@@ -261,7 +261,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\alpha=\mathbb{P}\bigl(F>\mathcal{F}_{\alpha}(\nu_1,\nu_2)\bigr)=\mathbb{P}\biggl(\frac{1}{\,F\,}<\frac{1}{\,\mathcal{F}_{\alpha}(\nu_1,\nu_2)\,}\biggr)
+\alpha=\mathbb{P}\bigl(F>\mathcal{F}_{\alpha}(\nu_1,\nu_2)\bigr)=\mathbb{P}\biggl(\frac{1}{F}<\frac{1}{\mathcal{F}_{\alpha}(\nu_1,\nu_2)}\biggr)
 $$
 
 </div>
@@ -270,7 +270,7 @@ $$
 $$
 \begin{aligned}
 \alpha&=\mathbb{P}\bigl(F>\mathcal{F}_{\alpha}(\nu_1,\nu_2)\bigr)\\[0.45em]
-&=\mathbb{P}\biggl(\frac{1}{\,F\,}<\frac{1}{\,\mathcal{F}_{\alpha}(\nu_1,\nu_2)\,}\biggr)
+&=\mathbb{P}\biggl(\frac{1}{F}<\frac{1}{\mathcal{F}_{\alpha}(\nu_1,\nu_2)}\biggr)
 \end{aligned}
 $$
 
@@ -282,7 +282,7 @@ $$
 <div class="topic-math-layout topic-math-layout--desktop" markdown="1">
 
 $$
-\frac{1}{\,F\,}\sim\mathcal{F}(\nu_2,\nu_1)\qquad\Longrightarrow\ \frac{1}{\,\mathcal{F}_{\alpha}(\nu_1,\nu_2)\,}=\mathcal{F}_{1-\alpha}(\nu_2,\nu_1)
+\frac{1}{F}\sim\mathcal{F}(\nu_2,\nu_1)\qquad\Longrightarrow\ \frac{1}{\mathcal{F}_{\alpha}(\nu_1,\nu_2)}=\mathcal{F}_{1-\alpha}(\nu_2,\nu_1)
 $$
 
 </div>
@@ -290,8 +290,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{1}{\,F\,}&\sim\mathcal{F}(\nu_2,\nu_1)\\[0.35em]
-&\qquad\Longrightarrow\ \frac{1}{\,\mathcal{F}_{\alpha}(\nu_1,\nu_2)\,}=\mathcal{F}_{1-\alpha}(\nu_2,\nu_1)
+\frac{1}{F}&\sim\mathcal{F}(\nu_2,\nu_1)\\[0.35em]
+&\qquad\Longrightarrow\ \frac{1}{\mathcal{F}_{\alpha}(\nu_1,\nu_2)}=\mathcal{F}_{1-\alpha}(\nu_2,\nu_1)
 \end{aligned}
 $$
 
@@ -346,7 +346,7 @@ $$
 {: .topic-paren-cont}
 
 $$
-t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2),\ \forall\,0<\nu_1<\nu_2,\ 0<\alpha<\frac{1}{\,2\,}
+t_{\alpha}(\nu_1)>t_{\alpha}(\nu_2),\ \forall\,0<\nu_1<\nu_2,\ 0<\alpha<\frac{1}{2}
 $$
 
 原式得證。 <span class="topic-qed">$\square$</span>
@@ -354,13 +354,13 @@ $$
 
 ## 本篇小結
 
-[Theorem 4.28](#thm-sampling-tail-relations) 把上一篇的分配關係逐條翻譯成尾點的關係。第 (1) 條由 $T\sim t(\nu)$ 蘊含 $T^{2}\sim\mathcal{F}(1,\nu)$ 出發，事件 $T^{2}$ 落在 $\mathcal{F}\_{\alpha}(1,\nu)$ 右邊，等同於 $T$ 落在 $\pm\sqrt{\mathcal{F}\_{\alpha}(1,\nu)}$ 之外，而 $t$ 分配對稱於 <span class="text-nowrap">$0$，</span>兩側各佔 <span class="text-nowrap">$\frac{\,\alpha\,}{2}$，</span>因此 $\sqrt{\mathcal{F}\_{\alpha}(1,\nu)}$ 正是 $t$ 分配的 $\frac{\,\alpha\,}{2}$ 右尾點。第 (3) 條的作法與此完全相同，只是把 $t$ 換成標準常態、把 $\mathcal{F}(1,\nu)$ 換成 <span class="text-nowrap">$\chi^{2}(1)$；</span>再由 $\mathcal{F}(1,\infty)$ 就是 $\chi^{2}(1)$ 這件事，把 $z\_{\frac{\alpha}{2}}$ 同時接上卡方與 $\mathcal{F}$ 兩種尾點。
+[Theorem 4.28](#thm-sampling-tail-relations) 把上一篇的分配關係逐條翻譯成尾點的關係。第 (1) 條由 $T\sim t(\nu)$ 蘊含 $T^{2}\sim\mathcal{F}(1,\nu)$ 出發，事件 $T^{2}$ 落在 $\mathcal{F}\_{\alpha}(1,\nu)$ 右邊，等同於 $T$ 落在 $\pm\sqrt{\mathcal{F}\_{\alpha}(1,\nu)}$ 之外，而 $t$ 分配對稱於 <span class="text-nowrap">$0$，</span>兩側各佔 <span class="text-nowrap">$\frac{\alpha}{2}$，</span>因此 $\sqrt{\mathcal{F}\_{\alpha}(1,\nu)}$ 正是 $t$ 分配的 $\frac{\alpha}{2}$ 右尾點。第 (3) 條的作法與此完全相同，只是把 $t$ 換成標準常態、把 $\mathcal{F}(1,\nu)$ 換成 <span class="text-nowrap">$\chi^{2}(1)$；</span>再由 $\mathcal{F}(1,\infty)$ 就是 $\chi^{2}(1)$ 這件事，把 $z\_{\frac{\alpha}{2}}$ 同時接上卡方與 $\mathcal{F}$ 兩種尾點。
 
-第 (2) 條不必另行計算，因為 $t$ 分配的自由度趨於無窮時分配收斂到標準常態分配，尾點自然也跟著相等。第 (4) 條用的是取倒數會把兩個自由度對調這件事。事件 $F>\mathcal{F}\_{\alpha}(\nu_1,\nu_2)$ 與 $\frac{1}{\,F\,}<\frac{1}{\,\mathcal{F}\_{\alpha}(\nu_1,\nu_2)\,}$ 是同一個事件，兩者的機率同為 <span class="text-nowrap">$\alpha$；</span>由 $\frac{1}{\,F\,}$ 這一側來看，$\frac{1}{\,\mathcal{F}\_{\alpha}(\nu_1,\nu_2)\,}$ 就是 $\mathcal{F}(\nu_2,\nu_1)$ 之下左尾機率為 $\alpha$ 的那個點，也就是右尾記法下的 $\mathcal{F}\_{1-\alpha}(\nu_2,\nu_1)$ 這一點。第 (5) 條同樣直接。由 $F\sim\mathcal{F}(\nu_1,\infty)$ 可知 <span class="text-nowrap">$\nu_1F\sim\chi^{2}(\nu_1)$，</span>而不等式 $F>\mathcal{F}\_{\alpha}(\nu_1,\infty)$ 兩邊同乘正數 $\nu_1$ 並不改變事件，兩者的右尾點因而相差 $\nu_1$ 倍。
+第 (2) 條不必另行計算，因為 $t$ 分配的自由度趨於無窮時分配收斂到標準常態分配，尾點自然也跟著相等。第 (4) 條用的是取倒數會把兩個自由度對調這件事。事件 $F>\mathcal{F}\_{\alpha}(\nu_1,\nu_2)$ 與 $\frac{1}{F}<\frac{1}{\mathcal{F}\_{\alpha}(\nu_1,\nu_2)}$ 是同一個事件，兩者的機率同為 <span class="text-nowrap">$\alpha$；</span>由 $\frac{1}{F}$ 這一側來看，$\frac{1}{\mathcal{F}\_{\alpha}(\nu_1,\nu_2)}$ 就是 $\mathcal{F}(\nu_2,\nu_1)$ 之下左尾機率為 $\alpha$ 的那個點，也就是右尾記法下的 $\mathcal{F}\_{1-\alpha}(\nu_2,\nu_1)$ 這一點。第 (5) 條同樣直接。由 $F\sim\mathcal{F}(\nu_1,\infty)$ 可知 <span class="text-nowrap">$\nu_1F\sim\chi^{2}(\nu_1)$，</span>而不等式 $F>\mathcal{F}\_{\alpha}(\nu_1,\infty)$ 兩邊同乘正數 $\nu_1$ 並不改變事件，兩者的右尾點因而相差 $\nu_1$ 倍。
 
-第 (6) 條是一條不等式。它的證明是把兩種自由度的 $t$ 分配畫在完全相同的座標尺度上直接比較。自由度較小者的尾巴較厚，對 $0<\alpha<\frac{1}{\,2\,}$ 而言，同樣的右尾機率 $\alpha$ 所對應的分界點就得往右移，右尾點因而較大。
+第 (6) 條是一條不等式。它的證明是把兩種自由度的 $t$ 分配畫在完全相同的座標尺度上直接比較。自由度較小者的尾巴較厚，對 $0<\alpha<\frac{1}{2}$ 而言，同樣的右尾機率 $\alpha$ 所對應的分界點就得往右移，右尾點因而較大。
 
-四張圖之中，前三張分別配在第 (1)、(3) 與 (4) 條上。$t$ 與 $\mathcal{F}$ 那一張、標準常態與卡方那一張，呈現的是同一件事。平方會把左右兩塊對稱的尾機率折到同一側疊起來，所以雙尾的 $\frac{\,\alpha\,}{2}$ 變成單尾的 <span class="text-nowrap">$\alpha$。</span>$\mathcal{F}$ 與其倒數那一張則呈現右尾與左尾的互換。這六條關係使四種分配的尾點可以互相換算，因此手上只要有其中一種分配的數值表，其餘幾種的尾點都可以推得。
+四張圖之中，前三張分別配在第 (1)、(3) 與 (4) 條上。$t$ 與 $\mathcal{F}$ 那一張、標準常態與卡方那一張，呈現的是同一件事。平方會把左右兩塊對稱的尾機率折到同一側疊起來，所以雙尾的 $\frac{\alpha}{2}$ 變成單尾的 <span class="text-nowrap">$\alpha$。</span>$\mathcal{F}$ 與其倒數那一張則呈現右尾與左尾的互換。這六條關係使四種分配的尾點可以互相換算，因此手上只要有其中一種分配的數值表，其餘幾種的尾點都可以推得。
 
 [下一篇](/lecture-notes/sampling-distribution-examples/)以兩道例題演練這些分配關係與尾點關係的用法。
 
