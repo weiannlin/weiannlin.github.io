@@ -11,6 +11,25 @@ permalink: /lecture-notes/order-statistics-distributions/
 date: 2026-08-13
 published: true
 excerpt: "獨立同分配連續隨機樣本的順序統計量具有通用的抽樣分配公式。本篇列出極值、第 $i$ 個、任意兩個與整組順序統計量的機率密度函數，證明最小值與最大值兩式並說明全部五式的排列組合直觀，最後指出標準均勻樣本的順序統計量服從貝塔分配。"
+videos:
+  - id: "IzKNxTPF9F8"
+    label: "Sec 3.4"
+    range: "27:31–1:03:44 (全片 1:13:14)"
+    duration: "1:13:14"
+    start: 1651
+    start_label: "27:31"
+    title: "順序統計量 (中段)"
+    note: "27:31 至 1:03:44 對應本篇隨機樣本順序統計量的五組抽樣分配 pdf (Theorem 3.24)、前兩式的 cdf 微分證明與數線區段排列組合圖解，並說明標準均勻樣本各順序統計量與貝塔分配的對應關係；1:03:44 起接續下一篇的例題。"
+    segments:
+      - time: "27:31"
+        start: 1651
+        label: "Theorem 3.24"
+      - time: "30:07"
+        start: 1807
+        label: "排列組合直觀圖解"
+      - time: "1:01:21"
+        start: 3681
+        label: "標準均勻樣本與貝塔分配"
 ---
 
 [上一篇](/lecture-notes/order-statistics/)以 [Definition 3.21](/lecture-notes/order-statistics/#def-order-stat) 給出[順序統計量](/lecture-notes/order-statistics/#def-order-stat)，並以三道例題說明在任意的聯合分配之中，求順序統計量的分配必須先把所有可能的大小順序逐一列出、各自轉換再行加總；而在隨機樣本的情況中，同分配的對稱性會使各種情況的結果完全相同，加總因而只剩下一個與階乘有關的倍數。

@@ -11,6 +11,29 @@ permalink: /lecture-notes/convergence-in-distribution/
 date: 2026-08-15
 published: true
 excerpt: "當母體分配未知或難以求得抽樣分配時，大樣本極限理論提供了漸近推論的基礎。本篇定義分配收斂，說明為何僅要求 cdf 序列在極限 cdf 的連續點上逐點收斂，並以五道例題演練極限分配的求法。"
+videos:
+  - id: "m5DNy2oO6IY"
+    label: "Sec 5.1(a)"
+    range: "00:00–42:26 (全片 1:15:46)"
+    duration: "1:15:46"
+    title: "分配收斂 (前半)"
+    note: "00:00 至 42:26 對應本篇大樣本推論動機與分配收斂的定義 (Definition 5.1)，並演練由 cdf 序列求取極限分配的 Example 5.1 至 Example 5.3；42:26 起接續下一篇的列維連續性定理與例題。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "大樣本推論與收斂型態"
+      - time: "07:18"
+        start: 438
+        label: "Definition 5.1"
+      - time: "13:43"
+        start: 823
+        label: "Example 5.1"
+      - time: "21:59"
+        start: 1319
+        label: "Example 5.2"
+      - time: "27:01"
+        start: 1621
+        label: "Example 5.3"
 ---
 
 [上一篇](/lecture-notes/multivariate-normal-independence/)以多元常態分配的獨立性與二次形式為第四章作結，至此常用的機率模型已經逐一建立完畢。本章要處理的是母體分配不屬於這些常見模型時，統計量的抽樣分配該怎麼掌握。

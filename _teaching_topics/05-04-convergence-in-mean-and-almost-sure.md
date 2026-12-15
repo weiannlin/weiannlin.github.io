@@ -11,6 +11,43 @@ permalink: /lecture-notes/convergence-in-mean-and-almost-sure/
 date: 2026-08-15
 published: true
 excerpt: "對正數 $r$ 而言，$r$ 次均方收斂要求 $\\mathbb{E}(\\lvert X_n-X\\rvert^{r})$ 隨 $n\\to\\infty$ 趨於零，幾乎確信收斂則要求序列不收斂之例外事件的機率為零。本篇證明兩者皆強於機率收斂、介紹二次均方收斂判準，並以反例說明均方收斂與幾乎確信收斂之間沒有強弱關係。"
+videos:
+  - id: "GPzja7fPUMA"
+    label: "Sec 5.1(b)"
+    range: "29:03–1:33:00 (全片 1:33:00)"
+    duration: "1:33:00"
+    start: 1743
+    start_label: "29:03"
+    title: "機率收斂與其他收斂型態 (後半)"
+    note: "接續同支影片 29:03 起的後半段 (00:00 至 29:03 對應上一篇的機率收斂)，講解本篇 $r$ 次均方收斂 (Definition 5.3、Theorem 5.4、Theorem 5.5) 與幾乎確信收斂 (Definition 5.4、Theorem 5.6)，並演練 Example 5.13、Example 5.10 (Continued)、Example 5.14 與 Example 5.13 (Continued)。"
+    segments:
+      - time: "29:21"
+        start: 1761
+        label: "Definition 5.3"
+      - time: "37:22"
+        start: 2242
+        label: "Theorem 5.4"
+      - time: "41:04"
+        start: 2464
+        label: "Example 5.13"
+      - time: "51:40"
+        start: 3100
+        label: "Theorem 5.5"
+      - time: "56:07"
+        start: 3367
+        label: "Example 5.10 (Continued)"
+      - time: "1:00:50"
+        start: 3650
+        label: "Definition 5.4"
+      - time: "1:05:53"
+        start: 3953
+        label: "Theorem 5.6"
+      - time: "1:09:40"
+        start: 4180
+        label: "Example 5.14"
+      - time: "1:21:44"
+        start: 4904
+        label: "Example 5.13 (Continued)"
 ---
 
 [上一篇](/lecture-notes/convergence-in-probability/)給出[機率收斂](/lecture-notes/convergence-in-probability/#def-converge-in-probability)的定義，並說明它與[分配收斂](/lecture-notes/convergence-in-distribution/#def-converge-in-distribution)之間的強弱關係。本篇接著給出另外兩種收斂型態。[Definition 5.3](#def-converge-in-r-mean) 的 $r$ 次均方收斂以「距離的 $r$ 次方的期望值是否趨於零」來界定，[Definition 5.4](#def-converge-almost-surely) 的幾乎確信收斂則轉而探討那些不收斂的樣本點所構成的例外集合，要求這個集合的發生機率必須是零。

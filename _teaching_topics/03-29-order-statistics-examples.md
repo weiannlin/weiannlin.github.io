@@ -11,6 +11,19 @@ permalink: /lecture-notes/order-statistics-examples/
 date: 2026-08-13
 published: true
 excerpt: "本篇將順序統計量的累積分配函數表為二項機率的加總，介紹樣本全距與樣本中位數的求法，並以標準均勻樣本與指數樣本演練極值、全距與聯合分配的計算。"
+videos:
+  - id: "IzKNxTPF9F8"
+    label: "Sec 3.4"
+    range: "1:03:44–1:13:14 (全片 1:13:14)"
+    duration: "1:13:14"
+    start: 3824
+    start_label: "1:03:44"
+    title: "順序統計量 (後段例題)"
+    note: "接續同支影片 1:03:44 起的後段 (前兩段對應前兩篇的順序統計量定義與 Theorem 3.24)，演練本篇 Example 3.63 的標準均勻樣本順序統計量與樣本全距分配；本篇後續 Example 3.64、Theorem 3.25 與兩道離散型例題未於本片講解。"
+    segments:
+      - time: "1:03:44"
+        start: 3824
+        label: "Example 3.63 (均勻樣本與全距分配)"
 ---
 
 [上一篇](/lecture-notes/order-statistics-distributions/)以 [Theorem 3.24](/lecture-notes/order-statistics-distributions/#thm-order-stat-samp-dist-pdf) 給出隨機樣本之[順序統計量](/lecture-notes/order-statistics/#def-order-stat)的抽樣分配 pdf，並以幾張圖說明其中的排列組合是怎麼數出來的，最後指出標準均勻分配的順序統計量都是[貝塔分配](/lecture-notes/beta-function-and-distribution/#def-beta-distribution)。

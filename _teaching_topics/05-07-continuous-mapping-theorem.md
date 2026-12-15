@@ -11,6 +11,26 @@ permalink: /lecture-notes/continuous-mapping-theorem/
 date: 2026-08-15
 published: true
 excerpt: "本篇建立機率收斂序列的運算性質與連續映射定理，證明若 $X_n\\pconv c$ 與 $Y_n\\pconv d$ 成立，則線性組合、乘積與 $d\\neq 0$ 時的商仍機率收斂，且在 $c$ 處連續的 $g$ 滿足 $g(X_n)\\pconv g(c)$ 的性質，最後以樣本變異數一致性等例題演練。"
+videos:
+  - id: "6yeuImkck3M"
+    label: "Sec 5.2(b)"
+    range: "00:00–22:50 (全片 1:03:54)"
+    duration: "1:03:54"
+    title: "極限相關定理 (前半)"
+    note: "00:00 至 22:50 對應本篇機率收斂的運算性質與連續映射定理 (Theorem 5.10 及其證明)，並演練一般母體樣本變異數一致性 Example 5.27，以及結合弱大數法則與連續映射定理的 Example 5.28 與 Example 5.29；22:50 起接續下一篇的史拉斯基定理與 Delta 法。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "Theorem 5.10"
+      - time: "05:32"
+        start: 332
+        label: "Example 5.27"
+      - time: "11:20"
+        start: 680
+        label: "Example 5.28"
+      - time: "18:48"
+        start: 1128
+        label: "Example 5.29"
 ---
 
 [上一篇](/lecture-notes/normal-approximation-continuity-correction/)談常態近似與連續性校正。至此，讀者已經掌握了單一序列的收斂性質，也理解基於[中央極限定理](/lecture-notes/weak-law-and-central-limit-theorem/#thm-central-limit-theorem) <span lang="en">(central limit theorem, CLT)</span>，所得到與[常態分配](/lecture-notes/normal-distribution/#def-normal)相關的一些漸近特性。

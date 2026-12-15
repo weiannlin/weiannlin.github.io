@@ -11,6 +11,26 @@ permalink: /lecture-notes/order-statistics/
 date: 2026-08-13
 published: true
 excerpt: "將一組隨機變數依數值由小到大排序所得的序列稱為順序統計量。本篇說明如何由排列對稱性與多對多函數轉換求取順序統計量的聯合分配，並以三道例題演練極值與排序機率的計算。"
+videos:
+  - id: "IzKNxTPF9F8"
+    label: "Sec 3.4"
+    range: "00:00–27:31 (全片 1:13:14)"
+    duration: "1:13:14"
+    title: "順序統計量 (前段)"
+    note: "00:00 至 27:31 對應本篇順序統計量的定義 (Definition 3.21)，演練以互斥大小順序搭配 Jacobian 法求極值聯合分配的 Example 3.60，並說明隨機樣本的排序對稱性與 Example 3.62；27:31 起接續後兩篇的抽樣分配與例題。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "Definition 3.21"
+      - time: "05:59"
+        start: 359
+        label: "Example 3.60"
+      - time: "19:01"
+        start: 1141
+        label: "隨機樣本的排序對稱性"
+      - time: "19:43"
+        start: 1183
+        label: "Example 3.62"
 ---
 
 [上一篇](/lecture-notes/mgf-method-examples/)以三道例題示範了[動差母函數](/lecture-notes/moment-generating-functions/#def-mgf)法的用法，其中最後一道例題的第三小題求的是獨立均勻樣本中最大者的分配，該篇末尾的註記便由此指出，「取排序後最大者」是一種多轉一的轉換。

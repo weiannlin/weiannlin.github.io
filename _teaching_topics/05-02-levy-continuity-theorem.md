@@ -11,6 +11,31 @@ permalink: /lecture-notes/levy-continuity-theorem/
 date: 2026-08-15
 published: true
 excerpt: "列維連續性定理指出，若隨機變數序列的動差母函數在原點鄰域逐點收斂至某個隨機變數的動差母函數，則該序列分配收斂至該極限分配。本篇以二項與負二項趨於卜瓦松、標準化伯努利和趨於標準常態等五道例題示範應用。"
+videos:
+  - id: "m5DNy2oO6IY"
+    label: "Sec 5.1(a)"
+    range: "42:26–1:15:46 (全片 1:15:46)"
+    duration: "1:15:46"
+    start: 2546
+    start_label: "42:26"
+    title: "分配收斂 (後半)"
+    note: "接續同支影片 42:26 起的後半段 (00:00 至 42:26 對應上一篇的分配收斂定義與極限 cdf 求法)，講解本篇 Theorem 5.1 列維連續性定理，並演練 Example 5.6、Example 5.7 以及收斂至常數的 Example 5.9 與 Example 5.10。"
+    segments:
+      - time: "42:26"
+        start: 2546
+        label: "Theorem 5.1"
+      - time: "45:16"
+        start: 2716
+        label: "Example 5.6"
+      - time: "55:05"
+        start: 3305
+        label: "Example 5.7"
+      - time: "1:05:52"
+        start: 3952
+        label: "Example 5.9"
+      - time: "1:10:42"
+        start: 4242
+        label: "Example 5.10"
 ---
 
 [上一篇](/lecture-notes/convergence-in-distribution/)給出[分配收斂](/lecture-notes/convergence-in-distribution/#def-converge-in-distribution)的定義，其中的五道例題一律以 cdf 求極限分配。本篇改用另一項工具，也就是[動差母函數](/lecture-notes/moment-generating-functions/#def-mgf)。

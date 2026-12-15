@@ -11,6 +11,40 @@ permalink: /lecture-notes/normal-approximation-continuity-correction/
 date: 2026-08-15
 published: true
 excerpt: "當樣本大小足夠大時，可依中央極限定理將標準常態分配視為標準化樣本平均數的漸近分配，進而導出樣本平均數與樣本和的常態近似。本篇整理五個具可加性常用分配的常態近似公式與經驗門檻，並說明以連續分配近似整數值離散分配時的連續性校正。"
+videos:
+  - id: "YZXzUs_cOBo"
+    label: "Sec 5.2(a)"
+    range: "58:03–1:31:58 (全片 1:31:58)"
+    duration: "1:31:58"
+    start: 3483
+    start_label: "58:03"
+    title: "弱大數法則與中央極限定理 (後半)"
+    note: "接續同支影片 58:03 起的後半段 (00:00 至 58:03 對應上一篇的弱大數法則與中央極限定理)，講解本篇漸近分配與常態近似流程、可加性離散與連續分配的常態近似，演練 Example 5.21 至 Example 5.23 與 Example 5.25，最後介紹 Theorem 5.9 連續性校正與 Example 5.26。"
+    segments:
+      - time: "58:49"
+        start: 3529
+        label: "漸近分配與常態近似"
+      - time: "1:02:11"
+        start: 3731
+        label: "Example 5.21"
+      - time: "1:05:36"
+        start: 3936
+        label: "可加性離散分配近似"
+      - time: "1:10:42"
+        start: 4242
+        label: "可加性連續分配近似"
+      - time: "1:12:34"
+        start: 4354
+        label: "Example 5.22"
+      - time: "1:14:35"
+        start: 4475
+        label: "Example 5.23"
+      - time: "1:17:16"
+        start: 4636
+        label: "Example 5.25"
+      - time: "1:22:13"
+        start: 4933
+        label: "Theorem 5.9 與 Example 5.26"
 ---
 
 [上一篇](/lecture-notes/weak-law-and-central-limit-theorem/)給出弱大數法則與[中央極限定理](/lecture-notes/weak-law-and-central-limit-theorem/#thm-central-limit-theorem)，並以例題說明標準化之後的樣本平均數如何[分配收斂](/lecture-notes/convergence-in-distribution/#def-converge-in-distribution)至標準常態。本篇處理的是同一件事在實務上的用法。

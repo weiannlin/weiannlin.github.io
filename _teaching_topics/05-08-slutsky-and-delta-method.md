@@ -11,6 +11,43 @@ permalink: /lecture-notes/slutsky-and-delta-method/
 date: 2026-08-15
 published: true
 excerpt: "史拉斯基定理給出一序列機率收斂至常數 $c$ 與另一序列分配收斂時的和、積及 $c\\neq 0$ 下商的極限分配；而 Delta 法結合一階泰勒展開，在 $g^{\\prime}(\\theta)\\neq 0$ 下將 $\\sqrt{n}(X_n-\\theta)$ 的常態極限分配推廣至 $\\sqrt{n}[g(X_n)-g(\\theta)]$ 的形式。本篇證明 Delta 法並以七道例題演練。"
+videos:
+  - id: "6yeuImkck3M"
+    label: "Sec 5.2(b)"
+    range: "22:50–1:03:54 (全片 1:03:54)"
+    duration: "1:03:54"
+    start: 1370
+    start_label: "22:50"
+    title: "極限相關定理 (後半)"
+    note: "接續同支影片 22:50 起的後半段 (00:00 至 22:50 對應上一篇的機率收斂運算性質與連續映射定理)，講解本篇史拉斯基定理 (Theorem 5.11) 與 Example 5.30 至 Example 5.32，接著介紹非線性函數轉換的一階 Delta 法 (Theorem 5.12) 並演練 Example 5.33 至 Example 5.36。"
+    segments:
+      - time: "22:50"
+        start: 1370
+        label: "Theorem 5.11"
+      - time: "24:54"
+        start: 1494
+        label: "Example 5.30"
+      - time: "29:01"
+        start: 1741
+        label: "Example 5.31"
+      - time: "31:24"
+        start: 1884
+        label: "Example 5.32"
+      - time: "38:31"
+        start: 2311
+        label: "Theorem 5.12"
+      - time: "44:46"
+        start: 2686
+        label: "Example 5.33"
+      - time: "46:11"
+        start: 2771
+        label: "Example 5.34"
+      - time: "50:31"
+        start: 3031
+        label: "Example 5.35"
+      - time: "59:22"
+        start: 3562
+        label: "Example 5.36"
 ---
 
 [上一篇](/lecture-notes/continuous-mapping-theorem/)給出[機率收斂的運算性質與連續映射定理](/lecture-notes/continuous-mapping-theorem/#thm-pconv-related)，其中每一條的前提都是[機率收斂](/lecture-notes/convergence-in-probability/#def-converge-in-probability)。本篇把其中一個序列的前提換成[分配收斂](/lecture-notes/convergence-in-distribution/#def-converge-in-distribution)，這些運算性質的結論會隨之改變。

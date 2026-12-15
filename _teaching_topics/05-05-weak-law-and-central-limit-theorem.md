@@ -11,6 +11,44 @@ permalink: /lecture-notes/weak-law-and-central-limit-theorem/
 date: 2026-08-15
 published: true
 excerpt: "在期望值 $\\mu$ 與正且有限的變異數 $\\sigma^{2}$ 存在下，弱大數法則保證獨立同分配樣本平均數 $\\overline{X}$ 機率收斂至 $\\mu$ 這一常數，中央極限定理則指出標準化後的 $\\sqrt{n}(\\overline{X}-\\mu)/\\sigma$ 分配收斂至標準常態分配。本篇給出證明、失效反例與四種等價寫法。"
+videos:
+  - id: "YZXzUs_cOBo"
+    label: "Sec 5.2(a)"
+    range: "00:00–58:03 (全片 1:31:58)"
+    duration: "1:31:58"
+    title: "弱大數法則與中央極限定理 (前半)"
+    note: "00:00 至 58:03 對應本篇弱大數法則 (Theorem 5.7、Example 5.15、Example 5.16) 與中央極限定理 (Theorem 5.8)，演練動差母函數證法 Example 5.17、柯西反例 Example 5.18、Example 5.19 與 Example 5.20，並整理兩定理與常態母體的對照及四種等價寫法；58:03 起接續下一篇的常態近似與連續性校正。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "Theorem 5.7"
+      - time: "12:20"
+        start: 740
+        label: "Example 5.15"
+      - time: "16:46"
+        start: 1006
+        label: "Example 5.16"
+      - time: "20:16"
+        start: 1216
+        label: "Theorem 5.8"
+      - time: "24:40"
+        start: 1480
+        label: "Example 5.17"
+      - time: "33:50"
+        start: 2030
+        label: "Example 5.18"
+      - time: "41:44"
+        start: 2504
+        label: "WLLN 與 CLT 對照"
+      - time: "50:27"
+        start: 3027
+        label: "Example 5.19"
+      - time: "53:51"
+        start: 3231
+        label: "Example 5.20"
+      - time: "56:49"
+        start: 3409
+        label: "CLT 的四種等價形式"
 ---
 
 [上一篇](/lecture-notes/convergence-in-mean-and-almost-sure/)把 $r$ 次均方收斂與幾乎確信收斂放在一起，說明這兩種收斂型態彼此並不蘊含，至此四種收斂型態之間的強弱關係已經完整。本篇轉入這些收斂型態最重要的兩個應用，分別是弱大數法則與中央極限定理。

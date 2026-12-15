@@ -11,6 +11,35 @@ permalink: /lecture-notes/convergence-in-probability/
 date: 2026-08-15
 published: true
 excerpt: "機率收斂要求隨機變數序列 $X_n$ 與 $X$ 偏離超過任意正數 $\\varepsilon$ 的機率隨 $n\\to\\infty$ 趨於零。本篇證明機率收斂必導致分配收斂而反之不成立，並證明當極限對象為常數時兩種收斂互為充要條件。"
+videos:
+  - id: "GPzja7fPUMA"
+    label: "Sec 5.1(b)"
+    range: "00:00–29:03 (全片 1:33:00)"
+    duration: "1:33:00"
+    title: "機率收斂與其他收斂型態 (前半)"
+    note: "00:00 至 29:03 對應本篇機率收斂定義 (Definition 5.2)、機率收斂導致分配收斂 (Theorem 5.2) 與反例 Example 5.11，以及收斂至常數的等價性 (Theorem 5.3) 與 Example 5.12、Example 5.9 (Continued)、Example 5.10 (Continued)；29:03 起接續下一篇 $r$ 次均方收斂與幾乎確信收斂。"
+    segments:
+      - time: "00:00"
+        start: 0
+        label: "Definition 5.2"
+      - time: "09:54"
+        start: 594
+        label: "Theorem 5.2"
+      - time: "12:06"
+        start: 726
+        label: "Example 5.11"
+      - time: "15:27"
+        start: 927
+        label: "Theorem 5.3"
+      - time: "18:22"
+        start: 1102
+        label: "Example 5.12"
+      - time: "22:32"
+        start: 1352
+        label: "Example 5.9 (Continued)"
+      - time: "27:38"
+        start: 1658
+        label: "Example 5.10 (Continued)"
 ---
 
 [上一篇](/lecture-notes/levy-continuity-theorem/)以列維連續性定理把[分配收斂](/lecture-notes/convergence-in-distribution/#def-converge-in-distribution)的判定改由動差母函數的極限來處理，五道例題都不必先求出極限 cdf。本篇接下來轉入機率收斂這種收斂型態。
